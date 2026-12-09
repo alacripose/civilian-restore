@@ -1,0 +1,48 @@
+{
+  "at": "2026-11-30T07:13:38+00:00",
+  "digest": "blake3:5b5cae2c5ce5c114f2441eb904878566d35800f5a72f23cd7bf169febef97db7",
+  "dual_signing": "not claimed: this is a transport class, not a signed package",
+  "host_auth_file": "-rw------- 1 root root 8 Nov 30 07:08 /root/.vnc/view.pass",
+  "host_listeners": [
+    "LISTEN 0      32         127.0.0.1:5900       0.0.0.0:*    users:((\"x11vnc\",pid=3163241,fd=8))",
+    "LISTEN 0      32             [::1]:5900          [::]:*    users:((\"x11vnc\",pid=3163241,fd=9))"
+  ],
+  "host_log": [
+    "30/11/2026 07:13:36 Error: could not obtain listening port."
+  ],
+  "host_process": "3163241 root     x11vnc -display :0 -auth /home/alacrity/.Xauthority -rfbport 5900 -localhost -forever -shared -rfbauth /root/.vnc/view.pass -noxdamage -quiet -o /var/log/cua-vnc.log",
+  "prior_surface": {
+    "code": "vnc-unauthenticated-surface",
+    "detail": "x11vnc ran for 5 days with -nopw on loopback; any local process could attach to the owner's desktop without a credential",
+    "remedied_by": "restart with -rfbauth /root/.vnc/view.pass, still -localhost"
+  },
+  "refusals": [],
+  "schema": "civilian-restore.debian-vnc-surface/1",
+  "state": "held",
+  "surface_class": "ssh-tunneled-vnc-auth",
+  "viewer": [
+    {
+      "pid": "10968",
+      "title": "127.0.0.1::5900 (cua-driver:0) - RealVNC Viewer"
+    }
+  ],
+  "viewer_capture": {
+    "bytes": 18769,
+    "digest": "blake3:12325015d0dc4742d35f2563dec135afa7890ffac9846c81c4e2bb1c5f330a2f",
+    "path": "artifacts/renders/vnc-viewer-live.png",
+    "viewer_pid": "10968",
+    "viewer_title": "127.0.0.1::5900 (cua-driver:0) - RealVNC Viewer"
+  },
+  "windows_established": [
+    "TCP 127.0.0.1:5900 127.0.0.1:59787 ESTABLISHED 23820",
+    "TCP 127.0.0.1:59787 127.0.0.1:5900 ESTABLISHED 10968"
+  ],
+  "windows_listen_owner": {
+    "10968": "vncviewer.exe",
+    "23820": "ssh.exe"
+  },
+  "windows_listen_pids": [
+    "10968",
+    "23820"
+  ]
+}

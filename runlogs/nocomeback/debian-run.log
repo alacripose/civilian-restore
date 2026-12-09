@@ -1,0 +1,11 @@
+{"task": "task-0324", "status": "ok", "tls": true, "exit": 0}
+044ec59b6942e4bfde500a3a70a96622525c01ae800d00de75ad3092589a8dec  /srv/packages/steam-library/steamapps/common/Deadlock/game/bin/win64/managed/plugins/DeadlockClassic.NoComeback.dll
+{"task": "task-0325", "status": "ok", "tls": true, "exit": 0}
+{"task": "task-0326", "status": "ok", "tls": true, "exit": 0}
+826417
+PLUGIN LOG
+{"schema":"deadlock-classic.nocomeback/1","at":"2026-11-30T22:50:32.4354331\u002B00:00","when":"load","targets":9,"applied":8,"missing":["citadel_secure_gold_behind_max_bonus"],"rows":[{"name":"citadel_player_gold_comeback_multiplier","target":"0","type":"float32","default":"0.920000","min":null,"max":null,"found":true,"before":"0.920000","set":true,"after":"0.000000"},{"name":"citadel_player_gold_comeback_npc_max_mutliplier_value","target":"1","type":"float32","default":"1.285000","min":null,"max":null,"found":true,"before":"1.285000","set":true,"after":"1.000000"},{"name":"citadel_comeback_redirect_fraction","target":"0","type":"float32","default":"0.800000","min":null,"max":null,"found":true,"before":"0.800000","set":true,"after":"0.000000"},{"name":"citadel_secure_gold_behind_max_bonus","target":"0","type":"float32","default":"0.750000","min":null,"max":null,"found":false},{"name":"citadel_allow_biased_urn_pickups","target":"0","type":"bool","default":"true","min":null,"max":null,"found":true,"before":"true","set":true,"after":"false"},{"name":"citadel_player_spawn_time_rich_nw_penalty_min_ramp_pct","target":"0","type":"float32","default":"15.000000","min":null,"max":null,"found":true,"before":"15.000000","set":true,"after":"0.000000"},{"name":"citadel_player_spawn_time_rich_nw_penalty_max_ramp_pct","target":"0","type":"float32","default":"30.000000","min":null,"max":null,"found":true,"before":"30.000000","set":true,"after":"0.000000"},{"name":"citadel_player_spawn_time_rich_nw_penalty_min_ramp_extratime","target":"0","type":"float32","default":"6.000000","min":null,"max":null,"found":true,"before":"6.000000","set":true,"after":"0.000000"},{"name":"citadel_player_spawn_time_rich_nw_penalty_max_ramp_extratime","target":"0","type":"float32","default":"22.000000","min":null,"max":null,"found":true,"before":"22.000000","set":true,"after":"0.000000"}]}
+{"task": "task-0426", "status": "ok", "tls": true, "exit": 0}
+0
+3
+EXIT 0

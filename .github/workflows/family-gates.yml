@@ -1,0 +1,21 @@
+name: family-gates
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the family digest
+        run: pip install blake3
+      - name: The probes and tools parse
+        run: python -m py_compile probes/*.py tools/*.py
+      - name: The registers, the world-model index and its generated page hold
+        run: python tools/ci_gate.py

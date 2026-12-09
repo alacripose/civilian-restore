@@ -1,0 +1,986 @@
+ARCHITECTURE.md                    checked   0 finding(s) 10580 bytes 165 lines sha256:c07a79eeb022
+CURRENT-EVIDENCE.md                checked   0 finding(s) 10128 bytes 74 lines sha256:7c3ce9a928ed
+EVIDENCE-AND-ACCEPTANCE.md         checked   0 finding(s) 6316 bytes 102 lines sha256:ffee4287219f
+OWNER-RULINGS.md                   checked   0 finding(s) 4526 bytes 36 lines sha256:89f6c4128101
+PROJECT-OWNERSHIP.md               checked   0 finding(s) 6120 bytes 34 lines sha256:147fb1b32b24
+QUESTIONING-LINEAGE.md             checked   0 finding(s) 5877 bytes 67 lines sha256:4f22ca1d359c
+RESTORE-0001-execution-receipt.md  checked   0 finding(s) 3579 bytes 53 lines sha256:041192312663
+RESTORE-0001-popit-shell-audit.md  checked   0 finding(s) 33475 bytes 258 lines sha256:3e9eaa1bcc9f
+RESTORE-SEQUENCE.md                checked   0 finding(s) 5952 bytes 69 lines sha256:370671c42dea
+audit-threads-reading.md           checked   0 finding(s) 8209 bytes 99 lines sha256:9ff821ad4c97
+contradictions-and-supersessions.md checked   0 finding(s) 4204 bytes 25 lines sha256:6c5a529b3359
+drive-coverage.md                  checked   0 finding(s) 2998 bytes 57 lines sha256:6b8a885dd8ef
+first-vertical-slice-selection.md  checked   0 finding(s) 3146 bytes 46 lines sha256:1b9145906801
+issue-1-ingestion-receipt.md       checked   0 finding(s) 3389 bytes 41 lines sha256:5b66c3aeaf4d
+production-path-map.md             checked   0 finding(s) 2937 bytes 55 lines sha256:98dade715ce3
+proposed-tickets.md                checked   0 finding(s) 2392 bytes 32 lines sha256:cd4fbddc7f21
+source-and-owner-map.md            checked   0 finding(s) 4227 bytes 37 lines sha256:64801a03b19e
+README.md                          checked   0 finding(s) 10144 bytes 117 lines sha256:7f80d8904a98
+CAMPAIGN.md                        checked   0 finding(s) 5647 bytes 66 lines sha256:1b0ed9cedb79
+BOOTSTRAP.md                       checked   0 finding(s) 1414 bytes 21 lines sha256:4ab25518603c
+AGENTS.md                          checked   0 finding(s) 6801 bytes 79 lines sha256:681a1595711f
+audit-threads.md                   held     84 finding(s) 56481 bytes 922 lines sha256:cfdd32d95fab
+docs_checked=21 held_files=1 held_findings=84 failures=0 suppressed=0
+A finding is a prose paragraph that the family checker's own rules refuse. The rule application lives in tools/prose_assert.py, which tools/prose_gate.py imports too, so the two readings cannot drift. A held artifact is declared verbatim by its owner. Its findings are listed and totalled separately, because the artifact is not edited. Exit status is 0 when the failure count is 0, and held findings never become failures.
+{
+  "schema": "civilian-restore.dictionary-audit.text/2",
+  "files": 22,
+  "held_findings": 84,
+  "failures": 0,
+  "readings": [
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "ARCHITECTURE.md",
+      "held": false,
+      "bytes": 10580,
+      "lines": 165,
+      "encoding": "utf-8",
+      "sha256": "c07a79eeb0227dd468842f3cdda5a6d15ed1b4476b8b8838191cf8ac68104433",
+      "paragraphs": 44,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "CURRENT-EVIDENCE.md",
+      "held": false,
+      "bytes": 10128,
+      "lines": 74,
+      "encoding": "utf-8",
+      "sha256": "7c3ce9a928ed38923811067b1b7d707479d8d3b80b4909c41e12bdd33d0e1289",
+      "paragraphs": 21,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "EVIDENCE-AND-ACCEPTANCE.md",
+      "held": false,
+      "bytes": 6316,
+      "lines": 102,
+      "encoding": "utf-8",
+      "sha256": "ffee4287219fe075a27c377d086f633a9ba6a75f531b63d39ac382bdb973154d",
+      "paragraphs": 27,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "OWNER-RULINGS.md",
+      "held": false,
+      "bytes": 4526,
+      "lines": 36,
+      "encoding": "utf-8",
+      "sha256": "89f6c4128101eb7139856553bd1ad43d2225d629af5e8b0e0774e685f08ecf01",
+      "paragraphs": 18,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "PROJECT-OWNERSHIP.md",
+      "held": false,
+      "bytes": 6120,
+      "lines": 34,
+      "encoding": "utf-8",
+      "sha256": "147fb1b32b24fe4d54794bcb11a3266791f46bb27dc4750418912d99f155c976",
+      "paragraphs": 7,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "QUESTIONING-LINEAGE.md",
+      "held": false,
+      "bytes": 5877,
+      "lines": 67,
+      "encoding": "utf-8",
+      "sha256": "4f22ca1d359cd52101f95c83f429267b1314ebaf90f3b8b52d939c10295f66b4",
+      "paragraphs": 25,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "RESTORE-0001-execution-receipt.md",
+      "held": false,
+      "bytes": 3579,
+      "lines": 53,
+      "encoding": "utf-8",
+      "sha256": "04119231266349241c976b91de08209c74826094cd89c0207db532d7ed7b04c5",
+      "paragraphs": 19,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "RESTORE-0001-popit-shell-audit.md",
+      "held": false,
+      "bytes": 33475,
+      "lines": 258,
+      "encoding": "utf-8",
+      "sha256": "3e9eaa1bcc9f0a7af139e8223becdcbabfc0b440dede7ea4297200ff770753b8",
+      "paragraphs": 89,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 1
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "RESTORE-SEQUENCE.md",
+      "held": false,
+      "bytes": 5952,
+      "lines": 69,
+      "encoding": "utf-8",
+      "sha256": "370671c42dea6cc3e9dc0e1f523921b9b8743005345dbdc527a623914416fc89",
+      "paragraphs": 26,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "audit-threads-reading.md",
+      "held": false,
+      "bytes": 8209,
+      "lines": 99,
+      "encoding": "utf-8",
+      "sha256": "9ff821ad4c97eafd72a8915f23e0f21e8a422790a3857b66f2bc5fea2c28142e",
+      "paragraphs": 33,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "contradictions-and-supersessions.md",
+      "held": false,
+      "bytes": 4204,
+      "lines": 25,
+      "encoding": "utf-8",
+      "sha256": "6c5a529b3359b3ed2e07d80a8d94c2508f17f4e444b8179e7274feae5c0caafb",
+      "paragraphs": 7,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "drive-coverage.md",
+      "held": false,
+      "bytes": 2998,
+      "lines": 57,
+      "encoding": "utf-8",
+      "sha256": "6b8a885dd8efa77cec89936709eb2b917ca112d4cbde61cb1bc3be13dfc9999f",
+      "paragraphs": 18,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "first-vertical-slice-selection.md",
+      "held": false,
+      "bytes": 3146,
+      "lines": 46,
+      "encoding": "utf-8",
+      "sha256": "1b914590680102f8a1fd1bce08c0888454a4fbfbfb5720ba388a02e1e218464e",
+      "paragraphs": 18,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "issue-1-ingestion-receipt.md",
+      "held": false,
+      "bytes": 3389,
+      "lines": 41,
+      "encoding": "utf-8",
+      "sha256": "5b66c3aeaf4dea5026ba9ae81b7018decc842003619888c816d1f80cc93aee5a",
+      "paragraphs": 15,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "production-path-map.md",
+      "held": false,
+      "bytes": 2937,
+      "lines": 55,
+      "encoding": "utf-8",
+      "sha256": "98dade715ce33a58ab32e121eb223d9e8e431d6c42116a276602df13a9809957",
+      "paragraphs": 11,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "proposed-tickets.md",
+      "held": false,
+      "bytes": 2392,
+      "lines": 32,
+      "encoding": "utf-8",
+      "sha256": "cd4fbddc7f21c518a55becacdb245b67a30257ac3b6f78dfdba619ac35de5e42",
+      "paragraphs": 12,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "source-and-owner-map.md",
+      "held": false,
+      "bytes": 4227,
+      "lines": 37,
+      "encoding": "utf-8",
+      "sha256": "64801a03b19ef2ec00d2a164e91e011b278b6b309182e4d418f567ac28626c96",
+      "paragraphs": 12,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "README.md",
+      "held": false,
+      "bytes": 10144,
+      "lines": 117,
+      "encoding": "utf-8",
+      "sha256": "7f80d8904a98922f61bb25d6d7e380b928b3a6ce1a917cb89fcb1bf785317acf",
+      "paragraphs": 33,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "CAMPAIGN.md",
+      "held": false,
+      "bytes": 5647,
+      "lines": 66,
+      "encoding": "utf-8",
+      "sha256": "1b0ed9cedb79c8435c4de60c311dbea1504e01bd6eaa43ad368ba03d33463f62",
+      "paragraphs": 26,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "BOOTSTRAP.md",
+      "held": false,
+      "bytes": 1414,
+      "lines": 21,
+      "encoding": "utf-8",
+      "sha256": "4ab25518603c9b5fbf6dcaf798fb4a3c7dac6f161888304a6f681a547ace150e",
+      "paragraphs": 7,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "AGENTS.md",
+      "held": false,
+      "bytes": 6801,
+      "lines": 79,
+      "encoding": "utf-8",
+      "sha256": "681a1595711faab513ef53ccd1b365693f11afbb99249286afa0d2ba6b9af010",
+      "paragraphs": 28,
+      "findings": 0,
+      "by_rule": {},
+      "detail": [],
+      "absolute_paths": 0
+    },
+    {
+      "schema": "civilian-restore.dictionary-audit.text/2",
+      "artifact": "audit-threads.md",
+      "held": true,
+      "bytes": 56481,
+      "lines": 922,
+      "encoding": "utf-8",
+      "sha256": "cfdd32d95fab2068163507193a7d4b0a6cd6b8b1df3e969ba4a9c7d9434c2153",
+      "paragraphs": 416,
+      "findings": 84,
+      "by_rule": {
+        "em-dash": 24,
+        "phrase: is not just": 2,
+        "phrase: not just": 2,
+        "phrase: not only": 1,
+        "phrase: this is where": 1,
+        "sentence-budget 138w": 1,
+        "sentence-budget 25w": 10,
+        "sentence-budget 26w": 9,
+        "sentence-budget 27w": 4,
+        "sentence-budget 28w": 5,
+        "sentence-budget 29w": 8,
+        "sentence-budget 30w": 7,
+        "sentence-budget 31w": 2,
+        "sentence-budget 32w": 2,
+        "sentence-budget 33w": 2,
+        "sentence-budget 34w": 1,
+        "sentence-budget 35w": 1,
+        "sentence-budget 37w": 1,
+        "sentence-budget 38w": 1,
+        "sentence-budget 39w": 1,
+        "sentence-budget 46w": 1,
+        "sentence-budget 49w": 1,
+        "sentence-budget 51w": 1,
+        "sentence-budget 58w": 1,
+        "sentence-budget 63w": 1,
+        "sentence-budget 65w": 1,
+        "structure: meta-scaffold: in other words": 1,
+        "structure: not-x-but-y": 1,
+        "word: actually": 6,
+        "word: harness": 2,
+        "word: intentionally": 1,
+        "word: literally": 1,
+        "word: simply": 2,
+        "word: very": 1
+      },
+      "detail": [
+        {
+          "paragraph": 1,
+          "rules": [
+            "phrase: not only",
+            "sentence-budget 26w",
+            "sentence-budget 29w",
+            "sentence-budget 31w",
+            "sentence-budget 46w",
+            "sentence-budget 58w",
+            "sentence-budget 63w",
+            "sentence-budget 65w",
+            "word: actually"
+          ],
+          "text": "I need you to use git integrations to look at my popit-call and popit-shell projects, and audit them against what deepseek has been doing on freebuff, against the oss sabatoge hand"
+        },
+        {
+          "paragraph": 3,
+          "rules": [
+            "em-dash",
+            "sentence-budget 33w"
+          ],
+          "text": "popit-shell does have a signed app-package mechanism. Its registry currently defines exactly three apps: dialin, settings, and springboard. The package client verifies an app's ide"
+        },
+        {
+          "paragraph": 10,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "The civilian system is also deliberately incomplete: its own 46-row scope register records 13 wired, 7 partial, 1 designed, 24 blocked, and 1 owed requirements. That candour is use"
+        },
+        {
+          "paragraph": 13,
+          "rules": [
+            "sentence-budget 32w",
+            "word: actually"
+          ],
+          "text": "The probe actually expects this sequence: publish an unmeasured DialIn package, confirm that it is signed with ui_audit: pending, then separately test that recorded layout findings"
+        },
+        {
+          "paragraph": 15,
+          "rules": [
+            "sentence-budget 30w",
+            "structure: not-x-but-y"
+          ],
+          "text": "The Freebuff comparison Freebuff is a useful architectural reference, not because it has unlimited agents, but because it makes delegation an actual runtime capability rather than "
+        },
+        {
+          "paragraph": 17,
+          "rules": [
+            "word: simply"
+          ],
+          "text": "That is a more relevant comparison than simply asking whether both products have a chat box."
+        },
+        {
+          "paragraph": 20,
+          "rules": [
+            "word: actually"
+          ],
+          "text": "What the code actually does"
+        },
+        {
+          "paragraph": 44,
+          "rules": [
+            "sentence-budget 28w"
+          ],
+          "text": "Popit / Freebuff / OSS sabotage audit Architecture gaps confirmed Release assurance incomplete Read-only audit My overall finding: your central concern is justified. Popit has subs"
+        },
+        {
+          "paragraph": 46,
+          "rules": [
+            "sentence-budget 26w"
+          ],
+          "text": "1. Comparison against the OSS handbook I took \u201cOSS sabotage handbook\u201d to mean the original Office of Strategic Services Simple Sabotage Field Manual, dated January 17, 1944. I sear"
+        },
+        {
+          "paragraph": 47,
+          "rules": [
+            "sentence-budget 28w"
+          ],
+          "text": "The manual describes deliberately creating delay through channels and committees, reopening decisions, multiplying paperwork, delaying orders, making poor assignments, providing in"
+        },
+        {
+          "paragraph": 77,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "Freebuff's public README describes specialized agents, project research, file discovery, code editing, testing, browser work, parallel execution, and multiple model choices includi"
+        },
+        {
+          "paragraph": 79,
+          "rules": [
+            "phrase: not just"
+          ],
+          "text": "spawn_agents is a real runtime operation, not just a prompt suggesting that an agent delegate."
+        },
+        {
+          "paragraph": 88,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "3. Severity-ranked Popit findings P0 \u2014 A signed app can still be unaudited This is the first thing I would fix."
+        },
+        {
+          "paragraph": 93,
+          "rules": [
+            "sentence-budget 29w"
+          ],
+          "text": "Required change: an app must not become discoverable or launchable as a valid app unless its exact current payload has passed the UI audit and the required integration tests."
+        },
+        {
+          "paragraph": 96,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "P1 \u2014 The mutable Settings base isn't a component system Your criticism about the Settings package needs one qualification."
+        },
+        {
+          "paragraph": 114,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "P1 \u2014 App creation is not governed by a canonical factory The current registered app set is:"
+        },
+        {
+          "paragraph": 128,
+          "rules": [
+            "em-dash",
+            "sentence-budget 30w"
+          ],
+          "text": "P1 \u2014 The CUA model interface is a desktop-control adapter, not an agent workforce The code has useful infrastructure: task receipts, asynchronous desktop tasks, explicit action voc"
+        },
+        {
+          "paragraph": 148,
+          "rules": [
+            "sentence-budget 37w"
+          ],
+          "text": "This distinction matters: the fleet can execute multiple asynchronous tasks, but the model is not given a general mechanism to construct a project plan, create work packages, spawn"
+        },
+        {
+          "paragraph": 149,
+          "rules": [
+            "sentence-budget 25w",
+            "word: literally"
+          ],
+          "text": "run_debian provides a generic command path, so it would be inaccurate to say the model literally cannot write a file or create a directory. The problem is that project creation and"
+        },
+        {
+          "paragraph": 152,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "P1 \u2014 Civilian autonomy is documented more broadly than it is executed There are real civilian features here. The C9 adapter has lifecycle functions for needs decay, decision-making"
+        },
+        {
+          "paragraph": 156,
+          "rules": [
+            "sentence-budget 27w"
+          ],
+          "text": "The lifecycle engine is also dynamically loaded from the external family openlock_modern/tools/cua_civilian.py checkout rather than being pinned as a self-contained runtime depende"
+        },
+        {
+          "paragraph": 158,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "Civilian scope register \u2014 46 requirements"
+        },
+        {
+          "paragraph": 159,
+          "rules": [
+            "sentence-budget 35w"
+          ],
+          "text": "0 7 14 21 28 Wired Partial Designed Blocked Owed Wired: Requirements 13 Partial: Requirements 7 Designed: Requirements 1 Blocked: Requirements 24 Owed: Requirements 1 The scope sta"
+        },
+        {
+          "paragraph": 162,
+          "rules": [
+            "sentence-budget 30w"
+          ],
+          "text": "The proper model is bounded autonomy: citizens can research, plan, create reversible work, maintain projects, and delegate within authorized contracts; high-risk or irreversible ac"
+        },
+        {
+          "paragraph": 164,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "P1 \u2014 DialIn does not have a real-time model-streaming path The popit-call client uses long polling:"
+        },
+        {
+          "paragraph": 169,
+          "rules": [
+            "word: harness"
+          ],
+          "text": "That gives you a conversation transport, but it does not give you the normal incremental model-response path expected from a contemporary agent harness."
+        },
+        {
+          "paragraph": 170,
+          "rules": [
+            "sentence-budget 28w"
+          ],
+          "text": "There is also a distinction between conversation transport and agent orchestration: changing long polling to WebSockets alone would not solve the lack of nested delegation or proje"
+        },
+        {
+          "paragraph": 172,
+          "rules": [
+            "word: actually"
+          ],
+          "text": "4. What is actually good and should be retained I don't think Popit needs to be thrown away or rewritten from scratch."
+        },
+        {
+          "paragraph": 176,
+          "rules": [
+            "word: simply"
+          ],
+          "text": "Task receipts: asynchronous CUA tasks have named states and results instead of simply claiming an action succeeded."
+        },
+        {
+          "paragraph": 185,
+          "rules": [
+            "phrase: not just"
+          ],
+          "text": "Require a passing UI audit for the exact payload digest. Sign the full application asset set, including icons and manifests. Verify all registered packages, not just DialIn, throug"
+        },
+        {
+          "paragraph": 191,
+          "rules": [
+            "sentence-budget 26w"
+          ],
+          "text": "Pin and version the C9 engine, schedule cadence ticks, connect work decisions to task creation, and connect delegation decisions to real child contracts and worker assignments. Com"
+        },
+        {
+          "paragraph": 194,
+          "rules": [
+            "word: actually"
+          ],
+          "text": "The agent should be allowed to do useful work without repeatedly asking you to approve each ordinary step. That does not mean giving it unrestricted authority. It means granting bo"
+        },
+        {
+          "paragraph": 201,
+          "rules": [
+            "em-dash",
+            "sentence-budget 49w"
+          ],
+          "text": "What stands out most is that the system has rules for how a family app should look, rules for signing it, rules for civilian identity and care, and mechanisms for dispatching CUA a"
+        },
+        {
+          "paragraph": 203,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "I would treat the app factory, component subscription model, validation gate, and Axis orchestration layer as foundational blockers\u2014not optional future features. Any further app de"
+        },
+        {
+          "paragraph": 204,
+          "rules": [
+            "sentence-budget 33w"
+          ],
+          "text": "okay shploinugs is a little further in its commit state now keep in mind it's still being commited to git and I see notis on my phone from the github app You're right. The live rep"
+        },
+        {
+          "paragraph": 206,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "The GitHub phone notifications are consistent with real repository activity: a new commit was pushed and the v0.1.0 tag was updated, triggering two Actions workflows. They are not,"
+        },
+        {
+          "paragraph": 224,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "I've corrected the proposal accordingly. The Shploingus audit now retains the earlier failures as historical evidence and has a timestamped follow-up for the new commit, moved tag "
+        },
+        {
+          "paragraph": 225,
+          "rules": [
+            "sentence-budget 29w"
+          ],
+          "text": "One important distinction remains: a successful GitHub release workflow would be progress, but it would not yet prove the Restore/Popit BLAKE3 and Ed25519 package-admission chain o"
+        },
+        {
+          "paragraph": 228,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "Audit other agent decision overrides in family projects Integrate Brass Meridian questioning system into the DevKit audit Review live Shploingus-Clean CI and release workflow statu"
+        },
+        {
+          "paragraph": 231,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "The GitHub phone notifications are consistent with real repository activity: a new commit was pushed and the v0.1.0 tag was updated, triggering two Actions workflows. They are not,"
+        },
+        {
+          "paragraph": 249,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "I've corrected the proposal accordingly. The Shploingus audit now retains the earlier failures as historical evidence and has a timestamped follow-up for the new commit, moved tag "
+        },
+        {
+          "paragraph": 250,
+          "rules": [
+            "sentence-budget 29w"
+          ],
+          "text": "One important distinction remains: a successful GitHub release workflow would be progress, but it would not yet prove the Restore/Popit BLAKE3 and Ed25519 package-admission chain o"
+        },
+        {
+          "paragraph": 252,
+          "rules": [
+            "sentence-budget 34w"
+          ],
+          "text": "We're working on famil projects audits for updating the cua driven development. I interrupted the work on your side to tell you that the shploingus project was still running throug"
+        },
+        {
+          "paragraph": 254,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "The questioning history is more layered than the earlier summary captured. Shploingus\u2019s current docs/HYPERGRILLING.md contains Rounds 7\u201324, and its append-only docs/LEDGER.md has g"
+        },
+        {
+          "paragraph": 258,
+          "rules": [
+            "sentence-budget 27w"
+          ],
+          "text": "Secure Shell Restore HYPERGRILL v2: a CUA driver researches and measures first, classifies open questions as code, spec, external, measure, or owner, and escalates only owner-only "
+        },
+        {
+          "paragraph": 259,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "Brass Meridian Questions 6.0: a static 100-question project interview plus a separate, exhaustive 100-row reconciliation ledger\u2014not an autonomous evidence-search agent."
+        },
+        {
+          "paragraph": 260,
+          "rules": [
+            "sentence-budget 26w",
+            "sentence-budget 27w"
+          ],
+          "text": "I\u2019m carrying those distinctions into the family audit rather than flattening all four into a single workflow.The live repository has moved again while I was checking it. A GitHub R"
+        },
+        {
+          "paragraph": 261,
+          "rules": [
+            "sentence-budget 51w"
+          ],
+          "text": "This is an important distinction: the release now exists, but it is attached to the earlier tag commit, not the latest main. The earlier CI failure on 4af354b remains a real result"
+        },
+        {
+          "paragraph": 262,
+          "rules": [
+            "phrase: is not just"
+          ],
+          "text": "What changed in the audit The biggest correction is that the family question system is not just a search-and-interview workflow. The source shows several layers that need separate "
+        },
+        {
+          "paragraph": 265,
+          "rules": [
+            "em-dash",
+            "sentence-budget 26w"
+          ],
+          "text": "Durable recordkeeping: its filing layer builds linked records and refuses overwrites, but the test we inspected verifies readback in a scratch workspace\u2014not the production chain."
+        },
+        {
+          "paragraph": 268,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "The source audit also corrected the handoff hierarchy: Shploingus has reached C-193 and Round 24, while its October 2 handoff is explicitly derived and stale. The current ledger an"
+        },
+        {
+          "paragraph": 277,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "Family questioning and publication standard \u2014 corrected the lineage through Round 24 and added the Shploingus question/decision architecture."
+        },
+        {
+          "paragraph": 278,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "Shploingus audit probe \u2014 added source pins, chain and log limitations, plus the new release/CI results."
+        },
+        {
+          "paragraph": 279,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "TICKET-0010 \u2014 extended acceptance requirements through A53, including state-aware question extraction, canonical chain verification, scoped decision judges and separate release/CI "
+        },
+        {
+          "paragraph": 282,
+          "rules": [
+            "sentence-budget 30w"
+          ],
+          "text": "The next useful slice is to turn this audited lineage into the actual typed DevKit operations and their refusal/acceptance fixtures across Restore, Popit and Axis, without duplicat"
+        },
+        {
+          "paragraph": 283,
+          "rules": [
+            "sentence-budget 138w"
+          ],
+          "text": "yes you're going to have to check the projects on my git and in my chatgpt files, in the secure shell restore docs folder it continues about the cua drivers, but many of it's actua"
+        },
+        {
+          "paragraph": 285,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "M0\u2013M1: Debian host and base services installed, with the power-cut recovery test still unproven."
+        },
+        {
+          "paragraph": 290,
+          "rules": [
+            "sentence-budget 26w"
+          ],
+          "text": "M6: autonomous loop and chat endpoint remained incomplete; M6.5 host operations, M7 admission, M8 partition management and M9 acceptance were also still incomplete in the plan."
+        },
+        {
+          "paragraph": 292,
+          "rules": [
+            "em-dash",
+            "sentence-budget 29w"
+          ],
+          "text": "That is the kind of distinction I\u2019ll preserve across the repositories. A Minecraft implementation of a decision gate, a civilian, a wish, or a body adapter is evidence about the sh"
+        },
+        {
+          "paragraph": 294,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "Shploingus contains both a real Laya/Von implementation and a documented integration failure. Its voxel-von crate loads the Zatsepin/von-onnx-fp16 classifier and answers typed ques"
+        },
+        {
+          "paragraph": 295,
+          "rules": [
+            "sentence-budget 28w"
+          ],
+          "text": "There is also a separate clean-room U7/U12 evidence path: it describes a resident whose choice is a Laya question read by Von, and checks cellular behavior over ticks. That is evid"
+        },
+        {
+          "paragraph": 296,
+          "rules": [
+            "sentence-budget 28w",
+            "structure: meta-scaffold: in other words"
+          ],
+          "text": "ala-cities has a different, measurable Laya integration. Laya is used for typed admissibility decisions alongside a separate visual validator. The recorded calibration found the cl"
+        },
+        {
+          "paragraph": 298,
+          "rules": [
+            "sentence-budget 29w"
+          ],
+          "text": "I found the connection you\u2019re describing. More importantly, I found why agents keep losing it: the family architecture is shared, but its implementation and documentation have drif"
+        },
+        {
+          "paragraph": 299,
+          "rules": [
+            "sentence-budget 39w"
+          ],
+          "text": "The right way to understand these repositories is not \u201cMinecraft bot, desktop shell, voxel game, unrelated tools.\u201d It is a family of systems that share a resident, decision, author"
+        },
+        {
+          "paragraph": 300,
+          "rules": [
+            "sentence-budget 31w"
+          ],
+          "text": "1. The family architecture Your clean-room-architecture-and-agent-fidelity.md states the common design explicitly: Laya and Von work together with a dynamic classifier; those compo"
+        },
+        {
+          "paragraph": 316,
+          "rules": [
+            "sentence-budget 32w",
+            "word: actually"
+          ],
+          "text": "2. What is actually present in the repositories I checked the GitHub source for secure-shell, popit-shell, ala_civ_bots_prototype, ala-cities, shploingus-clean, swf-cell-runtime an"
+        },
+        {
+          "paragraph": 348,
+          "rules": [
+            "word: harness"
+          ],
+          "text": "That is meaningful integrated decision evidence in the clean-room harness. It is not proof that the disconnected ONNX crate is now feeding the production game."
+        },
+        {
+          "paragraph": 349,
+          "rules": [
+            "phrase: is not just"
+          ],
+          "text": "Minecraft: absolutely part of the same family The Java implementation is not just a generic bot with a few needs and skills."
+        },
+        {
+          "paragraph": 350,
+          "rules": [
+            "sentence-budget 29w"
+          ],
+          "text": "Its AgentMind has a real tick-driven decision cycle. It generates candidates, measures their evidence, uses Axis readings to choose among them, journals its intention before execut"
+        },
+        {
+          "paragraph": 358,
+          "rules": [
+            "sentence-budget 38w"
+          ],
+          "text": "The V4 architecture document itself also warns that a passing FakePlayer test does not prove a real headless Fabric client, a message bus does not prove chat, and a one-off test do"
+        },
+        {
+          "paragraph": 359,
+          "rules": [
+            "phrase: this is where"
+          ],
+          "text": "Secure Shell Restore: the largest implementation gap This is where the difference between architecture and implementation becomes especially important."
+        },
+        {
+          "paragraph": 371,
+          "rules": [
+            "sentence-budget 26w"
+          ],
+          "text": "The Debian plan is equally explicit about unfinished integration: the M3 cellular substrate had deterministic probes, but it was not yet connected to the driver's loop. M5 achieved"
+        },
+        {
+          "paragraph": 372,
+          "rules": [
+            "sentence-budget 26w",
+            "sentence-budget 27w"
+          ],
+          "text": "One documentation gap is particularly revealing: the Restore architecture and CUA acceptance documents describe System-1 and cellular generativity, but do not explicitly name the L"
+        },
+        {
+          "paragraph": 387,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "A57\u2013A59"
+        },
+        {
+          "paragraph": 394,
+          "rules": [
+            "word: very"
+          ],
+          "text": "4. Another source of drift: projects have different owners The SWF port is a useful example. Its PATCH-0006 defines a very restrictive agent-facing MCP surface. The CUA Axis driver"
+        },
+        {
+          "paragraph": 395,
+          "rules": [
+            "sentence-budget 25w"
+          ],
+          "text": "Its TICKET-0017 makes an important qualification: enforcing the MCP prohibition through the repository gate does not mean an MCP server exists or has been witnessed. The scope ledg"
+        },
+        {
+          "paragraph": 401,
+          "rules": [
+            "em-dash",
+            "sentence-budget 29w",
+            "word: intentionally"
+          ],
+          "text": "A61 \u2014 Shared decision-stack traceability. Each participating project must identify its persistent resident, System-1 decision owner, Laya question/ballot seam, Von instrument or ex"
+        },
+        {
+          "paragraph": 402,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "A62 \u2014 No disconnected capability claims. A model, classifier, driver, MCP server or package loader does not count as integrated merely because it exists and has tests. The acceptan"
+        },
+        {
+          "paragraph": 403,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "A63 \u2014 One real cross-layer vertical slice. Select one representative resident and drive it through perception, decision, typed instrument, authorization, physical action, postcondi"
+        },
+        {
+          "paragraph": 404,
+          "rules": [
+            "em-dash"
+          ],
+          "text": "A64 \u2014 Runtime and role compatibility. A Java game resident, a Debian host CUA worker and a Shploingus resident do not need identical implementation languages or body adapters. They"
+        },
+        {
+          "paragraph": 405,
+          "rules": [
+            "sentence-budget 30w"
+          ],
+          "text": "The reason for these additions is not to force every action to invoke an expensive model. It is to establish exactly where Laya/Von participate in the System-1 cycle, which decisio"
+        },
+        {
+          "paragraph": 413,
+          "rules": [
+            "sentence-budget 30w"
+          ],
+          "text": "The right next engineering task is not another isolated audit or a new generic Minecraft bot. It is a family-wide decision-stack integration map, attached to Ticket-0010, followed "
+        },
+        {
+          "paragraph": 414,
+          "rules": [
+            "sentence-budget 30w"
+          ],
+          "text": "This was a source-and-document audit, not a live runtime acceptance test: I did not run the Rust, Java or Python suites, query your Debian host, or obtain Axis CUA receipts. Those "
+        },
+        {
+          "paragraph": 416,
+          "rules": [
+            "sentence-budget 26w"
+          ],
+          "text": "Recommend creating a family-wide decision-stack integration map Suggest implementing one real vertical slice across a representative resident Advise adding explicit cross-project i"
+        }
+      ],
+      "absolute_paths": 0
+    }
+  ]
+}

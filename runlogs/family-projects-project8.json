@@ -1,0 +1,380 @@
+{
+  "archive_counts": {
+    "empty": 2,
+    "family-archive": 33,
+    "third-party-reference": 625,
+    "total": 1035,
+    "unknown-project": 13,
+    "unreadable": 362
+  },
+  "archives": [
+    {
+      "bytes": 454140693,
+      "contains": "citadel_compiler",
+      "lineage": "archive class: deadlock",
+      "path": "<drive-D>/Users/alacrity/Documents/citadel_compiler.zip",
+      "project": "citadel_compiler",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 454140693,
+      "contains": "citadel_compiler",
+      "lineage": "archive class: deadlock",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/citadel_compiler.zip",
+      "project": "citadel_compiler",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2347493,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/citadel_lua.zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1019266484,
+      "contains": "dota-0423lite_ship",
+      "lineage": "archive class: ala",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/dota-0423lite_ship.zip",
+      "project": "dota-0423lite_ship",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/open_deadlock_core10.zip",
+      "project": "Reduced CSDK 10",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2849443822,
+      "contains": "game, content, crashy_projected_particles.txt",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/Reduced_CSDK_12.zip",
+      "project": "game",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/open_deadlock_core.zip",
+      "project": "Reduced CSDK 10",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/open_deadlock_core11.zip",
+      "project": "Reduced CSDK 10",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2879447997,
+      "contains": "Reduced_CSDK_12",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/Reduced_CSDK_12.zip",
+      "project": "Reduced_CSDK_12",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 304172222,
+      "contains": "citadel_compiler_new",
+      "lineage": "archive class: deadlock",
+      "path": "<drive-D>/Users/alacrity/Downloads/citadel_compiler.zip",
+      "project": "citadel_compiler_new",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2347493,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-D>/Users/alacrity/Downloads/citadel_lua.zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 172685592,
+      "contains": "Community SDK 11",
+      "lineage": "archive class: ala, deadlock",
+      "path": "<drive-D>/Users/alacrity/Downloads/Community SDK 11.zip",
+      "project": "Community SDK 11",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 17697,
+      "contains": "Deadlock Compiler Assistant Tool",
+      "lineage": "archive class: deadlock",
+      "path": "<drive-D>/Users/alacrity/Downloads/Deadlock Compiler Assistant Tool.zip",
+      "project": "Deadlock Compiler Assistant Tool",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2604121731,
+      "contains": "Reduced_CSDK_12",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<drive-D>/Users/alacrity/Downloads/Reduced_CSDK_12.zip",
+      "project": "Reduced_CSDK_12",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<drive-F>/Documents/_evidence-archive/planet-shploingus/files/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1923053,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua (1).zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2275334,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua (2).zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1895879,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua.zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1019266484,
+      "contains": "dota-0423lite_ship",
+      "lineage": "archive class: ala",
+      "path": "<drive-F>/Downloaded Files/dota-0423lite_ship.zip",
+      "project": "dota-0423lite_ship",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 25092,
+      "contains": "portal_rust",
+      "lineage": "archive class: portal",
+      "path": "<drive-F>/Downloaded Files/portal_rust.zip",
+      "project": "portal_rust",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<drive-F>/planet-shploingus/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 127176904,
+      "contains": "node_modules, .gitignore, exceptions.txt, index.html",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/alacripose-landing.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 273904185,
+      "contains": "client, .git, .hermes, node_modules",
+      "lineage": "archive class: ala, laya",
+      "path": "<home>/AWA3D.zip",
+      "project": "client",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 46826823,
+      "contains": ".agents, agent_uploads, community-benchmarks, .git",
+      "lineage": "archive class: ala, bspt",
+      "path": "<home>/Bonsai-demo.zip",
+      "project": ".agents",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 82915,
+      "contains": "app, .ruff_cache, certs, docs",
+      "lineage": "archive class",
+      "path": "<home>/business-mind.zip",
+      "project": "app",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 7773512,
+      "contains": "seasons, cua_mc_bot, tests, .runtime",
+      "lineage": "archive class",
+      "path": "<home>/cua-mc-bot.zip",
+      "project": "seasons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/Documents/openlock/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 220013,
+      "contains": "vectors, reference_frames, source, OPENLOCK-CONFLUENT-DREAMS-INTERLINE-REV06.md",
+      "lineage": "archive class: family, openlock, popit",
+      "path": "<home>/Documents/popit_base/references/OPENLOCK-REV06-SOURCE-AND-VECTORS.zip",
+      "project": "vectors",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/Documents/portal_shell/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 225627,
+      "contains": "AWSO_BSPT-main, AGENTS.md",
+      "lineage": "archive class: ala, awso, bspt",
+      "path": "<home>/Downloads/AWSO_BSPT-main.zip",
+      "project": "AWSO_BSPT-main",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 45528,
+      "contains": "civilian-restore, AGENTS.md",
+      "lineage": "archive class: civilian, family",
+      "path": "<home>/Downloads/civilian-restore-starter.zip",
+      "project": "civilian-restore",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 482160107,
+      "contains": "AWA3D.zip, Bonsai-demo.zip, ala-system.zip, alacripose-landing.zip",
+      "lineage": "archive class: ala",
+      "path": "<home>/reference.zip",
+      "project": "AWA3D.zip",
+      "state": "family-archive"
+    }
+  ],
+  "at": "2026-11-29T01:58:02+00:00",
+  "count": 2,
+  "projects": [
+    {
+      "code": {
+        "by_language": {
+          "js": 1,
+          "lua": 1
+        },
+        "top": [
+          [
+            "js",
+            1
+          ],
+          [
+            "lua",
+            1
+          ]
+        ],
+        "total": 2
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:58:01+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": "Primelock addon staging tree; contains family Reduced_CSDK_10; not official CSDK",
+      "name": "Project8_Staging",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 1
+        },
+        "top": [
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:58:02+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": "family Reduced_CSDK_10 staging root used by Primelock addons; not official CSDK",
+      "name": "Reduced_CSDK_10_Staging",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10",
+      "signing": {
+        "files_read": 2,
+        "formats": {}
+      }
+    }
+  ],
+  "roots": [
+    "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging",
+    "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10"
+  ],
+  "schema": "civilian-restore.family-project-audit/1"
+}

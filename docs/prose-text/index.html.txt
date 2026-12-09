@@ -1,0 +1,16 @@
+prose · the family
+ ◇ prose · the family
+ One rule set, read from portal-shell/tools/ui_prose.py . A sentence carries one idea and at most twenty-four words. A drawn string is at most eighteen words and ninety-two characters.
+ project state extractors drawn hits driver document 
+ deadlock-model-forge passed css:2, html:2, js:2, json:1, md:20, py:179 1731 4157 staged read 
+ popit-shell passed css:10, html:14, js:19, json:6, md:10, py:28 1739 741 staged read 
+ portal-shell passed go:61, html:2, json:4, md:12, py:8 1533 853 staged read 
+ brass-meridian passed css:1, html:2, js:24, md:18, py:2, yaml:1 936 884 staged read 
+ mc3-client13 passed html:1, md:6, py:7 109 100 staged read 
+ db-mc-indev passed css:1, html:1, js:5, json:2, md:26, py:90, yaml:3 2411 2360 staged read 
+ ala-system passed css:1, html:1, js:109, json:3, md:84, yaml:1 2511 2947 staged read 
+ alacripose-landing passed html:2, js:5, json:14, py:14 1662 443 staged read 
+ AWA3D passed html:2, js:13, json:1, md:16, py:13, yaml:1 197 350 staged read 
+ income-engine passed css:1, html:1, js:2, json:1, md:13, py:3 195 221 staged read 
+ laya-cua-agent passed md:1, py:8 93 29 staged read 
+ rendered 2026-11-26T03:09:13Z by tools/prose_family.py

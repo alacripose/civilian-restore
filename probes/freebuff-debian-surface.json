@@ -1,0 +1,202 @@
+{
+  "acts": [
+    {
+      "act": "launch",
+      "how": "AppImage --appimage-extract-and-run as alacrity with HOME and XDG dirs",
+      "result": "Freebuff Desktop window mapped at 0,0 1024x736"
+    },
+    {
+      "act": "click",
+      "at": [
+        512,
+        418
+      ],
+      "result": "the app offered Open browser again / Copy sign-in link",
+      "target": "Continue in browser"
+    },
+    {
+      "act": "click",
+      "at": [
+        512,
+        418
+      ],
+      "result": "the clipboard held the launch link; recorded as a digest, not a token",
+      "target": "Copy sign-in link"
+    },
+    {
+      "act": "scroll",
+      "at": [
+        512,
+        400
+      ],
+      "presses": 5,
+      "result": "captured",
+      "target": "Freebuff Desktop"
+    },
+    {
+      "act": "open",
+      "result": "Firefox opened the loopback launch URL; the surface was refused, not admitted",
+      "target": "sign-in launch link in the machine's own Firefox"
+    }
+  ],
+  "at": "2026-11-30T06:55:35+00:00",
+  "captures": [
+    {
+      "bytes": 26528,
+      "digest": "blake3:fbce01c5aee940f742ea007470cc129c6c22956abe6e3212ff21cc3558e9dca4",
+      "path": "artifacts/renders/debian-01-signin.png"
+    },
+    {
+      "bytes": 29655,
+      "digest": "blake3:337038d1a343462f65daa8b0ee6509fe061a41a97e6296ed364809cf06c2597b",
+      "path": "artifacts/renders/debian-02-after-click.png"
+    },
+    {
+      "bytes": 42260,
+      "digest": "blake3:7221e69c31622a57c71d3459216f79cd7952bc4f1efe11d3840c0945a17d0cf7",
+      "path": "artifacts/renders/debian-03-scrolled.png"
+    },
+    {
+      "bytes": 32382,
+      "digest": "blake3:14478e1a8f2e0f58a14928a6d80cd247a01133d5c8a6191848366bb92d06e269",
+      "path": "artifacts/renders/debian-05-firefox.png"
+    },
+    {
+      "bytes": 15831,
+      "digest": "blake3:ddca87c93789372a01bd64e6eb5c408fda7031be9d1eea15e64e7d9dfe0ca921",
+      "path": "artifacts/renders/debian-login-page.png"
+    },
+    {
+      "bytes": 26565,
+      "digest": "blake3:a663bc44683d08e2661426eaf6806bdce0d8a6fc41853e1f4fdb7c2e072e77e6",
+      "path": "artifacts/renders/physical-debian-freebuff.png"
+    },
+    {
+      "bytes": 192850,
+      "digest": "blake3:4f5ddaa1d1383dc814e20b2edf82cf413ef090bca61a8ce7542df7ddfa964753",
+      "path": "artifacts/renders/physical-debian-root.png"
+    }
+  ],
+  "digest": "blake3:e630f658ce4caeaff2fa82f290d24e434485a44ed31ee9626dc018b43b0dbb48",
+  "freebuff": [
+    {
+      "geometry": "WINDOW=41943041 X=10 Y=10 WIDTH=10 HEIGHT=10 SCREEN=0",
+      "id": "41943041",
+      "name": "freebuff"
+    },
+    {
+      "geometry": "WINDOW=41943043 X=0 Y=0 WIDTH=200 HEIGHT=200 SCREEN=0",
+      "id": "41943043",
+      "name": "freebuff"
+    },
+    {
+      "geometry": "WINDOW=39845891 X=0 Y=0 WIDTH=1024 HEIGHT=736 SCREEN=0",
+      "id": "39845891",
+      "name": "Freebuff Desktop"
+    }
+  ],
+  "geometry": "1024 768",
+  "host": "cua-driver",
+  "orchestrator": "orchestrator listening on http://127.0.0.1:40959",
+  "refusals": [
+    {
+      "code": "plaintext-loopback-surface",
+      "detail": "http scheme on 127.0.0.1"
+    },
+    {
+      "code": "surface-not-dual-signed",
+      "detail": "the app's launch link carries no signer; the family requires two distinct trusted Ed25519 keys, and this probe can supply none"
+    }
+  ],
+  "remote_shots": [
+    "firefox-login.log",
+    "firefox-window.png",
+    "freebuff.log",
+    "freebuff2.log",
+    "login-page.png",
+    "physical-root.png",
+    "physical-root2.png",
+    "surface-now.png"
+  ],
+  "schema": "civilian-restore.freebuff-debian-surface/2",
+  "signin_link": "",
+  "signin_surface": {
+    "host": "127.0.0.1",
+    "host_is_loopback": true,
+    "refusal": "plaintext-loopback-surface",
+    "refusals": [
+      {
+        "code": "plaintext-loopback-surface",
+        "detail": "http scheme on 127.0.0.1"
+      },
+      {
+        "code": "surface-not-dual-signed",
+        "detail": "the app's launch link carries no signer; the family requires two distinct trusted Ed25519 keys, and this probe can supply none"
+      }
+    ],
+    "scheme": "http",
+    "signers": [],
+    "state": "refused",
+    "url_digest": "blake3:1054cf8d1e7d5bf1b17110e31cd38ff3661390d21ad2beb2945ef1750f610097"
+  },
+  "state": "refused",
+  "surface": "physical Debian LXQt on DISPLAY :0; the WSLg display of the desktop's WSL distro is a different surface and is never used for a Debian act",
+  "window_state": "held",
+  "windows": [
+    {
+      "geometry": "WINDOW=29360138 X=0 Y=0 WIDTH=1 HEIGHT=1 SCREEN=0",
+      "id": "29360138",
+      "name": "lxqt-panel"
+    },
+    {
+      "geometry": "WINDOW=39845888 X=-100 Y=-100 WIDTH=10 HEIGHT=10 SCREEN=0",
+      "id": "39845888",
+      "name": "Chromium clipboard"
+    },
+    {
+      "geometry": "WINDOW=41943041 X=10 Y=10 WIDTH=10 HEIGHT=10 SCREEN=0",
+      "id": "41943041",
+      "name": "freebuff"
+    },
+    {
+      "geometry": "WINDOW=41943043 X=0 Y=0 WIDTH=200 HEIGHT=200 SCREEN=0",
+      "id": "41943043",
+      "name": "freebuff"
+    },
+    {
+      "geometry": "WINDOW=65011713 X=10 Y=10 WIDTH=10 HEIGHT=10 SCREEN=0",
+      "id": "65011713",
+      "name": "Firefox"
+    },
+    {
+      "geometry": "WINDOW=60817411 X=314 Y=345 WIDTH=400 HEIGHT=118 SCREEN=0",
+      "id": "60817411",
+      "name": "Open Firefox in Troubleshoot Mode?"
+    },
+    {
+      "geometry": "WINDOW=60817409 X=2 Y=36 WIDTH=1024 HEIGHT=700 SCREEN=0",
+      "id": "60817409",
+      "name": "Firefox"
+    },
+    {
+      "geometry": "WINDOW=62914564 X=176 Y=351 WIDTH=676 HEIGHT=105 SCREEN=0",
+      "id": "62914564",
+      "name": "Close Firefox"
+    },
+    {
+      "geometry": "WINDOW=62914561 X=2 Y=36 WIDTH=1024 HEIGHT=730 SCREEN=0",
+      "id": "62914561",
+      "name": "Firefox"
+    },
+    {
+      "geometry": "WINDOW=39845891 X=0 Y=0 WIDTH=1024 HEIGHT=736 SCREEN=0",
+      "id": "39845891",
+      "name": "Freebuff Desktop"
+    },
+    {
+      "geometry": "WINDOW=65011716 X=176 Y=351 WIDTH=676 HEIGHT=105 SCREEN=0",
+      "id": "65011716",
+      "name": "Close Firefox"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "checks": {
+    "driver-turn": {
+      "frame_out_of_context": true,
+      "frames_stripped": 2,
+      "present": true,
+      "reasoning_confined": true,
+      "refused_by_name": true,
+      "state": "held",
+      "valid_call_executed": true
+    },
+    "end-to-end": {
+      "no_refusals": true,
+      "probe_output_read": true,
+      "script_exit_zero": true,
+      "three_calls_executed": true
+    },
+    "envelope-log": {
+      "frame_gone": true,
+      "frames_stripped": true,
+      "receipt_line_stripped": true
+    },
+    "guarded-command": {
+      "frame_refused": true,
+      "inline_refused": true
+    },
+    "inline-probe": {
+      "inline_refused": true,
+      "nothing_executed": true
+    },
+    "leaked-json": {
+      "brace_gone": true,
+      "frame_gone": true,
+      "nothing_executed": true,
+      "refused_by_name": true
+    },
+    "malformed-json": {
+      "malformed_refused": true,
+      "nothing_executed": true
+    },
+    "no-scraping": {
+      "offenders": [],
+      "present": true,
+      "state": "held"
+    },
+    "real-runlog": {
+      "clean_of_digests": true,
+      "frames_in_raw": 6,
+      "present": true,
+      "receipts_stripped": 7,
+      "state": "held"
+    },
+    "reasoning-bleed": {
+      "no_command_contaminated": true,
+      "reasoning_separate": true,
+      "valid_call_executed": true
+    }
+  },
+  "evidence": "docs/family evidence/The screenshot shows an AI coding agent interface where unparsed tool\u2026.md",
+  "guarded": {
+    "echo [{\"type\":\"json\",\"value\":{}}]": "envelope-frame-in-command: a command may not carry an envelope frame",
+    "python -c \"print(1)\"": "inline-probe-refused: write the probe to a script file, then run it"
+  },
+  "refused_by_kit_after": {
+    "driver-turn": true,
+    "end-to-end": true,
+    "envelope-log": true,
+    "guarded-command": true,
+    "inline-probe": true,
+    "leaked-json": true,
+    "malformed-json": true,
+    "no-scraping": true,
+    "real-runlog": true,
+    "reasoning-bleed": true
+  },
+  "reproduced_before": {
+    "envelope-log": true,
+    "inline-probe": true,
+    "leaked-json": true,
+    "malformed-json": true,
+    "reasoning-bleed": true
+  },
+  "schema": "civilian-restore.cua-devkit-repair/1",
+  "state": "held"
+}

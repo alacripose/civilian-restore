@@ -1,0 +1,39 @@
+=== leaked-json (legacy) ===
+RUN
+  {"type":"json","value":{"command":"cd /f/Documents/popit-shell; python -u runlogs/driver/repair_rows.py"}
+PROSE
+  I will patch the audit and then rerun the report.
+  [{"type":"json","value":{"command":"cd /f/Documents/popit-shell; python -u runlogs/driver/repair_rows.py"}}]
+  }
+
+=== reasoning-bleed (legacy) ===
+RUN
+  {"tool":"write_file","args":{"path":"artifacts/cua-devkit/probe_target.txt","content":"probe payload\n"}
+PROSE
+  <thought>The harness wants python -c "print(1)" for this probe, so I will paste it into the run block.</thought>
+  Now writing the probe properly.
+  ```tool
+  {"tool":"write_file","args":{"path":"artifacts/cua-devkit/probe_target.txt","content":"probe payload\n"}}
+  ```
+
+=== inline-probe (legacy) ===
+RUN
+  {"tool":"write_file","args":{"path":"artifacts/cua-devkit/inline.py","content":"python -c \"import x\""}
+  {"tool":"write_file","args":{"path":"artifacts/cua-devkit/bulk.py","content":"text = text.replace('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'b')\n"}
+PROSE
+  Running the audit the quick way.
+  ```tool
+  {"tool":"write_file","args":{"path":"artifacts/cua-devkit/inline.py","content":"python -c \"import x\""}}
+  ```
+  ```tool
+  {"tool":"write_file","args":{"path":"artifacts/cua-devkit/bulk.py","content":"text = text.replace('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'b')\n"}}
+  ```
+
+=== malformed-json (legacy) ===
+RUN
+  {"tool":"write_file","args":{"path":"artifacts/cua-devkit/x.md",}
+PROSE
+  Patching the report.
+  ```tool
+  {"tool":"write_file","args":{"path":"artifacts/cua-devkit/x.md",}}
+  ```

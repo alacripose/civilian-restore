@@ -1,0 +1,1999 @@
+prose · deadlock-model-forge
+ ◇ prose · deadlock-model-forge
+ family index ~\Documents\deadlock-model-forge passed 1731 drawn string(s) · 4157 hit(s) · 263 file(s) 
+ extractors
+ extractor files 
+ css 2 
+ html 2 
+ js 2 
+ json 1 
+ md 20 
+ py 179 
+ the family rules, and what this project draws against each
+ rule holds hits here 
+ sentence budget a sentence is at most 18 words 
+ drawn string budget at most 12 words and 72 characters 
+ word bans actually, basically, bespoke, best-in-class, carefully, comprehensive, crucial, curated, cutting-edge, delve, dive, easily, effortless, elevate, embark, empower, extremely, foster, game-changer, harness, highly, holistic, innovative, intentionally, intricate, landscape, leverage, literally, meticulous, myriad, navigate, optimize, paradigm, pivotal, plethora, powerful, profound, purposefully, quickly, really, realm, remarkable, revolutionary, robust, seamless, simply, state-of-the-art, streamline, synergize, synergy, tapestry, testament, thoughtfully, transformative, truly, underscore, underscores, unleash, unlock, unparalleled, utilize, very, vibrant, world-class 255 
+ phrase bans a testament to; a variety of; a wide range of; and more; and much more; at its core; at the end of the day; dive into; embark on; everything you need; if you want to; if you're looking; in order to; in the landscape; in the realm of; in today's; is not just; isn't just; it is important to note; it is worth noting; it's important to note; it's worth noting; little more than; more than just; needless to say; not just; not only; not only that; note that; please note; so that you can; so you can; the fact that; the key is; this is where; we have got; we've got; when it comes to; whether you; without having to; you will find; you'll find 78 
+ punctuation no semicolon in copy, no trailing period on a label, no em dash 202 
+ voice no assistant voice: you can, lets you, use this to, this will, so you 2 
+ doc-sentence counted by the family checker 1517 
+ em-dash counted by the family checker 913 
+ structure counted by the family checker 868 
+ word counted by the family checker 255 
+ punctuation counted by the family checker 202 
+ ui-budget counted by the family checker 193 
+ phrase counted by the family checker 78 
+ sentence-budget counted by the family checker 63 
+ sentences counted by the family checker 45 
+ tell counted by the family checker 20 
+ voice counted by the family checker 2 
+ conditional counted by the family checker 1 
+ every string, by file
+ tests/test_animgraph.py (8 string(s)) 
+ line string budget rules 
+ 11 { m_sourceFilename = "models/old/body.dmx" m_highLODBones = [ "head", ] m_boneMaskSetDefinitions = [ { m_ID = "UpperBody" m_primaryWeightList = { m_boneIDs = [ "hand_L" ] m_weights = [ 1.0 ] } }, { m_ID = "FullBody" m_pr 31w/295c sentence 31w, ui-budget 31w/295c 
+ 83 m_sourceFilename = "models/heroes_staging/h/hero/dmx/mesh/body_tailbones.dmx" 5w/77c ui-budget 5w/77c 
+ 84 m_ID = "FullBody" 3w/17c ok 
+ 95 m_sourceFilename = "models/heroes_staging/h/hero/dmx/mesh/custom_skel.dmx" 5w/74c ui-budget 5w/74c 
+ 99 m_ID = "FullBody" 3w/17c ok 
+ 57 m_sourceFilename = "models/heroes_staging/h/hero/dmx/animation/primary_idle.dmx" 5w/80c ui-budget 5w/80c 
+ 72 m_sourceFilename = "models/heroes_staging/h/hero/dmx/animation/missing.dmx" 4w/75c ui-budget 4w/75c 
+ 84 m_ID = "UpperBody" 3w/18c ok 
+ tests/test_bonerules.py (2 string(s)) 
+ line string budget rules 
+ 181 elbow_{L,R} → arm_lower_{L,R} 7w/29c ok 
+ 237 Index_#_L → finger_index_#_L (number -1) 7w/40c ok 
+ tests/test_compile.py (2 string(s)) 
+ line string budget rules 
+ 63 $ fake compile 2w/14c ok 
+ 148 import time; time.sleep(30) 4w/27c semicolon 
+ tests/test_components.py (2 string(s)) 
+ line string budget rules 
+ 13 { rootNode = { _class = "RootNode" children = [ { _class = "RenderMeshList" children = [ { _class = "RenderMeshFile" name = "body" filename = "models/heroes_staging/haze/haze_body.dmx" }, ] }, { _class = "BoneMarkupList" 18w/244c ui-budget 18w/244c 
+ 39 { rootNode = { _class = "RootNode" children = [ { _class = "RenderMeshList" children = [ { _class = "RenderMeshFile" name = "unnamed_1" filename = "models/npc/midboss/midboss_unnamed_1.dmx" }, { _class = "RenderMeshFile" 39w/467c sentence 39w, ui-budget 39w/467c 
+ tests/test_effort_refusals.py (4 string(s)) 
+ line string budget rules 
+ 34 the tail mesh is declared by the body RenderMeshFile and sits in a LODGroupAll 14w/78c ui-budget 14w/78c 
+ 24 stopped because of the context length 6w/37c ok 
+ 29 the rest can be checked next session 7w/36c ok 
+ 42 I am running low on room for this 8w/33c ok 
+ tests/test_installs.py (7 string(s)) 
+ line string budget rules 
+ 67 6861 Nov 09 2026 4w/16c ok 
+ 48 ClientVersion=6861 VersionDate=Nov 09 2026 6w/42c ok 
+ 51 Counter-Strike Global Offensive 3w/31c ok 
+ 64 Counter-Strike Global Offensive 3w/31c ok 
+ 134 ClientVersion=6861 VersionDate=Nov 09 2026 6w/42c ok 
+ 69 Counter-Strike Global Offensive 3w/31c ok 
+ 70 Counter-Strike Global Offensive 3w/31c ok 
+ tests/test_live.py (11 string(s)) 
+ line string budget rules 
+ 76 { hero_base = { _not_pickable = 2 m_strModelName = resource_name:"models/heroes_wip/gen_man/gen_man.vmdl" } hero_atlas = { m_strModelName = resource_name:"models/heroes_wip/abrams/abrams.vmdl" m_strHeroSearchName = "#her 69w/660c sentence 69w, ui-budget 69w/660c 
+ 182 models/heroes_wip/werewolf/transform/werewolf_transform.vmdl_c CRC:009b1bfdcd size:1754617 models/heroes_wip/familiar/familiar_wip.vmdl_c CRC:00be6b9695 size:6974899 not a model 15w/177c ui-budget 15w/177c 
+ 212 Familiar · WIP 2w/14c ok 
+ 216 Werewolf · Transform 2w/20c ok 
+ 220 Familiar · Base 2w/15c ok 
+ 222 Ratking · Minion 2w/16c ok 
+ 224 NPC · Trooper 2w/13c ok 
+ 241 Billy · Punkgoat 2w/16c ok 
+ 248 Calico · Nano 2w/13c ok 
+ 168 <!-- dmx encoding text format model 22 --> 6w/42c ok 
+ 238 Billy · Punkgoat 2w/16c ok 
+ tests/test_migrate.py (21 string(s)) 
+ line string budget rules 
+ 27 <!-- modeldoc fixture --> { rootNode = { _class = "RootNode" children = [ 6w/73c ui-budget 6w/73c 
+ 65 children = [ { _class = "ClothChain" name = "ribbon" }, ] 5w/57c ok 
+ 74 children = [ { _class = "PhysicsJointConical" parent_body = "spine_0" }, ] 7w/74c ui-budget 7w/74c 
+ 44 { _class = " 1w/12c ok 
+ 53 children = [ { _class = "RenderMeshFile" filename = " 4w/53c ok 
+ 224 _class = "ClothChain" 2w/21c ok 
+ 225 _class = "PhysicsJointConical" 2w/30c ok 
+ 240 _class = "ClothChain" 2w/21c ok 
+ 269 _class = "ClothChain" 2w/21c ok 
+ 288 _class = "ClothChain" 2w/21c ok 
+ 447 4192 May 25 2024 4w/16c ok 
+ 534 _class = "ClothChain" 2w/21c ok 
+ 102 "Layer0" { "TextureColor1" "models/old/materials/body_color.png" } 4w/66c ok 
+ 136 "Layer0" { "TextureColor1" "models/old/materials/body_color.png" "Compiled Textures" { "g_tNormalRoughness" "models/old/materials/body_normal.vtex" } } 10w/151c ui-budget 10w/151c 
+ 333 CSDK10 1w/6c ok 
+ 89 children = [ ] 1w/14c ok 
+ 410 CSDK10 1w/6c ok 
+ 411 4192 May 25 2024 4w/16c ok 
+ 589 "Layer0" { "TextureColor1" "models/test/materials/body_color.png" "Compiled Textures" { "g_tColor" "models/test/materials/body_color_png_deadbeef.vtex" } } 12w/155c ui-budget 12w/155c 
+ 697 "Layer0" { "shader" "pbr.vfx" "TextureColor1" "models/test/materials/body_color.png" "Compiled Textures" { "g_tColor" "models/test/materials/body_color_png_deadbeef.vtex" } } 14w/174c ui-budget 14w/174c 
+ 87 children = [ ] 1w/14c ok 
+ tests/test_modeldoc.py (27 string(s)) 
+ line string budget rules 
+ 17 <!-- modeldoc fixture --> { rootNode = { _class = "RootNode" children = [ 6w/73c ui-budget 6w/73c 
+ 114 { _class = "RenderMeshList" children = [ { _class = "RenderMeshFile" name = "body" filename = "models/heroes_staging/haze/haze_body.dmx" }, ] }, 11w/144c ui-budget 11w/144c 
+ 127 { _class = "BodyGroupList" children = [ { _class = "BodyGroup" name = "gun" children = [ { _class = "BodyGroupChoice" name = "0_#&gun_model" meshes = [ "gun_model", ] }, ] }, ] }, 17w/179c ui-budget 17w/179c 
+ 34 { _class = " 1w/12c ok 
+ 53 _class = "ClothChain" 2w/21c ok 
+ 63 _class = "ClothChain" 2w/21c ok 
+ 82 _class = "ClothChain" 2w/21c ok 
+ 152 children = [ ] 1w/14c ok 
+ 167 filename = "models/heroes_staging/haze/haze_hat.dmx" 4w/52c ok 
+ 48 children = [ ] 1w/14c ok 
+ 49 children = [ { _class = "ClothChain" } ] 3w/40c ok 
+ 57 children = [ ] 1w/14c ok 
+ 58 children = [ { _class = "ClothChain" } ] 3w/40c ok 
+ 60 children = [ ] 1w/14c ok 
+ 73 children = [ ] 1w/14c ok 
+ 74 children = [ { _class = "ClothChain" } ] 3w/40c ok 
+ 77 children = [ ] 1w/14c ok 
+ 78 children = [ ] 1w/14c ok 
+ 86 children = [ ] 1w/14c ok 
+ 87 children = [ ] 1w/14c ok 
+ 94 children = [ ] 1w/14c ok 
+ 95 children = [ ] 1w/14c ok 
+ 96 children = [ ] 1w/14c ok 
+ 101 children = [ ] 1w/14c ok 
+ 107 children = [ ] 1w/14c ok 
+ 108 children = [ ] 1w/14c ok 
+ 103 Softbody; rm -rf 3w/16c semicolon 
+ tests/test_naming.py (1 string(s)) 
+ line string budget rules 
+ 45 gold ship v2 3w/12c ok 
+ tests/test_oldmods.py (16 string(s)) 
+ line string budget rules 
+ 27 [ { "m_keyValues" { { _class = "Softbody" } { _class = "RenderMeshList" } { _class = "PhysicsJointList" } } } ] 8w/111c ui-budget 8w/111c 
+ 238 CSDK 4192 or newer 4w/18c ok 
+ 242 CSDK 6836 (2026-10-31) 3w/22c ok 
+ 321 2 hash matches 3w/14c ok 
+ 360 3 hash matches (3 source, 0 compiled) 7w/37c ok 
+ 401 2 hash matches 3w/14c ok 
+ 471 a scan with a button must report progress 8w/41c ok 
+ 229 6836 Oct 31 2026 4w/16c ok 
+ 241 6836 Oct 31 2026 4w/16c ok 
+ 245 6836 Oct 31 2026 4w/16c ok 
+ 234 4192 May 25 2024 4w/16c ok 
+ 235 6836 Oct 31 2026 4w/16c ok 
+ 312 CSDK10 1w/6c ok 
+ 351 CSDK10 1w/6c ok 
+ 390 CSwin64 1w/7c ok 
+ 391 CSDK12 1w/6c ok 
+ tests/test_paths.py (5 string(s)) 
+ line string budget rules 
+ 21 ClientVersion=6861 VersionDate=Nov 09 2026 6w/42c ok 
+ 90 "AppState" { "installdir" "Citadel Playtest" } 4w/46c ok 
+ 101 Some Other Folder 3w/17c ok 
+ 76 configured Deadlock install 3w/27c ok 
+ 77 Source 2 Viewer 3w/15c ok 
+ tests/test_port_gate.py (1 string(s)) 
+ line string budget rules 
+ 118 candidate 1w/9c ok 
+ tests/test_port_skeleton.py (14 string(s)) 
+ line string budget rules 
+ 17 version 1 nodes 0 "pelvis" -1 1 "spine" 0 2 "head" 1 end skeleton time 0 0 0.000000 47.000000 0.000000 0.000000 0.000000 0.000000 1 0.000000 5.000000 0.000000 0.000000 0.000000 0.000000 2 0.000000 10.000000 0.000000 0.00 38w/246c sentence 38w, ui-budget 38w/246c 
+ 67 no trailing comma in an element array 7w/37c ok 
+ 82 a position channel needs a vector log 7w/37c ok 
+ 85 channel array must not end with a comma 8w/39c ok 
+ 61 <!-- dmx encoding keyvalues2 4 format model 22 --> 7w/50c ok 
+ 63 "name" "string" "pelvis" 3w/24c ok 
+ 64 "upAxis" "int" "3" 3w/18c ok 
+ 69 one root, got 3w/13c ok 
+ 97 _class = "CNmSkeletonDocument" 2w/30c ok 
+ 98 m_sourceFilename = "models/heroes_wip/scout/dmx/mesh/scout_skel.dmx" 5w/68c ok 
+ 99 m_rootBoneName = "pelvis" 3w/25c ok 
+ 101 m_ID = "FullBody" 3w/17c ok 
+ 79 "toAttribute" "string" "orientation" 3w/36c ok 
+ 80 "toAttribute" "string" "position" 3w/33c ok 
+ tests/test_probe_lane.py (1 string(s)) 
+ line string budget rules 
+ 42 skipped: no extraction 3w/22c ok 
+ tests/test_proof.py (4 string(s)) 
+ line string budget rules 
+ 111 weight-coverage did not run 4w/27c ok 
+ 47 vertex weights for port on hero 6w/31c ok 
+ 49 1 vertex, 1 weighted 4w/20c ok 
+ 55 1 of 1 weighted 4w/15c ok 
+ tests/test_scout.py (23 string(s)) 
+ line string budget rules 
+ 7 { hero_base = { m_strModelName = resource_name:"models/heroes_staging/base/base.vmdl" } hero_haze = { m_nComplexity = 2 m_strModelName = resource_name:"models/heroes_staging/haze/haze.vmdl" } hero_frank = { m_strModelNam 27w/278c sentence 27w, ui-budget 27w/278c 
+ 25 <!-- kv3 --> { m_variationID = "Biped" m_skeleton = resource:"models/biped/biped.vnmskel" m_persistentNodeIndices = [ 0, 1, 2, 3, ] m_nRootNodeIdx = 4 m_nodes = [ { m_sequence = resource:"models/biped/idle.dmx" } { m_seq 27w/265c sentence 27w, ui-budget 27w/265c 
+ 198 <!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c} --> { m_pRootGraph = { m_nodes = [ { m_pDefaultVariationData = { m_clip = "models/heroes_staging/kelvin_v2/clip/aim_id 54w/620c sentence 54w, ui-budget 54w/620c 
+ 249 <!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:animgraph19:version{0adb35b7} --> { _class = "CAnimationGraph" m_nodeManager = { m_nodes = [ { key = { m_id = 1 } value = { m_sequenceName = "wa 27w/293c sentence 27w, ui-budget 27w/293c 
+ 115 // retargeted by deadlock-model-forge: unit 4w/43c ok 
+ 119 m_variationID = "Biped" 3w/23c ok 
+ 119 m_variationID = "Biped" m_variationID = "Other" 6w/47c ok 
+ 179 m_modelName = "models/heroes_wip/frank/frank.vmdl" 4w/50c ok 
+ 221 m_variationID = "Scout" 3w/23c ok 
+ 222 m_clip = "models/heroes_wip/frank/clips/aim_weapon_idle.vnmclip" 6w/64c ok 
+ 223 m_ID = "Scout" 3w/14c ok 
+ 224 m_skeleton = "models/heroes_wip/frank/frank.vnmskel" 4w/52c ok 
+ 226 m_clip = "models/heroes_staging/kelvin_v2/clip/aim_idle.vnmclip" 6w/64c ok 
+ 238 $modelname "player/scout_animations.mdl" $sequence "PRIMARY_aimmatrix_idle" { "a.smd" } $sequence "PRIMARY_aimmatrix_run" { "b.smd" } $sequence "PRIMARY_aimmatrix_idle" { "c.smd" } 18w/180c ui-budget 18w/180c 
+ 270 m_sequenceName = "walkn" m_sequenceName = "WalkN" 6w/49c ok 
+ 106 unit 1w/4c ok 
+ 177 m_sequenceName = "walkn" 3w/24c ok 
+ 178 m_sequenceName = "PRIMARY_aimmatrix_run" 5w/40c ok 
+ 192 { m_variationID = "Kelvin" } 3w/28c ok 
+ 161 ] } m_modelName = " 2w/19c ok 
+ 158 <!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:animgraph19:version{0adb35b7} --> { _class = "CAnimationGraph" m_nodeManager = { m_nodes = [ 11w/168c ui-budget 11w/168c 
+ 153 } value = { m_sequenceName = " 3w/30c ok 
+ 153 { key = { m_id = 3w/16c ok 
+ tests/test_scout_clip_bake.py (3 string(s)) 
+ line string budget rules 
+ 49 _class = "CNmClipDocument" 2w/26c ok 
+ 50 m_animationSkeletonName = "models/heroes_wip/frank/frank.vnmskel" 4w/65c ok 
+ 51 m_sourceFilename = "models/heroes_wip/frank/dmx/animation/aim_weapon_idle.dmx" 6w/78c ui-budget 6w/78c 
+ tests/test_scout_graph.py (4 string(s)) 
+ line string budget rules 
+ 75 [ 1.0, 2.0 ] 2w/12c ok 
+ 36 m_skeleton = " 2w/14c ok 
+ 68 pose node without 3w/17c ok 
+ 68 access-violates the compiler 3w/28c ok 
+ tests/test_scout_port_app.py (3 string(s)) 
+ line string budget rules 
+ 18 # synthetic port mesh o scout_body v 0.0 0.0 0.0 v 1.0 0.0 0.0 v 0.0 1.0 0.0 v 0.0 0.0 1.0 f 1 2 3 f 1 2 4 30w/106c sentence 30w, ui-budget 30w/106c 
+ 65 "VertexLitGeneric" { } 1w/22c ok 
+ 66 Layer0 { shader "pbr.vfx" } 3w/27c ok 
+ tests/test_scout_variance.py (2 string(s)) 
+ line string budget rules 
+ 47 root holds the template's rest position 6w/39c ok 
+ 46 "0.000000 2.500000 0.250000" 3w/28c ok 
+ tests/test_skeleton_gate.py (1 string(s)) 
+ line string budget rules 
+ 48 probe = subprocess.run( 2w/23c ok 
+ tests/test_stage.py (1 string(s)) 
+ line string budget rules 
+ 28 not a material 3w/14c ok 
+ tests/test_tail_skeleton_refusals.py (16 string(s)) 
+ line string budget rules 
+ 44 the report must say whether the game prefix survived 9w/52c ok 
+ 56 a non-zero shift must be a failure, not a warning 10w/49c ok 
+ 57 a missing record must fail too 6w/30c ok 
+ 59 the packer must carry the gate's identity record 8w/48c ok 
+ 64 diagnostic escape hatch must stay named 6w/39c ok 
+ 167 the walk shift has to be refused, not recorded 9w/46c ok 
+ 168 the measurement has to survive in the report 8w/44c ok 
+ 56 shifted != 0 2w/12c ok 
+ 57 carries no skeleton_identity record 5w/35c ok 
+ 91 is not the admitted 4w/19c ok 
+ 103 _staged_root(extraction) / document.relative_to(extraction) 6w/59c ok 
+ 124 _staged_root(extraction) / document.relative_to(extraction) 6w/59c ok 
+ 134 appended after every stock joint 5w/32c ok 
+ 136 after every other joint 4w/23c ok 
+ 152 raise Refused( "end-bone-dropped" 3w/33c ok 
+ 153 raise Refused( "end-bone-hierarchy-broken" 3w/42c ok 
+ tests/test_ui_parity.py (8 string(s)) 
+ line string budget rules 
+ 74 Hideout · Ghost Doorman 3w/23c ok 
+ 82 Choose a hero 3w/13c ok 
+ 82 Select a live hero 4w/18c ok 
+ 118 a width property is shared across lists: 7w/40c ok 
+ 138 the copy gate read only 5w/23c ok 
+ 138 strings, below its floor of 5w/27c ok 
+ 114 has no independent width property 5w/33c ok 
+ 116 has no category split 4w/21c ok 
+ tests/test_vpk_tracker.py (12 string(s)) 
+ line string budget rules 
+ 34 models/heroes_staging/haze/haze.vmdl_c crc=0x1234ABCD metadatasz=0 fnumber=119 ofs=0x678FAC0 sz=4614 models/heroes_staging/test model/test.dmx crc=0x00000001 metadatasz=0 fnumber=32767 ofs=0x20 sz=12 26w/199c sentence 26w, ui-budget 26w/199c 
+ 125 1422456 322100466064667547 abc123 8388608 game/citadel/pak01_dir.vpk 1422456 322100466064667547 def456 1000 game/citadel/pak01_000.vpk not a row 15w/144c ui-budget 15w/144c 
+ 230 Content Manifest for Depot 1422456 Manifest ID / date : 756140601198168750 / 11/18/2026 22:15:41 11w/96c ui-budget 11w/96c 
+ 118 no VPK entries changed; build metadata changed 7w/46c semicolon 
+ 50 models/a.vmdl_c CRC:0123 fnumber=1 5w/34c ok 
+ 172 ClientVersion=6861 VersionDate=Nov 09 2026 6w/42c ok 
+ 215 6864 | 2 files | M game/citadel/steam.inf, M manifests/manifest_1422456.txt https://steamdb.info/patchnotes/26770241/ 9w/117c ui-budget 9w/117c 
+ 312 Source 2 Viewer CLI is not installed 7w/36c ok 
+ 175 1422456 322100466064667547 aaa 11 game/citadel/pak01_dir.vpk 6w/60c ok 
+ 176 1422456 322100466064667547 bbb 12 game/citadel/pak01_000.vpk 6w/60c ok 
+ 177 1422456 322100466064667547 ccc 13 game/citadel/shaders_pc_dir.vpk 7w/65c ok 
+ 178 1422456 322100466064667547 ddd 14 game/citadel/shaders_pc_000.vpk 7w/65c ok 
+ tools/addon_boundary.py (18 string(s)) 
+ line string budget rules 
+ 39 hero roster (display name -> model path) 6w/40c ok 
+ 40 hero extraction through S2V 4w/27c ok 
+ 41 tail skeleton extraction 3w/24c ok 
+ 42 tail append (add a tail to a hero) 8w/34c ok 
+ 46 release refusals inside the addon 5w/33c ok 
+ 50 clip pairing and import 4w/23c ok 
+ 58 skeleton export (the rig the clips are authored on) 9w/51c ok 
+ 162 a capability only in tools/ 5w/27c ok 
+ 163 a hand-driven VPK read 4w/22c ok 
+ 164 a port step outside the addon 6w/29c ok 
+ 180 SELFTEST FAIL no-exemptions: the file offers an exemption path 9w/62c ok 
+ 183 SELFTEST PASS no-exemptions: every hit is a refusal 8w/51c ok 
+ 134 ); the workbench cannot do this step, so the port can only be hand-driven from tools/ 15w/85c semicolon, ui-budget 15w/85c 
+ 173 : the code is not even present ( 6w/32c ok 
+ 176 : present and reachable from check() ( 5w/38c ok 
+ 143 from forge import live 4w/22c ok 
+ 154 runs a step of the port that the addon does not; fold it into blender/hero_retarget_workbench/ or delete it 20w/107c semicolon, sentence 20w, ui-budget 20w/107c 
+ 146 drives Source 2 Viewer against the live VPK instead of calling forge.live.extract / forge.live.list_heroes; a hero read that way is named by its folder key, not by the roster's display name 31w/189c semicolon, sentence 31w, ui-budget 31w/189c 
+ tools/agents_audit.py (52 string(s)) 
+ line string budget rules 
+ 199 Generated by `python tools/agents_audit.py --index`. Do not hand-edit: the audit rewrites it. 13w/93c ui-budget 13w/93c 
+ 201 Read this first. It is every section of `AGENTS.md` with its date, its line and the flags the 18w/93c ui-budget 18w/93c 
+ 204 | line | date | section | flags | 4w/33c ok 
+ 294 ## Current state Read `AGENTS-INDEX.md` before this file: it lists every section with its line, date and flags, so a rule is looked up rather than found by reading everything in order. Regenerate it with `python tools/ag 54w/347c semicolon, sentence 31w, structure: list-of-three, structure: meta-scaffold: this section, ui-budget 54w/347c 
+ 300 ) from the file's own contents and the installed slot, and it **adds**: a resynthesis that drops a prior line is refused as `agents-authority-trimmed`, because those lines are the owner's rules. | Question | Answer | |-- 36w/252c sentence 30w, structure: decorative-emphasis, ui-budget 36w/252c 
+ 306 | | Installed addon slot | `pak97_dir.vpk`; the digest is in the last dated entry and in `artifacts/receipts/`, not guessed here | | Where a rule is looked up | `AGENTS-INDEX.md`, regenerated by the audit | 30w/206c semicolon, sentence 30w, ui-budget 30w/206c 
+ 465 A mechanical pass over the file's information handling is not a reading of the game or a witness of anything in it. 22w/115c sentence 22w, ui-budget 22w/115c 
+ 504 ` ## b rule: never ship sources 5w/31c ok 
+ 202 audit read from it, so a rule does not have to be found by reading 15w/66c ui-budget 15w/66c 
+ 202 lines in order. 3w/15c ok 
+ 317 ## Removed evidence These paths are cited in this file and are **not on disk**. `artifacts/` is git-ignored and a recorded cleanup deleted superseded builds, so an entry that treats one of these as re-runnable evidence i 78w/460c sentence 28w, sentence 30w, structure: decorative-emphasis, ui-budget 78w/460c 
+ 370 A7 owner addressed, not gendered 5w/32c ok 
+ 372 A1 one copy of a rule 6w/21c ok 
+ 374 A2 current state first 4w/22c ok 
+ 376 A3 evidence path exists 4w/23c ok 
+ 379 A5 bounded cost 3w/15c ok 
+ 397 append the dated section, additively 5w/36c ok 
+ 398 write the resynthesis (with --resynth) 5w/38c ok 
+ 399 prove each refusal fires 4w/24c ok 
+ 450 A7 rule shape 3w/13c ok 
+ 493 A7 owner addressed, not gendered 5w/32c ok 
+ 493 ## a the owner said he wanted it shipped 8w/40c ok 
+ 494 A1 one copy of a rule 6w/21c ok 
+ 494 ## a x y z ## b x y z 8w/21c ok 
+ 495 A3 evidence path exists 4w/23c ok 
+ 495 ## a see `artifacts/does-not-exist-anywhere.vpk` 3w/48c ok 
+ 496 A5 bounded cost 3w/15c ok 
+ 504 ## Current state installed `pak97_dir.vpk` ` 5w/44c ok 
+ 508 A3 refused a clean file 5w/23c ok 
+ 341 duplicated lines (every line kept elsewhere) 6w/44c ok 
+ 375 , installed named 2w/17c ok 
+ 434 A6 index current 3w/16c ok 
+ 452 dated sections in file, log 5w/27c ok 
+ 314 ` | cited at line 3w/17c ok 
+ 314 | removed by the recorded disk cleanup | 6w/40c ok 
+ 371 sentences gender the owner 4w/26c ok 
+ 373 duplicated line runs 3w/20c ok 
+ 380 lines with no refusal or receipt 6w/32c ok 
+ 419 prior lines kept 3w/16c ok 
+ 421 would rewrite from 3w/18c ok 
+ 434 rewritten from this file 4w/24c ok 
+ 437 A6 index current 3w/16c ok 
+ 440 A6 index current 3w/16c ok 
+ 440 AGENTS-INDEX.md is missing; run --index 5w/39c semicolon 
+ 496 filler narrative line 3w/21c ok 
+ 500 installed `pak97_dir.vpk` ` 3w/27c ok 
+ 503 did not fire on the planted file 7w/32c ok 
+ 506 A3 evidence path exists 4w/23c ok 
+ 377 unregistered dead citations 3w/27c ok 
+ 378 registered as removed) 3w/22c ok 
+ 438 index matches the file 4w/22c ok 
+ 438 index is stale; run --index 5w/27c semicolon 
+ tools/agents_split.py (12 string(s)) 
+ line string budget rules 
+ 33 Do not delete patch probes. 5w/27c ok 
+ 76 <!-- Moved out of AGENTS.md on 5w/30c ok 
+ 76 by tools/agents_split.py --apply. The owner's block at the head of that file is untouched ( 15w/91c ui-budget 15w/91c 
+ 77 ); this file is the text that followed it, kept in full. --> 11w/60c semicolon 
+ 48 agents-head-missing: no line reads 4w/34c ok 
+ 48 , so the seam cannot be found and nothing is moved 10w/50c ok 
+ 104 agents-head-changed: the rewritten head is not the head that was read 11w/69c ok 
+ 107 ledger rows -> 2w/14c ok 
+ 113 show what would move 4w/20c ok 
+ 114 write the archive, the rows and the new file 9w/44c ok 
+ 91 python tools/agents_split.py --apply 4w/36c ok 
+ 93 moved out of AGENTS.md, heading 5w/31c ok 
+ tools/append_tail_to_vnmskel.py (4 string(s)) 
+ line string budget rules 
+ 57 m_sourceFilename = "[^"]*" 2w/26c ok 
+ 69 m_ID = "([^"]+)" 2w/16c ok 
+ 49 tail-bearing skeleton/model DMX, game-relative 4w/46c ok 
+ 57 m_sourceFilename = " 2w/20c ok 
+ tools/artifacts_clean.py (4 string(s)) 
+ line string budget rules 
+ 99 delete instead of reporting 4w/27c ok 
+ 105 GiB to remove; keep list 5w/24c semicolon 
+ 109 report only; pass --apply to delete 6w/35c semicolon 
+ 82 build in progress 3w/17c ok 
+ tools/blender_bone_map_gui_probe.py (4 string(s)) 
+ line string budget rules 
+ 101 GUI timeout, quitting 3w/21c ok 
+ 108 GUI setup failed 3w/16c ok 
+ 90 GUI redraw failed 3w/17c ok 
+ 95 GUI screenshot failed 3w/21c ok 
+ tools/blender_bone_map_render.py (1 string(s)) 
+ line string budget rules 
+ 91 the map placed no bones 5w/23c ok 
+ tools/blender_bone_rules_pose_probe.py (3 string(s)) 
+ line string budget rules 
+ 237 a rule edit must schedule the fill 7w/34c ok 
+ 415 no animation clip import: PulseSrcOps is disabled under --factory-startup 9w/73c ui-budget 9w/73c 
+ 34 could not load checkout addon: 5w/30c ok 
+ tools/blender_build_tail_animgraph.py (12 string(s)) 
+ line string budget rules 
+ 55 output root for the rebuilt clip documents 7w/42c ok 
+ 57 the port's body DMX with the tail bones 8w/39c ok 
+ 58 the tail source hero's body DMX 6w/31c ok 
+ 59 the tail source's clip DMX folder 6w/33c ok 
+ 60 the port hero's clip DMX folder 6w/31c ok 
+ 64 comma separated target=source pairs; empty uses the defaults above 10w/66c semicolon 
+ 69 receipt from tools/input_selection.py justifying the source picked per target clip 11w/82c ui-budget 11w/82c 
+ 182 hand-picked-input: --clips has 3w/30c ok 
+ 182 pairs, the selection receipt justifies 5w/38c ok 
+ 196 DMF tail target 3w/15c ok 
+ 197 DMF tail source 3w/15c ok 
+ 194 missing clip pair: 3w/18c ok 
+ tools/blender_build_tail_component.py (10 string(s)) 
+ line string budget rules 
+ 283 DMF Tail Body Export 4w/20c ok 
+ 284 DMF Tail Component Export 4w/25c ok 
+ 67 extraction holding the hero to put a tail on 9w/44c ok 
+ 68 hero folder name inside that extraction 6w/39c ok 
+ 69 extraction holding the tail source hero 6w/39c ok 
+ 70 tail source hero folder name 5w/28c ok 
+ 71 comma separated target=source clip pairs 6w/40c ok 
+ 211 VERTS 1w/5c ok 
+ 158 export did not finish: 4w/22c ok 
+ 161 export produced no DMX for 5w/26c ok 
+ tools/blender_clip_export_probe.py (13 string(s)) 
+ line string budget rules 
+ 192 walk_lower_L 3w/12c ok 
+ 230 walk_upper_L 3w/12c ok 
+ 76 pulse-src-ops-missing: enable the PulseSrcOps Blender extension before running this probe 10w/89c ui-budget 10w/89c 
+ 211 writes an AG2 clip under clips 6w/30c ok 
+ 213 the written DMX is not empty 6w/28c ok 
+ 215 the row records what was written 6w/32c ok 
+ 220 the rig and scene keep their own export settings 9w/48c ok 
+ 228 only one file was written 5w/25c ok 
+ 243 writes an AG1 clip under anims 6w/30c ok 
+ 252 the written DMX imports back 5w/28c ok 
+ 257 the round trip keeps the clip length 7w/36c ok 
+ 268 the round trip carries bone channels 6w/36c ok 
+ 180 forge-shadowed: forge.clips came from 4w/37c ok 
+ tools/blender_cloth_probe.py (10 string(s)) 
+ line string budget rules 
+ 87 pulse-src-ops-missing: enable the PulseSrcOps Blender extension before running this probe 10w/89c ui-budget 10w/89c 
+ 167 Traceback (most recent call last) 5w/33c ok 
+ 481 CLOTH import status: 3w/20c ok 
+ 209 CLOTH SKIP extraction not found: 5w/32c ok 
+ 221 forge-shadowed: forge.cloth came from 4w/37c ok 
+ 340 : pin group empty 3w/17c ok 
+ 342 : no cloth modifier 3w/19c ok 
+ 353 : chain bones not ordered 4w/25c ok 
+ 344 : modifier pin group missing 4w/28c ok 
+ 349 : modifier pin does not hold this chain 7w/39c ok 
+ tools/blender_components_probe.py (1 string(s)) 
+ line string budget rules 
+ 150 no separate components 3w/22c ok 
+ tools/blender_installed_zip_probe.py (18 string(s)) 
+ line string budget rules 
+ 224 Source 2 Viewer CLI not found 6w/29c ok 
+ 225 Detecting live build: starting failed: Source 2 Viewer CLI not found 11w/68c ok 
+ 91 DMF IK probe rig 4w/16c ok 
+ 92 DMF IK probe rig 4w/16c ok 
+ 47 page to show before the screenshot 6w/34c ok 
+ 51 add representative package rows so the list column split is visible 11w/67c ok 
+ 56 add representative hero rows so the Source column split is visible 11w/66c ok 
+ 62 name column width for the list screenshot 7w/41c ok 
+ 67 run Find clients before the screenshot and report how many installs were read 13w/77c ui-budget 13w/77c 
+ 72 build a synthetic IK rig, apply constraints, and bake an action 11w/63c ok 
+ 77 draw a representative running job so the bar and log are visible 12w/64c ok 
+ 241 not on this build 4w/17c ok 
+ 396 Scanning old mods 3w/17c ok 
+ 397 citadel_addons: 14 found 4w/24c ok 
+ 400 Scanning old mods: starting scanning 3 folders citadel_addons: 14 found 11w/71c ok 
+ 332 Abrams · Gun 2w/12c ok 
+ 337 Artists Gesture Paper · Long Name 5w/33c ok 
+ 342 Baba Pigeon · Effect 3w/20c ok 
+ tools/blender_lod_material_probe.py (20 string(s)) 
+ line string budget rules 
+ 159 "Layer0" { "shader" "pbr.vfx" "F_USE_NPR_LIGHTING" "1" "F_USE_STATUS_EFFECTS_PROXY" "1" "TextureColor1" "materials/default/default_color.tga" } 17w/143c ui-budget 17w/143c 
+ 46 could not load the checkout addon: 6w/34c ok 
+ 84 DMX import did not finish: 5w/26c ok 
+ 89 DMX import produced no mesh/armature: 5w/37c ok 
+ 119 weight solve did not mint a current proof: 8w/42c ok 
+ 250 stage manifest does not say vmdl_modified=false 8w/47c ok 
+ 252 staged vmdl differs from the S2V extraction 7w/43c ok 
+ 254 export did not restore the custom and hero source object names 11w/62c ok 
+ 258 custom material fixture moved 4w/29c ok 
+ 261 staged custom vmat differs from the source vmat 8w/47c ok 
+ 230 retarget left unmatched groups: 4w/31c ok 
+ 256 custom material was not staged: 5w/31c ok 
+ 270 LOD slots were not replaced: 5w/28c ok 
+ 316 CSDK13 root was not detected; the compiled addon was not installed 11w/66c semicolon 
+ 274 missing staged LOD 3w/18c ok 
+ 276 empty staged LOD 3w/16c ok 
+ 290 did not keep the custom material: 6w/33c ok 
+ 298 was not decimated 3w/17c ok 
+ 325 compile reported success but produced no output: 7w/48c ok 
+ 336 RESOURCE COMPILE WARNING: 3w/25c ok 
+ tools/blender_mods_gui_probe.py (6 string(s)) 
+ line string budget rules 
+ 37 [ { "m_keyValues" { { _class = "Softbody" } { _class = "RenderMeshList" } { _class = "PhysicsJointList" } } } ] 8w/111c ui-budget 8w/111c 
+ 154 6836 Oct 31 2026 4w/16c ok 
+ 158 6861 Nov 09 2026 4w/16c ok 
+ 130 DMF probe hidden 3w/16c ok 
+ 235 MODS checks complete in background 5w/34c ok 
+ 247 MODS scan screenshot 3w/20c ok 
+ tools/blender_pages_gui_probe.py (9 string(s)) 
+ line string budget rules 
+ 101 pulse-src-ops-missing: enable the PulseSrcOps Blender extension first 7w/69c ok 
+ 194 skipped (no extraction) 3w/23c ok 
+ 299 Workbench Draw Probe 3w/20c ok 
+ 148 Traceback (most recent call last) 5w/33c ok 
+ 193 no shiv_body.dmx under 4w/22c ok 
+ 438 screenshot never appeared on disk 5w/33c ok 
+ 195 PAGES SKIP extraction not found: 5w/32c ok 
+ 409 page draws executed 3w/19c ok 
+ 434 PAGE screenshot saved: 3w/22c ok 
+ tools/blender_panel_gui_probe.py (1 string(s)) 
+ line string budget rules 
+ 50 probe has no 3D area 5w/20c ok 
+ tools/blender_parts_gui_probe.py (2 string(s)) 
+ line string budget rules 
+ 58 DMF Haze Parts 3w/14c ok 
+ 89 probe has no 3D area 5w/20c ok 
+ tools/blender_probe.py (3 string(s)) 
+ line string budget rules 
+ 64 addon did not register 4w/22c ok 
+ 161 stage changed the vmdl 4w/22c ok 
+ 39 weight solve did not mint a current proof: 8w/42c ok 
+ tools/blender_real_probe.py (19 string(s)) 
+ line string budget rules 
+ 69 weight solve did not mint a current proof: 8w/42c ok 
+ 109 DMX import did not finish: 5w/26c ok 
+ 114 DMX import produced no mesh/armature: 5w/37c ok 
+ 133 missing source DMX: 3w/19c ok 
+ 135 missing S2V vmdl: 3w/17c ok 
+ 137 missing extraction root: 3w/24c ok 
+ 139 missing materials root: 3w/23c ok 
+ 261 stage manifest does not say vmdl_modified=false 8w/47c ok 
+ 263 staged vmdl differs from the S2V extraction 7w/43c ok 
+ 265 manifest vmdl hash differs from the S2V extraction 8w/50c ok 
+ 191 part scan failed: 3w/17c ok 
+ 194 material scan failed: 3w/21c ok 
+ 215 retarget left unmatched groups: 4w/31c ok 
+ 258 stage did not produce the expected files under 8w/46c ok 
+ 285 CSDK13 root was not detected; the compiled addon was not installed 11w/66c semicolon 
+ 336 real mesh comparison failed: 4w/28c ok 
+ 238 material assignment failed: 3w/27c ok 
+ 294 compile reported success but produced no output: 7w/48c ok 
+ 309 RESOURCE COMPILE WARNING: 3w/25c ok 
+ tools/blender_sidebar_gui_probe.py (5 string(s)) 
+ line string budget rules 
+ 94 ClientVersion=6861 VersionDate=Nov 09 2026 6w/42c ok 
+ 148 no 3D viewport 3w/14c ok 
+ 216 SIDEBAR setup failed 3w/20c ok 
+ 199 SIDEBAR redraw failed 3w/21c ok 
+ 186 SIDEBAR scroll failed 3w/21c ok 
+ tools/blender_skeleton_lods_probe.py (6 string(s)) 
+ line string budget rules 
+ 74 the draw handler was not registered 6w/35c ok 
+ 126 cleanup removed the user rig 5w/28c ok 
+ 172 HIERARCHY active bone and edit selection follow the row 9w/55c ok 
+ 209 REGISTERED hierarchy list, build and clear operators 7w/52c structure: list-of-three 
+ 128 datablocks; the user rig survived 5w/33c semicolon 
+ 195 LODS rebuilt levels= 3w/20c ok 
+ tools/blender_tail_auto_probe.py (10 string(s)) 
+ line string budget rules 
+ 50 hero folder name; empty discovers it from the extraction 9w/56c semicolon 
+ 51 substring of the tail source label; empty takes the first discovered 11w/68c semicolon 
+ 52 comma separated target clips; empty uses the probe defaults 9w/59c semicolon 
+ 242 no imported clip's tail moves between its first and last frame 11w/62c ok 
+ 167 no tail source discovered matching 5w/34c ok 
+ 203 hero gained only 3w/16c ok 
+ 148 target clip missing: 3w/20c ok 
+ 155 target clip did not import: 5w/27c ok 
+ 211 has no tail keys after the pass 7w/31c ok 
+ 215 has no frame range 4w/18c ok 
+ tools/blender_tail_motion_probe.py (8 string(s)) 
+ line string budget rules 
+ 65 extraction holding the tail source hero 6w/39c ok 
+ 66 hero folder name inside the source extraction 7w/45c ok 
+ 67 the port's build folder, holding its body and clips 9w/51c ok 
+ 68 comma separated source clip stems to sample 7w/43c ok 
+ 69 comma separated built clip stems to compare 7w/43c ok 
+ 70 comma separated relative clip documents 5w/39c ok 
+ 71 where rebuilt clip documents were written 6w/41c ok 
+ 179 no built body dmx under 5w/23c ok 
+ tools/blender_tail_ui_probe.py (4 string(s)) 
+ line string budget rules 
+ 190 Tail UI Probe 3w/13c ok 
+ 200 no window for a real draw 6w/25c ok 
+ 245 screenshot never appeared 3w/25c ok 
+ 233 panel draw never executed 4w/25c ok 
+ tools/blender_ui_sweep_probe.py (5 string(s)) 
+ line string budget rules 
+ 80 6861 Nov 09 2026 4w/16c ok 
+ 119 no View3D area 3w/14c ok 
+ 129 no View3D area after fullscreen 5w/31c ok 
+ 180 no screenshot for 3w/17c ok 
+ 91 Artists Gesture Paper 3w/21c ok 
+ tools/blender_workbench_probe.py (16 string(s)) 
+ line string budget rules 
+ 34 could not load checkout addon: 5w/30c ok 
+ 151 rename did not move the matching vertex group 8w/45c ok 
+ 163 head bone was not aligned to the hero rest pose 10w/47c ok 
+ 171 solver did not write the hero spine group 8w/41c ok 
+ 192 tampered proof artifact was still admitted 6w/42c ok 
+ 198 export did not refuse a stale proof 7w/35c ok 
+ 228 Keep extra bones did not copy tail_keep into the hero rig 12w/57c ok 
+ 233 keep-extra proof was not BLAKE3 5w/31c ok 
+ 142 bone scan failed: 3w/17c ok 
+ 169 solver left unweighted vertices: 4w/32c ok 
+ 177 proof was not BLAKE3: 4w/21c ok 
+ 202 restored proof did not verify: 5w/30c ok 
+ 231 keep-extra proof refused: 3w/25c ok 
+ 237 compare object sets are wrong: left= 6w/36c ok 
+ 256 background job failed: 3w/22c ok 
+ 276 chunked weight job did not finish current: 7w/42c ok 
+ tools/blender_zip_probe.py (32 string(s)) 
+ line string budget rules 
+ 233 ClientVersion=6861 VersionDate=Nov 09 2026 6w/42c ok 
+ 253 CLI beside the pick 4w/19c ok 
+ 270 6861 Nov 09 2026 4w/16c ok 
+ 66 missing addon zip: 3w/18c ok 
+ 75 zip does not contain hero_retarget_workbench/__init__.py 9w/56c structure: decorative-emphasis 
+ 77 zip does not carry the vendored blake3 package 8w/46c ok 
+ 102 register did not add Scene.dmf 5w/30c ok 
+ 202 proof operator was not registered 5w/33c ok 
+ 204 path detection operator was not registered 6w/42c ok 
+ 206 old addon update operator was not registered 7w/44c ok 
+ 208 old vmdl picker was not registered 6w/34c ok 
+ 226 workspace folder did not survive the .blend save 8w/48c ok 
+ 280 unregister left Scene.dmf behind 4w/32c ok 
+ 89 imported the checkout, not the zip: 6w/35c ok 
+ 92 blake3 was not imported from the zip: 7w/37c ok 
+ 97 unexpected version: bl_info is 5w/30c ok 
+ 97 but the zip is 4w/14c ok 
+ 114 core imported the stale forge module: 6w/37c ok 
+ 122 panel classes, found 3w/20c ok 
+ 138 expected one properties twin per page panel plus a root: 10w/56c ok 
+ 168 operators registered but not reachable: 5w/39c ok 
+ 189 operators defined but missing from CLASSES: 6w/43c ok 
+ 200 invalid Blender icons in ui.py: 5w/31c ok 
+ 250 detect_paths did not finish for the GUI: 8w/40c ok 
+ 252 the GUI path did not resolve to the CLI beside it: 11w/50c ok 
+ 254 the substitution was not reported: 5w/34c ok 
+ 262 detect_paths did not finish for a GUI-only folder: 9w/50c ok 
+ 264 a GUI-only folder was not refused: 6w/34c ok 
+ 269 detect_paths did not finish: 5w/28c ok 
+ 271 detect_paths did not read the configured build: 8w/47c ok 
+ 273 detect_paths did not find all configured tools: 8w/47c ok 
+ 224 did not survive the .blend save: 6w/32c ok 
+ tools/body_population_sweep.py (2 string(s)) 
+ line string budget rules 
+ 203 POP tail clips= 3w/15c ok 
+ 194 POP body compared={} over_angle={} over_position={} worst_angle={} worst_position={} 11w/84c ui-budget 11w/84c 
+ tools/build_addon.py (6 string(s)) 
+ line string budget rules 
+ 85 bl_info.version is missing or malformed 6w/39c ok 
+ 105 bundle contains __pycache__ 3w/27c structure: decorative-emphasis 
+ 112 bundle is missing the vendored blake3 extension; the addon will not fall back to SHA-256 15w/88c semicolon, ui-budget 15w/88c 
+ 148 directory for the zip 4w/21c ok 
+ 90 missing addon source directory: 4w/31c ok 
+ 103 bundle is missing: 3w/18c ok 
+ tools/build_tail_component_vmdl.py (13 string(s)) 
+ line string budget rules 
+ 40 the hero .vmdl to copy 5w/22c ok 
+ 41 the tail source .vmdl 4w/21c ok 
+ 135 _class = "ClothParams" 2w/22c ok 
+ 136 _class = "ClothChain" 2w/21c ok 
+ 197 _class = "Softbody" 2w/19c ok 
+ 224 name = "tail_0" 3w/15c ok 
+ 225 name = "tail_stiffen" 3w/21c ok 
+ 154 _class = "ClothShape 2w/20c ok 
+ 183 _class = "Folder" 2w/17c ok 
+ 188 name = "cloth" 2w/14c ok 
+ 227 name = "body" 2w/13c ok 
+ 113 mesh_name = "tail" 3w/18c ok 
+ 122 mesh_name = "tail" 3w/18c ok 
+ tools/clip_bone_match_probe.py (1 string(s)) 
+ line string budget rules 
+ 123 no action imported 3w/18c ok 
+ tools/clip_compile_ab.py (1 string(s)) 
+ line string budget rules 
+ 83 no compiled output at 4w/21c ok 
+ tools/clip_joint_align.py (10 string(s)) 
+ line string budget rules 
+ 83 no DmeModel in the reference document 6w/37c ok 
+ 299 mesh+skeleton DMX the pak ships 5w/31c ok 
+ 306 also rewrite every joint's rest to the reference's (experiment only; refused without a channel rebake) 15w/102c semicolon, ui-budget 15w/102c 
+ 311 delete every joint the reference lacks (export leaves) so the clip's joint list is the skeleton's 16w/97c ui-budget 16w/97c 
+ 349 failed, joint counts 3w/20c ok 
+ 364 failed, joint counts 3w/20c ok 
+ 270 : reference order names 3w/23c ok 
+ 270 that are not in the clip after grafting 8w/39c ok 
+ 351 BATCH ORDER MISMATCH 3w/20c ok 
+ 228 first; reference order is not parent-first 6w/42c semicolon 
+ tools/clip_retarget_frames.py (6 string(s)) 
+ line string budget rules 
+ 228 the shipped skeleton document 4w/29c ok 
+ 229 directory of the game's own clip bodies 7w/39c ok 
+ 230 directory of the tail donor documents 6w/37c ok 
+ 231 clip documents whose channels are rewritten 6w/43c ok 
+ 253 orientation channels re-expressed, 3w/34c ok 
+ 263 orientation channels over 3w/25c ok 
+ tools/clip_rig_shape_probe.py (5 string(s)) 
+ line string budget rules 
+ 89 SHAPE only in a: 4w/16c ok 
+ 90 SHAPE only in b: 4w/16c ok 
+ 91 SHAPE parent differs ( 3w/22c ok 
+ 94 SHAPE rest differs ( 3w/20c ok 
+ 54 no armature in 3w/14c ok 
+ tools/clip_sweep_probe.py (1 string(s)) 
+ line string budget rules 
+ 121 with a body bone over 5w/21c ok 
+ tools/cua_family_prose_profile.json (33 string(s)) 
+ line string budget rules 
+ 1 family-prose 1w/12c ok 
+ 1 .md 1w/3c ok 
+ 1 .txt 1w/4c ok 
+ 1 .json 1w/5c ok 
+ 1 .jsonl 1w/6c ok 
+ 1 .py 1w/3c ok 
+ 1 .rs 1w/3c ok 
+ 1 .js 1w/3c ok 
+ 1 .mjs 1w/4c ok 
+ 1 .ts 1w/3c ok 
+ 1 .tsx 1w/4c ok 
+ 1 .html 1w/5c ok 
+ 1 .css 1w/4c ok 
+ 1 .toml 1w/5c ok 
+ 1 .yaml 1w/5c ok 
+ 1 .yml 1w/4c ok 
+ 1 .git 1w/4c ok 
+ 1 node_modules 2w/12c ok 
+ 1 target 1w/6c ok 
+ 1 build 1w/5c ok 
+ 1 dist 1w/4c ok 
+ 1 obj 1w/3c ok 
+ 1 bin 1w/3c ok 
+ 1 __pycache__ 1w/11c structure: decorative-emphasis 
+ 1 .cache 1w/6c ok 
+ 1 .venv 1w/5c ok 
+ 1 venv 1w/4c ok 
+ 1 coverage 1w/8c ok 
+ 1 .next 1w/5c ok 
+ 1 injest 1w/6c ok 
+ 1 store 1w/5c ok 
+ 1 session-archive 1w/15c ok 
+ 1 Family prose and its generated prose-logic views. Claim rules and source quotes stay verbatim. 14w/94c ui-budget 14w/94c 
+ tools/cua_ingest_profile.py (3 string(s)) 
+ line string budget rules 
+ 70 profile-schema: expected cua.corpus.ingest-profile/2 3w/52c ok 
+ 72 profile-roots: no roots 3w/23c ok 
+ 77 append a staged profile to the CUA corpus 8w/41c ok 
+ tools/dmx_channel_compare.py (1 string(s)) 
+ line string budget rules 
+ 84 CHANNELS unexpected extras( 3w/27c ok 
+ tools/dmx_pose_delta.py (5 string(s)) 
+ line string budget rules 
+ 109 POSE worst rotations(deg): 4w/26c ok 
+ 110 POSE worst positions: 3w/21c ok 
+ 29 degrees that still count as the same pose 8w/41c ok 
+ 30 units that still count as the same pose 8w/39c ok 
+ 112 POSE worst other: 3w/17c ok 
+ tools/dmx_tail_append.py (14 string(s)) 
+ line string budget rules 
+ 50 folder of game clip DMX 5w/23c ok 
+ 51 folder of authored tail clip DMX 6w/32c ok 
+ 59 x,y,z,w applied to every tail channel 9w/37c ok 
+ 71 --tail-rotate needs x,y,z,w 6w/27c ok 
+ 279 APPEND-FAIL give --body/--tail/--out or --bodies/--tails/--out-dir 5w/66c ok 
+ 301 tail clip declares no tail chain 6w/32c ok 
+ 309 a clip has no animation 5w/23c ok 
+ 304 tail clip lacks 3w/15c ok 
+ 322 body clip has no parent joint 6w/29c ok 
+ 354 tail clip authored only 4w/23c ok 
+ 344 tail clip authored no 4w/21c ok 
+ 344 , which is not the chain tip 6w/28c ok 
+ 261 no tail, body unchanged 4w/23c ok 
+ 350 tail clip authored no 4w/21c ok 
+ tools/dmx_track_diff_probe.py (2 string(s)) 
+ line string budget rules 
+ 38 comma separated bone names whose per-frame values are copied into the report, e.g. pelvis,tail_0 16w/96c ui-budget 16w/96c 
+ 79 no action in 3w/12c ok 
+ tools/drift_joint_probe.py (2 string(s)) 
+ line string budget rules 
+ 40 report joints above this rotation 5w/33c ok 
+ 61 joints moved between 3w/20c ok 
+ tools/effort_refusals.py (36 string(s)) 
+ line string budget rules 
+ 172 the tail mesh is declared by the body RenderMeshFile and sits in a LODGroupAll 14w/78c ui-budget 14w/78c 
+ 34 running low on room 4w/19c ok 
+ 35 running out of context 4w/22c ok 
+ 36 out of context 3w/14c ok 
+ 40 session is too long 4w/19c ok 
+ 41 not enough context 3w/18c ok 
+ 42 too long to finish 4w/18c ok 
+ 43 low on tokens 3w/13c ok 
+ 45 out of budget 3w/13c ok 
+ 46 ran out of time 4w/15c ok 
+ 47 not enough time 3w/15c ok 
+ 48 short on time 3w/13c ok 
+ 49 hit the time limit 4w/18c ok 
+ 54 in a follow-up session 4w/22c ok 
+ 55 leave that for later 4w/20c ok 
+ 56 would need another pass later 5w/29c ok 
+ 62 i don't want you to answer 6w/26c ok 
+ 63 answering the question instead 4w/30c ok 
+ 64 that answers the question 4w/25c ok 
+ 66 no further work 3w/15c ok 
+ 67 nothing more to do 4w/18c ok 
+ 72 i will stop here 4w/16c ok 
+ 74 as summarised above 3w/19c ok 
+ 75 as summarized above 3w/19c ok 
+ 151 No effort caveats in 4w/20c ok 
+ 151 ledger rows or 3w/14c ok 
+ 157 I am running low on room for a long Blender session 11w/51c ok 
+ 158 stopped here because of the context length 7w/42c ok 
+ 159 the rest can be checked next session 7w/36c ok 
+ 160 that answers the question, so nothing more to do 9w/48c ok 
+ 161 stopping here, this is the end of turn 8w/38c ok 
+ 181 refusals fire, 1 clean text passes) 6w/35c ok 
+ 196 ; use check or selftest 4w/23c semicolon 
+ 171 was not refused 3w/15c ok 
+ 176 clean text was refused as 5w/25c ok 
+ 99 ; a budget is not a reason work stops, shrinks or is called done, and the record must not carry one 20w/99c semicolon, sentence 20w, structure: list-of-three, ui-budget 20w/99c 
+ tools/heredoc_audit.py (7 string(s)) 
+ line string budget rules 
+ 79 RESULT: pass (no heredoc in a runnable script) 8w/46c ok 
+ 56 prove the refusal fires on a planted file 8w/41c ok 
+ 70 RESULT: selftest pass 3w/21c ok 
+ 64 python - <<'PY' print(1) PY 5w/27c ok 
+ 66 selftest: planted file reported 4w/31c ok 
+ 77 RESULT: fail ( 2w/14c ok 
+ 68 : the planted heredoc was not reported 6w/38c ok 
+ tools/input_selection.py (5 string(s)) 
+ line string budget rules 
+ 69 this input was passed without --selection; an invented pick is not a measurement 13w/80c semicolon, ui-budget 13w/80c 
+ 52 no selection receipt at 4w/23c ok 
+ 52 ; a chosen input must be derived and recorded 8w/45c semicolon 
+ 55 names no rule or no metric 6w/26c ok 
+ 59 shipped clips; a choice made over a partial set is a guess 12w/58c semicolon 
+ tools/model_from_game_vmdl.py (5 string(s)) 
+ line string budget rules 
+ 55 a vmdl whose `pelvis` bone block is authoritative (the rest that compensates the root) 14w/86c ui-budget 14w/86c 
+ 60 nest the bones with the skeleton DMX's own parents instead of the game model's 14w/78c ui-budget 14w/78c 
+ 92 model-only bones the skeleton does not carry: 7w/45c ok 
+ 97 model-rebuild-no-block: no bone block for 5w/41c ok 
+ 119 carries no pelvis bone block 5w/28c ok 
+ tools/model_skeleton_from_compiled.py (17 string(s)) 
+ line string budget rules 
+ 51 model-skeleton-from-compiled: the children array never closes 6w/61c ok 
+ 42 model-skeleton-from-compiled: the Skeleton section has no children array 8w/72c ok 
+ 45 model-skeleton-from-compiled: the children array does not open here 8w/67c ok 
+ 164 ` children array never closes 4w/29c ok 
+ 170 Source2Viewer print of the compiled model 6w/41c ok 
+ 246 model-skeleton-from-compiled: the written section does not read back cleanly 9w/76c ui-budget 9w/76c 
+ 35 declares no Skeleton section 4w/28c ok 
+ 136 model-skeleton-from-compiled: the print has no ` 5w/48c ok 
+ 149 ` never closes 2w/14c ok 
+ 185 model-skeleton-from-compiled: the print's Skeleton has 5w/54c ok 
+ 185 bones; a model with fewer than 100 is not the compiled document 12w/63c semicolon 
+ 33 _class = "Skeleton" 2w/19c ok 
+ 58 \s*name = "([^"]+)" 2w/19c ok 
+ 95 \s*name = "( 2w/12c ok 
+ 117 _class = "Bone" 2w/15c ok 
+ 209 model-skeleton-from-compiled: no ` 2w/34c ok 
+ 209 ` bone in the append source 5w/27c ok 
+ tools/model_skeleton_write.py (6 string(s)) 
+ line string budget rules 
+ 109 model-skeleton-euler-mismatch: no declared bone to check the convention against 9w/79c ui-budget 9w/79c 
+ 147 do_not_discard = true 4w/21c ok 
+ 127 in the document; the closest rotation reading is 8w/48c semicolon 
+ 128 deg. Refusing instead of rewriting every rest 7w/45c ok 
+ 170 skeleton joints missing from the model ( 6w/40c ok 
+ 171 model bones absent from the skeleton ( 6w/38c ok 
+ tools/oldvyper_slide_port.py (5 string(s)) 
+ line string budget rules 
+ 88 pulse-src-ops-missing: enable the PulseSrcOps Blender extension 6w/63c ok 
+ 290 constant folded into pelvis (facing-forward variant) 6w/52c ok 
+ 308 source root divided out of the body, written on the root joint 12w/62c ok 
+ 378 root_motion X+Z 1.5708 4w/22c ok 
+ 74 extra roll about the live side axis, degrees 8w/44c ok 
+ tools/oldvyper_slide_scale.py (2 string(s)) 
+ line string budget rules 
+ 105 pulse-src-ops-missing: enable the PulseSrcOps Blender extension 6w/63c ok 
+ 271 clips; round trip 3w/17c semicolon 
+ tools/pak_materials.py (2 string(s)) 
+ line string budget rules 
+ 28 refused materials-shadow-game: the game's pak01 is not readable at 9w/66c ok 
+ 37 refused materials-shadow-game: pak01 listing came back empty: 7w/61c ok 
+ tools/port_gate.py (18 string(s)) 
+ line string budget rules 
+ 178 one pin file 3w/12c ok 
+ 179 every pin under ledger/pins 4w/27c ok 
+ 181 write the report here 4w/21c ok 
+ 184 choose --pin or --all 4w/21c ok 
+ 193 port gate passed 3w/16c ok 
+ 193 port gate failed 3w/16c ok 
+ 86 : pak exists 2w/12c ok 
+ 96 : port receipt exists 3w/21c ok 
+ 111 : the compiled skeleton source exists 5w/37c ok 
+ 132 : bespoke audit passes 3w/22c word: bespoke 
+ 160 : the pak reaches the reference pak 6w/35c ok 
+ 168 : the installed slot is this pak 6w/32c ok 
+ 189 no pins under 3w/13c ok 
+ 90 : pak is the pinned bytes 5w/25c ok 
+ 102 : the tail pass updated clips 5w/29c ok 
+ 106 : a written clip's tail moves 5w/29c ok 
+ 108 : the hero carries a tail chain 6w/31c ok 
+ 116 : the skeleton names every bone the pin needs 8w/45c ok 
+ tools/pose_compare_probe.py (3 string(s)) 
+ line string budget rules 
+ 73 no armature in 3w/14c ok 
+ 92 no action from 3w/14c ok 
+ 198 POSE-RENDER FAIL rest: 3w/22c ok 
+ tools/pose_tile.py (1 string(s)) 
+ line string budget rules 
+ 36 label:frame [label:frame ...] 2w/29c ok 
+ tools/probe_lane.py (16 string(s)) 
+ line string budget rules 
+ 79 probe: tail auto 3w/16c ok 
+ 87 probe: tail live roster 4w/23c ok 
+ 95 probe: installed zip 3w/20c ok 
+ 104 probe: clip export 3w/18c ok 
+ 117 probe: bone rules 3w/17c ok 
+ 123 probe: custom tail 3w/18c ok 
+ 222 could not resolve a probe path 6w/30c ok 
+ 170 Blender (set --blender or BLENDER) 5w/34c ok 
+ 261 ; Blender teardown exit 3w/23c semicolon 
+ 276 disabled with --no-probes 3w/25c ok 
+ 284 Blender not configured; no probe was run 7w/40c semicolon 
+ 172 dist addon zip 3w/14c ok 
+ 244 timed out after 3w/15c ok 
+ 250 was not written: 3w/16c ok 
+ 283 Blender not configured 3w/22c ok 
+ 176 extraction root (set --extractions or DMF_EXTRACTIONS) 7w/54c ok 
+ tools/project.py (104 string(s)) 
+ 44 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 274 release skeleton identity 3w/25c ok 
+ 327 release installed pak 3w/21c ok 
+ 347 Generated by `python tools/project.py gate`. Do not hand-edit. 8w/62c ok 
+ 884 selftest: gate rejected the kv3 parser and passed the clean copy 11w/64c ok 
+ 106 no KV3 parser in source 5w/23c ok 
+ 126 no vmdl writes in forge 5w/23c ok 
+ 131 import blake3; print(blake3.blake3(b'x').hexdigest()) 6w/53c semicolon 
+ 153 no effort caveats 3w/17c ok 
+ 161 effort refusal selftest 3w/23c ok 
+ 213 addon boundary selftest 3w/23c ok 
+ 243 release skeleton identity 3w/25c ok 
+ 243 no pack report under artifacts/receipts 5w/39c ok 
+ 252 release skeleton identity 3w/25c ok 
+ 261 release skeleton identity 3w/25c ok 
+ 269 release skeleton identity 3w/25c ok 
+ 274 game joints moved 3w/17c ok 
+ 290 release installed pak 3w/21c ok 
+ 309 release installed pak 3w/21c ok 
+ 309 no pack report with a zero-shift skeleton identity 8w/50c ok 
+ 314 release installed pak 3w/21c ok 
+ 327 installed bytes are 3w/19c ok 
+ 365 - Blender 5.4 addon: hero picker, custom model import, collection-scoped parts, per-slot material assignment, fit, split compare, bone map, manual rename/alignment, HYBRID/CUSTOM/ENVELOPE retarget, Axis proof, stage, com 26w/225c sentence 26w, ui-budget 26w/225c 
+ 366 - Live game build: read from `game/citadel/steam.inf` at run time. 9w/66c ok 
+ 367 - S2V: hero inventory and extraction; vmdl is copied byte-for-byte. 9w/67c semicolon 
+ 368 - CSDK13: stage and compile install into `content/citadel_addons/<addon>` and `game/citadel_addons/<addon>` in the CSDK root. 17w/125c ui-budget 17w/125c 
+ 369 - Proof identity: BLAKE3; SHA-256 remains as legacy stage evidence. 9w/67c semicolon 
+ 370 - CSDK13 compile: in place in the content addon; compiled `_c` files stay in the game addon. 16w/92c semicolon, ui-budget 16w/92c 
+ 371 - Old addon migration: general old VPK/folder import, automatic cloth/physics section discovery and exact transplant, optional explicit old vmdl selection, custom model/material preservation, and live-model update. 25w/214c sentence 25w, ui-budget 25w/214c 
+ 373 ## Observed evidence 2w/20c ok 
+ 378 no output copied 3w/16c ok 
+ 385 - CSDK13 compile: not yet recorded. 5w/35c ok 
+ 422 - No KV3 parser. 3w/16c ok 
+ 423 - No vmdl reconstruction, metadata extraction, or vmdl rewriting except the named old-addon migration that transplants old top-level sections. 18w/142c ui-budget 18w/142c 
+ 424 - The selected DMX and its LOD DMXs are replaced; materials are copied verbatim. 13w/80c semicolon, ui-budget 13w/80c 
+ 586 RESOURCE COMPILE WARNING: 3w/25c ok 
+ 643 update-addon-failed: --hero or --new-extraction is required 6w/59c ok 
+ 841 no gate state; run gate first 6w/29c semicolon 
+ 895 extract one live hero with S2V 6w/30c ok 
+ 901 copy the unchanged vmdl and the replacement DMX 8w/47c ok 
+ 914 content root containing models/**/materials/*.vmat and their textures; paths are preserved 12w/90c semicolon, ui-budget 12w/90c 
+ 919 content root containing your model's materials/*.vmat and textures at the paths it references 14w/93c ui-budget 14w/93c 
+ 921 generated LOD DMX in order; replaces the hero LOD slots 10w/55c semicolon 
+ 926 import an old addon VPK/folder and migrate it onto the live hero model 13w/70c ui-budget 13w/70c 
+ 928 old .vpk or addon content directory 6w/35c ok 
+ 929 live hero slug; required unless --new-extraction is supplied 8w/60c semicolon 
+ 930 migration output/stage root 3w/27c ok 
+ 931 new addon folder name; defaults to <source>_updated 8w/51c semicolon 
+ 932 existing live S2V extraction root 5w/33c ok 
+ 933 live vmdl inside --new-extraction 4w/33c ok 
+ 934 old vmdl path, or a path relative to the old package; use when the package has multiple vmdls 18w/93c semicolon, ui-budget 18w/93c 
+ 940 extra top-level modeldoc section to transplant; by default every old cloth/physics section is discovered 14w/104c semicolon, ui-budget 14w/104c 
+ 942 do not overlay the old material assets 7w/38c ok 
+ 943 replace an existing output addon folder 6w/39c ok 
+ 944 compile the migrated stage with CSDK13 6w/38c ok 
+ 945 append this migration to a port-evidence receipt 7w/48c ok 
+ 948 invoke CSDK13 resourcecompiler 3w/30c ok 
+ 949 absolute vmdl path for a direct compile 7w/39c ok 
+ 950 stage root containing content/citadel_addons/<addon> 6w/52c ok 
+ 951 addon folder name for --stage 5w/29c ok 
+ 953 record this compile on a port-evidence receipt 7w/46c ok 
+ tools/record_row.py (17 string(s)) 
+ line string budget rules 
+ 70 append a row to ledger/ledger.jsonl 5w/35c ok 
+ 71 append a row to this jsonl, relative to the repository root 11w/59c ok 
+ 72 k=v; v=auto becomes a UTC stamp 8w/31c semicolon 
+ 73 the command, for a ledger row 6w/29c ok 
+ 74 the ledger result 3w/17c ok 
+ 75 what was seen, for a ledger row 7w/31c ok 
+ 76 a path the row cites 5w/20c ok 
+ 77 append a dated section to AGENTS-LOG.md 6w/39c ok 
+ 78 the section title 3w/17c ok 
+ 79 the section body, a file in this repository 8w/43c ok 
+ 84 record-body-absent: --log needs --title and --body-file 6w/55c ok 
+ 91 appended a section to 4w/21c ok 
+ 97 record-field-empty: a ledger row needs --command, --result and --observed 9w/73c structure: list-of-three, ui-budget 9w/73c 
+ 112 record-field-empty: choose --ledger, --jsonl or --log 6w/53c structure: list-of-three 
+ 51 has no key or no value 6w/22c ok 
+ 87 is not a file 4w/13c ok 
+ 109 record-field-empty: no --field was given 5w/40c ok 
+ tools/redact_paths.py (6 string(s)) 
+ line string budget rules 
+ 132 ^\s*(?:import os\b|from os import|import os,) 9w/45c ok 
+ 132 from os import 3w/14c ok 
+ 199 count what would change 4w/23c ok 
+ 200 rewrite the tracked files 4w/25c ok 
+ 203 include untracked files 3w/23c ok 
+ 193 (dry run; --apply writes) 4w/25c semicolon 
+ tools/scout_anim.py (14 string(s)) 
+ line string budget rules 
+ 81 "DmeChannel"\s*\{\s*"id" "elementid" "[^"]+"\s*"name" "string" "([^"]+)" 8w/72c ok 
+ 87 "DmeJoint"\s*\{\s*"id" "elementid" "[^"]+"\s*"name" "string" "([^"]+)" 8w/70c ok 
+ 95 "duration" "time" "([^"]+)" 2w/27c ok 
+ 102 "DmeChannel"\s*\{\s*"id" "elementid" "[^"]+"\s*"name" "string" "([^"]+)" 8w/72c ok 
+ 155 m_clip = "([^"]+)" 2w/18c ok 
+ 223 m_sourceFilename = "([^"]+)" 2w/28c ok 
+ 224 m_animationSkeletonName = "([^"]+)" 2w/35c ok 
+ 187 m_sourceFilename = "([^"]+)" 2w/28c ok 
+ 201 m_sourceFilename = "([^"]+)" 2w/28c ok 
+ 354 reference: dota idle 3w/20c ok 
+ 162 _class = "CNmGraphDoc[A-Za-z]+Node" 4w/35c ok 
+ 164 m_name = "(state_[A-Za-z0-9_]+)" 4w/32c ok 
+ 165 m_name = "(aim_state_[A-Za-z0-9_]+)" 5w/36c ok 
+ 166 m_skeleton = "([^"]+)" 2w/22c ok 
+ tools/scout_clip_bake.py (15 string(s)) 
+ line string budget rules 
+ 121 m_variationID = "Scout"[\s\S]{0,400}?m_clip = "([^"]+)" 9w/55c ok 
+ 168 aim clip paths ( 3w/16c ok 
+ 170 Scout sequences feed them: 4w/26c ok 
+ 521 animated quaternion channels, 3w/29c ok 
+ 655 read what the two graphs ask for 7w/32c ok 
+ 662 write one animation DMX and clip document per reference 9w/55c ok 
+ 666 directory for the DMX files 5w/27c ok 
+ 667 directory for the .vnmclip documents 5w/36c ok 
+ 677 the decompiled frank.vnmskel beside dmx/mesh/frank_skel.dmx 6w/59c ok 
+ 681 pack the compiled graph, skeleton and clips into an addon VPK 11w/61c structure: list-of-three 
+ 683 addon content root holding the animation DMX 7w/44c ok 
+ 684 directory for the VPK 4w/21c ok 
+ 689 read the written clips back 5w/27c ok 
+ 142 qc-sequences-empty: no $sequence under 4w/38c ok 
+ 174 references have no source 4w/25c ok 
+ tools/scout_graph.py (15 string(s)) 
+ line string budget rules 
+ 360 with pose nodes 3w/15c ok 
+ 362 | bones in compiled skeleton 4w/28c ok 
+ 362 | frank refs: 2w/13c ok 
+ 377 dump the classes and keys the live documents carry 9w/50c ok 
+ 379 author the Scout graph document 5w/31c ok 
+ 381 compile the clips and the graph with CSDK13 8w/43c ok 
+ 384 measure the Dota 2 tools branch against the same document 10w/57c ok 
+ 386 read the compiled graph for its clips and skeleton 9w/50c ok 
+ 114 clip-missing: bake first ( 3w/26c ok 
+ 139 _class = \"CNmGraphDoc[A-Za-z]+Node\" 4w/37c ok 
+ 284 decompile-empty: no scout.vnmgraph under 4w/40c ok 
+ 293 m_name = "(state_[A-Za-z0-9_]+)" 4w/32c ok 
+ 294 m_name = "(aim_state_[A-Za-z0-9_]+)" 5w/36c ok 
+ 295 m_name = "(aim_Scout_[A-Za-z0-9_]+)" 5w/36c ok 
+ 358 in compiled graph 3w/17c ok 
+ tools/scout_hero_graph.py (6 string(s)) 
+ line string budget rules 
+ 139 (m_(?:boneName|chainEndBoneName|rootBoneName)) = "([^"]+)" 4w/58c ok 
+ 76 m_variationID = " 2w/17c ok 
+ 76 m_variationID = " 2w/17c ok 
+ 274 m_skeleton = "[^"]+" 2w/20c ok 
+ 337 Build Scout's hero graph variations. 5w/36c ok 
+ 274 m_skeleton = " 2w/14c ok 
+ tools/scout_install.py (18 string(s)) 
+ line string budget rules 
+ 266 ^\t\tm_sAG2VariationName = resource_name:"([^"]+)" 5w/50c ok 
+ 347 ^\t\tm_sAG2VariationName = resource_name:"([^"]+)" 5w/50c ok 
+ 164 ^\t\tm_HeroID = \d+$ 4w/20c ok 
+ 166 ^(\t\tm_strModelName = resource_name:)"[^"]+"$ 5w/46c ok 
+ 174 m_sAG2VariationName = resource_name:" 4w/37c ok 
+ 366 shipped entries set this field, 5w/31c ok 
+ 366 of them name a hero.vnmgraph+<hero> variation; 7w/46c semicolon 
+ 367 hero blocks exist and the rest leave it unset. The branch ships 12w/63c ok 
+ 368 hero variations; its 3w/20c semicolon 
+ 368 standalone graphs are auxiliary hero graphs (ability mask, loco sets) that no hero entry names. A standalone graph has no observed acceptance in this field; loading is not claimed. 29w/180c semicolon, ui-budget 29w/180c 
+ 610 Install Scout's compiled port into the live addon folder. 9w/57c ok 
+ 173 hero-template-lacks-model: m_strModelName not replaced 5w/54c ok 
+ 177 hero-entry-lacks-graph: m_sAG2VariationName not written 5w/55c ok 
+ 259 hero-table-decompile-empty: no heroes.vdata under 4w/49c ok 
+ 161 ^\t\tm_HeroID = (\d+) 4w/21c ok 
+ 405 ; run `python tools/scout_ui.py build` 5w/38c semicolon 
+ 157 ^\t\tm_HeroID = (\d+) 4w/21c ok 
+ 283 ^\t\tm_HeroID = (\d+) 4w/21c ok 
+ tools/scout_mdl_animblock_probe.py (11 string(s)) 
+ line string budget rules 
+ 38 # 2026-11-24 — decoder probe: anim blocks behind the four sequences 9w/67c em-dash 
+ 42 - anim blocks 2w/13c ok 
+ 42 , name field 2w/12c ok 
+ 61 , first animdesc index 3w/22c ok 
+ 62 - animdesc ints: 2w/16c ok 
+ 71 - anim block 2w/12c ok 
+ 71 : table entry 2w/13c ok 
+ 71 B), first 32 bytes 4w/18c ok 
+ 77 - anim block 2w/12c ok 
+ 77 outside the table (0.. 4w/22c ok 
+ 75 - anim data at block start + 5w/28c ok 
+ tools/scout_mdl_animdesc_probe.py (9 string(s)) 
+ line string budget rules 
+ 47 # 2026-11-24 — decoder probe: anim descriptions behind the four sequences 9w/73c em-dash, ui-budget 9w/73c 
+ 49 Rule: sequence stride 212; label +4, activity name +8, flags +12, numblends +56, 13w/80c semicolon, ui-budget 13w/80c 
+ 50 anim-index block +60 (desc-relative); animdesc stride 100 at header +184; frames +16, fps +8. 14w/93c semicolon, ui-budget 14w/93c 
+ 59 , sequence table 2w/16c ok 
+ 59 , anim descriptions 2w/19c ok 
+ 94 , anim index block + 3w/20c ok 
+ 95 - anim indices 2w/14c ok 
+ 96 - anim names/frames/fps: 2w/24c ok 
+ 97 - **declared frames: max 3w/24c ok 
+ tools/scout_mdl_desc_decode_probe.py (4 string(s)) 
+ line string budget rules 
+ 40 # 2026-11-24 — decoder probe: sequence descriptors and their frame fields 9w/73c em-dash, ui-budget 9w/73c 
+ 42 Rule under test: label = entry + i32(entry + 4), activity = entry + i32(entry + 8), stride 212. 15w/95c ui-budget 15w/95c 
+ 49 , stride 212 2w/12c ok 
+ 59 - labels decoded as printable: 4w/30c ok 
+ tools/scout_mdl_desc_probe.py (1 string(s)) 
+ line string budget rules 
+ 38 # 2026-11-24 — decoder probe: fields of the first two entries at localseqindex 11w/78c em-dash, ui-budget 11w/78c 
+ tools/scout_mdl_header_probe.py (6 string(s)) 
+ line string budget rules 
+ 42 # 2026-11-24 — decoder probe: scout.mdl header, bones, and the bytes at localseqindex 11w/85c em-dash, structure: list-of-three, ui-budget 11w/85c 
+ 47 ## bone table 2w/13c ok 
+ 61 ## bytes at localseqindex 3w/25c ok 
+ 67 ## descriptor candidate at localseqindex, field by field 7w/56c ok 
+ 92 ## same fields 4 bytes earlier (if the block starts before the descriptor) 12w/74c ui-budget 12w/74c 
+ 65 - int at +28: 3w/13c ok 
+ tools/scout_mdl_layout_probe.py (7 string(s)) 
+ line string budget rules 
+ 31 # 2026-11-24 — decoder probe: the sequence table in scout.mdl 8w/61c em-dash 
+ 48 - sequence table byte size from header: 6w/39c ok 
+ 53 - int at +28 (numlocalseq*212?): 5w/32c ok 
+ 66 - descriptor-relative label hits: 3w/33c ok 
+ 80 - most common (label_abs - int_value) bases: 7w/44c ok 
+ 99 - best (score, stride, start) pointing into the label cluster: 9w/62c ok 
+ 52 - ints at localseqindex ( 3w/25c ok 
+ tools/scout_mdl_seqstart_probe.py (8 string(s)) 
+ line string budget rules 
+ 38 # 2026-11-24 — decoder probe: which byte starts the sequence table 9w/66c em-dash 
+ 44 ## starts whose labels match a known sequence name 8w/50c ok 
+ 63 ## field sanity per candidate start 5w/35c ok 
+ 41 - known label offsets: 3w/22c ok 
+ 42 - table bytes if 212-byte descriptors: 5w/38c ok 
+ 80 : printable labels 2w/18c ok 
+ 80 , animindex offsets in range 4w/28c ok 
+ 81 - first labels: 2w/15c ok 
+ tools/scout_own_clips.py (8 string(s)) 
+ line string budget rules 
+ 197 qc-sequences-empty: no $sequence resolved to an SMD 7w/51c ok 
+ 200 say which clips: --clips a,b or --all 8w/37c structure: list-of-three 
+ 331 bake port sequences onto Scout's own skeleton 7w/45c ok 
+ 335 compile the skeleton and clips with the CSDK addon compiler 10w/59c ok 
+ 338 decompile a compiled clip and count its channels 8w/48c ok 
+ 238 skeleton-missing: run tools/scout_skeleton.py build ( 5w/53c ok 
+ 282 no compiled clips under 4w/23c ok 
+ 330 write the clip template for the port's own joints 9w/49c ok 
+ tools/scout_skeleton.py (3 string(s)) 
+ line string budget rules 
+ 169 write the skeleton DMX and the .vnmskel from the port's SMD 11w/59c ok 
+ 172 compile the .vnmskel with CSDK13 5w/32c ok 
+ 175 decompile the compiled skeleton and compare its bones 8w/53c ok 
+ tools/scout_ui.py (5 string(s)) 
+ line string budget rules 
+ 166 Build Scout's UI images into panorama vtex resources. 8w/53c ok 
+ 77 authored PNGs, first 3w/20c ok 
+ 93 // Deadlock Model Forge - Scout UI image for the hero entry Layer0 { shader "pbr.vfx" TextureColor1 "heroes_wip/scout/ui/ 16w/121c ui-budget 16w/121c 
+ 179 B, read back 3w/12c ok 
+ 129 : Source 2 Viewer wrote nothing for 6w/35c ok 
+ tools/scout_ui/index.html (55 string(s)) 
+ line string budget rules 
+ 13 scout port 2w/10c ok 
+ 26 port 1w/4c ok 
+ 41 live drift 2w/10c ok 
+ 53 animgraph 1w/9c ok 
+ 68 refusals 1w/8c ok 
+ 6 Scout port · Popit 3w/18c ok 
+ 13 scout port 2w/10c ok 
+ 14 deadlock model forge 3w/20c ok 
+ 18 game 1w/4c ok 
+ 18 unread 1w/6c ok 
+ 19 mod scripts 2w/11c ok 
+ 19 unread 1w/6c ok 
+ 20 dota tools 2w/10c ok 
+ 20 unread 1w/6c ok 
+ 21 animgraph 1w/9c ok 
+ 21 unread 1w/6c ok 
+ 26 port 1w/4c ok 
+ 27 reading 1w/7c ok 
+ 30 workspace 1w/9c ok 
+ 30 — 0w/1c em-dash 
+ 31 mesh sources 2w/12c ok 
+ 31 — 0w/1c em-dash 
+ 32 animation sources 2w/17c ok 
+ 32 — 0w/1c em-dash 
+ 33 hero entries 2w/12c ok 
+ 33 — 0w/1c em-dash 
+ 34 hero table bytes 3w/16c ok 
+ 34 — 0w/1c em-dash 
+ 35 hero table digest 3w/17c ok 
+ 35 — 0w/1c em-dash 
+ 41 live drift 2w/10c ok 
+ 42 unmeasured 1w/10c ok 
+ 44 The live roster is read from the build's own scripts/heroes.vdata. 10w/66c ok 
+ 46 hero 1w/4c ok 
+ 46 mod 1w/3c ok 
+ 46 live 1w/4c ok 
+ 53 animgraph 1w/9c ok 
+ 54 unread 1w/6c ok 
+ 57 variation 1w/9c ok 
+ 57 — 0w/1c em-dash 
+ 58 skeleton 1w/8c ok 
+ 58 — 0w/1c em-dash 
+ 59 nodes 1w/5c ok 
+ 59 — 0w/1c em-dash 
+ 60 clip references 2w/15c ok 
+ 60 — 0w/1c em-dash 
+ 61 sequences bound 2w/15c ok 
+ 61 — 0w/1c em-dash 
+ 62 unbound 1w/7c ok 
+ 62 — 0w/1c em-dash 
+ 68 refusals 1w/8c ok 
+ 69 0 1w/1c ok 
+ 75 — 0w/1c em-dash 
+ 76 a refusal names the file it searched; it never fills the value in. 13w/66c semicolon, ui-budget 13w/66c 
+ 17 build markers 2w/13c ok 
+ tools/scout_ui/popit.js (6 string(s)) 
+ line string budget rules 
+ 50 in the live build 4w/17c ok 
+ 51 present in the port 4w/19c ok 
+ 61 hero entries match the live roster 6w/34c ok 
+ 119 graphs · compiler 2w/17c ok 
+ 131 nothing refused in this reading 5w/31c ok 
+ 153 deadlock model forge \u00b7 4w/27c ok 
+ tools/scout_update.py (68 string(s)) 
+ 8 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 497 m_variationID = " 2w/17c ok 
+ 106 pass --workspace or set DMF_SCOUT_WORKSPACE 7w/43c ok 
+ 130 pass --live-heroes with an extracted scripts/heroes.vdata 6w/57c ok 
+ 131 no live roster 3w/14c ok 
+ 146 pass --dota-tools with an extracted Dota 2 tools tree 9w/53c ok 
+ 147 no Dota tools tree 4w/18c ok 
+ 206 pass --graph with an AnimGraph 2 document 7w/41c ok 
+ 207 no graph document 3w/17c ok 
+ 333 hero-not-declared: pass --hero with the live hero this port replaces 10w/68c ok 
+ 359 hero-table-rewritten: staged bytes differ from the mod's copy 8w/61c ok 
+ 401 … verbatim ( 1w/12c ok 
+ 436 clip references preserved 3w/25c ok 
+ 438 graph-structure-changed: node or clip count moved during retarget 8w/65c ok 
+ 509 m_variationID = " 2w/17c ok 
+ 522 pose nodes in 3w/13c ok 
+ 524 node(s) had no overrides to clone 7w/33c ok 
+ 604 pass --write to replace the port's table (a backup is kept) 11w/59c ok 
+ 637 entries, matches live: 3w/22c ok 
+ 641 hero-table-mismatch: the written table does not read back as the live roster 12w/76c ui-budget 12w/76c 
+ 661 sequences-empty: the port declares no $sequence 6w/47c ok 
+ 689 graph-structure-changed: node count moved while renaming sequences 7w/66c ok 
+ 760 Popit UI: http:// 3w/17c ok 
+ 844 the port's workspace (its heroes.vdata and sources) 7w/51c ok 
+ 845 the port's source stem (scout.qc, scout.mdl) 6w/44c ok 
+ 846 the live Deadlock install root 5w/30c ok 
+ 847 an extracted scripts/heroes.vdata from the live build 7w/53c ok 
+ 848 an extracted Dota 2 tools tree 6w/30c ok 
+ 849 an AnimGraph 2 document (repeatable) 5w/36c ok 
+ 852 read the port, the live roster and the graph 9w/44c ok 
+ 855 a hero variation document to show as the bake target 10w/52c ok 
+ 859 extract the Dota tools animgraph tree from the shipped zip 10w/58c ok 
+ 865 map a graph's sequence names onto the port's animations 9w/55c ok 
+ 869 copy the port's hero scripts and graphs verbatim 8w/48c ok 
+ 870 the live hero this port replaces 6w/32c ok 
+ 874 retarget one AnimGraph 2 document to a skeleton 8w/47c ok 
+ 876 the port's skeleton DMX or vnmskel path 7w/39c ok 
+ 878 a one-line note written above the document 7w/42c ok 
+ 887 add a variation to a fused AnimGraph 2 document by cloning a hero's 13w/67c ui-budget 13w/67c 
+ 889 the fused document (hero_aim.vnmgraph) 5w/38c ok 
+ 891 the variation's skeleton resource 4w/33c ok 
+ 903 update the port's hero table to the live build (keeps a backup) 12w/63c ok 
+ 905 replace the table; without it the plan is printed 9w/49c semicolon 
+ 906 the table's file name in the workspace 7w/38c ok 
+ 907 drop entries the live build lacks 6w/33c ok 
+ 912 author a custom animgraph19 on the port's own sequences 9w/55c ok 
+ 914 an animgraph19 template from the Dota tools 7w/43c ok 
+ 916 the port workspace to read $sequence names from 8w/47c ok 
+ 917 a file of sequence names, one per line 8w/38c ok 
+ 918 the model resource the graph binds to 7w/37c ok 
+ 922 the live Deadlock install root 5w/30c ok 
+ 927 host the tool's Popit UI 5w/24c ok 
+ 933 run the tool and gate its Popit UI 8w/34c ok 
+ 936 a hero variation document to show as the bake target 10w/52c ok 
+ 94 no hero script snapshot 4w/23c ok 
+ 441 compile-refused: pass --csdk with the CSDK13 root 7w/49c ok 
+ 587 hero-table-missing: no heroes.vdata under 4w/41c ok 
+ 598 entries the live build does not carry would be dropped: 10w/55c ok 
+ 599 (pass --drop-port-only to proceed; a backup is kept) 8w/52c semicolon 
+ 603 in the port, 3w/12c ok 
+ 659 sequences-source-missing: pass --workspace or --sequences-from 5w/62c ok 
+ tools/scout_variance.py (8 string(s)) 
+ line string budget rules 
+ 193 names the sequence only; the animations companion carries the data 10w/66c semicolon 
+ 210 m_sourceFilename = "([^"]+)" 2w/28c ok 
+ 367 Measure per-channel motion in Scout's baked clips. 7w/50c ok 
+ 368 clip to measure (default: all four) 6w/35c ok 
+ 369 write the variance files 4w/24c ok 
+ 379 frames / smd 2w/12c ok 
+ 380 orientation channels move, 3w/26c ok 
+ 381 position channels move, flat-where-source-moves 4w/47c ok 
+ tools/secrets_gate.py (13 string(s)) 
+ line string budget rules 
+ 270 a sentence with no personal detail, and 127.0.0.1 stays allowed 10w/63c ok 
+ 84 (?<![\w-])(?:\+\d{1,3}[ -]?\d{2,4}[ -]?\d{3,4}[ -]?\d{3,4}|\d{2,4}[ -]\(\d{2,4}\)[ -]\d{3,4}[ -]?\d{2,4})(?![\w-]) 26w/114c sentence 26w, ui-budget 26w/114c 
+ 245 OPENSSH PRIVATE KEY----- 3w/24c ok 
+ 273 FAIL a clean line was refused 6w/29c ok 
+ 275 ok clean line passes 4w/20c ok 
+ 282 scan files; exit 1 on any finding 7w/33c semicolon 
+ 283 include untracked files 3w/23c ok 
+ 284 scan every commit reachable from any ref 7w/40c ok 
+ 285 print findings as json 4w/22c ok 
+ 286 prove each rule fires 4w/21c ok 
+ 287 the repository to scan, default the working directory 8w/53c ok 
+ 46 [A-Z ]*PRIVATE KEY----- 3w/23c ok 
+ 267 did not fire on its planted line 7w/32c ok 
+ tools/shiv_bake_fidelity_probe.py (1 string(s)) 
+ line string budget rules 
+ 242 FIDELITY solver inputs rotated by root: 6w/39c ok 
+ tools/shiv_bodies.py (1 string(s)) 
+ line string budget rules 
+ 34 pak holding the hero's clip resources 6w/37c ok 
+ tools/shiv_bulk_merge.py (2 string(s)) 
+ line string budget rules 
+ 53 import the skeleton once and detach the clip action between clips; needed for the 31 MB skeleton, where a fresh import per clip costs minutes 25w/141c semicolon, sentence 25w, ui-budget 25w/141c 
+ 167 no tail source 3w/14c ok 
+ tools/shiv_merge_compile.py (5 string(s)) 
+ line string budget rules 
+ 42 extracted 06:47 base tree with the shipped *_c files 9w/52c ok 
+ 43 live stock extraction with the clip documents 7w/45c ok 
+ 44 tab separated <clip>\t<source dmx path> 7w/39c ok 
+ 48 json map <staged name> -> <source dmx path> from the merge pass; lets clips that share one body reuse its merged DMX 21w/116c semicolon, sentence 21w, ui-budget 21w/116c 
+ 53 compile the <clip>.vnmclip+non_additive documents too; resourcecompiler emits them from the base document 14w/105c semicolon, ui-budget 14w/105c 
+ tools/shiv_merge_gate.py (45 string(s)) 
+ line string budget rules 
+ 221 accepted build is the frozen pak97 v1 bytes 8w/43c ok 
+ 226 06:47 base is the frozen bytes 6w/30c ok 
+ 229 pinned build is the frozen bytes 6w/32c ok 
+ 235 shipped build is the frozen bytes 6w/33c ok 
+ 247 release is the clips-only tree plus the 06:47 rest with the game root, and no dmx 16w/81c ui-budget 16w/81c 
+ 263 release skeleton changes only root_motion, to the game's rest 10w/61c ok 
+ 271 tail chain is present, parented under pelvis, and carries the model rest 12w/72c ok 
+ 283 tail geometry is weighted to the tail chain 8w/43c ok 
+ 291 shipped clips drive the tail instead of holding it still 10w/56c ok 
+ 317 accepted merged DMX is the frozen bytes 7w/39c ok 
+ 323 merge runs on the 31 MB skeleton 7w/32c ok 
+ 328 compiles against the 06:47 vnmskel 5w/34c ok 
+ 339 merge covers the stock clip set 6w/31c ok 
+ 340 no unexpected merge failures 4w/28c ok 
+ 174 do not require pak97_dir.vpk to be the pinned build 10w/51c ok 
+ 194 accepted pak97 v1 3w/17c ok 
+ 195 accepted item_run_center DMX 5w/28c ok 
+ 198 31 MB merge skeleton 4w/20c ok 
+ 199 06:47 animation skeleton 3w/24c ok 
+ 209 shiv merge gate baseline missing 5w/32c ok 
+ 332 the rejected 93 KB skeleton is a different file 9w/47c ok 
+ 350 rebuilt clip carries the tail chain 6w/35c ok 
+ 352 rebuilt clip carries the tail chain 6w/35c ok 
+ 380 rebuilt clip keeps the accepted body 6w/36c ok 
+ 387 rebuilt clip keeps the accepted body 6w/36c ok 
+ 404 the shipped aim clip is the game's own clip 9w/43c ok 
+ 409 the shipped aim clip is the game's own clip 9w/43c ok 
+ 423 every shipped clip is the game's own body 8w/41c ok 
+ 434 every shipped clip is the game's own body 8w/41c ok 
+ 445 every skeleton mask bone resolves on the shipped rig 9w/52c ok 
+ 450 the shipped skeleton is the audited bytes 7w/41c ok 
+ 455 every skeleton mask bone resolves on the shipped rig 9w/52c ok 
+ 459 shiv merge gate passed 4w/22c ok 
+ 459 shiv merge gate failed 4w/22c ok 
+ 188 is the pinned Shiv build (01efc18e) 6w/35c ok 
+ 311 is the pinned Shiv build 5w/24c ok 
+ 406 worst non-pelvis bone 3w/21c ok 
+ 406 against pak01 (was 38.1 on the rejected build) 8w/46c ok 
+ 430 on IK goals (median 4w/19c ok 
+ 430 ), worst tail 2w/13c ok 
+ 431 (rejected build: 26-38 units) 4w/29c ok 
+ 382 body bones differing: 3w/21c ok 
+ 384 no body bone above 4w/18c ok 
+ 384 besides whole turns; rows 4w/25c semicolon 
+ 447 masks, 0 missing 3w/16c ok 
+ tools/shiv_merge_proof.py (11 string(s)) 
+ line string budget rules 
+ 121 every merged clip declares pelvis under root_motion 8w/51c ok 
+ 127 every merged clip carries the tail chain 7w/40c ok 
+ 133 every merged clip was read 5w/26c ok 
+ 168 the merged Shiv clips keep the game's body, bone space and tail chain 13w/69c ui-budget 13w/69c 
+ 107 no merged clips in 4w/18c ok 
+ 146 the shipped bodies are the game's own clips 8w/43c ok 
+ 153 the shipped bodies are the game's own clips 8w/43c ok 
+ 153 no sweep receipt 3w/16c ok 
+ 171 merged DMX read through PulseSrcOps' datamodel; pelvis parent and tail chain counted per clip; bodies compared by the clip sweep; pak and installed bytes hashed 25w/160c semicolon, sentence 25w, ui-budget 25w/160c 
+ 129 clips with 7 tail bones 5w/23c ok 
+ 148 clips, worst position 3w/21c ok 
+ tools/shiv_pelvis_parent_probe.py (2 string(s)) 
+ line string budget rules 
+ 186 , rest moved 2w/12c ok 
+ 108 not on this rig 4w/15c ok 
+ tools/shiv_perclip_build.py (8 string(s)) 
+ line string budget rules 
+ 86 {[^{}]*_class = \"CNmClipDocEvent_TaggedSound\"[^{}]*},? 3w/56c ok 
+ 236 pak holding the hero's clip resources (default: live pak01) 9w/59c ok 
+ 243 content addon to copy the skeleton KV3 and mesh DMX from 11w/56c ok 
+ 244 recompile every document, overwriting earlier clips 6w/51c ok 
+ 148 resourcecompiler not found at 4w/29c ok 
+ 198 Failed to allocate an instance of class 7w/39c ok 
+ 176 generated from its base document 5w/32c ok 
+ 180 no merged body 3w/14c ok 
+ tools/shiv_release_build.py (3 string(s)) 
+ line string budget rules 
+ 34 C:\Program Files (x86)\Steam\steamapps\common\Blender\blender.exe 9w/65c ok 
+ 150 : only root_motion's rest replaced from 6w/39c ok 
+ 153 (clips and model unchanged) 4w/27c ok 
+ tools/shiv_runtime_witness.py (5 string(s)) 
+ line string budget rules 
+ 62 Failed loading resource|doesn't exist|Unable to load|CModel|bone 10w/64c ok 
+ 98 outstanding: this tool cannot see the character 7w/47c ok 
+ 105 deadlock.exe already running; not touching the owner's session 8w/62c semicolon 
+ 143 terminated by witness after the wait window 7w/43c ok 
+ 79 IMAGENAME eq deadlock.exe 3w/25c ok 
+ tools/skeleton_append_leaves.py (1 string(s)) 
+ line string budget rules 
+ 71 hang each leaf under its parent bone instead of the root (the pinned Shiv shape) 15w/80c ui-budget 15w/80c 
+ tools/skeleton_append_tail.py (7 string(s)) 
+ line string budget rules 
+ 36 comma-separated donor joints to carry over (e.g. weaponHand_L) 9w/62c ok 
+ 37 DMX that declares the --extra joints 6w/36c ok 
+ 72 the tail file declares no tail chain 7w/36c ok 
+ 66 is not a joint of 5w/17c ok 
+ 76 the tail file lacks 4w/19c ok 
+ 86 --extra needs --extra-donor 3w/27c ok 
+ 108 is in neither 3w/13c ok 
+ tools/skeleton_fix_parents.py (8 string(s)) 
+ line string budget rules 
+ 61 the game's own skeleton DMX 5w/27c ok 
+ 62 the mesh+skeleton DMX to correct 5w/32c ok 
+ 63 the tail mesh DMX, for the chain order 8w/38c ok 
+ 69 also copy the stock document's rest for shared joints (experiment only: a mesh document's rest is its bind) 18w/107c ui-budget 18w/107c 
+ 75 keep the document's own frames and joint order: only the tail chain is fixed. Copying the game skeleton's parents put `pelvis` under `root_motion` (a 90 deg root) so the body lay down, and re-syncing `jointList` inserted 79w/451c sentence 65w, ui-budget 79w/451c 
+ 94 skeleton-fix: the tail mesh names no tail_* joints 8w/50c ok 
+ 101 skeleton-fix: no DmeModel in this document 6w/42c structure: meta-scaffold: this document 
+ 236 rests corrected -> 2w/18c ok 
+ tools/skeleton_game_prefix.py (8 string(s)) 
+ line string budget rules 
+ 80 the game's own skeleton DMX 5w/27c ok 
+ 81 our skeleton DMX 3w/16c ok 
+ 86 the mesh bind DMX whose hierarchy the vertices were authored in (ours is flat) 14w/78c ui-budget 14w/78c 
+ 92 keep our own nesting (the tree the mesh bind was authored against) and order siblings by the game's list 19w/104c sentence 19w, ui-budget 19w/104c 
+ 151 GAME-ORDER source-hierarchy joints= 3w/35c ok 
+ 122 listed joints are not in the tree ( 7w/35c ok 
+ 128 of the game's joints are absent ( 6w/33c ok 
+ 268 joints. A name would be dropped from `jointList` 8w/48c ok 
+ tools/skeleton_identity_probe.py (8 string(s)) 
+ line string budget rules 
+ 95 also compare each shared joint's rest head/orientation and parent between the two 12w/81c ui-budget 12w/81c 
+ 97 print a joint element's field names and exit 8w/44c ok 
+ 98 compare each document's tree walk with its own jointList 9w/56c ok 
+ 99 every shared joint's world pose, reference vs candidate 8w/55c ok 
+ 103 print the named joint's world transform through its chain, for both documents, and exit 14w/87c ui-budget 14w/87c 
+ 109 read the candidate's declared bones from a vmdl's Skeleton section instead of a DMX 14w/83c ui-budget 14w/83c 
+ 202 shared moved, appended= 3w/23c ok 
+ 139 joints differ (worst 3w/20c ok 
+ tools/skeleton_ingame_root.py (2 string(s)) 
+ line string budget rules 
+ 143 --tail-rotate needs x,y,z,w 6w/27c ok 
+ 110 is missing from one of the skeletons 7w/36c ok 
+ tools/skeleton_model_order_probe.py (11 string(s)) 
+ line string budget rules 
+ 46 ^\s*name = "([^"]+)"\s*$ 3w/24c ok 
+ 47 ^\s*_class = "Bone"\s*$ 4w/23c ok 
+ 48 ^\s*_class = "Skeleton"\s*$ 4w/27c ok 
+ 146 the text vmdl Source2Viewer -d wrote 6w/36c ok 
+ 147 the skeleton dmx we ship 5w/24c ok 
+ 61 has no `_class = "Skeleton"` section 5w/36c ok 
+ 99 Skeleton section declared no Bone names 6w/39c ok 
+ 159 model joints have no slot in 6w/28c ok 
+ 179 shared joints have a different parent 6w/37c ok 
+ 167 shared joints sit at a different slot; first is 9w/47c semicolon 
+ 174 : every shared joint keeps its slot ( 6w/37c ok 
+ tools/skeleton_order_match.py (8 string(s)) 
+ line string budget rules 
+ 74 the model whose declared order is the reference 8w/47c ok 
+ 78 use this DMX's joint order as the reference instead of a vmdl (for mesh documents) 15w/82c ui-budget 15w/82c 
+ 80 the DMX to rewrite 4w/18c ok 
+ 86 keep joints the reference does not carry, appended after its last joint in their own document order; inserting them inside the reference's prefix renames every later slot 27w/170c semicolon, sentence 27w, ui-budget 27w/170c 
+ 109 order-match-needs-reference: pass --vmdl or --reference-dmx 5w/59c ok 
+ 128 are absent from the reference ( 5w/31c ok 
+ 145 reference joints are absent from 5w/32c ok 
+ 199 REFUSE skeleton-order-write-failed: slot 3w/40c ok 
+ tools/skeleton_renest.py (1 string(s)) 
+ line string budget rules 
+ 83 the document whose hierarchy and list to adopt 8w/46c ok 
+ tools/skeleton_retree.py (2 string(s)) 
+ line string budget rules 
+ 87 JSON {joint: parent or null} 5w/28c ok 
+ 92 the extraction's own armature object (a DAG, not a bone) to leave out of the skeleton; every other joint must be placed by --parents or the tool refuses 28w/152c semicolon, sentence 28w, ui-budget 28w/152c 
+ tools/skeleton_with_tail.py (3 string(s)) 
+ line string budget rules 
+ 84 the game skeleton already declares tail bones 7w/45c ok 
+ 88 the game skeleton has no pelvis 6w/31c ok 
+ 95 the tail skeleton lacks 4w/23c ok 
+ tools/stage_clip_sources.py (5 string(s)) 
+ line string budget rules 
+ 116 clip sources -> 2w/15c ok 
+ 52 no *.vnmclip documents in 4w/25c ok 
+ 81 clip documents declare data that is not in the extraction (e.g. 11w/63c ok 
+ 99 DMX staged for 3w/14c ok 
+ 99 clip documents; a partial set is what forced a hand-picked fallback source 12w/74c semicolon, ui-budget 12w/74c 
+ tools/tail_extent_probe.py (2 string(s)) 
+ line string budget rules 
+ 64 no armature in 3w/14c ok 
+ 82 no action from 3w/14c ok 
+ tools/tail_port_build.py (18 string(s)) 
+ line string budget rules 
+ 39 substring of the tail source label 6w/34c ok 
+ 40 comma separated clip labels; empty means every clip 8w/51c semicolon 
+ 44 comma separated skeleton DMX files to discover tails from (no live scan) 12w/72c ok 
+ 52 the hero's own animation skeleton DMX; author and compile on it plus the tail 14w/77c semicolon, ui-budget 14w/77c 
+ 57 CSDK13 content addon name; stages the hero plus the edited clip and compiles it 14w/79c semicolon, ui-budget 14w/79c 
+ 164 hero did not import 4w/19c ok 
+ 187 no clip imported 3w/16c ok 
+ 261 no written clip's tail moves 5w/28c ok 
+ 292 compile: no imported row carries a path 7w/39c ok 
+ 300 compile: no clip document matched the imported clips 8w/52c ok 
+ 321 compile: the extraction has no .vnmskel document 7w/48c ok 
+ 135 no body dmx under 4w/17c ok 
+ 200 no tail source matching 4w/23c ok 
+ 226 hero carries only 3w/17c ok 
+ 155 game skeleton did not import: 5w/29c ok 
+ 236 : action missing 2w/16c ok 
+ 240 : no tail keys 3w/14c ok 
+ 351 compile: the port wrote no 5w/26c ok 
+ tools/tail_proof.py (5 string(s)) 
+ line string budget rules 
+ 58 proof-needs-skeleton: the addon has no .vnmskel or .vmdl to bind 10w/64c ok 
+ 87 the shipped pak is the gated pak: same skeleton, same model, same compiled clips 14w/80c ui-budget 14w/80c 
+ 106 gate receipt the pack ran 5w/25c ok 
+ 67 compiled skeleton present 3w/25c ok 
+ 90 compiled clips, manifest 3w/24c ok 
+ tools/tail_release_gate.py (77 string(s)) 
+ 17 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 162 _class = "RenderMeshFile"\s*\n\s*name = "([^"]+)"\s*\n\s*filename = "([^"]+)" 10w/77c ui-budget 10w/77c 
+ 180 m_sourceFilename = "([^"]+)" 2w/28c ok 
+ 195 m_ID = "([^"]+)" 2w/16c ok 
+ 61 clip DMX folder; defaults to <model folder>/clips 8w/49c semicolon 
+ 62 the game's own body DMX per clip, for the rebake check 11w/54c ok 
+ 66 the game's own skeleton DMX (what <hero>.vnmskel names in pak01): every shared joint must keep its parent 18w/105c ui-budget 18w/105c 
+ 71 the game's own mesh DMX: the shipped model's bind must not move, because a rest in a mesh document is its skinning bind 23w/119c sentence 23w, ui-budget 23w/119c 
+ 189 is not in the addon (looked in 7w/30c ok 
+ 197 m_boneIDs = \s*\[(.*?)\] 3w/24c ok 
+ 374 declares no jointList 3w/21c ok 
+ 164 declares no RenderMeshFile 3w/26c ok 
+ 174 's meshes are in the addon: 6w/27c ok 
+ 182 declares no m_sourceFilename 4w/28c ok 
+ 513 adds root joints 3w/16c ok 
+ 513 does not have; a joint with no parent among the game joints is dropped or moves every index after it, and every mask naming one crashes the client 28w/146c semicolon, sentence 28w, ui-budget 28w/146c 
+ 525 hang off nothing in 4w/19c ok 
+ 525 (compiler drops them) and are named by masks; the client logs "Couldn't find bone ... while serializing bone mask" and crashes 20w/126c semicolon, ui-budget 20w/126c 
+ 533 mask entries name bones the compiled skeleton cannot resolve: 9w/61c ok 
+ 541 joint elements for 3w/18c ok 
+ 541 bones; a joint declared twice is written twice by the compiler and the mask and clip bind by index into it 21w/106c semicolon, sentence 21w, ui-budget 21w/106c 
+ 546 as a tail chain 4w/15c ok 
+ 565 does not parent the tail as a chain: 8w/36c ok 
+ 565 ; a flat chain has no joint to swing and the tail lies on the ground 15w/68c semicolon, ui-budget 15w/68c 
+ 611 is a model document ( 4w/21c ok 
+ 611 ), not a skeleton; the game's own skeleton is a separate document with its own joint frame, and naming a model here binds every clip in the model's frame 28w/153c semicolon, sentence 28w, ui-budget 28w/153c 
+ 857 joints sit at another offset from their own parent than the model declares, and their parents differ between the documents so a world comparison cannot decide it ( 27w/163c sentence 27w, ui-budget 27w/163c 
+ 864 sit in a different frame than the model (e.g. 9w/45c ok 
+ 865 ); the clips are sampled against the skeleton's poses while the mesh vertices are bound to the model's, so the body is read rotated or lying down 26w/145c semicolon, sentence 26w, ui-budget 26w/145c 
+ 907 are animated but absent from 5w/28c ok 
+ 907 ; the tail has no skinning 5w/26c semicolon 
+ 1126 of the game's 3w/13c ok 
+ 1126 joints to another slot ( 4w/24c ok 
+ 1127 ). A clip binds a bone by index, and this is the state in which the head, arms and tail rotate; every extra joint goes after the last game joint 29w/144c semicolon, sentence 29w, structure: list-of-three, ui-budget 29w/144c 
+ 1140 of the game's 3w/13c ok 
+ 1140 joints at another slot ( 4w/24c ok 
+ 1141 ); the model's bones are numbered by the tree the client walks, so a bone inserted before the end rotates the head, arms and tail 24w/129c semicolon, sentence 24w, structure: list-of-three, ui-budget 24w/129c 
+ 1178 bones and the shipped skeleton carries 6w/38c ok 
+ 1179 skeleton joints are absent from the model ( 7w/43c ok 
+ 1180 ). The client cannot bind a bone the model does not declare. 11w/60c ok 
+ 1208 skeleton joints in another relative order than 7w/46c ok 
+ 1209 ); the client binds the meshes and the clips through this list, so the head, arms and tail are driven by the wrong bones. Rebuild it with tools/model_skeleton_write.py 29w/167c semicolon, sentence 23w, structure: list-of-three, ui-budget 29w/167c 
+ 1392 clips declare a rest that differs from the skeleton ( 9w/53c ok 
+ 1393 joints) and no --bodies was passed, so the gate cannot tell an authored rebake from a moved rest with the game's channels left in place. Pass the per-clip game body DMX, or fix the clips; an observed drift is not a pass. 42w/220c semicolon, sentence 25w, ui-budget 42w/220c 
+ 52 PulseSrcOps datamodel unavailable: 3w/34c ok 
+ 461 tail joints; the tail mesh would render with nothing to move it 12w/63c semicolon 
+ 595 joints bind the mesh away from 6w/30c ok 
+ 595 ); a rest in a mesh document is where the mesh was skinned, so the body deforms 16w/79c semicolon, ui-budget 16w/79c 
+ 893 joints keep a different parent than 6w/35c ok 
+ 894 ); a joint is read in its parent's frame, so the mesh is intact and the pose is wrong 18w/85c semicolon, ui-budget 18w/85c 
+ 984 `*_end` bones the model declares ( 5w/34c ok 
+ 985 ). A mesh skinned to a leaf is posed by that leaf's frame; without it the bone falls back to its parent's pose and the head, arms or tail rotate. Append the leaves with tools/skeleton_append_leaves.py 36w/200c semicolon, sentence 29w, structure: list-of-three, ui-budget 36w/200c 
+ 998 joints the game's own skeleton animates ( 6w/41c ok 
+ 999 ). The game's clips and the hero's masks bind those slots; a skeleton without them poses the head and arms from the wrong bone 23w/126c semicolon, sentence 23w, ui-budget 23w/126c 
+ 1023 `*_end` bones sit under another parent and 7w/42c ok 
+ 1024 carry another child set than the model declares ( 8w/49c ok 
+ 1025 ). The leaf's frame is its parent chain; a broken hierarchy poses the skinned vertices somewhere else 16w/101c semicolon, ui-budget 16w/101c 
+ 1054 sit under a different parent in the model's `Skeleton` than in 11w/62c ok 
+ 1055 ); the client poses one document and skins with the other, and the body is read folded 16w/86c semicolon, ui-budget 16w/86c 
+ 1255 joint elements for 3w/18c ok 
+ 1255 distinct joints (jointList 3w/26c ok 
+ tools/tail_release_pack.py (30 string(s)) 
+ line string budget rules 
+ 81 diagnostics only; never for a release 6w/37c semicolon 
+ 82 merged clip DMX the gate reads; needs a DmeModel per clip 11w/57c semicolon 
+ 86 the game's own skeleton DMX; the gate then requires every shared joint to keep its parent 16w/89c semicolon, ui-budget 16w/89c 
+ 91 the game's own mesh DMX; the gate then requires the shipped bind not to move 15w/76c semicolon, ui-budget 15w/76c 
+ 96 where to write the BLAKE3 Axis proof binding the pak to the gated bytes (default artifacts/proofs/<pak>.proof.json) 18w/115c ui-budget 18w/115c 
+ 101 per-clip game body DMX folder; the gate then explains (or refuses) a rest drift 14w/79c semicolon, ui-budget 14w/79c 
+ 106 a vpk_parity report the pak must satisfy: any REFUSE or UNCHECKED refuses the pack 15w/82c ui-budget 15w/82c 
+ 111 the hero's extracted clips folder (*.vnmclip); a shipped skeleton must carry this whole inventory 14w/97c semicolon, ui-budget 14w/97c 
+ 129 refused gate-needs-game-skeleton: pass the game's own skeleton DMX (<hero>.vnmskel's m_sourceFilename, extracted from pak01); without it the gate cannot check parents, rests or the tail chain against what the client play 32w/221c semicolon, sentence 32w, structure: list-of-three, ui-budget 32w/221c 
+ 227 refused skeleton-not-shipped: the addon has no compiled *.vnmskel_c. A pak ships its skeleton for the animations -- the pinned Shiv pak does, and the tail chain the clips are authored against is only resolved through it. 53w/312c sentence 27w, ui-budget 53w/312c 
+ 267 refused clip-inventory-missing: pass --game-clips <the hero's extracted clips folder>; a pak that ships a skeleton without proving it carries the game's whole clip inventory is a hand-picked clip set, and that is the fai 38w/248c semicolon, sentence 38w, ui-budget 38w/248c 
+ 117 addon game folder not found: 5w/28c ok 
+ 201 nothing to pack under 4w/21c ok 
+ 204 uncompiled .dmx/.vnmclip are not packed 5w/39c ok 
+ 296 packed files sit outside models/ ( 5w/34c ok 
+ 297 ); a pak is the model tree, not whatever else the addon folder holds 13w/68c semicolon, ui-budget 13w/68c 
+ 355 PROOF (no verdict) 3w/18c structure: juridical: verdict 
+ 358 refused proof-not-verified: the pak cannot be signed against the gated bytes; see 12w/81c semicolon, ui-budget 12w/81c 
+ 147 GATE (no verdict) 3w/17c structure: juridical: verdict 
+ 149 refused: the shipped skeleton cannot render this model; see 9w/59c semicolon 
+ 178 compiled clips have no merged source ( 6w/38c ok 
+ 179 merged clips were never compiled ( 5w/34c ok 
+ 179 ); the pak would ship clips the gate never read 9w/47c semicolon 
+ 192 unchecked dimensions in 3w/23c ok 
+ 194 ); a dimension nobody measured is not a dimension that passed 10w/61c semicolon 
+ 252 holds no *.vnmclip documents, so the pak cannot be checked against what the game plays 15w/86c ui-budget 15w/86c 
+ 258 refused clip-inventory-partial: a skeleton ships, so the pak must carry the game's whole clip inventory, but 16w/108c ui-budget 16w/108c 
+ 259 are absent ( 2w/12c ok 
+ 260 ). The client binds the model to this skeleton and plays the game's own missing clips against it, which is how a port goes invisible after a frame. Ship every clip or ship no skeleton. 34w/184c sentence 27w, ui-budget 34w/184c 
+ 283 compiled materials in this addon already exist in pak01 ( 9w/57c ok 
+ tools/tail_swing_probe.py (1 string(s)) 
+ line string budget rules 
+ 64 with a moving tail, 4w/19c ok 
+ tools/tail_vnmclip_gate.py (9 string(s)) 
+ line string budget rules 
+ 82 live clip is the frozen 03:50 frame 7w/35c ok 
+ 83 golden clip matches the frozen bytes 6w/36c ok 
+ 84 live skeleton matches the frozen bytes 6w/38c ok 
+ 85 golden skeleton matches the frozen bytes 6w/40c ok 
+ 87 compiled skeleton carries the tail chain 6w/40c ok 
+ 65 golden skeleton DMX 3w/19c ok 
+ 70 missing tail vnmclip gate input 5w/31c ok 
+ 94 03:50 tail vnmclip gate passed 5w/30c ok 
+ 94 03:50 tail vnmclip gate failed 5w/30c ok 
+ tools/ui_parity.py (5 string(s)) 
+ line string budget rules 
+ 142 | Page | Panels | Actions | 3w/27c ok 
+ 48 does not define 3w/15c ok 
+ 154 fail on duplicates or empty pages 6w/33c ok 
+ 155 write the survey as JSON 5w/24c ok 
+ 156 print a table for the docs 6w/26c ok 
+ tools/ui_prose.py (41 string(s)) 
+ line string budget rules 
+ 131 hint 1w/4c ok 
+ 133 label 1w/5c ok 
+ 135 status 1w/6c ok 
+ 96 it is worth noting 4w/18c phrase: it is worth noting, tell:declauding:13 worth noting 
+ 97 it's worth noting 3w/17c phrase: it's worth noting, tell:declauding:13 worth noting, tell:phrases.md:79 it's worth noting 
+ 100 needless to say 3w/15c phrase: needless to say 
+ 101 at the end of the day 6w/21c phrase: at the end of the day, tell:phrases.md:80 at the end 
+ 106 more than just 3w/14c phrase: more than just 
+ 107 little more than 3w/16c phrase: little more than 
+ 120 \b(you can|you'll|you will|lets you|let you|allows you|use this to|this will|so you|helps you)\b 22w/96c sentence 22w, ui-budget 22w/96c 
+ 126 \b(this (button|panel|section|field|option|control)|the following|below)\b 12w/74c ui-budget 12w/74c 
+ 387 hint(layout, "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen") 21w/140c sentence 21w, ui-budget 21w/140c 
+ 389 hint(layout, "This sentence runs on and on and keeps adding one more clause after another until the reader has lost the point entirely and has to start again") 29w/159c sentence 29w, ui-budget 29w/159c 
+ 391 hint(layout, "If the file is missing then the scan stops and nothing is written") 15w/81c ui-budget 15w/81c 
+ 392 operator("dmf.x", text="seamless conversion") 5w/45c word: seamless 
+ 393 weight = EnumProperty(items=[("A", "Label", "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen")]) 24w/173c sentence 24w, ui-budget 24w/173c 
+ 395 bl_info = {"description": "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen"} 22w/153c sentence 22w, ui-budget 22w/153c 
+ 397 layout.label(text="Pick a pair") 5w/32c ok 
+ 398 hint(layout, "Join the meshes; the rig stays") 8w/46c semicolon 
+ 399 hint(layout, "Import the other meshes (hair, jacket) onto the rig") 11w/67c ok 
+ 400 operator("dmf.x", description="Click the bone to select it") 9w/60c ok 
+ 401 hint(layout, "This will write the clips to disk") 9w/49c ok 
+ 402 hint(layout, "The scan may take a minute") 8w/42c ok 
+ 403 hint(layout, "This panel imports the model") 7w/44c ok 
+ 404 hint(layout, f"Join {count} meshes into the export and keep the rest of the scene untouched while the addon writes the file in the background") 26w/143c sentence 26w, ui-budget 26w/143c 
+ 406 hint(layout, "Stop the queue. Imported clips keep their actions.") 10w/66c ok 
+ 407 operator("dmf.x", description="Join the meshes.") 6w/49c ok 
+ 408 hint(layout, "Join the decimated meshes so export reuses them") 10w/63c ok 
+ 409 _text("chain: picked bone and its mapped ancestors and every bone below it in the rig", 1, 2, 9) 19w/96c sentence 19w, ui-budget 19w/96c 
+ 424 hint(layout, f"Join {count} meshes") 6w/36c ok 
+ 429 ui-prose selftest OK 3w/20c ok 
+ 435 exit 1 when a hit or a coverage loss remains 10w/44c ok 
+ 436 print hits as JSON 4w/18c ok 
+ 437 planted strings must be refused 5w/31c ok 
+ 438 files inside the addon to scan 6w/30c ok 
+ 377 visible strings, floor is 4w/25c ok 
+ 377 ; this gate is required to read the drawn copy, not fewer strings than it did before 16w/84c semicolon, ui-budget 16w/84c 
+ 453 visible string(s) in 4w/20c ok 
+ 427 selftest FAILED: the f-string template was not read: 8w/52c ok 
+ 419 selftest FAILED: a clean string was refused: 7w/44c ok 
+ 421 was not refused: 3w/16c ok 
+ tools/vnmskel_mask_translate.py (5 string(s)) 
+ line string budget rules 
+ 119 carries no m_boneIDs arrays 5w/27c ok 
+ 157 mask-translate-write-refused: rewriting m_boneIDs loses document sections (would write 9w/86c ui-budget 9w/86c 
+ 158 lines); use this as a report only 7w/33c semicolon 
+ 95 mask-translate-unterminated: `m_boneIDs` at line 5w/48c ok 
+ 84 mask-translate-unterminated: `m_boneIDs` at line 5w/48c ok 
+ tools/vpk_parity.py (22 string(s)) 
+ line string budget rules 
+ 145 no proof for this pak 5w/21c ok 
+ 170 the pak to verify 4w/17c ok 
+ 171 override the pinned Shiv pak 5w/28c ok 
+ 175 the addon's clip document folder (*.vnmclip); without it coverage is unchecked 11w/78c semicolon, ui-budget 11w/78c 
+ 180 a tools/dmx_joint_sets.py receipt of <mesh>=<model document> pairs; without it the mesh-to-skeleton binding is unchecked 17w/120c semicolon, ui-budget 17w/120c 
+ 187 diagnostics only: record UNCHECKED dimensions instead of refusing (never a release) 11w/83c ui-budget 11w/83c 
+ 247 uncompiled .dmx/.vnmclip/.vnmskel/.vmdl (reference release ships 5w/64c ok 
+ 255 pak01 material inventory unavailable 4w/36c ok 
+ 280 no --clips folder given 4w/23c ok 
+ 330 no --joint-sets receipt 3w/23c ok 
+ 341 reaches the reference 3w/21c ok 
+ 341 does not reach the reference 5w/28c ok 
+ 83 pak not found: 3w/14c ok 
+ 97 no entries read from 4w/20c ok 
+ 216 no sha256 in ledger/pins/shiv.json 4w/34c ok 
+ 387 -- a dimension nobody measured is not a dimension that passed. Pass the missing input, or --allow-unchecked to record a diagnostic run. 21w/135c ui-budget 21w/135c 
+ 153 proof outside the repository: 4w/29c ok 
+ 260 materials already in pak01 4w/26c ok 
+ 269 no *.vnmclip under 3w/18c ok 
+ 322 no mesh declares a joint the document lacks 8w/43c ok 
+ 327 meshes out of order 4w/19c ok 
+ 385 RESULT: REFUSED ( 2w/17c ok 
+ tools/vpk_tracker.py (57 string(s)) 
+ line string budget rules 
+ 79 ^(?P<path>.+?) crc=(?P<crc>0x[0-9a-fA-F]+) metadatasz=(?P<meta>\d+) fnumber=(?P<fnum>\d+) ofs=(?P<offset>0x[0-9a-fA-F]+) sz=(?P<size>\d+)\s*$ 25w/141c sentence 25w, ui-budget 25w/141c 
+ 1674 game-not-stable: the install is still changing 6w/46c ok 
+ 1699 See the launcher log 4w/20c ok 
+ 291 steam-login-required: run `python tools/vpk_tracker.py login` once and scan the QR with the Steam mobile app; SteamFileDownloader stores the refresh token 21w/154c semicolon, sentence 21w, ui-budget 21w/154c 
+ 295 steam-rate-limited: wait about 15 minutes before retrying 7w/57c ok 
+ 517 Steam tools missing 3w/19c ok 
+ 732 no-snapshots: run `python tools/vpk_tracker.py snapshot` first 7w/62c ok 
+ 1555 no snapshots yet; use the launcher panel to capture the installed build 12w/71c semicolon 
+ 1558 live watch on 3w/13c ok 
+ 1713 Checking game… 2w/14c ok 
+ 1901 source-2-viewer-missing: choose Source2Viewer-CLI.exe 3w/53c ok 
+ 1968 no *_dir.vpk files found 4w/24c ok 
+ 2014 login; scan the QR code with the Steam mobile app. 10w/50c semicolon 
+ 2074 save a Steam login for manifest downloads (QR scan) 9w/51c ok 
+ 2078 capture the game's VPKs through S2V 6w/35c ok 
+ 2079 Deadlock install root or game folder 6w/36c ok 
+ 2081 capture one specific *_dir.vpk 4w/30c ok 
+ 2086 historical depot:manifest target; repeatable and fetched through SteamFileDownloader 8w/84c semicolon, ui-budget 8w/84c 
+ 2090 manifest cache root 3w/19c ok 
+ 2091 also capture game/citadel/addons 3w/32c ok 
+ 2092 snapshot label; defaults to the build 6w/37c semicolon 
+ 2096 wait for VPKs and steam.inf to settle, and abort if they change while S2V reads 15w/79c ui-budget 15w/79c 
+ 2098 write indented JSON (larger) 4w/28c ok 
+ 2101 list captured snapshots 3w/23c ok 
+ 2104 diff two snapshots 3w/18c ok 
+ 2105 old snapshot id/label/path; default previous 5w/44c semicolon 
+ 2106 new snapshot id/label/path; default latest 5w/42c semicolon 
+ 2107 write the full report here 5w/26c ok 
+ 2108 paths printed per kind 4w/22c ok 
+ 2111 serve the local Popit tracker UI 6w/32c ok 
+ 2115 open an already-running tracker instead of failing 7w/50c ok 
+ 2116 disable the live local-build watcher 5w/36c ok 
+ 1008 no previous snapshot: this is the inventory the next capture will be compared against 14w/85c ui-budget 14w/85c 
+ 1031 no VPK entries changed 4w/22c ok 
+ 1543 VPK tracker already running 4w/27c ok 
+ 1963 deadlock-missing: pass --game or set DEADLOCK_GAME 7w/50c ok 
+ 2009 steam-file-downloader-missing: pass --sfd or place SteamFileDownloader.exe in 7w/77c ui-budget 7w/77c 
+ 2088 Steam app id (default 4w/21c ok 
+ 530 no saved logins 3w/15c ok 
+ 535 Not signed in 3w/13c ok 
+ 538 Steam status unavailable 3w/24c ok 
+ 1031 ; build metadata changed 3w/24c semicolon 
+ 1908 steam-file-downloader-missing: pass --sfd or place SteamFileDownloader.exe in 7w/77c ui-budget 7w/77c 
+ 1339 Steam login window opened. Scan the QR code there with the Steam mobile app. 14w/76c ui-budget 14w/76c 
+ 1722 Game not found 3w/14c ok 
+ 1733 Viewer missing 2w/14c ok 
+ 1793 Snapshot the installed game once 5w/32c ok 
+ 1884 Patch watch failed 3w/18c ok 
+ 1766 done 1w/4c ok 
+ 1808 Live · build 2w/12c ok 
+ 1830 Patch detected · build 3w/22c ok 
+ 1776 Patch capture failed 3w/20c ok 
+ 1781 failed 1w/6c ok 
+ 1840 Waiting for current job 4w/23c ok 
+ 1859 running 1w/7c ok 
+ 1869 Waiting for current job 4w/23c ok 
+ 1877 Patch capture failed 3w/20c ok 
+ tools/vpk_tracker_ui/app.js (95 string(s)) 
+ 35 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 41 ${n < 0 ? '-' : ''}${size.toFixed(size >= 100 ? 0 : 1)} ${units[unit]} 9w/70c ok 
+ 47 ${n > 0 ? '+' : '-'}${fmtBytes(Math.abs(n))} 5w/44c ok 
+ 72 ${build} · ${sourceLabel(row)} 3w/30c ok 
+ 134 polygon(0px 0px, 1px 0px, 1px 1px) 7w/34c ok 
+ 186 Sign in to Steam first. 5w/23c ok 
+ 191 Steam sign-in is only available on Windows. 7w/43c ok 
+ 193 Steam tools are missing. 4w/24c ok 
+ 195 Waiting for Steam sign-in… 4w/26c ok 
+ 196 Sign in once to fetch old builds. 7w/33c ok 
+ 219 Job failed. Open Details. 4w/25c ok 
+ 226 ${number.format(info.snapshots || 0)} snapshots · ${info.logged_in ? 'Steam signed in' : 'Steam signed out'} 12w/108c ui-budget 12w/108c 
+ 256 /api/launcher${refreshLogin ? '?login=refresh' : ''} 4w/52c ok 
+ 328 Enter a build number. 4w/21c ok 
+ 335 Build not found. 3w/16c ok 
+ 339 That build is already captured. 5w/31c ok 
+ 376 Checking game… 2w/14c ok 
+ 382 Game not found 3w/14c ok 
+ 383 Patch watch error 3w/17c ok 
+ 384 Snapshot the game once 4w/22c ok 
+ 385 Patch detected · ${data.build || 'checking'}… 4w/45c ok 
+ 386 Capturing ${data.build || 'build'}… 3w/35c ok 
+ 387 Waiting for job 3w/15c ok 
+ 391 Build ${data.last_capture_build || data.build || '?'} captured 6w/62c ok 
+ 392 Live · ${data.build || 'checking'} 3w/34c ok 
+ 416 Build ${data.last_capture_build || data.build || '?'} captured · ${buildOnly ? 'build only' : 9w/93c ui-budget 9w/93c 
+ 424 Patch watch offline 3w/19c ok 
+ 439 first 1w/5c ok 
+ 453 ${mark}${number.format(value || 0)} 4w/35c ok 
+ 463 ${history.snapshots.length} version${history.snapshots.length === 1 ? '' : 's'} 5w/79c ui-budget 5w/79c 
+ 474 No snapshots yet. 3w/17c ok 
+ 492 ${digest ? 1w/10c ok 
+ 492 : ''}${sourceLabel(row)} · ${fmtDate(row.created_at, true)} 6w/59c ok 
+ 495 ${snapshotLabel(row)} · click to compare · shift-click for base 8w/63c ok 
+ 510 No Steam builds. 3w/16c ok 
+ 528 ${row.short_sha || 'commit'} · ${number.format(row.files_changed)} files 7w/72c ok 
+ 538 Open 1w/4c ok 
+ 546 Fetch 1w/5c ok 
+ 559 Select a version. 3w/17c ok 
+ 564 ${from ? snapshotLabel(from) : 'Baseline'} → ${snapshotLabel(to)} 6w/65c ok 
+ 570 · build only 2w/12c ok 
+ 573 · +${number.format(s.added)} ~${number.format(s.modified)} -${number.format(s.removed)} 6w/87c ui-budget 6w/87c 
+ 641 Sign in to Steam first. 5w/23c ok 
+ 642 Steam denied access. Sign in and try again. 8w/43c ok 
+ 643 Steam is rate limiting. Wait a few minutes. 8w/43c ok 
+ 644 Wait for the current job to finish. 7w/35c ok 
+ 645 Enter a build or depot:manifest. 5w/32c ok 
+ 646 Build list unavailable. 3w/23c ok 
+ 647 That build could not be resolved. 6w/33c ok 
+ 648 That build has no directory VPKs. 6w/33c ok 
+ 649 The game changed while reading. Retrying. 6w/41c ok 
+ 650 The game is still changing. Try again in a moment. 10w/50c ok 
+ 651 Game not found. 3w/15c ok 
+ 652 A tool is missing. 4w/18c ok 
+ 673 Baseline 1w/8c ok 
+ 699 ${snapshotLabel(row)} · click to compare · shift-click for base 8w/63c ok 
+ 702 ${row.build || row.label || 'Snapshot'} · ${sourceLabel(row)} 5w/61c ok 
+ 711 ${state.snapshots.length} snapshot${state.snapshots.length === 1 ? '' : 's'} · ${number.format(state.data.to.summary.entries)} files 8w/132c ui-budget 8w/132c 
+ 713 ${state.snapshots.length} snapshots 2w/35c ok 
+ 725 ${to.build || '—'} · ${sourceLabel(to)} 3w/39c em-dash 
+ 728 ${number.format(to.summary.entries)} files · ${fmtDate(to.created_at)} 6w/70c ok 
+ tools/vpk_tracker_ui/index.html (78 string(s)) 
+ 18 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 6 Deadlock VPK Tracker 3w/20c ok 
+ 19 DEADLOCK 1w/8c ok 
+ 19 VPK TRACKER 2w/11c ok 
+ 20 build — 1w/7c em-dash 
+ 23 BASE 1w/4c ok 
+ 24 HEAD 1w/4c ok 
+ 25 History 1w/7c ok 
+ 26 Launcher 1w/8c ok 
+ 27 Refresh 1w/7c ok 
+ 34 Launcher 1w/8c ok 
+ 35 Close 1w/5c ok 
+ 41 Installed game 2w/14c ok 
+ 42 Snapshot installed game 3w/23c ok 
+ 46 Historical build 2w/16c ok 
+ 49 Fetch 1w/5c ok 
+ 54 Steam 1w/5c ok 
+ 55 Sign in once to fetch old builds. 7w/33c ok 
+ 56 Sign in to Steam 4w/16c ok 
+ 63 Working… 1w/8c ok 
+ 64 Details 1w/7c ok 
+ 69 Checking… 1w/9c ok 
+ 76 History 1w/7c ok 
+ 78 GameTracking ↗ 1w/14c ok 
+ 79 Close 1w/5c ok 
+ 84 Snapshots 1w/9c ok 
+ 84 — 0w/1c em-dash 
+ 88 Steam builds 2w/12c ok 
+ 88 — 0w/1c em-dash 
+ 88 Sign in 2w/7c ok 
+ 93 Select two versions. 3w/20c ok 
+ 95 Latest 1w/6c ok 
+ 96 Show diff 2w/9c ok 
+ 105 VPKs 1w/4c ok 
+ 108 — 0w/1c em-dash 
+ 114 Changes 1w/7c ok 
+ 115 Loading… 1w/8c ok 
+ 118 All 1w/3c ok 
+ 119 Added 1w/5c ok 
+ 120 Modified 1w/8c ok 
+ 121 Removed 1w/7c ok 
+ 135 Change 1w/6c ok 
+ 136 Path 1w/4c ok 
+ 137 VPK 1w/3c ok 
+ 138 Old 1w/3c ok 
+ 139 New 1w/3c ok 
+ 140 Δ 0w/1c ok 
+ 146 ∅ 0w/1c ok 
+ 147 No changes 2w/10c ok 
+ 148 No differences. 2w/15c ok 
+ 153 ◀ Prev 1w/6c ok 
+ 154 — 0w/1c em-dash 
+ 155 Next ▶ 1w/6c ok 
+ 157 Rows 1w/4c ok 
+ 159 100 1w/3c ok 
+ 160 200 1w/3c ok 
+ 161 400 1w/3c ok 
+ 170 File 1w/4c ok 
+ 171 Select a row 3w/12c ok 
+ 176 Chunks 1w/6c ok 
+ 185 Snapshots 1w/9c ok 
+ tools/work_record.py (3 string(s)) 
+ line string budget rules 
+ 142 no ledger row names 4w/19c ok 
+ 142 with its command; an artifact whose command is not in the record cannot be reproduced and is not shipped 19w/104c semicolon, sentence 19w, ui-budget 19w/104c 
+ 84 live in a temporary directory; work that disappears cannot be built on, so it is written to the repository's artifacts/ instead 21w/127c semicolon, sentence 21w, ui-budget 21w/127c 
+ documents
+ ~\Documents\deadlock-model-forge\AGENTS-INDEX.md
+ ~\Documents\deadlock-model-forge\AGENTS-LOG.md
+ ~\Documents\deadlock-model-forge\AGENTS.md
+ ~\Documents\deadlock-model-forge\AGENTS_old.md
+ ~\Documents\deadlock-model-forge\DECISIONS.md
+ ~\Documents\deadlock-model-forge\DESIGN.md
+ ~\Documents\deadlock-model-forge\PRODUCT.md
+ ~\Documents\deadlock-model-forge\README.md
+ ~\Documents\deadlock-model-forge\STATUS.md
+ ~\Documents\deadlock-model-forge\docs\# Refusal-First Agent Development with Executive Paralysis Patterns.md
+ ~\Documents\deadlock-model-forge\docs\agents-axis.md
+ ~\Documents\deadlock-model-forge\docs\ARCHITECTURE.md
+ ~\Documents\deadlock-model-forge\docs\openlock_thread_consolidated_brief.md
+ ~\Documents\deadlock-model-forge\docs\TAIL-TOOL-AUDIT.md
+ ~\Documents\deadlock-model-forge\docs\UI-HIG-SWEEP.md
+ ~\Documents\deadlock-model-forge\docs\UI-PASS.md
+ ~\Documents\deadlock-model-forge\docs\history\AGENTS.before-split-2026-11-22.md
+ ~\Documents\deadlock-model-forge\docs\history\AGENTS.full.md
+ ~\Documents\deadlock-model-forge\docs\history\AGENTS.previous.md
+ ~\Documents\deadlock-model-forge\docs\probes\2026-11-25-linked-boot.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0001-live-hero-addon.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0002-workbench-axis-retarget.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0003-materials-and-compiler-handoff.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0004-collection-parts-and-materials.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0005-ci-and-release-archives.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0006-hero-retarget-workbench-rename.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0007-user-owned-tool-paths.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0008-multi-part-export-and-head-split.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0009-old-vpk-update.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0010-csdk-addon-install.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0011-workbench-0-2-9.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0012-hierarchy-and-live-lods.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0013-popit-surface-pass.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0014-s2v-cli-resolution.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0015-bone-rules-ref-pose-clips.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0016-clip-write-back.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0017-cloth-suite-and-pages.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0018-cloth-build-and-own-editor.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0019-import-builds-cloth.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0020-editor-surface-reachable.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0021-old-mod-corpus-and-ports.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0022-mods-pipeline-and-components.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0023-version-agnostic-backports.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0024-shared-detection.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0025-all-installs.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0026-list-columns.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0027-source2-ik-bake.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0028-custom-chain-tails-animgraphs.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0029-tail-tiles-import-blind-spots.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0030-live-tail-roster-probe-lane.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0031-animation-tail-clarity-model-roster.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0032-components-non-hero-render-meshes.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0033-automatic-tail-transfer.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0034-vpk-tracker.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0035-vpk-tracker-live-history.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0036-openshell-popit-pinned-baseline.md
+ ~\Documents\deadlock-model-forge\tickets\TICKET-0037-scout-port-live-update-and-popit-animgraph.md
+ read by F:\Documents\portal-shell\tools\ui_prose.py · rendered 2026-11-26T03:09:00Z

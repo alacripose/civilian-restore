@@ -1,0 +1,274 @@
+prose · income-engine
+ ◇ prose · income-engine
+ family index F:\Documents\income-engine passed 195 drawn string(s) · 221 hit(s) · 34 file(s) 
+ extractors
+ extractor files 
+ css 1 
+ html 1 
+ js 2 
+ json 1 
+ md 13 
+ py 3 
+ the family rules, and what this project draws against each
+ rule holds hits here 
+ sentence budget a sentence is at most 18 words 
+ drawn string budget at most 12 words and 72 characters 
+ word bans actually, basically, bespoke, best-in-class, carefully, comprehensive, crucial, curated, cutting-edge, delve, dive, easily, effortless, elevate, embark, empower, extremely, foster, game-changer, harness, highly, holistic, innovative, intentionally, intricate, landscape, leverage, literally, meticulous, myriad, navigate, optimize, paradigm, pivotal, plethora, powerful, profound, purposefully, quickly, really, realm, remarkable, revolutionary, robust, seamless, simply, state-of-the-art, streamline, synergize, synergy, tapestry, testament, thoughtfully, transformative, truly, underscore, underscores, unleash, unlock, unparalleled, utilize, very, vibrant, world-class 22 
+ phrase bans a testament to; a variety of; a wide range of; and more; and much more; at its core; at the end of the day; dive into; embark on; everything you need; if you want to; if you're looking; in order to; in the landscape; in the realm of; in today's; is not just; isn't just; it is important to note; it is worth noting; it's important to note; it's worth noting; little more than; more than just; needless to say; not just; not only; not only that; note that; please note; so that you can; so you can; the fact that; the key is; this is where; we have got; we've got; when it comes to; whether you; without having to; you will find; you'll find 2 
+ punctuation no semicolon in copy, no trailing period on a label, no em dash 10 
+ voice no assistant voice: you can, lets you, use this to, this will, so you 
+ em-dash counted by the family checker 96 
+ doc-sentence counted by the family checker 32 
+ structure counted by the family checker 26 
+ word counted by the family checker 22 
+ sentence-budget counted by the family checker 15 
+ ui-budget counted by the family checker 12 
+ punctuation counted by the family checker 10 
+ sentences counted by the family checker 6 
+ phrase counted by the family checker 2 
+ every string, by file
+ docs/cua-manifest-example.json (108 string(s)) 
+ 48 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 2026-09-19T02:18:57+00:00 1w/25c ok 
+ 1 0.1.0 1w/5c ok 
+ 1 cua-1 1w/5c ok 
+ 1 green 1w/5c ok 
+ 1 2026-09-19T02:18:34+00:00 1w/25c ok 
+ 1 orchestrator session: build the coordination layer 6w/50c ok 
+ 1 0.1.0 1w/5c ok 
+ 1 cua-1 1w/5c ok 
+ 1 Draft the asset-pack listing page 5w/33c ok 
+ 1 itch.io 1w/7c ok 
+ 1 draft listing copy and upload three thumbnails to our own page 11w/62c ok 
+ 1 You are working for a small business on a computer. Task: Draft the asset-pack listing page Channel: itch.io https://itch.io Deliverable: draft listing copy and upload three thumbnails to our own page Do exactly this and 147w/951c em-dash, sentence 22w, sentence 25w, sentence 28w, ui-budget 147w/951c 
+ 1 draft 1w/5c ok 
+ 1 upload_artifact 2w/15c ok 
+ 1 accept_terms 2w/12c ok 
+ 1 create_account 2w/14c ok 
+ 1 enter_credentials 2w/17c ok 
+ 1 move_money 2w/10c ok 
+ 1 sign_contract 2w/13c ok 
+ 1 act 1w/3c ok 
+ 1 *.png 1w/5c ok 
+ 1 green 1w/5c ok 
+ 1 a login wall, CAPTCHA, or payment screen appears 8w/48c structure: list-of-three 
+ 1 the page asks for identity documents 6w/36c ok 
+ 1 the same action fails twice 5w/27c ok 
+ 1 more than 25 minutes have elapsed 6w/33c ok 
+ 1 0.1.0 1w/5c ok 
+ 1 cua-1 1w/5c ok 
+ 1 Render three listing thumbnails from existing models 7w/52c ok 
+ 1 itch.io 1w/7c ok 
+ 1 open Blender, navigate to the saved scene, render thumbnails and upload the files 13w/81c ui-budget 13w/81c, word: navigate 
+ 1 You are working for a small business on a computer. Task: Render three listing thumbnails from existing models Channel: itch.io https://itch.io Deliverable: open Blender, navigate to the saved scene, render thumbnails an 162w/1058c em-dash, sentence 23w, sentence 25w, sentence 32w, ui-budget 162w/1058c, word: navigate 
+ 1 draft 1w/5c ok 
+ 1 navigate 1w/8c word: navigate 
+ 1 upload_artifact 2w/15c ok 
+ 1 accept_terms 2w/12c ok 
+ 1 create_account 2w/14c ok 
+ 1 enter_credentials 2w/17c ok 
+ 1 move_money 2w/10c ok 
+ 1 sign_contract 2w/13c ok 
+ 1 act 1w/3c ok 
+ 1 *.png 1w/5c ok 
+ 1 green 1w/5c ok 
+ 1 a login wall, CAPTCHA, or payment screen appears 8w/48c structure: list-of-three 
+ 1 the page asks for identity documents 6w/36c ok 
+ 1 the same action fails twice 5w/27c ok 
+ 1 more than 30 minutes have elapsed 6w/33c ok 
+ 1 0.1.0 1w/5c ok 
+ 1 cua-1 1w/5c ok 
+ 1 Draft the Ko-fi tip page copy + banner 7w/38c ok 
+ 1 Ko-fi 1w/5c ok 
+ 1 draft page copy and upload a banner image 8w/41c ok 
+ 1 You are working for a small business on a computer. Task: Draft the Ko-fi tip page copy + banner Channel: Ko-fi https://ko-fi.com Deliverable: draft page copy and upload a banner image Do exactly this and nothing else: 1 146w/935c em-dash, sentence 22w, sentence 25w, sentence 27w, ui-budget 146w/935c 
+ 1 draft 1w/5c ok 
+ 1 upload_artifact 2w/15c ok 
+ 1 accept_terms 2w/12c ok 
+ 1 create_account 2w/14c ok 
+ 1 enter_credentials 2w/17c ok 
+ 1 move_money 2w/10c ok 
+ 1 sign_contract 2w/13c ok 
+ tests/render_check.mjs (29 string(s)) 
+ line string budget rules 
+ 18 usage: node tests/render_check.mjs <app.js> <state.json> 6w/56c ok 
+ 78 money() formats thousands 3w/25c ok 
+ 79 money() formats zero 3w/20c ok 
+ 80 esc() escapes html 3w/18c ok 
+ 81 kpi shows the real verified total 6w/33c ok 
+ 82 kpi unverified present 3w/22c ok 
+ 83 kpi gates is a number 5w/21c ok 
+ 84 kpi due is a number 5w/19c ok 
+ 85 mode pill set 3w/13c ok 
+ 86 clock counts down 3w/17c ok 
+ 87 clock bar width set 4w/19c ok 
+ 88 cumulative chart renders 3w/24c ok 
+ 89 cumulative shows a line when receipts exist 7w/43c ok 
+ 90 cumulative says so when the ledger is empty 8w/43c ok 
+ 90 no receipts yet 3w/15c ok 
+ 91 daily chart renders 3w/19c ok 
+ 92 daily chart draws bars, a zero line, or says so 10w/47c ok 
+ 93 no income recorded 3w/18c ok 
+ 95 pipeline chart has svg 4w/22c ok 
+ 96 pipeline is labelled not income 5w/31c ok 
+ 97 states chart renders 3w/20c ok 
+ 98 gates list rendered 3w/19c ok 
+ 99 due list rendered 3w/17c ok 
+ 100 routines list rendered 3w/22c ok 
+ 101 ledger table rendered 3w/21c ok 
+ 102 ledger is honestly empty or shows rows 7w/38c ok 
+ 104 reading chart rendered 3w/22c ok 
+ 105 events feed rendered 3w/20c ok 
+ 106 activity is actually logged 4w/27c word: actually 
+ tests/test_cua_worker.py (10 string(s)) 
+ line string budget rules 
+ 45 log in and create account, then submit the proposal 9w/51c ok 
+ 47 submit the proposal 3w/19c ok 
+ 84 Draft asset pack listing 4w/24c ok 
+ 115 Sign up and log in, then post 7w/29c ok 
+ 127 Shoot the demo video 4w/20c ok 
+ 86 draft listing copy and upload a thumbnail 7w/41c ok 
+ 102 draft a proposal and upload figures 6w/35c ok 
+ 117 create account, log in, submit a listing 7w/40c ok 
+ 136 draft listing copy 3w/18c ok 
+ 109 Review + submit: 2w/16c ok 
+ tests/test_dashboard.py (3 string(s)) 
+ line string budget rules 
+ 144 the dashboard must not accept writes 6w/36c ok 
+ 153 node not available 3w/18c ok 
+ 167 render check failed: 3w/20c ok 
+ tests/test_income_core.py (8 string(s)) 
+ line string budget rules 
+ 82 Support the mod 3w/15c ok 
+ 86 Support the mod 3w/15c ok 
+ 88 this is a draft, not income 6w/27c ok 
+ 93 no payout rail 3w/14c ok 
+ 94 no payout rail 3w/14c ok 
+ 106 Render 30s demo 3w/15c ok 
+ 83 A small thank-you tip that funds future updates. 8w/48c ok 
+ 84 draft 1w/5c ok 
+ web/app.js (49 string(s)) 
+ line string budget rules 
+ 68 <svg viewBox="0 0 4w/17c ok 
+ 68 " preserveAspectRatio="xMidYMid meet" 3w/37c ok 
+ 95 " font-size="11" text-anchor="end"> 4w/35c ok 
+ 106 no receipts yet — the ledger is empty, and that is the honest state 13w/67c em-dash, ui-budget 13w/67c 
+ 116 <polyline fill="none" stroke=" 4w/30c ok 
+ 116 " stroke-width="2" points=" 3w/27c ok 
+ 119 " r="3.5" fill=" 3w/16c ok 
+ 126 " font-size="11" text-anchor="end"> 4w/35c ok 
+ 132 no days in this window 5w/22c ok 
+ 154 " font-size="10" text-anchor="middle"> 4w/38c ok 
+ 162 " font-size="12" text-anchor="middle">no income recorded in this window</text> 11w/78c ui-budget 11w/78c 
+ 169 no offers defined yet 4w/21c ok 
+ 175 <text x="0" y=" 4w/15c ok 
+ 177 <rect x="150" y=" 4w/17c ok 
+ 177 " height="14" fill="#1b212c" rx="3"/> 6w/37c ok 
+ 178 <rect x="150" y=" 4w/17c ok 
+ 178 " height="14" rx="3" fill=" 5w/27c ok 
+ 187 <text x="0" y=" 4w/15c ok 
+ 187 " font-size="11">open work asks 5w/31c ok 
+ 188 · live offers 2w/13c ok 
+ 190 <text x="0" y=" 4w/15c ok 
+ 191 these are questions, not income — no receipt exists for any of them</text> 13w/74c em-dash, ui-budget 13w/74c 
+ 198 no tasks yet 3w/12c ok 
+ 220 <div class="list tight"> 4w/24c ok 
+ 222 <li><span class="state"><i class="sw" style="background: 9w/56c ok 
+ 226 <svg viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="work by state"> 16w/90c ui-budget 16w/90c 
+ 227 " r="34" fill="#161b22"/> 4w/25c ok 
+ 228 " font-size="11" text-anchor="middle">tasks</text> 6w/50c ok 
+ 229 " font-size="14" text-anchor="middle"> 4w/38c ok 
+ 237 no readings logged for 4w/22c ok 
+ 244 " r="4" fill=" 3w/14c ok 
+ 246 <polyline fill="none" stroke=" 4w/30c ok 
+ 246 " stroke-width="2" points=" 3w/27c ok 
+ 251 " font-size="11" text-anchor="end"> 4w/35c ok 
+ 260 mode 1w/4c ok 
+ 263 updated 1w/7c ok 
+ 265 engine 1w/6c ok 
+ 274 no session 2w/10c ok 
+ 294 · receipts in evidence/ 3w/23c ok 
+ 297 over 1w/4c ok 
+ 310 <li class="need">no open gates — nothing is blocked</li> 10w/56c em-dash 
+ 327 <li class="need">nothing is due in this capacity mode</li> 11w/58c ok 
+ 336 <li class="need">no routines defined</li> 7w/41c ok 
+ 342 <tbody><tr><td class="need">empty — no receipt has been recorded yet. 12w/69c em-dash 
+ 343 That is the current truth, not a rendering problem.</td></tr></tbody> 12w/69c ok 
+ 360 <li class="need">no events yet</li> 7w/35c ok 
+ 368 <option value="">no readings</option> 5w/37c ok 
+ 369 log some: incomectl reading log <key> <value> <unit> 8w/52c ok 
+ 409 disconnected — 1w/14c em-dash 
+ web/index.html (56 string(s)) 
+ line string budget rules 
+ 12 income-engine 1w/13c ok 
+ 55 money over time cumulative 4w/26c ok 
+ 63 daily income 14d 3w/16c ok 
+ 74 pipeline not income 3w/19c ok 
+ 78 work by state 3w/13c ok 
+ 85 gates human only 3w/16c ok 
+ 89 due right now green 4w/19c ok 
+ 96 routines 1w/8c ok 
+ 100 readings not money 3w/18c ok 
+ 110 ledger append-only 2w/18c ok 
+ 115 activity every write is audited 5w/31c ok 
+ 6 income-engine — live 2w/20c em-dash 
+ 12 income-engine 1w/13c ok 
+ 13 … 0w/1c ok 
+ 16 mode ? 1w/6c ok 
+ 17 no session 2w/10c ok 
+ 18 – 0w/1c em-dash 
+ 27 verified income 2w/15c ok 
+ 28 $0.00 1w/5c ok 
+ 29 receipts confirmed by a human 5w/29c ok 
+ 32 recorded, unverified 2w/20c ok 
+ 33 $0.00 1w/5c ok 
+ 34 observed, not yet confirmed — not income 6w/40c em-dash 
+ 37 rate 1w/4c ok 
+ 38 – 0w/1c em-dash 
+ 39 verified per tracked hour 4w/25c ok 
+ 42 gates open 2w/10c ok 
+ 43 0 1w/1c ok 
+ 44 human-only blockers 2w/19c ok 
+ 47 due now 2w/7c ok 
+ 48 0 1w/1c ok 
+ 49 tasks + routines in this capacity 5w/33c ok 
+ 55 money over time 3w/15c ok 
+ 55 cumulative 1w/10c ok 
+ 58 verified (booked income) 3w/24c ok 
+ 59 recorded (unverified) 2w/21c ok 
+ 63 daily income 2w/12c ok 
+ 63 14d 1w/3c ok 
+ 66 verified 1w/8c ok 
+ 67 unverified 1w/10c ok 
+ 74 pipeline 1w/8c ok 
+ 74 not income 2w/10c ok 
+ 78 work by state 3w/13c ok 
+ 85 gates 1w/5c ok 
+ 85 human only 2w/10c ok 
+ 89 due right now 3w/13c ok 
+ 89 green 1w/5c ok 
+ 96 routines 1w/8c ok 
+ 100 readings 1w/8c ok 
+ 100 not money 2w/9c ok 
+ 110 ledger 1w/6c ok 
+ 110 append-only 1w/11c ok 
+ 115 activity 1w/8c ok 
+ 115 every write is audited 4w/22c ok 
+ 121 Read this like an auditor. 5w/26c ok 
+ 121 Nothing here is income until a receipt exists and a human verifies it. Pipeline and readings are labelled “not income” on purpose. An agent may record money and raise a gate; it may never verify money or clear a gate. 40w/217c semicolon, ui-budget 40w/217c 
+ documents
+ F:\Documents\income-engine\README.md
+ F:\Documents\income-engine\sales-packet.md
+ F:\Documents\income-engine\docs\00-START-HERE.md
+ F:\Documents\income-engine\docs\income-plan.md
+ F:\Documents\income-engine\docs\runbook.md
+ F:\Documents\income-engine\docs\decisions\0001-money-truth-ledger.md
+ F:\Documents\income-engine\docs\decisions\0002-human-only-gates-and-verification.md
+ F:\Documents\income-engine\docs\decisions\0003-autonomy-ceiling.md
+ F:\Documents\income-engine\docs\decisions\0004-hour-as-compute-budget.md
+ F:\Documents\income-engine\docs\design\architecture.md
+ F:\Documents\income-engine\docs\design\policy-and-safety.md
+ F:\Documents\income-engine\docs\sessions\2026-09-18-bootstrap.md
+ F:\Documents\income-engine\docs\transcripts\README.md
+ read by F:\Documents\portal-shell\tools\ui_prose.py · rendered 2026-11-26T03:09:12Z

@@ -1,0 +1,66 @@
+{
+  "schema": "civilian-restore.campaign/1",
+  "campaign": "Civilian Restore",
+  "repository_intended": "alacripose/civilian-restore",
+  "visibility_intended": "public",
+  "baseline_date": "2026-11-27",
+  "status": "map-outputs-recorded",
+  "implementation_claimed": false,
+  "outputs": [
+    "docs/source-and-owner-map.md",
+    "docs/production-path-map.md",
+    "docs/integration-status.jsonl",
+    "docs/contradictions-and-supersessions.md",
+    "docs/first-vertical-slice-selection.md",
+    "docs/proposed-tickets.md",
+    "docs/RESTORE-0001-execution-receipt.md",
+    "docs/drive-coverage.md"
+  ],
+  "readings": {
+    "witnessed_layers": 0,
+    "status_rows": 14,
+    "prose_projects_read": 11,
+    "prose_projects_clean": 0,
+    "prose_hits_family_wide": 13085,
+    "manifest_repos_without_reading": 9,
+    "axis_drivers_registered": 0
+  },
+  "governance": {
+    "repository": "alacripose/popit-shell",
+    "branch": "ticket-0009-family-mcp-devkit-refusal-first",
+    "commit": "9bac42f02f7f334fba6427ddd09dad34bece192f",
+    "ticket": "tickets/TICKET-0010-family-mcp-devkit-refusal-first.md",
+    "ticket_blob": "c23790615617d933cfcd77650dc7c5713d57eec8",
+    "criteria_recorded": "A1-A60"
+  },
+  "first_work_unit": "tickets/RESTORE-0001-family-source-and-runtime-map.md",
+  "source_repositories": [
+    {"name":"alacripose/popit-shell","role":"windows-qt-phone-client-settings-apps-dialin","ref":"ticket-0009-family-mcp-devkit-refusal-first","commit":"9bac42f02f7f334fba6427ddd09dad34bece192f"},
+    {"name":"alacripose/popit-call","role":"dialin-call-transport","ref":"main","commit":"393210533fb628fb213b2e166d60c4dd605a0fba"},
+    {"name":"alacripose/secure-shell-restore","role":"restore-package-store-stream-and-civilian-acceptance","ref":"main","commit":"e401698344b417877bb6b905fce5104d5175d747"},
+    {"name":"alacripose/shploingus-clean","role":"canonical-typed-axis-question-history-laya-von","ref":"main","commit":"4681e1808eeaaab16359779df3724999807c9f2f"},
+    {"name":"alacripose/ala_civ_bots_prototype","role":"minecraft-persistent-civilian-system1-and-node-body","ref":"main","commit":"2d04c57b5e0146c8a48915d04f4a79743dbde532"},
+    {"name":"alacripose/ala-cities","role":"civic-work-governance-and-evidence-ancestry","ref":"main","commit":"72a2f96ae26caae444e42b0ebac7cd5d40b6d246"},
+    {"name":"alacripose/swf-cell-runtime","role":"cell-package-ingest-and-runtime-contracts","ref":"main","commit":"141bb5da43eb4062ba8938c019f2df20de9079d2"},
+    {"name":"alacripose/dl-openshell","role":"client-presentation-and-status-surface","ref":"main","commit":"8c818aebfc8d7a80ca3c692cca7b8521cf368114"},
+    {"name":"alacripose/hyperskill","role":"candidate-improvement-and-delegation-protocol","ref":"main","commit":"0fb648ac2a333b37d68a6b671eadb933356d489e"},
+    {"name":"alacripose/brass-meridian","role":"static-project-question-and-reconciliation-format","ref":"main","commit":"4bce0787f2b9c390af81bf01348d9de49db57574"},
+    {"name":"alacripose/secure-shell","role":"private-debian-axis-authority","ref":"main","commit":null,"public_source_copied":false}
+  ],
+  "shploingus_release_evidence": {
+    "tag": "v0.1.0",
+    "tag_object": "d6f50bd0aa5071378a479ff6e5ef0290bbe3dead",
+    "peeled_commit": "4681e1808eeaaab16359779df3724999807c9f2f",
+    "tag_verified": false,
+    "tag_verification_reason": "unsigned",
+    "ci_run": "46067175543",
+    "ci_conclusion": "success",
+    "release_run": "46069197214",
+    "release_conclusion": "success"
+  },
+  "acceptance_targets": {
+    "concurrent_system1_workers": 1000,
+    "continuous_run_hours": 24,
+    "achieved": false
+  }
+}

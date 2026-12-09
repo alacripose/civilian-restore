@@ -1,0 +1,6 @@
+> # proof 2026-11-29T22:20:46Z windows-native ssh -i boxkey2 root@192.168.0.15
+> cua-driver
+> 22:20:57 up 5 days, 14:32, 12 users,  load average: 2.30, 21.43, 51.70
+> UNCONN 0      0                         *:27115            *:*
+> LISTEN 0      5          127.0.0.1:8797       0.0.0.0:*
+> LISTEN 0      100        127.0.0.1:8798       0.0.0.0:*

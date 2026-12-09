@@ -1,0 +1,73 @@
+{
+  "at": "2026-11-29T01:24:47+00:00",
+  "count": 1,
+  "projects": [
+    {
+      "code": {
+        "by_language": {
+          "js": 1,
+          "py": 9,
+          "sh": 1
+        },
+        "top": [
+          [
+            "py",
+            9
+          ],
+          [
+            "js",
+            1
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 11
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 3450,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:24:47+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "AWSO_BSPT-main",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<home>/Downloads/AWSO_BSPT-main",
+      "signing": {
+        "files_read": 35,
+        "formats": {
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 2,
+          "sha256": 1
+        }
+      }
+    }
+  ],
+  "roots": [
+    "E:/",
+    "H:/",
+    "J:/",
+    "<home>/Desktop",
+    "<home>/Downloads"
+  ],
+  "schema": "civilian-restore.family-project-audit/1"
+}

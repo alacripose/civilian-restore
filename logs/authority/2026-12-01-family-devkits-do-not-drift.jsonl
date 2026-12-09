@@ -1,0 +1,1 @@
+{"at": "2026-12-01T06:26:00+00:00", "code": "family-devkits-do-not-drift", "owner": "2026-12-01", "state": "recorded", "instruction": "all of the family devkits are not allowed to drift; a kit file that differs between the desktop and the Debian machine is a collision"}

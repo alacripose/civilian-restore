@@ -1,0 +1,946 @@
+prose · alacripose-landing
+ ◇ prose · alacripose-landing
+ family index F:\Documents\alacripose-landing passed 1662 drawn string(s) · 443 hit(s) · 35 file(s) 
+ extractors
+ extractor files 
+ html 2 
+ js 5 
+ json 14 
+ py 14 
+ the family rules, and what this project draws against each
+ rule holds hits here 
+ sentence budget a sentence is at most 18 words 
+ drawn string budget at most 12 words and 72 characters 
+ word bans actually, basically, bespoke, best-in-class, carefully, comprehensive, crucial, curated, cutting-edge, delve, dive, easily, effortless, elevate, embark, empower, extremely, foster, game-changer, harness, highly, holistic, innovative, intentionally, intricate, landscape, leverage, literally, meticulous, myriad, navigate, optimize, paradigm, pivotal, plethora, powerful, profound, purposefully, quickly, really, realm, remarkable, revolutionary, robust, seamless, simply, state-of-the-art, streamline, synergize, synergy, tapestry, testament, thoughtfully, transformative, truly, underscore, underscores, unleash, unlock, unparalleled, utilize, very, vibrant, world-class 10 
+ phrase bans a testament to; a variety of; a wide range of; and more; and much more; at its core; at the end of the day; dive into; embark on; everything you need; if you want to; if you're looking; in order to; in the landscape; in the realm of; in today's; is not just; isn't just; it is important to note; it is worth noting; it's important to note; it's worth noting; little more than; more than just; needless to say; not just; not only; not only that; note that; please note; so that you can; so you can; the fact that; the key is; this is where; we have got; we've got; when it comes to; whether you; without having to; you will find; you'll find 1 
+ punctuation no semicolon in copy, no trailing period on a label, no em dash 197 
+ voice no assistant voice: you can, lets you, use this to, this will, so you 
+ punctuation counted by the family checker 197 
+ ui-budget counted by the family checker 121 
+ sentences counted by the family checker 60 
+ sentence-budget counted by the family checker 29 
+ em-dash counted by the family checker 12 
+ structure counted by the family checker 12 
+ word counted by the family checker 10 
+ comment-restates counted by the family checker 1 
+ phrase counted by the family checker 1 
+ every string, by file
+ index.html (136 string(s)) 
+ 76 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 325 ALACRIPOSE 1w/10c ok 
+ 354 Published mods 2w/14c ok 
+ 370 Drive-only drops 2w/16c ok 
+ 378 Minecraft servers 2w/17c ok 
+ 386 18+ drops 2w/9c ok 
+ 389 Age confirmation 2w/16c ok 
+ 400 Commissions 1w/11c ok 
+ 419 Support 1w/7c ok 
+ 423 Alacripose Productions 2w/22c ok 
+ 428 OpenLock Discord 2w/16c ok 
+ 433 GameBanana 1w/10c ok 
+ 444 Find me 2w/7c ok 
+ 469 Source 2 asset preview 4w/22c ok 
+ 484 Files in source package 4w/23c ok 
+ 6 alacripose — Deadlock mods 3w/26c em-dash 
+ 305 Skip to main content 4w/20c ok 
+ 309 ALACRIPOSE 1w/10c ok 
+ 311 Mods 1w/4c ok 
+ 312 Drive drops 2w/11c ok 
+ 313 Minecraft 1w/9c ok 
+ 314 18+ 1w/3c ok 
+ 315 Commissions 1w/11c ok 
+ 316 Contact 1w/7c ok 
+ 325 ALA 1w/3c ok 
+ 325 CRIPOSE 1w/7c ok 
+ 326 deadlock modder · anomalous entity · loves warm hugs 7w/52c ok 
+ 327 Deadlock 1w/8c ok 
+ 327 skins, ports, HUD edits and sound mods 7w/38c ok 
+ 327 — built in Blender, published free, 400k+ downloads. Most of my work comes word-of-mouth; this page is the direct route. 19w/120c em-dash, semicolon, ui-budget 19w/120c 
+ 329 brush 1w/5c ok 
+ 329 Commission a mod 3w/16c ok 
+ 330 grid_view 2w/9c ok 
+ 330 Browse mods 2w/11c ok 
+ 334 chevron_left 2w/12c ok 
+ 336 chevron_right 2w/13c ok 
+ 337 pause 1w/5c ok 
+ 342 30 1w/2c ok 
+ 342 published mods 2w/14c ok 
+ 343 28 1w/2c ok 
+ 343 drive-only drops 2w/16c ok 
+ 344 2 1w/1c ok 
+ 344 minecraft packs 2w/15c ok 
+ 345 400k+ 1w/5c ok 
+ 345 downloads 1w/9c ok 
+ 346 $100 1w/4c ok 
+ 346 complete port 2w/13c ok 
+ 354 Published mods 2w/14c ok 
+ 355 On GameBanana, mirrored on DeadlockSkins, installable through Deadlock Mod Manager or Grimoire. Hover a card for details; every badge marks what's mine versus what I contributed to. The catalog below is rendered from the 38w/250c semicolon, ui-budget 38w/250c 
+ 357 All 1w/3c ok 
+ 358 Skins 1w/5c ok 
+ 359 HUD · QoL 2w/9c ok 
+ 360 Sound 1w/5c ok 
+ 361 Props 1w/5c ok 
+ 362 Collabs 1w/7c ok 
+ 370 Drive-only drops 2w/16c ok 
+ 371 Announced on X, never uploaded anywhere else. Straight from my releases folder — mods, custom maps, base paks and loose extras alike. Previews are pulled from the VPK files themselves — the same way mod managers render t 46w/287c em-dash, ui-budget 46w/287c 
+ 378 Minecraft servers 2w/17c ok 
+ 379 Two modpacks, playable on dedicated servers hosted with 8w/55c ok 
+ 379 Monkestation 1w/12c ok 
+ 379 in partnership with me and my partner — plus an optional vanilla+ 1.16.5 server with Geyser for the Deadlock Modding Discord. Server access ships inside the packs themselves. 27w/174c em-dash, sentence 20w, ui-budget 27w/174c 
+ minecraft.html (55 string(s)) 
+ line string budget rules 
+ 196 MINECRAFT 1w/9c ok 
+ 212 Packs 1w/5c ok 
+ 218 Servers 1w/7c ok 
+ 225 How to connect 3w/14c ok 
+ 236 Community 1w/9c ok 
+ 6 alacripose - Minecraft packs and servers 5w/40c ok 
+ 178 Skip to main content 4w/20c ok 
+ 182 ALACRIPOSE 1w/10c ok 
+ 184 Packs 1w/5c ok 
+ 185 Servers 1w/7c ok 
+ 186 How to connect 3w/14c ok 
+ 187 Community 1w/9c ok 
+ 188 &larr; All mods 3w/15c semicolon 
+ 195 alacripose 1w/10c ok 
+ 195 / minecraft 1w/11c ok 
+ 196 MINECRAFT 1w/9c ok 
+ 197 Modpacks I run with my partner on 7w/33c ok 
+ 197 Coalescent Nights 2w/17c ok 
+ 197 , a small gaming community built around the Minecraft project Rainworld: Coalescence. The servers are hosted by Monkestation. Download a pack and the server details are already inside it - installing the pack is the whol 35w/227c ui-budget 35w/227c 
+ 205 Packs 1w/5c ok 
+ 206 Servers 1w/7c ok 
+ 207 How to connect 3w/14c ok 
+ 208 Community 1w/9c ok 
+ 212 Packs 1w/5c ok 
+ 213 Both run on Minecraft 1.21.1 with NeoForge. Download from Drive, then import with Prism Launcher or the Modrinth App. 19w/117c ui-budget 19w/117c 
+ 218 Servers 1w/7c ok 
+ 219 Hosted with Monkestation. Access comes with the packs - the addresses below are the same ones baked into them. 18w/110c ui-budget 18w/110c 
+ 221 Stuck, or want to know when a pack updates? Ask in 11w/50c ok 
+ 221 Coalescent Nights 2w/17c ok 
+ 221 - that is where we coordinate. The servers themselves are hosted by Monkestation. 12w/81c ui-budget 12w/81c 
+ 225 How to connect 3w/14c ok 
+ 227 Download a pack. 3w/16c ok 
+ 227 Grab either one from the Packs tab - they live in the same Drive folder as everything else. 17w/91c ui-budget 17w/91c 
+ 228 Import it. 2w/10c ok 
+ 228 A 1w/1c ok 
+ 228 .mrpack 1w/7c ok 
+ 228 opens straight into Prism Launcher or the Modrinth App. The 10w/59c ok 
+ 228 .zip 1w/4c ok 
+ 228 is a full Prism instance, so use Import Instance from File. 11w/59c ok 
+ 229 Give it RAM. 3w/12c ok 
+ 229 Coalescent Moons ships configured for 11 GB. Prism &rarr; Edit Instance &rarr; Settings if your machine needs less. 18w/115c semicolon, ui-budget 18w/115c 
+ 230 Launch and connect. 3w/19c ok 
+ 230 The server is already listed in the pack's multiplayer menu. Both packs target Java 21. 15w/87c ui-budget 15w/87c 
+ 232 On Bedrock? The Kitty Kat server runs Geyser, so the same address works from a Bedrock client - no Java account needed. 21w/119c sentence 19w, ui-budget 21w/119c 
+ 236 Community 1w/9c ok 
+ 237 The servers are hosted by Monkestation, but the community running them is ours: 13w/79c ui-budget 13w/79c 
+ 237 Coalescent Nights 2w/17c ok 
+ 237 . 0w/1c ok 
+ 239 Permanent invite, safe to share: 5w/32c ok 
+ 245 Servers hosted by Monkestation &middot; community: 6w/50c semicolon 
+ 245 Coalescent Nights 2w/17c ok 
+ 245 &middot; 1w/8c semicolon 
+ 245 Deadlock mods 2w/13c ok 
+ 183 minecraft sections 2w/18c ok 
+ 204 minecraft 1w/9c ok 
+ tools/a11y_probe.mjs (30 string(s)) 
+ line string budget rules 
+ 11 C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe 4w/60c ok 
+ 44 CDP endpoint never came up 5w/26c ok 
+ 64 ${cond ? "PASS" : "FAIL"} ${name}${detail ? " — " + detail : ""} 6w/64c em-dash 
+ 76 (async () => { const res = await axe.run(document, { runOnly: { type: "tag", values: ${JSON.stringify(AXE_TAGS)} }, resultTypes: ["violations"], }); return JSON.stringify(res.violations.map(v => ({ id: v.id, impact: v.im 42w/403c semicolon, sentence 42w, ui-budget 42w/403c 
+ 88 \naxe-core: ${violations.length} violation type(s) 5w/50c ok 
+ 90 \n [${v.impact}] ${v.id} — ${v.help} (${v.count} node(s)) 7w/57c em-dash 
+ 97 (() => { const flow = document.getElementById('heroflow'); const stage = document.getElementById('cf-stage'); if (!flow || !stage) return JSON.stringify({ skipped: true }); const f = flow.getBoundingClientRect(); const t 272w/2709c semicolon, sentence 210w, sentence 26w, sentence 36w, ui-budget 272w/2709c, word: actually 
+ 149 (no coverflow on this page) 5w/27c ok 
+ 151 coverflow clips its own overflow 5w/32c ok 
+ 152 nothing painted outside the coverflow column 6w/44c ok 
+ 153 painted ${s.paintLeft}..${s.paintRight} (wanted ${-s.spillLeft}..${s.spillRight}) 6w/81c ui-budget 6w/81c 
+ 154 no slide overlaps the hero text column 7w/38c ok 
+ 155 front slide is not clipped at the top 8w/37c ok 
+ 156 front slide fits inside the frame 6w/33c ok 
+ 157 carousel arrows stay inside the frame 6w/37c ok 
+ 158 coverflow ${s.flow.w}px columns: ${s.cols.map(c => 6w/50c ok 
+ 161 JSON.stringify({ pause: Boolean(document.querySelector('[data-cf-toggle]')), liveRegion: Boolean(document.querySelector('[data-cf-live]')), ariaHiddenFocusable: [...document.querySelectorAll('.cf-slide[aria-hidden="true" 56w/691c sentence 56w, ui-budget 56w/691c 
+ 172 carousel has a pause/play control (WCAG 2.2.2) 7w/46c ok 
+ 172 no [data-cf-toggle] found 3w/25c ok 
+ 173 carousel change is announced (WCAG 4.1.3) 6w/41c ok 
+ 173 no [data-cf-live] found 3w/23c ok 
+ 174 hidden slides expose nothing focusable 5w/38c ok 
+ 176 new-tab links are announced 4w/27c ok 
+ 177 skip link present (WCAG 2.4.1) 5w/30c ok 
+ 177 no in-page skip link 4w/20c ok 
+ 178 scroll-padding clears the sticky bar (WCAG 2.4.11) 7w/50c ok 
+ 188 (() => { const t = document.querySelectorAll('.tab[role="tab"]')[${i}]; t.click(); return t.textContent.trim(); })() 10w/116c semicolon, ui-budget 10w/116c 
+ 190 (async () => { const res = await axe.run(document, { runOnly: { type: "tag", values: ${JSON.stringify(AXE_TAGS)} }, resultTypes: ["violations"], }); return JSON.stringify(res.violations.map(v => ({ id: v.id, impact: v.im 36w/345c semicolon, sentence 36w, ui-budget 36w/345c 
+ 199 tab "${name}" has no violations 5w/31c ok 
+ 212 \n${CHECKS.length - failed.length} passed, ${failed.length} failed 6w/66c ok 
+ tools/blender_export_glb.py (1 string(s)) 
+ line string budget rules 
+ 35 not found in 3w/12c ok 
+ tools/build_preview_manifest.py (12 string(s)) 
+ line string budget rules 
+ 261 Valve Resource Format 3w/21c ok 
+ 297 %d records (%d GameBanana, %d Drive) 6w/36c ok 
+ 301 %d list source files, %d have a webgl model: %s 10w/47c ok 
+ 216 The same release is published on GameBanana; this is its VPK listing. Scanned: %d entries. 15w/90c semicolon, ui-budget 15w/90c 
+ 230 Read from the VPK inside the GameBanana package. %d entries. 10w/60c ok 
+ 232 Checked the GameBanana package: %d entries, and none of them is a model, material or texture this preview can list. 20w/115c sentence 20w, structure: list-of-three, ui-budget 20w/115c 
+ 250 Scanned: %d entries in the VPK. 6w/31c ok 
+ 291 manifest would promise assets that are not on disk: 9w/51c ok 
+ 257 carried record has no card any more: %s 8w/39c ok 
+ 289 %s model is missing: %s 5w/23c ok 
+ 284 %s %s channel is not an assets/ path: %s 9w/40c ok 
+ 286 %s %s channel is missing: %s 6w/28c ok 
+ tools/catalog.json (300 string(s)) 
+ 240 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 594818 1w/6c ok 
+ 1 144k 1w/4c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Abrams, but LeBron. 3w/19c ok 
+ 1 620626 1w/6c ok 
+ 1 15k 1w/3c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Calico with her cat Ava's head; custom icons and ult effects. 11w/61c semicolon 
+ 1 653836 1w/6c ok 
+ 1 35k 1w/3c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Battlefront II Kylo on Apollo. 5w/30c ok 
+ 1 665822 1w/6c ok 
+ 1 22k 1w/3c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Sancho on Apollo. 3w/17c ok 
+ 1 623942 1w/6c ok 
+ 1 16k 1w/3c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Bobbyakimbo's Tec-9 outfit on Haze. 5w/35c ok 
+ 1 632290 1w/6c ok 
+ 1 5.2k 1w/4c ok 
+ 1 skin pack 2w/9c ok 
+ 1 641750 1w/6c ok 
+ 1 6.7k 1w/4c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Collab — MasterManki7777's Lovander. 3w/36c em-dash 
+ 1 619131 1w/6c ok 
+ 1 12k 1w/3c ok 
+ 1 prop 1w/4c ok 
+ 1 Commission for LGTK. 3w/20c ok 
+ 1 644930 1w/6c ok 
+ 1 2.7k 1w/4c ok 
+ 1 skin pack 2w/9c ok 
+ 1 Community collab. 2w/17c ok 
+ 1 658752 1w/6c ok 
+ 1 4k 1w/2c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Nargacuga on Apollo. 3w/20c ok 
+ 1 619268 1w/6c ok 
+ 1 811 1w/3c ok 
+ 1 prop 1w/4c ok 
+ 1 632723 1w/6c ok 
+ 1 1.4k 1w/4c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Bee costume for Ava when she runs around; the cat riding Calico's back is unchanged. 15w/84c semicolon, ui-budget 15w/84c 
+ 1 626307 1w/6c ok 
+ 1 2.6k 1w/4c ok 
+ 1 world 1w/5c ok 
+ 1 592991 1w/6c ok 
+ 1 1.5k 1w/4c ok 
+ 1 hero skin 2w/9c ok 
+ 1 Stars OC, Minecraft style. 4w/26c ok 
+ 1 698733 1w/6c ok 
+ 1 617 1w/3c ok 
+ 1 hero skin 2w/9c ok 
+ 1 1.9k 1w/4c ok 
+ 1 sound 1w/5c ok 
+ 1 Round-timer sound cues; music by the BO3 composers. 8w/51c semicolon 
+ 1 675565 1w/6c ok 
+ tools/content_match.py (4 string(s)) 
+ line string budget rules 
+ 144 GameBanana side ready: 3w/22c ok 
+ 163 : download failed ( 2w/19c ok 
+ 161 : hash failed ( 2w/15c ok 
+ 222 same model only: 3w/16c ok 
+ tools/drive_gb_match.py (1 string(s)) 
+ line string budget rules 
+ 81 drive VPKs with listings: 4w/25c ok 
+ tools/drive_gb_matches.json (102 string(s)) 
+ 42 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 face_drifter.vpk 2w/16c ok 
+ 1 705887 1w/6c ok 
+ 1 EVIL A$$ DYLAN 3w/14c ok 
+ 1 strong 1w/6c ok 
+ 1 head_0.vmat_c 3w/13c ok 
+ 1 limbus.vpk 1w/10c ok 
+ 1 665822 1w/6c ok 
+ 1 Sancho Mod (Apollo) 3w/19c ok 
+ 1 strong 1w/6c ok 
+ 1 limbus_body.vmat_c 3w/18c ok 
+ 1 limbus_cape.vmat_c 3w/18c ok 
+ 1 limbus_hair.vmat_c 3w/18c ok 
+ 1 limbus_weapons.vmat_c 3w/21c ok 
+ 1 matara_magician.vpk 2w/19c ok 
+ 1 687431 1w/6c ok 
+ 1 Okina Matara Sinclair skin 4w/26c ok 
+ 1 strong 1w/6c ok 
+ 1 body.vmat_c 2w/11c ok 
+ 1 clothes.vmat_c 2w/14c ok 
+ 1 eyes.vmat_c 2w/11c ok 
+ 1 hair.vmat_c 2w/11c ok 
+ 1 moa_chrono.vpk 2w/14c ok 
+ 1 698733 1w/6c ok 
+ 1 Moa from Warframe over Paradox 5w/30c ok 
+ 1 strong 1w/6c ok 
+ 1 moa_body.vmat_c 3w/15c ok 
+ 1 moa_head.vmat_c 3w/15c ok 
+ 1 moa_turret.vmat_c 3w/17c ok 
+ 1 sly_haze.vpk 2w/12c ok 
+ 1 687330 1w/6c ok 
+ 1 Sly Haze 2w/8c ok 
+ 1 model-only 1w/10c ok 
+ 1 sly_haze_creature.vpk 3w/21c ok 
+ 1 687330 1w/6c ok 
+ 1 Sly Haze 2w/8c ok 
+ 1 exact 1w/5c ok 
+ 1 villince.vpk 1w/12c ok 
+ 1 658752 1w/6c ok 
+ 1 Villince The Nargacuga As Apollo 5w/32c ok 
+ 1 strong 1w/6c ok 
+ 1 body.vmat_c 2w/11c ok 
+ 1 eyes.vmat_c 2w/11c ok 
+ 1 fur.vmat_c 2w/10c ok 
+ 1 metals.vmat_c 2w/13c ok 
+ 1 noir-kodak-trix-400.vpk 1w/23c ok 
+ 1 685208 1w/6c ok 
+ 1 Noir Kodak Tri-x 400 PostProcessing 5w/35c ok 
+ 1 title 1w/5c ok 
+ 1 Noir Kodak Tri-X 400 == Noir Kodak Tri-x 400 PostProcessing 9w/59c ok 
+ 1 gun_turret_mcginnis_v2.vpk 4w/26c ok 
+ 1 619268 1w/6c ok 
+ 1 Gun Turret McGinnis V2 4w/22c ok 
+ 1 exact 1w/5c ok 
+ 1 jungle_creep_haze.vpk 3w/21c ok 
+ 1 626307 1w/6c ok 
+ 1 Glowing Jungle Creeps recolor 4w/29c ok 
+ 1 title 1w/5c ok 
+ 1 Glowing Jungle Creeps recolor == Glowing Jungle Creeps recolor 8w/62c ok 
+ 1 tec-9_bobbyakimbo_haze.vpk 3w/26c ok 
+ 1 623942 1w/6c ok 
+ tools/drive_index.json (68 string(s)) 
+ 8 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 1yAQkguc1k1d2HncEdFA6d4ttaFomYZ-M 1w/33c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .zip 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .zip 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .gif 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .txt 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .mrpack 1w/7c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .vpk 1w/4c ok 
+ tools/drive_scan.py (5 string(s)) 
+ line string budget rules 
+ 21 Mozilla/5.0 (Windows NT 10.0; Win64; x64) 6w/41c semicolon 
+ 111 scanning Drive folder %s (depth %d) 6w/35c ok 
+ 124 %d files, %d folders 4w/20c ok 
+ 125 %d featured, %d excluded via %s 6w/31c ok 
+ 132 %d files are neither catalogued nor deliberately ignored: 8w/57c ok 
+ tools/drive_sync_config.json (113 string(s)) 
+ 53 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 google-drive 1w/12c ok 
+ 1 1yAQkguc1k1d2HncEdFA6d4ttaFomYZ-M 1w/33c ok 
+ 1 .vpk 1w/4c ok 
+ 1 .zip 1w/4c ok 
+ 1 .mrpack 1w/7c ok 
+ 1 .txt 1w/4c ok 
+ 1 .gif 1w/4c ok 
+ 1 download-and-process-temporarily; never require source files to be committed 8w/76c semicolon, ui-budget 8w/76c 
+ 1 .vpk = Deadlock mods; .zip/.mrpack = Minecraft packs playable on the Monkestation partner servers; .txt = install/code notes. 15w/125c semicolon, ui-budget 15w/125c 
+ 1 openlock_codes 2w/14c ok 
+ 1 openlock_codes.txt 2w/18c ok 
+ 1 not_featured 2w/12c ok 
+ 1 620626 1w/6c ok 
+ 1 Ava-Headed Calico 2w/17c ok 
+ 1 strong 1w/6c ok 
+ 1 1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX 1w/33c ok 
+ 1 nano_card_critical_psd.vtex_c 5w/29c ok 
+ 1 nano_card_gloat_psd.vtex_c 5w/26c ok 
+ 1 nano_card_psd.vtex_c 4w/20c ok 
+ 1 nano_mm_psd.vtex_c 4w/18c ok 
+ 1 697789 1w/6c ok 
+ 1 Blazion (Mega Blaziken) as Infernus [Commission] 6w/48c ok 
+ 1 strong 1w/6c ok 
+ 1 1-hESOnuaaTzVeNqtyhClcdilbITQJQTh 1w/33c ok 
+ 1 body.vmat_c 2w/11c ok 
+ 1 696578 1w/6c ok 
+ 1 Cloakless Pocket 2w/16c ok 
+ 1 model-only 1w/10c ok 
+ 1 1QSMiu68dXhazkoN_TRDzzjV2agB5d_nx 3w/33c ok 
+ 1 696578 1w/6c ok 
+ 1 Cloakless Pocket 2w/16c ok 
+ 1 exact 1w/5c ok 
+ 1 12P_hqIwxfXdYf-0PwPToVuEuk3Hfo03h 2w/33c ok 
+ 1 668772 1w/6c ok 
+ 1 Gamma Doppler Graves 3w/20c ok 
+ 1 strong 1w/6c ok 
+ 1 1BzbR0k233CEd04Dkr7qduRNYK80VkQmM 1w/33c ok 
+ 1 weapon_knife_butterfly.vmat_c 4w/29c ok 
+ 1 weapon_knife_butterfly_2.vmat_c 5w/31c ok 
+ 1 619268 1w/6c ok 
+ 1 Gun Turret McGinnis V2 4w/22c ok 
+ 1 exact 1w/5c ok 
+ 1 1bDxXDM0RCtw_iWRXK_YDzTG2qWRRSa3h 3w/33c ok 
+ 1 692786 1w/6c ok 
+ 1 Ivy with a MASSIVE wingspan 5w/27c ok 
+ 1 exact 1w/5c ok 
+ 1 1hUozsl1JEr6yDfJyyz6Dn4kN-w2q_Rc0 2w/33c ok 
+ 1 626307 1w/6c ok 
+ 1 Glowing Jungle Creeps recolor 4w/29c ok 
+ 1 title 1w/5c ok 
+ 1 1C5LOJTgmEzhuV3SEBCjPYaAcA2W0EcUi 1w/33c ok 
+ 1 Glowing Jungle Creeps recolor == Glowing Jungle Creeps recolor 8w/62c ok 
+ 1 665822 1w/6c ok 
+ 1 Sancho Mod (Apollo) 3w/19c ok 
+ 1 strong 1w/6c ok 
+ 1 1DU_wU2p5ixOnAzYwx8gMU-kVr6QKK6mi 2w/33c ok 
+ 1 limbus_body.vmat_c 3w/18c ok 
+ 1 limbus_cape.vmat_c 3w/18c ok 
+ 1 limbus_hair.vmat_c 3w/18c ok 
+ 1 limbus_weapons.vmat_c 3w/21c ok 
+ tools/drive_vpk_scan.py (1 string(s)) 
+ line string budget rules 
+ 12 Mozilla/5.0 (Windows NT 10.0; Win64; x64) 6w/41c semicolon 
+ tools/gb_author_mods.json (383 string(s)) 
+ 323 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 Mod 1w/3c ok 
+ 1 Mod 1w/3c ok 
+ 1 SubmissionType Mod 2w/18c ok 
+ 1 Okina Matara Sinclair skin 4w/26c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a365085505c4.jpg 1w/17c ok 
+ 1 220-90_6a365085505c4.jpg 2w/24c ok 
+ 1 530-90_6a365085505c4.jpg 2w/24c ok 
+ 1 100-90_6a365085505c4.jpg 2w/24c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a3650856c782.jpg 1w/17c ok 
+ 1 100-90_6a3650856c782.jpg 2w/24c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a365084d97a5.jpg 1w/17c ok 
+ 1 100-90_6a365084d97a5.jpg 2w/24c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a365084dec4d.jpg 1w/17c ok 
+ 1 100-90_6a365084dec4d.jpg 2w/24c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a365084e0e26.jpg 1w/17c ok 
+ 1 100-90_6a365084e0e26.jpg 2w/24c ok 
+ 1 alacripose 1w/10c ok 
+ 1 Deadlock 1w/8c ok 
+ 1 Skins 1w/5c ok 
+ 1 Sinclair 1w/8c ok 
+ 1 show 1w/4c ok 
+ 1 Mod 1w/3c ok 
+ 1 Mod 1w/3c ok 
+ 1 SubmissionType Mod 2w/18c ok 
+ 1 Light mode Frutiger Aero Haze Recolor 6w/37c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a77cfe34d0a4.jpg 1w/17c ok 
+ 1 220-90_6a77cfe34d0a4.jpg 2w/24c ok 
+ 1 6a77cfe34d0a4.jpg 1w/17c ok 
+ 1 100-90_6a77cfe34d0a4.jpg 2w/24c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a77cfe34f5d2.jpg 1w/17c ok 
+ 1 100-90_6a77cfe34f5d2.jpg 2w/24c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a77cfe375a9c.jpg 1w/17c ok 
+ 1 100-90_6a77cfe375a9c.jpg 2w/24c ok 
+ 1 alacripose 1w/10c ok 
+ 1 Deadlock 1w/8c ok 
+ 1 Skins 1w/5c ok 
+ 1 Haze 1w/4c ok 
+ 1 show 1w/4c ok 
+ 1 Mod 1w/3c ok 
+ 1 Mod 1w/3c ok 
+ 1 SubmissionType Mod 2w/18c ok 
+ 1 Tec-9 bobbyakimbo Haze Refreshed 4w/32c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a77cd435e1cf.jpg 1w/17c ok 
+ 1 220-90_6a77cd435e1cf.jpg 2w/24c ok 
+ 1 6a77cd435e1cf.jpg 1w/17c ok 
+ 1 100-90_6a77cd435e1cf.jpg 2w/24c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a77cd4362e40.jpg 1w/17c ok 
+ 1 100-90_6a77cd4362e40.jpg 2w/24c ok 
+ 1 screenshot 1w/10c ok 
+ 1 6a77cd4367c34.jpg 1w/17c ok 
+ tools/gb_intake.py (5 string(s)) 
+ line string budget rules 
+ 27 Mozilla/5.0 (Windows NT 10.0; Win64; x64) 6w/41c semicolon 
+ 68 TOTAL biggest-file bytes: 3w/25c ok 
+ 121 : no metadata 2w/13c ok 
+ 152 : unsupported container 2w/23c ok 
+ 146 : zip has no .vpk (has 5w/22c ok 
+ tools/gb_payload_hash.py (2 string(s)) 
+ line string budget rules 
+ 55 : package not cached, skipped 4w/29c ok 
+ 62 : no vpk inside 3w/15c ok 
+ tools/gb_payload_hashes.json (133 string(s)) 
+ 73 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 1c97c5033647d2e4 1w/16c ok 
+ 1 a9b567c68d0ac9b8 1w/16c ok 
+ 1 9ceef0027dc4b81e 1w/16c ok 
+ 1 386dce87f00a2e81 1w/16c ok 
+ 1 d0d12e102f5feaa2 1w/16c ok 
+ 1 0c1a94ae2c1ea9cd 1w/16c ok 
+ 1 5249876edffa447c 1w/16c ok 
+ 1 a9347b31a9f013c8 1w/16c ok 
+ 1 82fbc6891383a4cc 1w/16c ok 
+ 1 0c1a94ae2c1ea9cd 1w/16c ok 
+ 1 5249876edffa447c 1w/16c ok 
+ 1 a9347b31a9f013c8 1w/16c ok 
+ 1 82fbc6891383a4cc 1w/16c ok 
+ 1 d0ec59c373393699 1w/16c ok 
+ 1 97ed006d17748576 1w/16c ok 
+ 1 bf9f046f6d61514b 1w/16c ok 
+ 1 a810f0f7cc2ad999 1w/16c ok 
+ 1 d2ffe234dc609135 1w/16c ok 
+ 1 07de3b67e909a2b5 1w/16c ok 
+ 1 79b84b458f5fe1fa 1w/16c ok 
+ 1 3297245211bc2fa2 1w/16c ok 
+ 1 6308a7faa3a29742 1w/16c ok 
+ 1 9fe5324b83e35b1b 1w/16c ok 
+ 1 4f097365f4b85831 1w/16c ok 
+ 1 f8e1af64a28dc126 1w/16c ok 
+ 1 601837f46e342012 1w/16c ok 
+ 1 bb73cec1a2fcad97 1w/16c ok 
+ 1 361a34be351ce826 1w/16c ok 
+ 1 e89bf34c54dc5f0a 1w/16c ok 
+ 1 b2439048d733bfaa 1w/16c ok 
+ 1 17c508316a8f27a0 1w/16c ok 
+ 1 df4bb68e4e8d9f5d 1w/16c ok 
+ 1 23e52b6560d56ee0 1w/16c ok 
+ 1 b375da362da68641 1w/16c ok 
+ 1 53900dd1087deb3d 1w/16c ok 
+ 1 3cc2ac28cf07fd5a 1w/16c ok 
+ 1 0a41f293d74afd69 1w/16c ok 
+ 1 ceff50ba16359a24 1w/16c ok 
+ 1 edf896cae5e7db05 1w/16c ok 
+ 1 95dd8a4c73b60c74 1w/16c ok 
+ 1 18a5b7bba7ad0017 1w/16c ok 
+ 1 e35dc03714b8ff83 1w/16c ok 
+ 1 c3435121040b657c 1w/16c ok 
+ 1 6fec0c69805df3b1 1w/16c ok 
+ 1 e0a6addaa21e458b 1w/16c ok 
+ 1 f34ae9a521de3e50 1w/16c ok 
+ 1 086805ed821e866a 1w/16c ok 
+ 1 2717327f1feeb80b 1w/16c ok 
+ 1 3ae55fe20955c438 1w/16c ok 
+ 1 0bc463b4c44e4945 1w/16c ok 
+ 1 069a3bf93c0ff801 1w/16c ok 
+ 1 91b53516c06fdf0c 1w/16c ok 
+ 1 517f34109ed46108 1w/16c ok 
+ 1 ba35d8747c565415 1w/16c ok 
+ 1 a89f346934cc7fd7 1w/16c ok 
+ 1 83fe0b1448b09298 1w/16c ok 
+ 1 4a8c1d0967a06fbb 1w/16c ok 
+ 1 031716b3fcb176a8 1w/16c ok 
+ 1 3e757e6667a0de61 1w/16c ok 
+ 1 9a3a7b4399815da4 1w/16c ok 
+ tools/gb_precedence.py (9 string(s)) 
+ line string budget rules 
+ 92 pairs to apply: %d (%s) 5w/23c ok 
+ 112 cards to remove: %d 4w/19c ok 
+ 136 recorded %d applied and %d held pair(s) in drive_sync_config.json 12w/65c ok 
+ 139 (dry run - nothing written) 4w/27c ok 
+ 82 the GameBanana card is hidden (nsfwx), so removing the Drive card would hide the mod 15w/84c ui-budget 15w/84c 
+ 97 HELD %s (GB %s %s): %s 6w/22c ok 
+ 77 %s: not in the Drive index, skipped 7w/35c ok 
+ 125 catalog %s: -%d 3w/15c ok 
+ 51 const %s = \[ 2w/13c ok 
+ tools/gb_vpk_fingerprints.json (9 string(s)) 
+ line string budget rules 
+ 1 panorama/images/shop/catalog/catalog_tooltip_header_vitality_psd - Copy.vtex_c 7w/78c ui-budget 7w/78c 
+ 1 panorama/images/shop/catalog/catalog_tooltip_header_weapon_psd - Copy.vtex_c 7w/76c ui-budget 7w/76c 
+ 1 models/heroes_staging/haze/materials/lovander - new - tail_n_png.vtex_c 7w/71c ok 
+ 1 models/heroes_staging/haze/materials/lovander - new - tail_r_png.vtex_c 7w/71c ok 
+ 1 models/heroes_staging/haze/materials/lovander - new - tail_t_png.vtex_c 7w/71c ok 
+ 1 models/heroes_staging/haze/materials/revolver model_material.001_ao_2k_png.vtex_c 8w/81c ui-budget 8w/81c 
+ 1 models/heroes_staging/haze/materials/revolver model_material.001_basecolor_2k_png.vtex_c 8w/88c ui-budget 8w/88c 
+ 1 models/heroes_staging/haze/materials/revolver model_material.001_height_2k_png.vtex_c 8w/85c ui-budget 8w/85c 
+ 1 models/heroes_staging/haze/materials/revolver model_material.001_normal_2k_png.vtex_c 8w/85c ui-budget 8w/85c 
+ tools/model_preview_manifest.json (814 string(s)) 
+ 754 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 Valve Resource Format 3w/21c ok 
+ 1 source2 1w/7c ok 
+ 1 lazy 1w/4c ok 
+ 1 base-color texture 2w/18c ok 
+ 1 per-pixel tint channel/mask 3w/27c ok 
+ 1 material tint color/vector 3w/26c ok 
+ 1 roughness map or packed normal-roughness channel 6w/48c ok 
+ 1 metalness map or material scalar 5w/32c ok 
+ 1 AO map 2w/6c ok 
+ 1 SSS map and material parameters 5w/31c ok 
+ 1 NPR outline mask and outline parameters 6w/39c ok 
+ 1 rim-light mask and rim-light parameters 5w/39c ok 
+ 1 Mayu over The Doorman 4w/21c ok 
+ 1 drive 1w/5c ok 
+ 1 body.vmat_c 2w/11c ok 
+ 1 collar.vmat_c 2w/13c ok 
+ 1 deagle.vmat_c 2w/13c ok 
+ 1 hair.vmat_c 2w/11c ok 
+ 1 head.vmat_c 2w/11c ok 
+ 1 hoodie.vmat_c 2w/13c ok 
+ 1 base_color 2w/10c ok 
+ 1 normal 1w/6c ok 
+ 1 ambient_occlusion 2w/17c ok 
+ 1 npr_outline_mask 3w/16c ok 
+ 1 rim_light_mask 3w/14c ok 
+ 1 roughness 1w/9c ok 
+ 1 transmissive_color 2w/18c ok 
+ 1 tint_mask 2w/9c ok 
+ 1 Scanned: 42 entries in the VPK. 6w/31c ok 
+ 1 body 1w/4c ok 
+ 1 collar 1w/6c ok 
+ 1 deagle 1w/6c ok 
+ 1 hair 1w/4c ok 
+ 1 head 1w/4c ok 
+ 1 deagle 1w/6c ok 
+ 1 pbr.vfx 1w/7c ok 
+ 1 0 1w/1c ok 
+ 1 0 1w/1c ok 
+ 1 1 1w/1c ok 
+ 1 pbr.vfx 1w/7c ok 
+ 1 0 1w/1c ok 
+ 1 0 1w/1c ok 
+ 1 1 1w/1c ok 
+ 1 pbr.vfx 1w/7c ok 
+ 1 0 1w/1c ok 
+ 1 0 1w/1c ok 
+ 1 1 1w/1c ok 
+ 1 pbr.vfx 1w/7c ok 
+ 1 0.613 1w/5c ok 
+ 1 1 1w/1c ok 
+ 1 2 1w/1c ok 
+ 1 pbr.vfx 1w/7c ok 
+ 1 0 1w/1c ok 
+ 1 0 1w/1c ok 
+ 1 1 1w/1c ok 
+ 1 pbr.vfx 1w/7c ok 
+ 1 0 1w/1c ok 
+ 1 0 1w/1c ok 
+ 1 1 1w/1c ok 
+ 1 drive-vpk 1w/9c ok 
+ tools/npr_probe.mjs (26 string(s)) 
+ line string budget rules 
+ 9 C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe 4w/60c ok 
+ 41 CDP endpoint never came up 5w/26c ok 
+ 81 ${cond ? "PASS" : "FAIL"} ${name}${detail ? " — " + detail : ""} 6w/64c em-dash 
+ 90 (() => { window.__probeErrors = []; window.addEventListener('error', e => window.__probeErrors.push('error: ' + (e.message || e))); window.addEventListener('unhandledrejection', e => window.__probeErrors.push('rejection: 20w/262c semicolon, sentence 20w, ui-budget 20w/262c 
+ 100 (() => { const btn = document.querySelector('.preview-btn[data-preview-id="${MAYU}"]'); if (!btn) return "no-button"; btn.click(); if (!document.getElementById('model-preview').hidden) return "ok"; if (typeof openModelPr 29w/348c semicolon, sentence 29w, ui-budget 29w/348c 
+ 108 mayu preview button opens 4w/25c ok 
+ 117 WebGL canvas becomes visible 4w/28c ok 
+ 120 status is NPR mode 4w/18c ok 
+ 128 (() => { const h = document.getElementById('model-preview')._handle; return JSON.stringify(h ? { frames: h.frames(), triangles: h.triangles(), meshes: h.meshes() } : { handle: null }); })() 16w/189c semicolon, ui-budget 16w/189c 
+ 136 the render loop ran frames 5w/26c ok 
+ 137 geometry was submitted to the GPU 6w/33c ok 
+ 140 (() => { const canvas = document.getElementById('model-preview-canvas'); // draw current frame into a 2d canvas via toDataURL (works with swiftshader) try { const url = canvas.toDataURL('image/png'); // count non-backgro 139w/1120c semicolon, sentence 139w, ui-budget 139w/1120c 
+ 171 canvas shows rendered geometry (not blank fill) 7w/47c ok 
+ 174 JSON.stringify(window.__probeErrors || []) 3w/42c ok 
+ 175 no error escaped the render loop 6w/32c ok 
+ 179 (async () => { if (typeof window.renderSource2Model !== 'function') return 'no renderer function'; const c = document.createElement('canvas'); c.width = 320; c.height = 180; try { const p = window.renderSource2Model(c, ' 57w/609c semicolon, sentence 57w, ui-budget 57w/609c 
+ 192 the viewer resolves or says why it did not 9w/42c ok 
+ 195 the page logged no errors while rendering 7w/41c ok 
+ 201 (async () => { const m = await (await fetch('tools/model_preview_manifest.json')).json(); const rec = m.mods.find(x => x.id === '${MAYU}'); const urls = new Set(rec.browserModel ? [rec.browserModel] : []); for (const mat 68w/566c semicolon, sentence 21w, sentence 47w, ui-budget 68w/566c 
+ 217 every manifest asset is reachable 5w/33c ok 
+ 222 (async () => { const btn = document.querySelector('.preview-btn[data-preview-id="pub:594818"]'); if (!btn) return JSON.stringify({err: 'no GameBanana preview button'}); btn.click(); const modal = document.getElementById( 46w/605c semicolon, sentence 46w, ui-budget 46w/605c 
+ 236 GameBanana card opens a populated preview 6w/41c ok 
+ 238 GameBanana preview names the model it overrides 7w/47c ok 
+ 239 GameBanana preview reads as the GameBanana release 7w/50c ok 
+ 242 \\n${PASS.length} passed, ${FAIL.length} failed 5w/47c ok 
+ 247 NPR PROBE ERROR: 3w/16c ok 
+ tools/optimize_previews.mjs (7 string(s)) 
+ line string budget rules 
+ 46 could not read dimensions: ${file} 5w/34c ok 
+ 77 textures: ${targets.size} max dimension: ${MAX}${DRY ? " (dry run)" : ""}\n 9w/75c ui-budget 9w/75c 
+ 94 ${uastc ? "UASTC" : "ETC1S"} ${w}x${h} -> ${tw}x${th} ${mb(srcBytes)} ${src} 12w/76c ui-budget 12w/76c 
+ 114 ${uastc ? "UASTC" : "ETC1S"} ${w}x${h} -> ${tw}x${th} ${mb(srcBytes)} -> ${mb(outBytes)} -${ratio}% ${out} 15w/106c ui-budget 15w/106c 
+ 128 missing encoded output for ${value} 5w/35c ok 
+ 137 \nrewrote ${rewrites} channel paths 4w/35c ok 
+ 138 textures ${mb(before)} -> ${mb(after)} (${((1 - after / before) * 100).toFixed(1)}% smaller) 12w/92c ui-budget 12w/92c 
+ tools/preview_map.json (15 string(s)) 
+ line string budget rules 
+ 1 tengu_card_psd.png 3w/18c ok 
+ 1 tengu_card_psd.vtex 3w/19c ok 
+ 1 tengu_vertical_psd.png 3w/22c ok 
+ 1 magician_card_psd.png 3w/21c ok 
+ 1 magician_vertical_psd.png 3w/25c ok 
+ 1 doorman_card_psd.png 3w/20c ok 
+ 1 doorman_vertical_psd.png 3w/24c ok 
+ 1 frank_card_psd.png 3w/18c ok 
+ 1 frank_card_psd.vtex 3w/19c ok 
+ 1 frank_vertical_psd.png 3w/22c ok 
+ 1 fencer_card_psd.png 3w/19c ok 
+ 1 fencer_vertical_psd.png 3w/23c ok 
+ 1 nano_card_psd.png 3w/17c ok 
+ 1 nano_card_psd.vtex 3w/18c ok 
+ 1 nano_vertical_psd.png 3w/21c ok 
+ tools/probe.mjs (83 string(s)) 
+ 23 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 11 C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe 4w/60c ok 
+ 44 CDP endpoint never came up 5w/26c ok 
+ 67 ${cond ? "PASS" : "FAIL"} ${name}${detail ? " — " + detail : ""} 6w/64c em-dash 
+ 77 h1 name spelled CRIPOSE 4w/23c ok 
+ 78 JSON.stringify({ pub: document.querySelectorAll('#pubgrid .mod-card').length, drive: document.querySelectorAll('#drivegrid .mod-card').length, nsfw: document.querySelectorAll('#nsfwgrid .mod-card').length, imgs: [...docu 26w/323c sentence 26w, ui-budget 26w/323c 
+ 85 published cards render 3w/22c ok 
+ 86 drive cards render 3w/18c ok 
+ 87 nsfw cards render 3w/17c ok 
+ 90 source preview controls render 4w/30c ok 
+ 91 all Drive cards have preview controls 6w/37c ok 
+ 94 JSON.stringify({hidden: document.getElementById('model-preview').hidden, title: document.getElementById('model-preview-title').textContent, status: document.getElementById('model-preview-status').textContent}) 13w/209c ui-budget 13w/209c 
+ 95 source preview opens from a card 6w/32c ok 
+ 98 the surviving GameBanana Okina card has a preview control 9w/57c ok 
+ 101 Promise.all([ fetch("tools/catalog.json", {cache:"no-store"}).then(r => r.json()), fetch("tools/drive_sync_config.json", {cache:"no-store"}).then(r => r.json()), ]).then(([c, cfg]) => { const pairs = c.also_on_gamebanana 92w/817c semicolon, sentence 92w, ui-budget 92w/817c 
+ 119 catalog records the GameBanana duplicates 5w/41c ok 
+ 120 no deduplicated release is still listed as Drive-only 8w/53c ok 
+ 121 every deduplicated release has its GameBanana card 7w/50c ok 
+ 122 the nsfwx-hidden pair kept its Drive release on the page 10w/56c ok 
+ 123 held=${dedup.held} still listed=${dedup.heldStillListed.join(", ")} 5w/67c ok 
+ 125 the Drive grid shrank by the deduplicated count 8w/47c ok 
+ 131 (async () => { const c = await (await fetch('tools/catalog.json', {cache:'no-store'})).json(); const rank = { exact: 4, strong: 3, 'model-only': 2, title: 1 }; const best = {}; for (const pair of Object.values(c.also_on_ 116w/1105c semicolon, sentence 112w, ui-budget 116w/1105c 
+ 154 every de-duplicated GameBanana card links its Drive copy 8w/56c ok 
+ 156 each mirror link is the strongest-matching Drive copy 8w/53c ok 
+ 158 the Drive mirror points at the Drive file 8w/41c ok 
+ 162 (() => { const card = document.querySelector('#pubgrid .mod-card[data-preview-id="pub:620626"]'); if (!card) return JSON.stringify({ found: false }); return JSON.stringify({ found: true, d: (JSON.parse(card.dataset.pop) 21w/243c semicolon, sentence 21w, ui-budget 21w/243c 
+ 167 Ava-Headed Calico reads as Calico's cat, not Gloink 8w/51c ok 
+ 178 the grid is built before the scroll 7w/35c ok 
+ 180 (() => { return new Promise(res => { window.scrollTo(0, 0); let y = 0; const step = () => { y += 600; window.scrollTo(0, y); if (y < document.body.scrollHeight) setTimeout(step, 120); else res(); }; step(); }); })() 26w/215c semicolon, sentence 26w, ui-budget 26w/215c 
+ 187 JSON.stringify({ imgs: [...document.images].filter(i => i.complete && i.naturalWidth > 0).length, art: [...document.querySelectorAll('#cf-stage .cf-slide img')].filter(i => i.complete && i.naturalWidth > 0).length, // na 66w/650c sentence 66w, ui-budget 66w/650c 
+ 203 the carousel's art loads too 5w/28c ok 
+ 210 JSON.stringify({ collab: document.querySelectorAll('.badge.collab').length, commission: document.querySelectorAll('.badge.commission').length, }) 9w/145c ui-budget 9w/145c 
+ 214 collab badges present 3w/21c ok 
+ 215 commission badge removed 3w/24c ok 
+ 216 every card has a preview control 6w/32c ok 
+ 217 ${previewButtons} of ${c.pub + c.drive + c.nsfw} 5w/48c ok 
+ 220 (() => { const s = [...document.querySelectorAll('#cf-stage .cf-slide')]; const front = document.querySelector('#cf-stage .cf-slide.front'); const tf = front ? getComputedStyle(front).transform : 'none'; return JSON.stri 51w/524c semicolon, sentence 38w, ui-budget 51w/524c 
+ 229 coverflow builds a slide per mod with art 8w/41c ok 
+ 230 coverflow has art in its slides 6w/31c ok 
+ 231 (() => { const st = document.getElementById('cf-stage'); const mid = st.getBoundingClientRect().left + st.getBoundingClientRect().width / 2; const front = st.querySelector('.cf-slide.front'); let best = 'none'; for (cons 46w/449c semicolon, sentence 46w, ui-budget 46w/449c 
+ 244 side covers fan in 3D 5w/21c ok 
+ 245 front cover sits flat on the front plane 8w/40c ok 
+ 246 coverflow keeps far slides off-screen 5w/37c ok 
+ 247 coverflow labels every slide 4w/28c ok 
+ 251 (() => { const st = document.getElementById('cf-stage').getBoundingClientRect(); const s = document.querySelectorAll('#cf-stage .cf-slide')[${nextIdx}]; if (!s) return null; const r = s.getBoundingClientRect(); return Ma 26w/283c semicolon, sentence 26w, ui-budget 26w/283c 
+ 258 the next mod waits on the right, not the left 10w/45c ok 
+ 261 [...document.querySelectorAll('#cf-stage .cf-slide')].indexOf(document.querySelector('#cf-stage .cf-slide.front')) 7w/114c ui-budget 7w/114c 
+ 262 coverflow next advances the front slide 6w/39c ok 
+ 262 ${frontBefore} -> ${frontAfter} 2w/31c ok 
+ 265 [...document.querySelectorAll('#cf-stage .cf-slide')].indexOf(document.querySelector('#cf-stage .cf-slide.front')) 7w/114c ui-budget 7w/114c 
+ 266 coverflow prev rewinds 3w/22c ok 
+ 266 ${frontAfter} -> ${frontBack} 2w/29c ok 
+ 267 (() => { const ids = [...document.querySelectorAll('#cf-stage .cf-slide img')].map(i => i.getAttribute('src')); return ids.length - new Set(ids).size; })() 16w/155c semicolon, ui-budget 16w/155c 
+ 271 coverflow has no duplicate art 5w/30c ok 
+ 274 JSON.stringify({ label: document.getElementById('cf-toggle').getAttribute('aria-label'), icon: document.getElementById('cf-toggle').textContent.trim() }) 10w/153c ui-budget 10w/153c 
+ 277 pause control offers to pause while playing 7w/43c ok 
+ 280 JSON.stringify({ label: document.getElementById('cf-toggle').getAttribute('aria-label'), icon: document.getElementById('cf-toggle').textContent.trim(), live: document.querySelector('[data-cf-live]').textContent }) 14w/213c ui-budget 14w/213c 
+ 284 pause control flips to play 5w/27c ok 
+ 284 ${tog1.label} / ${tog1.icon} 2w/28c ok 
+ 285 pausing is announced 3w/20c ok 
+ 286 [...document.querySelectorAll('#cf-stage .cf-slide')].indexOf(document.querySelector('#cf-stage .cf-slide.front')) 7w/114c ui-budget 7w/114c 
+ tools/publish_generated_previews.py (1 string(s)) 
+ line string budget rules 
+ 57 generated GLBs and copied 4w/25c ok 
+ tools/publish_previews.mjs (5 string(s)) 
+ line string budget rules 
+ 42 no JSON chunk 3w/13c ok 
+ 100 unexpected path outside ${SRC_ROOT}: ${src} 6w/43c ok 
+ 109 ${src} -> ${dst} 2w/16c ok 
+ 118 glb ${src} -> ${dst} (dropped ${dropped.materials} materials, ${dropped.textures} textures, ${dropped.images} images, ${statSync(src).size} -> ${out.length} bytes) 15w/163c ui-budget 15w/163c 
+ 144 \ncopied ${copied} textures, stripped ${glbs} GLBs, rewrote ${rewrites} references 9w/82c ui-budget 9w/82c 
+ tools/update_preview_manifest.py (2 string(s)) 
+ line string budget rules 
+ 142 normalized channel refs: 3w/24c ok 
+ 142 | inlined 1x1 constants: 3w/24c ok 
+ tools/vpk_identity.py (2 string(s)) 
+ line string budget rules 
+ 64 archer (unreleased slot) 3w/24c ok 
+ 65 moth (unreleased slot) 3w/22c ok 
+ tools/vpk_scan_results.json (257 string(s)) 
+ 197 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 tengu_card_psd 3w/14c ok 
+ 1 tengu_mm_psd 3w/12c ok 
+ 1 tengu_psd 2w/9c ok 
+ 1 tengu_sm_psd 3w/12c ok 
+ 1 tengu_vertical_psd 3w/18c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 magician_card_critical_psd 4w/26c ok 
+ 1 magician_card_gloat_psd 4w/23c ok 
+ 1 magician_card_psd 3w/17c ok 
+ 1 magician_mm_psd 3w/15c ok 
+ 1 magician_sm_psd 3w/15c ok 
+ 1 magician_vertical_psd 3w/21c ok 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 models/heroes_wip/doorman_v2/materials/t_big hoodie_basecolor_png_bcdf73c2.vtex_c 9w/81c ui-budget 9w/81c 
+ 1 models/heroes_wip/doorman_v2/materials/t_big hoodie_basecolor_png_cd01bdb6.vtex_c 9w/81c ui-budget 9w/81c 
+ 1 models/heroes_wip/doorman_v2/materials/t_big hoodie_basecolor_png_d575de18.vtex_c 9w/81c ui-budget 9w/81c 
+ 1 models/heroes_wip/doorman_v2/materials/t_big hoodie_normalmap_png_7fd0bc1a.vtex_c 9w/81c ui-budget 9w/81c 
+ 1 README.txt 1w/10c ok 
+ 1 README.txt 1w/10c ok 
+ 1 models/heroes_wip/doorman_v2/materials/ears base color_png_620c8093.vtex_c 8w/74c ui-budget 8w/74c 
+ 1 models/heroes_wip/doorman_v2/materials/ears base color_png_ca174544.vtex_c 8w/74c ui-budget 8w/74c 
+ 1 models/heroes_wip/doorman_v2/materials/ears base color_png_ff66744c.vtex_c 8w/74c ui-budget 8w/74c 
+ 1 models/heroes_wip/doorman_v2/materials/hair emission_png_6ca7f049.vtex_c 7w/72c ok 
+ 1 models/heroes_wip/doorman_v2/materials/hair emission_png_e0236ea5.vtex_c 7w/72c ok 
+ 1 models/heroes_wip/doorman_v2/materials/hair emission_png_fcfd0c73.vtex_c 7w/72c ok 
+ 1 models/heroes_wip/doorman_v2/materials/mayu bottom moonlight reverie 1.0_png_2e4428c9.vtex_c 10w/92c ui-budget 10w/92c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu bottom moonlight reverie 1.0_png_469e0fba.vtex_c 10w/92c ui-budget 10w/92c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu bottom moonlight reverie 1.0_png_aefca591.vtex_c 10w/92c ui-budget 10w/92c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu bottom moonlight reverie 1.0_png_cc7314ad.vtex_c 10w/92c ui-budget 10w/92c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu bottom moonlight reverie 1.0_png_e01c68ba.vtex_c 10w/92c ui-budget 10w/92c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu top moonlight reverie 1.0_png_3692fd7.vtex_c 10w/88c ui-budget 10w/88c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu top moonlight reverie 1.0_png_7b5cb3c5.vtex_c 10w/89c ui-budget 10w/89c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu top moonlight reverie 1.0_png_b9cbdb72.vtex_c 10w/89c ui-budget 10w/89c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu top moonlight reverie 1.0_png_db98df86.vtex_c 10w/89c ui-budget 10w/89c 
+ 1 models/heroes_wip/doorman_v2/materials/mayu top moonlight reverie 1.0_png_f31f3ddf.vtex_c 10w/89c ui-budget 10w/89c 
+ tools/vpk_targets.json (38 string(s)) 
+ line string budget rules 
+ 1 17PvsQlhWy6js10GXtc1bRpFdnZ19nB-h 1w/33c ok 
+ 1 1K9yIfhYRrsTUhMSm7DHz9sBzpuQRzO7T 1w/33c ok 
+ 1 1UMDVM2VioPW0MxQh2JUM2AqUr56VR9Pb 1w/33c ok 
+ 1 1hlM9CRD2_gySsNIk695wf-PjrbcRhVWI 2w/33c ok 
+ 1 1HwIrHiAg0zQ05lLSZ6gPLJjtXXwpbobn 1w/33c ok 
+ 1 1iAPd8V91HkGk09VyDeTnn81Z6RIskmvZ 1w/33c ok 
+ 1 1xO9vetez0n97FlJK7kdfi535ghSL1spV 1w/33c ok 
+ 1 1WhROL9UkiY5vd0PDwlbvn6Io0rCbMh8b 1w/33c ok 
+ 1 1LivG6I1Y2I0x53ZCZ9p4sWQEnmUvH3LJ 1w/33c ok 
+ 1 1EuPKtSb4iyNfRNQ_GySC2bBJFLd3zIsg 2w/33c ok 
+ 1 1yPUKa6gJunaePFdBd8kZm9XKFawt-t9T 1w/33c ok 
+ 1 1DU_wU2p5ixOnAzYwx8gMU-kVr6QKK6mi 2w/33c ok 
+ 1 17UrGoCqa_hEo_MXso-a3jEyM72amFOF- 3w/33c ok 
+ 1 11VUuTyj4_DcKWBxc7HgrAQmVr9-XYn9g 2w/33c ok 
+ 1 1XIyL_L7TXyXtyGDq90gjT15d1dVHlu06 2w/33c ok 
+ 1 1TNal6zvD9xkIOsLz1K3A3lNiaH_vqac2 2w/33c ok 
+ 1 1lMP_r5eEN-GwvjtT8O75vfU4fDNEjnHx 2w/33c ok 
+ 1 1WAtOqduTa90tDn2HzHtdNAUrBfGTcuCY 1w/33c ok 
+ 1 1uqLnOsJUiirJ3zb4on75-9B10SngTIBB 1w/33c ok 
+ 1 1y39qRsBdLEaD9rIZel1Mea8rJtyySkzQ 1w/33c ok 
+ 1 1IOl9pTrgkmVX0OFaaxlF9YWLPiQXPBTm 1w/33c ok 
+ 1 1VHRbA75zR8uiKTMCdpeEmJsBZemkxYGk 1w/33c ok 
+ 1 16Em3TBg-TAaATdY9tlGw0MGaZH579S0W 1w/33c ok 
+ 1 16wSSIjPunzFR2SSd8Gg6GWxKKIW4Gdqp 1w/33c ok 
+ 1 1UEnyjN5VC3ojg6S2SvAg0LaR5wPP6w2D 1w/33c ok 
+ 1 1lgJr9ewEiG6WuxS3CBkhIuecfoE5EVir 1w/33c ok 
+ 1 1O3oaimO2VC752xN3t2oEKj6IGLHAr6LQ 1w/33c ok 
+ 1 1szRtfsVvt8Hnee2W95QwmeUdJdrP5zdp 1w/33c ok 
+ 1 1DBRaHeWecHVVWEnNKFQMc5zqUbrZ980S 1w/33c ok 
+ 1 1BDLOrXvymU9nl0uNpreKZ6dRu2b_jJxC 2w/33c ok 
+ 1 1MknUTW4Qk1hSUkAE0dRSTo7CYWtBqKom 1w/33c ok 
+ 1 1bDxXDM0RCtw_iWRXK_YDzTG2qWRRSa3h 3w/33c ok 
+ 1 1C5LOJTgmEzhuV3SEBCjPYaAcA2W0EcUi 1w/33c ok 
+ 1 1fNiFTZ_yuGrMrfpi_MREZ0Rl8ii93y5X 3w/33c ok 
+ 1 1i4f5CJjl6QBwMpxvJ-D_Y5IuZKf0cnrT 2w/33c ok 
+ 1 1QSMiu68dXhazkoN_TRDzzjV2agB5d_nx 3w/33c ok 
+ 1 12P_hqIwxfXdYf-0PwPToVuEuk3Hfo03h 2w/33c ok 
+ 1 1fb13U-86qILsLNRPX8V5YJWamN5cQ-hX 1w/33c ok 
+ tools/vrf_export_glb.py (15 string(s)) 
+ line string budget rules 
+ 35 Mozilla/5.0 (Windows NT 10.0; Win64; x64) 6w/41c semicolon 
+ 132 drive filename stem, e.g. sly_haze 6w/34c ok 
+ 135 skip this many featured VPKs 5w/28c ok 
+ 136 print a Pages budget for N mods 7w/31c ok 
+ 137 measured geometry size 3w/22c ok 
+ 139 game directory for resolving base-game dependencies 6w/51c ok 
+ 147 Textures are on top of that; the two mods already published average ~15 MB each. 15w/80c semicolon, ui-budget 15w/80c 
+ 162 no matching VPKs 3w/16c ok 
+ 144 %d mods x %.1f MB geometry = %.0f MB 8w/36c ok 
+ 145 GitHub Pages site limit is %.0f MB, so that is %.0f%% of it. 13w/60c ui-budget 13w/60c 
+ 155 pick one with --id, or pass --all 7w/33c ok 
+ 183 %-34s %-44s %.1f MB meshes:%d materials:%d images:%d 7w/52c ok 
+ 172 %-34s download: %s 3w/18c ok 
+ 176 %-34s no .vmdl_c in the vpk 7w/27c ok 
+ 181 %-34s export failed: %s 4w/23c ok 
+ documents
+ read by F:\Documents\portal-shell\tools\ui_prose.py · rendered 2026-11-26T03:09:01Z

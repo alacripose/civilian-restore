@@ -1,0 +1,1993 @@
+{
+ "by_state": {
+  "absent": 27,
+  "code-reference": 17,
+  "document-reference": 11,
+  "no-reference": 0
+ },
+ "catalogue": "F:\\Documents\\popit-shell\\runlogs\\driver\\secure_loop.py",
+ "digest": "blake3:584d430417ce08c00fc3d51177af34bb4d67c164f6473defed69c87f7fec49a2",
+ "driver_tools": [
+  "act.run",
+  "fs.read",
+  "fs.search",
+  "fs.write",
+  "shell.exec",
+  "task.list",
+  "test.run",
+  "tools.list"
+ ],
+ "integrations": [
+  {
+   "class": "devkit-read",
+   "id": "devkit.project.describe",
+   "missing": [
+    "project.describe"
+   ],
+   "refuses": "a project row with no pin, no register or no owning authority",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2",
+   "status": "driver-absent",
+   "tools": [
+    "project.describe"
+   ],
+   "why": "registered project identity, pinned sources, status and dependencies"
+  },
+  {
+   "class": "devkit-read",
+   "id": "devkit.ticket.read",
+   "missing": [
+    "axis.ticket"
+   ],
+   "refuses": "a missing, mismatched, expired or unauthorized ticket",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2",
+   "status": "driver-absent",
+   "tools": [
+    "axis.ticket"
+   ],
+   "why": "read a ticket and its acceptance conditions"
+  },
+  {
+   "class": "devkit-read",
+   "id": "devkit.driver.list",
+   "missing": [
+    "driver.list"
+   ],
+   "refuses": "a capability the driver never declared",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2",
+   "status": "driver-absent",
+   "tools": [
+    "driver.list"
+   ],
+   "why": "drivers, declared capabilities, attestation and current work"
+  },
+  {
+   "class": "devkit-write-request",
+   "id": "devkit.work.request",
+   "missing": [
+    "work.request"
+   ],
+   "refuses": "caller-supplied command, executable, path, shell fragment, key or grant",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2",
+   "status": "driver-absent",
+   "tools": [
+    "work.request"
+   ],
+   "why": "submit bounded intent; Axis returns the exact work ticket"
+  },
+  {
+   "class": "devkit-read",
+   "id": "devkit.work.status",
+   "missing": [
+    "work.status"
+   ],
+   "refuses": "completion by declaration; a closure without a witness",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2",
+   "status": "driver-absent",
+   "tools": [
+    "work.status"
+   ],
+   "why": "work state, outputs, refusal and postcondition"
+  },
+  {
+   "class": "devkit-read",
+   "id": "devkit.evidence.read",
+   "missing": [
+    "evidence.read"
+   ],
+   "refuses": "an unbounded read or a private record copied into public output",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2",
+   "status": "driver-absent",
+   "tools": [
+    "evidence.read"
+   ],
+   "why": "bounded read of receipt, refusal and probe records"
+  },
+  {
+   "class": "devkit-read",
+   "id": "devkit.package.inspect",
+   "missing": [
+    "package.inspect"
+   ],
+   "refuses": "unsigned, untrusted, revoked, stale, dependency-incomplete or tampered package",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2",
+   "status": "driver-absent",
+   "tools": [
+    "package.inspect"
+   ],
+   "why": "identity, dependency pins, signer, admission, audit and witness state"
+  },
+  {
+   "class": "devkit-write-request",
+   "id": "devkit.template.request",
+   "missing": [
+    "template.request"
+   ],
+   "refuses": "a template that widens its own capability set",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2",
+   "status": "driver-absent",
+   "tools": [
+    "template.request"
+   ],
+   "why": "pinned, capability-scoped generated agent template"
+  },
+  {
+   "class": "devkit-read",
+   "id": "devkit.freebuff.composer.read",
+   "missing": [
+    "composer.read"
+   ],
+   "refuses": "polling, focus change, keystroke or a screenshot digest claimed as a text read",
+   "source": "popit-shell docs/family-mcp-devkit.md section 6.2 + section 6.3",
+   "status": "driver-absent",
+   "tools": [
+    "composer.read"
+   ],
+   "why": "read the active Freebuff composer on explicit invocation"
+  },
+  {
+   "class": "authority",
+   "id": "axis-ticket",
+   "missing": [
+    "axis.state",
+    "axis.vocab",
+    "axis.ticket",
+    "axis.spend",
+    "axis.close"
+   ],
+   "refuses": "EmptyNeed, MissingEstimate, NoAtomicTask, NoTargets, PlanNotLive, BudgetExceeded, CompletionByDeclaration",
+   "source": "Debian /opt/cua-driver/tools/cua_ticket.py + probes/2026-11-29-driver-axis-ticket-surface.md",
+   "status": "driver-absent",
+   "tools": [
+    "axis.state",
+    "axis.vocab",
+    "axis.ticket",
+    "axis.spend",
+    "axis.close"
+   ],
+   "why": "every mutating act is ticketed; a model cannot self-authorize"
+  },
+  {
+   "class": "execution",
+   "id": "act-execution",
+   "missing": [],
+   "refuses": "a replay, a second act on a closed ticket or an unobserved closure",
+   "source": "Debian /opt/cua-driver/tools/cua_ticket.py + probes/2026-11-29-driver-axis-ticket-surface.md",
+   "status": "driver-declared",
+   "tools": [
+    "act.run"
+   ],
+   "why": "an act runs once under a ticket and closes on an observed postcondition"
+  },
+  {
+   "class": "identity",
+   "id": "attestation",
+   "missing": [
+    "attest.verify"
+   ],
+   "refuses": "an unknown key, a replayed nonce or a digest that does not bind the call",
+   "source": "popit-shell envelope.py: ed25519 envelope over TLS + blake3 binding, trust registry, nonce replay store",
+   "status": "driver-absent",
+   "tools": [
+    "attest.verify"
+   ],
+   "why": "the caller is admitted by dual signature, not a bearer token"
+  },
+  {
+   "class": "evidence",
+   "id": "receipt",
+   "missing": [
+    "receipt.write",
+    "receipt.verify"
+   ],
+   "refuses": "a receipt whose digest cannot be recomputed or that repeats another act",
+   "source": "/var/lib/agent/work/receipts.jsonl + civilian-restore docs/EVIDENCE-AND-ACCEPTANCE.md",
+   "status": "driver-absent",
+   "tools": [
+    "receipt.write",
+    "receipt.verify"
+   ],
+   "why": "a stage without a receipt is not held"
+  },
+  {
+   "class": "mutation",
+   "id": "source-write",
+   "missing": [],
+   "refuses": "non-CUA source/file/app/package writes and heredoc-authored records",
+   "source": "civilian-restore AGENTS.md section 3 + family-mcp-devkit.md section 6.5",
+   "status": "driver-declared",
+   "tools": [
+    "fs.write",
+    "fs.read",
+    "fs.search"
+   ],
+   "why": "no unjournaled source edit"
+  },
+  {
+   "class": "mutation",
+   "id": "host-command",
+   "missing": [],
+   "refuses": "raw root shell, arbitrary command or executable, process-name lifecycle action",
+   "source": "civilian-restore AGENTS.md section 3",
+   "status": "driver-declared",
+   "tools": [
+    "shell.exec",
+    "test.run"
+   ],
+   "why": "builds, tests and host operations run through the driver"
+  },
+  {
+   "class": "witness",
+   "id": "client-witness",
+   "missing": [
+    "client.witness"
+   ],
+   "refuses": "launchable packages with pending audit or missing client witness",
+   "source": "docs/EVIDENCE-AND-ACCEPTANCE.md section 6",
+   "status": "driver-absent",
+   "tools": [
+    "client.witness"
+   ],
+   "why": "Qt/phone witness is a separate gate from the signature"
+  },
+  {
+   "class": "store",
+   "id": "store-admission",
+   "missing": [
+    "store.admit"
+   ],
+   "refuses": "a document admitted without a game-admit ticket or read receipt",
+   "source": "secure_shell_v2 game-store fixture: game-admit ticket and read receipt",
+   "status": "driver-absent",
+   "tools": [
+    "store.admit"
+   ],
+   "why": "admission is ticketed and receipted, not a write"
+  },
+  {
+   "class": "continuity",
+   "id": "resident-memory",
+   "missing": [
+    "memory.record"
+   ],
+   "refuses": "a record that binds resident identity to a driver slot or socket",
+   "source": "docs/EVIDENCE-AND-ACCEPTANCE.md section 4",
+   "status": "driver-absent",
+   "tools": [
+    "memory.record"
+   ],
+   "why": "identity survives worker and body reassignment"
+  },
+  {
+   "class": "body",
+   "id": "body-control",
+   "missing": [
+    "hand.call",
+    "hand.observe"
+   ],
+   "refuses": "chat text claimed as a delivered action, an interrupt of the player, or a delta the server did not confirm",
+   "source": "laya-cua-agent docs/decisions/0001-control-channel.md section 4 + wayfinder-hand verbs",
+   "status": "driver-absent",
+   "tools": [
+    "hand.call",
+    "hand.observe"
+   ],
+   "why": "the typed loopback control channel (observe, goto, mine, craft, equip, use, place, attack, drop, open, container_click, close_screen, advancements, status), each verb returning an action id and a machine-checkable delta"
+  },
+  {
+   "class": "cognition",
+   "id": "decision-seam",
+   "missing": [
+    "laya.decide",
+    "question.request"
+   ],
+   "refuses": "a model answer presented as Axis authority or as a witness",
+   "source": "laya-cua-agent agent/laya_brain.py + docs/EVIDENCE-AND-ACCEPTANCE.md section 4",
+   "status": "driver-absent",
+   "tools": [
+    "laya.decide",
+    "question.request"
+   ],
+   "why": "the Laya/Von seam (source version, input, output, calibration/scope, refusal states) recorded beside the act it authorized"
+  },
+  {
+   "class": "devkit",
+   "id": "delegation",
+   "missing": [
+    "delegate.request"
+   ],
+   "refuses": "a repeated refusal with no new ticketed recovery and regression fixture",
+   "source": "civilian-restore AGENTS.md section 6 (bounded delegation)",
+   "status": "driver-absent",
+   "tools": [
+    "delegate.request",
+    "task.list"
+   ],
+   "why": "child agents return packets; they do not bypass the owner queue"
+  }
+ ],
+ "projects_absent": [
+  "agent_god_build",
+  "civ_target",
+  "ala-system",
+  "alacripose-landing",
+  "AWA3D",
+  "brass-meridian",
+  "bspt",
+  "civilian-restore",
+  "deadlock-classic",
+  "income-engine",
+  "laya-cua-agent",
+  "mako-ios6",
+  "mc3-client13",
+  "minidoc",
+  "popit-blender",
+  "popit-shell",
+  "portal-shell",
+  "stripe",
+  "wayfinder-hand",
+  "Reduced_CSDK_10_F",
+  "goose-work",
+  "gpui-probe",
+  "mods",
+  "planet-shploingus",
+  "shploingus",
+  "shploingus-game",
+  "shploingus-mod-sources"
+ ],
+ "projects_present": 28,
+ "projects_scanned": 55,
+ "rows": [
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "agent_god_build",
+   "root": "F:agent_god_build",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "civ_target",
+   "root": "F:civ_target",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "ala-system",
+   "root": "F:Documents\\ala-system",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "alacripose-landing",
+   "root": "F:Documents\\alacripose-landing",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "AWA3D",
+   "root": "F:Documents\\AWA3D",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "brass-meridian",
+   "root": "F:Documents\\brass-meridian",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "bspt",
+   "root": "F:Documents\\bspt",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "civilian-restore",
+   "root": "F:Documents\\civilian-restore",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "deadlock-classic",
+   "root": "F:Documents\\deadlock-classic",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "income-engine",
+   "root": "F:Documents\\income-engine",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "laya-cua-agent",
+   "root": "F:Documents\\laya-cua-agent",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "mako-ios6",
+   "root": "F:Documents\\mako-ios6",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "mc3-client13",
+   "root": "F:Documents\\mc3-client13",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "minidoc",
+   "root": "F:Documents\\minidoc",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "popit-blender",
+   "root": "F:Documents\\popit-blender",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "popit-shell",
+   "root": "F:Documents\\popit-shell",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "portal-shell",
+   "root": "F:Documents\\portal-shell",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "stripe",
+   "root": "F:Documents\\stripe",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "wayfinder-hand",
+   "root": "F:Documents\\wayfinder-hand",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "Reduced_CSDK_10_F",
+   "root": "F:Downloaded Files\\Reduced CSDK 10",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "goose-work",
+   "root": "F:goose-work",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "gpui-probe",
+   "root": "F:gpui-probe",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "mods",
+   "root": "F:mods",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "planet-shploingus",
+   "root": "F:planet-shploingus",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "shploingus",
+   "root": "F:shploingus",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "shploingus-game",
+   "root": "F:shploingus-game",
+   "state": "absent"
+  },
+  {
+   "code_files": 0,
+   "files": {},
+   "hits": {},
+   "project": "shploingus-mod-sources",
+   "root": "F:shploingus-mod-sources",
+   "state": "absent"
+  },
+  {
+   "code_files": 72,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\gun_rem_axis.sh",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\GOD_AGENTS.md",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\AGENTS.md"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\agents_axis.py",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\rules\\2026-11-20-prose-readable-agents.md",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\planet-axis\\src\\lib.rs"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\gun_rem_axis.sh",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\scratch-capabilities.sh",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\planet-gate\\src\\subject.rs"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\scratch-self-voice.sh",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\scratch-probe-served.sh",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\scratch-capabilities.sh"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\agents_axis.py",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\rules\\2026-11-20-family-ui-and-prose.md",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\GOD_AGENTS.md"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\gun_rem_voice.py",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\gun_rem_axis.sh",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\scratch-self-voice.sh"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\laya.rs",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\GOD_AGENTS.md",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\AXIS-MODULE.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\restore_agents.py",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\family_rules.py",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\agents_split.py"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\gun_rem_axis.sh",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\tools\\agents_axis.py",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\scratch-capabilities.sh"
+    ],
+    "von": [
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\planet-von-spike\\src\\main.rs",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\reference\\planet-gate\\src\\subject.rs",
+     "C:\\Users\\ala\\Documents\\agent_god_files\\civ_logic\\src\\von.rs"
+    ]
+   },
+   "hits": {
+    "attest": 37,
+    "axis": 39,
+    "capability": 203,
+    "civilian": 1752,
+    "cua": 18,
+    "driver": 71,
+    "laya": 27,
+    "receipt": 123,
+    "ticket": 1089,
+    "von": 16
+   },
+   "project": "agent_god_files",
+   "root": "C:\\Users\\ala\\Documents\\agent_god_files",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 109,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\src\\verbs.mjs",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\src\\main.mjs",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\src\\frame.mjs"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\src\\axis.mjs",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\README.md",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\main\\java\\dev\\ensouled\\mind\\AuthorityFactory.java"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\src\\body.mjs",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\README.md",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\prose_compile.py"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\src\\axis.mjs",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\prove-ingest.mjs",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\probe-training.mjs"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\main\\java\\dev\\ensouled\\surface\\SurfaceStream.java",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\main\\java\\dev\\ensouled\\core\\ObservationPackage.java",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\main\\java\\dev\\ensouled\\body\\PlayerMotor.java"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\test\\java\\dev\\ensouled\\selftest\\SelfTestDriver.java",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\main\\java\\dev\\ensouled\\core\\ObservationPackage.java",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\CHECKPOINT.md"
+    ],
+    "evidence-class": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\docs\\V9_FINDINGS.md",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\docs\\persistent_city_builder_tower_defense_design_analysis_v9.md",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\docs\\persistent_city_builder_tower_defense_design_analysis_v5.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\main\\java\\dev\\ensouled\\surface\\SurfaceStream.java",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\main\\java\\dev\\ensouled\\surface\\SurfaceDocument.java",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\src\\main\\java\\dev\\ensouled\\surface\\ServedPayload.java"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\WORLD-ADAPTER.md",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\src\\axis.mjs",
+     "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype\\tools\\residents\\prove-ingest.mjs"
+    ]
+   },
+   "hits": {
+    "attest": 121,
+    "axis": 117,
+    "capability": 260,
+    "civilian": 117,
+    "cua": 161,
+    "driver": 11,
+    "evidence-class": 10,
+    "laya": 2,
+    "receipt": 97,
+    "ticket": 611
+   },
+   "project": "ala_civ_bots_prototype",
+   "root": "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 77,
+   "files": {
+    "axis": [
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\history\\AGENTS.previous.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\history\\AGENTS.full.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\agents-axis.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\shell-seam.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-shell\\shell\\place.go",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-shell\\shell\\draw.go"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-designer\\src\\session.rs",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-designer\\src\\screen.rs",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-designer\\src\\lib.rs"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\calibration.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-von\\src\\lib.rs",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-von\\examples\\compare_instruments.rs"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\shell-seam.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\history\\AGENTS.previous.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\history\\AGENTS.full.md"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\history\\AGENTS.full.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\agents-axis.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-mcp\\tests\\door.rs"
+    ],
+    "von": [
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\docs\\calibration.md",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-von\\src\\lib.rs",
+     "C:\\Users\\ala\\Documents\\ala_package_designer\\crates\\foundry-von\\examples\\compare_instruments.rs"
+    ]
+   },
+   "hits": {
+    "axis": 29,
+    "capability": 197,
+    "civilian": 35,
+    "laya": 46,
+    "receipt": 166,
+    "ticket": 169,
+    "von": 42
+   },
+   "project": "ala_package_designer",
+   "root": "C:\\Users\\ala\\Documents\\ala_package_designer",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 75,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\deadlock_reference.py"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\AGENTS.md",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\docs\\history\\AGENTS.previous.md",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\docs\\history\\AGENTS.full.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\gate.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tickets\\TICKET-0028-fog-fluid-1-32.md",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tickets\\TICKET-0025-cloud-motion.md"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\AGENTS.md"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\selfcontain.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\gate.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\corpus_live_receipt.py"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\selfcontain.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\gate.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\corpus_live_receipt.py"
+    ],
+    "evidence-class": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tickets\\TICKET-0008-seed-worldgen.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\world_ref.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\worldgen_parity.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\worldgen_noise_parity.py"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\gate.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\deadlock_netchan.py",
+     "C:\\Users\\ala\\Documents\\db-mc-indev\\tools\\deadlock_dedicated.py"
+    ]
+   },
+   "hits": {
+    "attest": 6,
+    "axis": 5,
+    "capability": 71,
+    "civilian": 7,
+    "cua": 36,
+    "driver": 25,
+    "evidence-class": 1,
+    "laya": 2,
+    "receipt": 1648,
+    "ticket": 214
+   },
+   "project": "db-mc-indev",
+   "root": "C:\\Users\\ala\\Documents\\db-mc-indev",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 155,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\scratch\\notation-ide\\tools\\axis_push.sh",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\logs\\session-archive\\owner-words\\modern-shploingus-package-designer--542b9415.md"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\tail_release_pack.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\tail_proof.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\shiv_merge_proof.py"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\addon_boundary.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\project.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\effort_refusals.py"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tickets\\TICKET-0036-openshell-popit-pinned-baseline.md",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tickets\\TICKET-0002-workbench-axis-retarget.md",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\logs\\session-archive\\REPORT@2026-11-21-f-drive-copy.md"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tickets\\TICKET-0036-openshell-popit-pinned-baseline.md",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\cua_ingest_profile.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\popit_apps\\agent_toast\\window.py"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\skeleton_order_match.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\shiv_perclip_build.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tickets\\TICKET-0029-tail-tiles-import-blind-spots.md"
+    ],
+    "hypergrill": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\logs\\session-archive\\owner-words\\subvoxel-octree-light-sampling-fix--6a16cfd2.md",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\logs\\session-archive\\owner-words\\rendering-bug-fix-using-new-version--62d5e768.md",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\logs\\session-archive\\owner-words\\modern-shploingus-package-designer--542b9415.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\logs\\session-archive\\owner-words\\subvoxel-octree-light-sampling-fix--6a16cfd2.md",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\docs\\history\\AGENTS.previous.md",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\docs\\history\\AGENTS.full.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\work_record.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\vpk_tracker.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\vpk_parity.py"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\tail_proof.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\shiv_merge_proof.py",
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\tools\\agents_audit.py"
+    ],
+    "von": [
+     "C:\\Users\\ala\\Documents\\deadlock-model-forge\\logs\\session-archive\\owner-words\\patch-baselines-with-axis-crate--0b1de3f9.md"
+    ]
+   },
+   "hits": {
+    "attest": 5,
+    "axis": 80,
+    "capability": 93,
+    "civilian": 102,
+    "cua": 25,
+    "driver": 34,
+    "hypergrill": 4,
+    "laya": 6,
+    "receipt": 1087,
+    "ticket": 141,
+    "von": 1
+   },
+   "project": "deadlock-model-forge",
+   "root": "C:\\Users\\ala\\Documents\\deadlock-model-forge",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 23,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\tools\\surface_receiver.py",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\schema\\README.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\README.md"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\research\\2026-10-30-project-census.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\INVENTORY.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\history\\AGENTS.previous.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\tools\\tests\\test_surface_receiver.py",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\tools\\tests\\test_project_surface.py",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\tools\\surface_receiver.py"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\schema\\README.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\README.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\research\\2026-10-30-project-census.md"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\MCP-SURFACE.md"
+    ],
+    "hypergrill": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\COVERAGE.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\research\\2026-10-30-project-census.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\INVENTORY.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\COVERAGE.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\tools\\tests\\test_surface_receiver.py",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\tools\\surface_receiver.py",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\tools\\port\\test\\mount.test.mjs"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\patches\\PATCH-014-the-openlock-motd-addon.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\patches\\PATCH-013-the-addon-store.md",
+     "C:\\Users\\ala\\Documents\\dl-enclave\\patches\\PATCH-012-the-shell-regions.md"
+    ],
+    "von": [
+     "C:\\Users\\ala\\Documents\\dl-enclave\\docs\\COVERAGE.md"
+    ]
+   },
+   "hits": {
+    "attest": 54,
+    "axis": 19,
+    "capability": 88,
+    "civilian": 64,
+    "driver": 2,
+    "hypergrill": 2,
+    "laya": 12,
+    "receipt": 151,
+    "ticket": 66,
+    "von": 1
+   },
+   "project": "dl-enclave",
+   "root": "C:\\Users\\ala\\Documents\\dl-enclave",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "C:\\Users\\ala\\Documents\\one-lane\\AGENTS.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\one-lane\\AGENTS.md"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\one-lane\\AGENTS.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\one-lane\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\one-lane\\AGENTS.md"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\one-lane\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "one-lane",
+   "root": "C:\\Users\\ala\\Documents\\one-lane",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 38,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\package_envelope.py",
+     "C:\\Users\\ala\\Documents\\openlock\\examples\\cua-client\\src\\app.js",
+     "C:\\Users\\ala\\Documents\\openlock\\docs\\PACKAGE-FORMATS.md"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\landing.py",
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\axis_witness.py",
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\axis_civilians.py"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\openlock\\workspace\\kb\\THREAT_MODEL.md",
+     "C:\\Users\\ala\\Documents\\openlock\\workspace\\kb\\entities\\client_shell_ui.md",
+     "C:\\Users\\ala\\Documents\\openlock\\workspace\\kb\\entities\\addon_delivery_client.md"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\landing.py",
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\axis_witness.py",
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\axis_civilians.py"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\axis_civilians.py",
+     "C:\\Users\\ala\\Documents\\openlock\\README.md",
+     "C:\\Users\\ala\\Documents\\openlock\\examples\\cua-client\\src\\app.js"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\refresh_installs.py",
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\parity_check.py",
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\installer_pair.py"
+    ],
+    "hypergrill": [
+     "C:\\Users\\ala\\Documents\\openlock\\docs\\UI-PASS.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\openlock\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\tests\\packagetests\\Program.cs",
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\popit_parity.py",
+     "C:\\Users\\ala\\Documents\\openlock\\tools\\pin_baseline.py"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\openlock\\README.md",
+     "C:\\Users\\ala\\Documents\\openlock\\examples\\cua-client\\src\\app.js",
+     "C:\\Users\\ala\\Documents\\openlock\\docs\\UI-PASS.md"
+    ]
+   },
+   "hits": {
+    "attest": 11,
+    "axis": 19,
+    "capability": 31,
+    "civilian": 74,
+    "cua": 16,
+    "driver": 63,
+    "hypergrill": 1,
+    "laya": 2,
+    "receipt": 55,
+    "ticket": 41
+   },
+   "project": "openlock",
+   "root": "C:\\Users\\ala\\Documents\\openlock",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 199,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\proto.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\driver_surface.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\driver_fleet_conformance.py"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\inventory.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\README.md",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\logs\\cellular-scheduler.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\proto.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\mount_host.js",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\inventory.py"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\proto.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\inventory.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\driver_conformance.py"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\proto.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\inventory.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\family_search.py"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\proto.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\mdmp_stack.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\inventory.py"
+    ],
+    "evidence-class": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\docs\\persistent_city_builder_tower_defense_design_analysis_v9.md"
+    ],
+    "hypergrill": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\README.md",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\logs\\cellular-scheduler.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\family_search.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\proto.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\inventory.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\family_search.py"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\proto.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\inventory.py",
+     "C:\\Users\\ala\\Documents\\openlock_modern\\tools\\driver_conformance.py"
+    ]
+   },
+   "hits": {
+    "attest": 64,
+    "axis": 110,
+    "capability": 306,
+    "civilian": 400,
+    "cua": 335,
+    "driver": 580,
+    "evidence-class": 1,
+    "hypergrill": 4,
+    "laya": 3,
+    "receipt": 683,
+    "ticket": 157
+   },
+   "project": "openlock_modern",
+   "root": "C:\\Users\\ala\\Documents\\openlock_modern",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 1,
+   "files": {
+    "axis": [
+     "C:\\Users\\ala\\Documents\\portal_shell\\internal\\shell\\compose.go",
+     "C:\\Users\\ala\\Documents\\portal_shell\\AGENTS.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\portal_shell\\AGENTS.md"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\portal_shell\\AGENTS.md"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\portal_shell\\logs\\evidence\\2026-11-21-build-plan.md"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\portal_shell\\iot-enterprise-shell-launcher.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\portal_shell\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\portal_shell\\logs\\evidence\\2026-11-21-render-sweep-round-2.md",
+     "C:\\Users\\ala\\Documents\\portal_shell\\AGENTS.md"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\portal_shell\\logs\\evidence\\2026-11-21-question-protocol-sweep.md",
+     "C:\\Users\\ala\\Documents\\portal_shell\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 11,
+    "capability": 1,
+    "civilian": 7,
+    "cua": 1,
+    "driver": 1,
+    "laya": 2,
+    "receipt": 2,
+    "ticket": 3
+   },
+   "project": "portal_shell",
+   "root": "C:\\Users\\ala\\Documents\\portal_shell",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 177,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\e2e\\cua-client.e2e.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-stars.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-scale.mjs"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-stars.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-scale.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-port.mjs"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\surface.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\civilians.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\e2e\\cua-client.e2e.mjs"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\star.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\civilians.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\e2e\\cua-client.e2e.mjs"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\e2e\\cua-client.e2e.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-stars.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-scale.mjs"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\e2e\\cua-client.e2e.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-stars.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-scale.mjs"
+    ],
+    "hypergrill": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\server\\ledger.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\docs\\SELECTIONS.md",
+     "C:\\Users\\ala\\Documents\\secure-shell\\docs\\LEDGER.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\docs\\FORMAT-SOURCES-AUDIT.md",
+     "C:\\Users\\ala\\Documents\\secure-shell\\docs\\FIRST-TEN-HOURS.md",
+     "C:\\Users\\ala\\Documents\\secure-shell\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\store.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\served.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\patch.mjs"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\star.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\port\\civilians.mjs",
+     "C:\\Users\\ala\\Documents\\secure-shell\\tools\\axis-stars.mjs"
+    ],
+    "von": [
+     "C:\\Users\\ala\\Documents\\secure-shell\\docs\\PLAN.md",
+     "C:\\Users\\ala\\Documents\\secure-shell\\docs\\FORMAT-SOURCES-AUDIT.md",
+     "C:\\Users\\ala\\Documents\\secure-shell\\docs\\FIRST-TEN-HOURS.md"
+    ]
+   },
+   "hits": {
+    "attest": 100,
+    "axis": 56,
+    "capability": 152,
+    "civilian": 219,
+    "cua": 57,
+    "driver": 442,
+    "hypergrill": 8,
+    "laya": 6,
+    "receipt": 194,
+    "ticket": 294,
+    "von": 3
+   },
+   "project": "secure-shell",
+   "root": "C:\\Users\\ala\\Documents\\secure-shell",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 69,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\scan_drives_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\cua_training.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tests\\game\\run_cases.py"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\scan_drives_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\cua_training.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tests\\game\\run_cases.py"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\restore_drill.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\mongo_setup.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\cua_training.py"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\scan_drives_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\cua_training.py"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\scan_drives_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_resolver.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_reaudit.py"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\scan_drives_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_resolver.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_reaudit.py"
+    ],
+    "hypergrill": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\scan_drives_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_resolver.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_reaudit.py"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\impl\\game\\admission.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\docs\\secure-shell-audit\\cua_driver_reaudit_synthesis.md",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\scan_drives_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_resolver.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_reaudit.py"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\scan_drives_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\hypergrill_reaudit.py",
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\tools\\handoff_ratchet.py"
+    ],
+    "von": [
+     "C:\\Users\\ala\\Documents\\secure_shell_v2\\impl\\game\\admission.py"
+    ]
+   },
+   "hits": {
+    "attest": 27,
+    "axis": 165,
+    "capability": 130,
+    "civilian": 553,
+    "cua": 234,
+    "driver": 336,
+    "hypergrill": 149,
+    "laya": 5,
+    "receipt": 431,
+    "ticket": 688,
+    "von": 1
+   },
+   "project": "secure_shell_v2",
+   "root": "C:\\Users\\ala\\Documents\\secure_shell_v2",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 310,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-078-the-tree-that-carries-its-own-origin.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-062-axis-integrity-proof-of-work.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-043-the-tree-is-the-first-mob.md"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\upstream\\INDEX-001-the-corpus-consumed.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-062-axis-integrity-proof-of-work.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-045-the-balance-census.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\RUST_PORTING_RECOVERY_PROMPT_V2.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-074-the-compression-pass-folders-indexed-emit-root-declared-and-axis-layer-landed.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-062-axis-integrity-proof-of-work.md"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-044-the-authority-layer.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-043-the-tree-is-the-first-mob.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-042-the-axis-layers-and-the-api-scrubber.md"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-088-the-boot-that-measures-while-it-sets-up.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-053-the-upload-that-was-paying-for-its-own-buffer.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-042-the-axis-layers-and-the-api-scrubber.md"
+    ],
+    "evidence-class": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\RUST_PORTING_RECOVERY_PROMPT_V2.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-011-honest-host-process-evidence.md"
+    ],
+    "hypergrill": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\README.new.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\upstream\\INDEX-001-the-corpus-consumed.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-037-the-placement-join-every-line-s-place.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\RUST_PORTING_RECOVERY_PROMPT_V2.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\README.new.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-042-the-axis-layers-and-the-api-scrubber.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-044-the-authority-layer.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-043-the-tree-is-the-first-mob.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-042-the-axis-layers-and-the-api-scrubber.md"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\RUST_PORTING_RECOVERY_PROMPT_V2.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\refusal_timeline.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\README.new.md"
+    ],
+    "von": [
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\upstream\\INDEX-001-the-corpus-consumed.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-061-the-record-that-compiles-into-recipes.md",
+     "C:\\Users\\ala\\Documents\\shploingus-clean\\patches\\PATCH-023-the-ballot-and-the-von-classifier.md"
+    ]
+   },
+   "hits": {
+    "attest": 60,
+    "axis": 592,
+    "capability": 283,
+    "civilian": 354,
+    "driver": 174,
+    "evidence-class": 2,
+    "hypergrill": 187,
+    "laya": 166,
+    "receipt": 834,
+    "ticket": 2232,
+    "von": 43
+   },
+   "project": "shploingus-clean",
+   "root": "C:\\Users\\ala\\Documents\\shploingus-clean",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "C:\\Users\\ala\\Documents\\soul-lens\\AGENTS.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\soul-lens\\AGENTS.md"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\soul-lens\\AGENTS.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\soul-lens\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\soul-lens\\AGENTS.md"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\soul-lens\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "soul-lens",
+   "root": "C:\\Users\\ala\\Documents\\soul-lens",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 40,
+   "files": {
+    "attest": [
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0029-frame-mount.md"
+    ],
+    "axis": [
+     "C:\\Users\\ala\\Documents\\testport1\\tools\\port_gate.py",
+     "C:\\Users\\ala\\Documents\\testport1\\patches\\baselines\\PATCH-0006-abstract-mcp-cua-axis.md",
+     "C:\\Users\\ala\\Documents\\testport1\\docs\\SWF_CELL_PACKAGE_IMPLEMENTATION_PLAN_v3.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0011-cell-program-proposal.md",
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0009-cell-model.md",
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0007-rulings.md"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Documents\\testport1\\reports\\unit-0090-family-prior-art.md",
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0093-commit-the-docs-tree.md",
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0085-mission-frontier-questions-and-proposals.md"
+    ],
+    "cua": [
+     "C:\\Users\\ala\\Documents\\testport1\\tools\\port_gate.py",
+     "C:\\Users\\ala\\Documents\\testport1\\reports\\unit-0090-family-prior-art.md",
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0085-mission-frontier-questions-and-proposals.md"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Documents\\testport1\\tools\\port_gate.py",
+     "C:\\Users\\ala\\Documents\\testport1\\reports\\unit-0090-family-prior-art.md",
+     "C:\\Users\\ala\\Documents\\testport1\\reports\\unit-0087-log-liveness-refusal.md"
+    ],
+    "hypergrill": [
+     "C:\\Users\\ala\\Documents\\testport1\\docs\\secure-shell-audit\\secure_shell_synthesis.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Documents\\testport1\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0013-transport-proposal.md",
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0007-rulings.md",
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0006-plan-errata.md"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Documents\\testport1\\tools\\port_gate.py",
+     "C:\\Users\\ala\\Documents\\testport1\\tools\\health.py",
+     "C:\\Users\\ala\\Documents\\testport1\\tickets\\TICKET-0018-duplicate-reader.md"
+    ]
+   },
+   "hits": {
+    "attest": 1,
+    "axis": 178,
+    "capability": 227,
+    "civilian": 408,
+    "cua": 179,
+    "driver": 90,
+    "hypergrill": 13,
+    "laya": 2,
+    "receipt": 208,
+    "ticket": 596
+   },
+   "project": "testport1",
+   "root": "C:\\Users\\ala\\Documents\\testport1",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 2,
+   "files": {
+    "axis": [
+     "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main\\AGENTS.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main\\MODEL_TRAINING_DESIGN.md",
+     "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main\\astra_effort.py",
+     "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main\\AGENTS.md"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main\\AGENTS.md"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main\\AGENTS.md"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 5,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "AWSO_BSPT-main",
+   "root": "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 5,
+   "files": {
+    "axis": [
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\AGENTS.md"
+    ],
+    "capability": [
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\AGENTS.md",
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\content\\citadel_addons\\proto\\panorama\\scripts\\proto_boot.js",
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\content\\citadel_addons\\openlock_boot_vpk\\panorama\\scripts\\openlock_shell.js"
+    ],
+    "civilian": [
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\content\\citadel_addons\\proto\\panorama\\scripts\\sim.js",
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\AGENTS.md"
+    ],
+    "driver": [
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\content\\citadel_addons\\openlock_boot_vpk\\panorama\\scripts\\openlock_shell.js"
+    ],
+    "laya": [
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\AGENTS.md"
+    ],
+    "receipt": [
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\AGENTS.md"
+    ],
+    "ticket": [
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\content\\citadel_addons\\openlock_boot_vpk\\panorama\\scripts\\openlock_layout.js",
+     "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 8,
+    "civilian": 13,
+    "driver": 1,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 3
+   },
+   "project": "Reduced_CSDK_13",
+   "root": "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Documents\\citadel_compiler\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Documents\\citadel_compiler\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Documents\\citadel_compiler\\AGENTS.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Documents\\citadel_compiler\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Documents\\citadel_compiler\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Documents\\citadel_compiler\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "citadel_compiler",
+   "root": "D:\\Users\\alacrity\\Documents\\citadel_compiler",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\AGENTS.md"
+    ],
+    "driver": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\game\\citadel\\cvarlist.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "driver": 1,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "Project8_Staging",
+   "root": "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 5,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\AGENTS.md",
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\content\\citadel_addons\\server\\panorama\\scripts\\openlock_shell.js",
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\content\\citadel_addons\\openlock_ui\\panorama\\scripts\\openlock_shell.js"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\AGENTS.md"
+    ],
+    "driver": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\content\\citadel_addons\\server\\panorama\\scripts\\openlock_popit.js",
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\content\\citadel_addons\\openlock_ui\\panorama\\scripts\\openlock_shell.js"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\content\\citadel_addons\\openlock_ui\\panorama\\scripts\\openlock_layout.js",
+     "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 3,
+    "civilian": 7,
+    "driver": 2,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 3
+   },
+   "project": "Reduced_CSDK_10_Staging",
+   "root": "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10",
+   "state": "code-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core\\AGENTS.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "open_deadlock_core_10_D",
+   "root": "D:\\Users\\alacrity\\Documents\\open_deadlock_core",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core11\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core11\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core11\\AGENTS.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core11\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core11\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Documents\\open_deadlock_core11\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "open_deadlock_core_11_D",
+   "root": "D:\\Users\\alacrity\\Documents\\open_deadlock_core11",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Documents\\Reduced CSDK 10\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Documents\\Reduced CSDK 10\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Documents\\Reduced CSDK 10\\AGENTS.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Documents\\Reduced CSDK 10\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Documents\\Reduced CSDK 10\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Documents\\Reduced CSDK 10\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "Reduced_CSDK_10_D",
+   "root": "D:\\Users\\alacrity\\Documents\\Reduced CSDK 10",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Documents\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Documents\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Documents\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Documents\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Documents\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Documents\\Reduced_CSDK_12\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "Reduced_CSDK_12_D",
+   "root": "D:\\Users\\alacrity\\Documents\\Reduced_CSDK_12",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Downloads\\citadel_lua\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Downloads\\citadel_lua\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Downloads\\citadel_lua\\AGENTS.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Downloads\\citadel_lua\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Downloads\\citadel_lua\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Downloads\\citadel_lua\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "citadel_lua",
+   "root": "D:\\Users\\alacrity\\Downloads\\citadel_lua",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Downloads\\Community SDK 11\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Downloads\\Community SDK 11\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Downloads\\Community SDK 11\\AGENTS.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Downloads\\Community SDK 11\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Downloads\\Community SDK 11\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Downloads\\Community SDK 11\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "Community_SDK_11",
+   "root": "D:\\Users\\alacrity\\Downloads\\Community SDK 11",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 0,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Downloads\\Deadlock Compiler Assistant Tool\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Downloads\\Deadlock Compiler Assistant Tool\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Downloads\\Deadlock Compiler Assistant Tool\\AGENTS.md"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Downloads\\Deadlock Compiler Assistant Tool\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Downloads\\Deadlock Compiler Assistant Tool\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Downloads\\Deadlock Compiler Assistant Tool\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 1,
+    "civilian": 7,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 2
+   },
+   "project": "Deadlock_Compiler_Assistant",
+   "root": "D:\\Users\\alacrity\\Downloads\\Deadlock Compiler Assistant Tool",
+   "state": "document-reference"
+  },
+  {
+   "code_files": 4,
+   "files": {
+    "axis": [
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "capability": [
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\content\\citadel_addons\\openlock_ui\\panorama\\scripts\\openlock_shell.js",
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "civilian": [
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "driver": [
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\deadworks_feasibility\\anim_tools_census.py",
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\content\\citadel_addons\\openlock_ui\\panorama\\scripts\\openlock_shell.js"
+    ],
+    "laya": [
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "receipt": [
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\AGENTS.md"
+    ],
+    "ticket": [
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\content\\citadel_addons\\openlock_ui\\panorama\\scripts\\openlock_layout.js",
+     "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12\\AGENTS.md"
+    ]
+   },
+   "hits": {
+    "axis": 1,
+    "capability": 2,
+    "civilian": 7,
+    "driver": 2,
+    "laya": 2,
+    "receipt": 1,
+    "ticket": 3
+   },
+   "project": "Reduced_CSDK_12_Downloads",
+   "root": "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12",
+   "state": "code-reference"
+  }
+ ],
+ "schema": "civilian-restore.cua-integration-sweep/1",
+ "terms": [
+  "attest",
+  "axis",
+  "capability",
+  "civilian",
+  "cua",
+  "devkit",
+  "driver",
+  "evidence-class",
+  "hypergrill",
+  "laya",
+  "receipt",
+  "ticket",
+  "von"
+ ]
+}

@@ -1,0 +1,1657 @@
+{
+  "at": "2026-12-01T07:47:25+00:00",
+  "digest": "blake3:f7d9536b42c416b6029bd1ef013b045f0a037ee6ddbb4bc163a188d89516ad27",
+  "owner_rulings": [
+    "OWNER-RULINGS.md"
+  ],
+  "planner_ruling_present": 55,
+  "projects": 55,
+  "questioning_lineage": true,
+  "registers": {
+    "block_digest": "blake3:a5bfccd60184bd12bfe4a6bd0804bc73c35a27e0ede53a265f702bca4e37ba1a",
+    "docs/FAMILY-PROJECT-AUDIT.md": "blake3:67ef45c9a572c080844d0a708ac8714d925ba2b880989f069a162e5f40a31e62",
+    "docs/family-projects.json": "blake3:507ce18bd74d6261aa95d6b595633590d461dd14e4320c48ccd5cf7a71f0b09b",
+    "projects": 55
+  },
+  "rows": [
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "agent_god_build",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/agent_god_build",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "civ_target",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/civ_target",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. The one principle everything else derives from",
+        "## 2. Non-negotiable security rules"
+      ],
+      "dirty": true,
+      "docs": [
+        "agents-axis.md",
+        "architecture.md",
+        "data-flow.md",
+        "domain-glossary.md",
+        "threat-model.md"
+      ],
+      "docs_count": 5,
+      "ledgers": {},
+      "name": "ala-system",
+      "pin": "2e72b3405d0e235597e8b3d5aacb5793d7dde115",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/ala-system",
+      "security_checks": [],
+      "signing": [
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": false,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "alacripose-landing",
+      "pin": "624ef231eb0301ad37b4e1ce4c8371459b9f9980",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/alacripose-landing",
+      "security_checks": [],
+      "signing": [
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## The product",
+        "## Required: use the operator's installed skills \u2014 aggressively",
+        "## Quality & security gates (installed skills \u2014 use them constantly)"
+      ],
+      "dirty": true,
+      "docs": [
+        "adult_features.md",
+        "agents-axis.md",
+        "voice.md"
+      ],
+      "docs_count": 3,
+      "ledgers": {},
+      "name": "AWA3D",
+      "pin": "c915fbe5869bc0337d67eadcdaf9e6dafcac355c",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/AWA3D",
+      "security_checks": [],
+      "signing": [
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. Evidence before claims",
+        "## 2. Tickets, then code",
+        "## 3. Ledgers are append-only",
+        "## 4. Two-second prose",
+        "## 5. Refusals are part of the product",
+        "## 6. Game invariants",
+        "## 7. Paths",
+        "## 8. Mission resume",
+        "## 9. When a check fails",
+        "## 2026-11-20 \u2014 agents files stay readable, and the judge reads the archive"
+      ],
+      "dirty": false,
+      "docs": [
+        "ARCHITECTURE.md",
+        "DESIGN.md",
+        "FORKS-6.0.md",
+        "LEDGERS.md",
+        "MISSION.md",
+        "PROSE.md",
+        "QUESTIONS-6.0.md",
+        "RECONCILIATION.md",
+        "REFUSALS.md",
+        "ROADMAP.md",
+        "SCOPE.md",
+        "agents-axis.md"
+      ],
+      "docs_count": 12,
+      "ledgers": {
+        "ledger": 7
+      },
+      "name": "brass-meridian",
+      "pin": "9c221e3dc544d84e800aa9f713ef5aaa60a525f3",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/brass-meridian",
+      "security_checks": [],
+      "signing": [
+        "ed25519",
+        "gpg",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 2026-11-20 \u2014 family UI, logic and prose rules",
+        "## 2026-11-20 \u2014 agents files stay readable, and the judge reads the archive",
+        "## 2026-11-20 \u2014 evidence is superseded, and every gap is a ticket"
+      ],
+      "dirty": null,
+      "docs": [
+        "# Implementation Plan \u2014 Portable Offline Pi + Ollama + TokenRouter\u2026.md",
+        "AGENT.md",
+        "Business Autonomy System.md",
+        "MAIN.md",
+        "MSW \u2014 the kernel.md",
+        "Purpose.md",
+        "agents-axis.md"
+      ],
+      "docs_count": 7,
+      "ledgers": {},
+      "name": "bspt",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/bspt",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. Repository role",
+        "## 2. Bootstrap before work",
+        "## 3. Work authority",
+        "## 4. One civilian, many execution contexts",
+        "## 5. Evidence and integration discipline"
+      ],
+      "dirty": true,
+      "docs": [
+        "ARCHITECTURE.md",
+        "CURRENT-EVIDENCE.md",
+        "EVIDENCE-AND-ACCEPTANCE.md",
+        "FAMILY-CSDK-CHECKOUTS.md",
+        "FAMILY-FIXTURE-COVERAGE.md",
+        "FAMILY-PROJECT-AUDIT.md",
+        "FREEBUFF-PROJECT-INVENTORY.md",
+        "GAME-LEARNING-AUDIT.md",
+        "GAME-LEARNING-MEASUREMENT.md",
+        "HANDOFF-2026-11-30-debian-freebuff.md",
+        "OWNER-RULINGS.md",
+        "PROJECT-OWNERSHIP.md"
+      ],
+      "docs_count": 28,
+      "ledgers": {
+        "logs/authority": 46,
+        "logs/records": 3
+      },
+      "name": "civilian-restore",
+      "pin": null,
+      "probes": [
+        "2026-11-29-axis-implementation-sweep.md",
+        "2026-11-29-civilian-scope-sweep.md",
+        "2026-11-29-civilian-work-independent-of-game.md",
+        "2026-11-29-deadlock-classic-scratch-session.md",
+        "2026-11-29-desk-control-surface.md",
+        "2026-11-29-driver-axis-ticket-surface.md",
+        "2026-11-29-family-project-stage-receipts.md",
+        "2026-11-30-cua-integration-sweep.md",
+        "2026-11-30-debian-vnc-surface.md",
+        "2026-11-30-freebuff-debian-surface.md",
+        "2026-11-30-freebuff-driver-acts.md",
+        "2026-11-30-legacy-format-accounting.md"
+      ],
+      "probes_count": 48,
+      "root": "<drive-F>/Documents/civilian-restore",
+      "security_checks": [
+        "probes/family_project_audit.py"
+      ],
+      "signing": [
+        "blake3",
+        "cosign",
+        "ed25519",
+        "gpg",
+        "sha-256",
+        "sha256",
+        "signify"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Scope",
+        "## Content boundary",
+        "## Source rules",
+        "## Work",
+        "## Civilian bots belong to the Debian host",
+        "## Read the file the owner points at, in full",
+        "## Family project audit"
+      ],
+      "dirty": true,
+      "docs": [
+        "BOTS.md",
+        "CSDK13.md",
+        "DATA.md",
+        "PAYLOAD.md",
+        "STATUS.md"
+      ],
+      "docs_count": 5,
+      "ledgers": {
+        "logs/authority": 2,
+        "logs/records": 7
+      },
+      "name": "deadlock-classic",
+      "pin": "c1e1a9229c59a12b5555e506027b872aa7ee1986",
+      "probes": [
+        "__pycache__",
+        "chat_ingest.py",
+        "chat_tail.py",
+        "civilian_match.py",
+        "live_join.py",
+        "live_server.py",
+        "netcon_say.py",
+        "server_console.py",
+        "vpk_engine_name.py"
+      ],
+      "probes_count": 9,
+      "root": "<drive-F>/Documents/deadlock-classic",
+      "security_checks": [],
+      "signing": [
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [
+        "00-START-HERE.md",
+        "income-plan.md",
+        "runbook.md"
+      ],
+      "docs_count": 3,
+      "ledgers": {},
+      "name": "income-engine",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/income-engine",
+      "security_checks": [],
+      "signing": [
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "laya-cua-agent",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/laya-cua-agent",
+      "security_checks": [],
+      "signing": [
+        "gpg",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## What this project is",
+        "## Rules carried from the family",
+        "## Commands",
+        "## Current state",
+        "## Family project audit"
+      ],
+      "dirty": false,
+      "docs": [
+        "NEXT-STEP.md",
+        "STARTUP-BASELINE.md"
+      ],
+      "docs_count": 2,
+      "ledgers": {
+        "data/probes": 4,
+        "ledger": 1,
+        "logs/authority": 1
+      },
+      "name": "mako-ios6",
+      "pin": "68af4d0808a1081f49fae7e61c28215f34603f1b",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/mako-ios6",
+      "security_checks": [
+        "tools/gate.py"
+      ],
+      "signing": [
+        "blake3",
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. What this project is, and what it is not",
+        "## 2. Read before inferring",
+        "## 3. Strip means measured demand, not a guessed file list",
+        "## 4. Every rule cites its probe and its pitfall",
+        "## 5. This file is append-only",
+        "## 6. Ledger and tickets",
+        "## 7. The gate answers, and the ratchet only tightens"
+      ],
+      "dirty": true,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {
+        "ledger": 2,
+        "logs/authority": 1
+      },
+      "name": "mc3-client13",
+      "pin": "4c01b774594b5abb7835082e4874f4e2fa88bb89",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/mc3-client13",
+      "security_checks": [
+        "tools/gate.py"
+      ],
+      "signing": [
+        "ed25519",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 2026-11-20 \u2014 family UI, logic and prose rules",
+        "## 2026-11-20 \u2014 agents files stay readable, and the judge reads the archive",
+        "## 2026-11-20 \u2014 evidence is superseded, and every gap is a ticket"
+      ],
+      "dirty": null,
+      "docs": [
+        "agents-axis.md"
+      ],
+      "docs_count": 1,
+      "ledgers": {},
+      "name": "minidoc",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/minidoc",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Current state",
+        "## 1. Every claim carries evidence",
+        "## 2. Tickets, then code",
+        "## 3. The ledger is append-only",
+        "## 4. The gate is the definition of done",
+        "## 5. Do not break parity",
+        "## 6. Known traps (measured, not guessed)"
+      ],
+      "dirty": true,
+      "docs": [
+        "agents-axis.md"
+      ],
+      "docs_count": 1,
+      "ledgers": {
+        "ledger": 1
+      },
+      "name": "popit-blender",
+      "pin": "5a84736d2123cc7cba4ab21a19cc1e930a83d365",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/popit-blender",
+      "security_checks": [
+        "tools/gate.py"
+      ],
+      "signing": [
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": false,
+      "docs": [
+        "app-packages.md",
+        "civilians-contracts.md",
+        "civilians-from-openlock-brief.md",
+        "civilians.md",
+        "external-agents.md",
+        "family-development-policy.md",
+        "family-failures.md",
+        "family-look.md",
+        "phone-commons.md"
+      ],
+      "docs_count": 9,
+      "ledgers": {
+        "data/probes": 20,
+        "logs/authority": 27,
+        "logs/records": 1
+      },
+      "name": "popit-shell",
+      "pin": "d02acf3466dbf5773f56df20ee14f5faf44caa68",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/popit-shell",
+      "security_checks": [
+        "tools/gate.py"
+      ],
+      "signing": [
+        "blake3",
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 0. Precedence",
+        "## 1. What this repository is",
+        "## 2. The delivery the fork is for",
+        "## 3. Prose: the two-second rule",
+        "## 4. Evidence",
+        "## 5. Refusals"
+      ],
+      "dirty": true,
+      "docs": [
+        "DECISIONS.md",
+        "agents-axis.md"
+      ],
+      "docs_count": 2,
+      "ledgers": {
+        "logs/authority": 11
+      },
+      "name": "portal-shell",
+      "pin": "5d16b1376ed1bb5489919b814fc60c742abf7576",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/portal-shell",
+      "security_checks": [
+        "tools/gate.py"
+      ],
+      "signing": [
+        "blake3",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "stripe",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/stripe",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [
+        "protocol.md"
+      ],
+      "docs_count": 1,
+      "ledgers": {},
+      "name": "wayfinder-hand",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Documents/wayfinder-hand",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Reduced_CSDK_10_F",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/Downloaded Files/Reduced CSDK 10",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {
+        "logs/authority": 1
+      },
+      "name": "goose-work",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/goose-work",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "gpui-probe",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/gpui-probe",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "mods",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/mods",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Read, in order",
+        "## Boundaries that stop you",
+        "## Before your first edit",
+        "## Work log",
+        "## 1. Formats: upgraded and legacy",
+        "## 2. Status to the shell connection"
+      ],
+      "dirty": true,
+      "docs": [
+        "AFFECT.md",
+        "AGENT-INTEGRATION.md",
+        "ART-DIRECTION.md",
+        "AXIS-MODULE.md",
+        "CIVILIANS.md",
+        "DESIGN.md",
+        "FLUIDICS.md",
+        "LIGHT-CONTRACT.md",
+        "MCP-SECURITY-REPORT-COMPARISON.md",
+        "MCP-SECURITY-RESEARCH-BRIEF.md",
+        "MOD-LAYER.md",
+        "POLICY-CIVILIANS.md"
+      ],
+      "docs_count": 24,
+      "ledgers": {},
+      "name": "planet-shploingus",
+      "pin": "115fdf743b2458fcee7bdad10062f62d2dcc2ebc",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/planet-shploingus",
+      "security_checks": [],
+      "signing": [
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. Formats: upgraded and legacy",
+        "## 2. Status to the shell connection",
+        "## 3. Resynthesizing this file",
+        "## 2026-11-13 \u2014 scope: the family working set, and non-authoritative system notices",
+        "## Family project audit"
+      ],
+      "dirty": true,
+      "docs": [
+        "AGENTS.md",
+        "DEBUG-VIEWS.md",
+        "ENVIRONMENT-BLOCKER.md",
+        "HANDOFF-NEXT-AGENT.md",
+        "MD1.md",
+        "PORT-MAP.md",
+        "WG-CONFORMANCE.md",
+        "references.md"
+      ],
+      "docs_count": 8,
+      "ledgers": {
+        "ledger": 1
+      },
+      "name": "shploingus",
+      "pin": "1f47a7adc01b4a74761103f144e5f5442d096527",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/shploingus",
+      "security_checks": [],
+      "signing": [
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. Formats: upgraded and legacy",
+        "## 2. Status to the shell connection",
+        "## 3. Resynthesizing this file",
+        "## 2026-11-13 \u2014 scope: the family working set, and non-authoritative system notices",
+        "## Family project audit"
+      ],
+      "dirty": true,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "shploingus-game",
+      "pin": "c5f78d6dfa6973719c5baa1405bf020724f8d74bf8c1d9ed02b01c1c3ae4628f",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/shploingus-game",
+      "security_checks": [],
+      "signing": [
+        "blake3",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "shploingus-mod-sources",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<drive-F>/shploingus-mod-sources",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## What lives here",
+        "## The rules that keep this honest",
+        "## The prose rules the packs carry",
+        "## Running it",
+        "## 2026-11-20 \u2014 agents files stay readable, and the judge reads the archive"
+      ],
+      "dirty": null,
+      "docs": [
+        "agents-axis.md"
+      ],
+      "docs_count": 1,
+      "ledgers": {},
+      "name": "agent_god_files",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/agent_god_files",
+      "security_checks": [],
+      "signing": [
+        "blake3",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Push early and often",
+        "## Track work through tickets and pull requests",
+        "## Build the maximal system now; trim API surface later",
+        "## The gates are not advisory",
+        "## 1. Formats: upgraded and legacy",
+        "## 2. Status to the shell connection"
+      ],
+      "dirty": true,
+      "docs": [
+        "AUDIT_AGAINST_SECURE_SHELL.md",
+        "GAIA.md",
+        "GAMEPLAY_DEGREES.md",
+        "IMPLEMENTATION_STATUS.md",
+        "LANGUAGE_AUDIT.md",
+        "LAYER_TABLE.md",
+        "PHASE0_CONTRACTS.md",
+        "UPSTREAM_ALIGNMENT.md",
+        "V9_FINDINGS.md",
+        "VERB_CLASSIFIER_V1_IMPLEMENTATION_PLAN.md",
+        "WORLD_INTERACTION.md",
+        "agents-axis.md"
+      ],
+      "docs_count": 30,
+      "ledgers": {},
+      "name": "ala_civ_bots_prototype",
+      "pin": "897dcda05aa68b322422ac6d013bdf666de39658",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/ala_civ_bots_prototype",
+      "security_checks": [],
+      "signing": [
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. Formats: upgraded and legacy",
+        "## 2. Status to the shell connection",
+        "## 3. Resynthesizing this file",
+        "## 2026-11-20 \u2014 agents files stay readable, and the judge reads the archive",
+        "## 2026-11-20 \u2014 evidence is superseded, and every gap is a ticket"
+      ],
+      "dirty": true,
+      "docs": [
+        "agents-axis.md",
+        "calibration.md",
+        "shell-seam.md"
+      ],
+      "docs_count": 3,
+      "ledgers": {},
+      "name": "ala_package_designer",
+      "pin": "ee136cd6a05694eccc055058e7bebae92d04257c",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/ala_package_designer",
+      "security_checks": [],
+      "signing": [
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. The loop",
+        "## 2. Two vocabularies",
+        "## 3. Every rule cites its probe and its pitfall",
+        "## 4. This file is append-only"
+      ],
+      "dirty": true,
+      "docs": [
+        "ARCHITECTURE.md",
+        "ATMOSPHERE-LAWS.md",
+        "DEADLOCK-PORT.md",
+        "PACKAGE.md",
+        "PLANS-INTEGRATED.md",
+        "QUESTIONS-500.md",
+        "RENDERER-COMPARISON.md",
+        "TRANSPILER.md",
+        "agents-axis.md"
+      ],
+      "docs_count": 9,
+      "ledgers": {
+        "ledger": 3,
+        "logs/authority": 48
+      },
+      "name": "db-mc-indev",
+      "pin": "17b3099b7e082155b0805bfff48061a3656e898b",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/db-mc-indev",
+      "security_checks": [
+        "tools/gate.py"
+      ],
+      "signing": [
+        "blake3",
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Current state"
+      ],
+      "dirty": true,
+      "docs": [
+        "# Refusal-First Agent Development with Executive Paralysis Patterns.md",
+        "ARCHITECTURE.md",
+        "TAIL-TOOL-AUDIT.md",
+        "UI-HIG-SWEEP.md",
+        "UI-PASS.md",
+        "agents-axis.md",
+        "openlock_thread_consolidated_brief.md"
+      ],
+      "docs_count": 7,
+      "ledgers": {
+        "data/probes": 29,
+        "ledger": 3,
+        "logs/authority": 83,
+        "logs/records": 13
+      },
+      "name": "deadlock-model-forge",
+      "pin": "3675b791c865d6685cadd35aab8ed993915dd018",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/deadlock-model-forge",
+      "security_checks": [
+        "tools/heredoc_audit.py"
+      ],
+      "signing": [
+        "blake3",
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. No invented modules, no invented formats",
+        "## 2. One canonical store",
+        "## 3. Refuse, never default",
+        "## 4. A check that did not run is not a pass",
+        "## 5. No key inside the checkout",
+        "## 6. Prose does not outrank a declaration",
+        "## 7. Nothing ships unwitnessed",
+        "## 8. Tickets first, commits often",
+        "## 9. Search the modern format before inventing one"
+      ],
+      "dirty": true,
+      "docs": [
+        "APPEARANCE.md",
+        "BOUNDARIES.md",
+        "CLIENT-UI.md",
+        "COVERAGE.md",
+        "DRIFT.md",
+        "INTERACTION.md",
+        "INVENTORY.md",
+        "MCP-SURFACE.md",
+        "PACKAGE-FORMAT.md",
+        "PLAN.md",
+        "agents-axis.md"
+      ],
+      "docs_count": 11,
+      "ledgers": {},
+      "name": "dl-enclave",
+      "pin": "462ad767d12c020cf4101980ca549dd6adb1c340",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/dl-enclave",
+      "security_checks": [],
+      "signing": [
+        "cosign",
+        "ed25519",
+        "gpg",
+        "sha-256",
+        "sha256",
+        "signify"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": false,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {
+        "ledger": 0,
+        "logs/authority": 0
+      },
+      "name": "one-lane",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/one-lane",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Test verification",
+        "## Dev-grade installs",
+        "## 1. Formats: upgraded and legacy",
+        "## 2. Status to the shell connection",
+        "## 3. Resynthesizing this file"
+      ],
+      "dirty": true,
+      "docs": [
+        "DELIVERY.md",
+        "GROUND-TRUTH.md",
+        "PACKAGE-FORMATS.md",
+        "SHELL-IDLE-PERF.md",
+        "UI-PASS.md",
+        "agents-axis.md"
+      ],
+      "docs_count": 6,
+      "ledgers": {
+        "logs/authority": 0
+      },
+      "name": "openlock",
+      "pin": "8c818aebfc8d7a80ca3c692cca7b8521cf368114",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/openlock",
+      "security_checks": [],
+      "signing": [
+        "blake3",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 0. Authority: this file governs this tree, and it is the family authority for it",
+        "## 1. The loop",
+        "## 2. Two vocabularies, and an agent may only use one",
+        "## 3. Every rule cites its probe and its pitfall"
+      ],
+      "dirty": null,
+      "docs": [
+        "CAPABILITY-MODEL.md",
+        "CUA-CLIENT-UI-PLAN.md",
+        "CUA-DRIVER-DEBIAN-PLAN.md",
+        "FORMAT-COMPARISON.md",
+        "GOOSE-MINECRAFT.md",
+        "agents-axis.md",
+        "cellular_generativity_axis_civilian_expectations_prototype_rechecked.md",
+        "persistent_city_builder_tower_defense_design_analysis_v9.md"
+      ],
+      "docs_count": 8,
+      "ledgers": {
+        "ledger": 3,
+        "logs/authority": 5
+      },
+      "name": "openlock_modern",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/openlock_modern",
+      "security_checks": [],
+      "signing": [
+        "blake3",
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {
+        "logs/authority": 1
+      },
+      "name": "portal_shell",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/portal_shell",
+      "security_checks": [],
+      "signing": [
+        "blake3",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 0. Precedence",
+        "## 0.1 The prompt ledger (mandatory)",
+        "## 0.2 The user surface is the test surface",
+        "## 0.3 Project activity is ledgered and announced"
+      ],
+      "dirty": false,
+      "docs": [
+        "ARCHITECTURE.md",
+        "DECISIONS.md",
+        "FIRST-TEN-HOURS.md",
+        "FORMAT-SOURCES-AUDIT.md",
+        "GRADES.md",
+        "LEDGER.md",
+        "MOTION.md",
+        "PLAN.md",
+        "PROOF-OF-WORK.md",
+        "SELECTIONS.md",
+        "agents-axis.md",
+        "secure-shell-streamer-first-package-unification.md"
+      ],
+      "docs_count": 12,
+      "ledgers": {},
+      "name": "secure-shell",
+      "pin": "6191703720de610d105c923f1613ec58464a6273",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/secure-shell",
+      "security_checks": [],
+      "signing": [
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## -1. Build the maximal system now; trim API surface later",
+        "## 0. What this file replaced, and why (audit, 2026-11-04)",
+        "## 1. What this workspace is"
+      ],
+      "dirty": true,
+      "docs": [
+        "HYPERSKILL@0.1.0.LOADED.md",
+        "ROUND@2026-11-21-voice-and-primary-driver.md",
+        "SECURE-SHELL-HEALTH@1.FAILURE-LEDGER.md",
+        "SECURE-SHELL-HEALTH@1.HANDOFF.md",
+        "SECURE-SHELL-RESTORE@1.AGENT-BOOTSTRAP-API.md",
+        "SECURE-SHELL-RESTORE@1.ARCHITECTURE.md",
+        "SECURE-SHELL-RESTORE@1.CUA-CIVILIAN-ACCEPTANCE.md",
+        "SECURE-SHELL-RESTORE@1.FORMAT-IMPORT-AUDIT.md",
+        "SECURE-SHELL-RESTORE@1.HYPERGRILL.md",
+        "SECURE-SHELL-RESTORE@1.IMPLEMENTATION-PLAN.md",
+        "SECURE-SHELL-V2-AGENT-BOOTSTRAP-API.md",
+        "SECURE-SHELL-V2-ARCHITECTURE.md"
+      ],
+      "docs_count": 16,
+      "ledgers": {},
+      "name": "secure_shell_v2",
+      "pin": "e401698344b417877bb6b905fce5104d5175d747",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/secure_shell_v2",
+      "security_checks": [],
+      "signing": [
+        "blake3",
+        "ed25519",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. Formats: upgraded and legacy",
+        "## 2. Status to the shell connection",
+        "## 3. Resynthesizing this file",
+        "## 2026-11-20 \u2014 agents files stay readable, and the judge reads the archive"
+      ],
+      "dirty": false,
+      "docs": [
+        "APPEARANCE.md",
+        "AUDIT-2026-10-24-the-one-rig.md",
+        "AUDIT-2026-10-24-where-a-package-ends-and-the-game-begins.md",
+        "CIVILIAN-PORT.md",
+        "CLEAN-ROOM-PLAN-2026-10-11.md",
+        "CLEAN-ROOM-PLAN-AUDIT-2026-10-14.md",
+        "DESIGN-SPEC.md",
+        "FLUIDICS.md",
+        "FUTURE_PLANS_FOR_ANY_CURIOUS_MODELS.md",
+        "GAIA.md",
+        "GAIA_comprehensive.md",
+        "HANDOFF-2026-10-08-clouds.md"
+      ],
+      "docs_count": 42,
+      "ledgers": {},
+      "name": "shploingus-clean",
+      "pin": "4681e1808eeaaab16359779df3724999807c9f2f",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/shploingus-clean",
+      "security_checks": [],
+      "signing": [
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## The first rule: refuse, never default",
+        "## The interface is the game's, not ours",
+        "## Evidence before a claim",
+        "## Data and paths",
+        "## Records",
+        "## The harness",
+        "## 2026-11-26 \u2014 the harness folder boundary is non-authoritative, recorded as a collision, and it survives a resynthesis"
+      ],
+      "dirty": true,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {
+        "data/probes": 4
+      },
+      "name": "soul-lens",
+      "pin": "ca311a4fb0f522f70f20ec2f73f64a304193a124",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/soul-lens",
+      "security_checks": [
+        "tools/gate.py"
+      ],
+      "signing": [
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## 1. The source movie is not agent-readable",
+        "## 2. One format, one surface, one runtime",
+        "## 3. States belong to the shell",
+        "## 4. Workflow: ticket \u2192 branch \u2192 small commits \u2192 PR"
+      ],
+      "dirty": true,
+      "docs": [
+        "AGENTS-PROPOSALS-2026-11-04.md",
+        "CAMPAIGN-FRONTIER.md",
+        "CELL-ADDON-DECISION.md",
+        "CELL-MEDIA-DECISION.md",
+        "CELL-MODEL.md",
+        "CELL-PROGRAM-DECISION.md",
+        "CELL-PROGRAM.md",
+        "CELL-SCHEMA.md",
+        "CELL-TRANSPORT-DECISION.md",
+        "DECISIONS-PORT.md",
+        "MISSION-FRONTIER-2026-11-04.md",
+        "MISSION-QUESTIONS-220.md"
+      ],
+      "docs_count": 23,
+      "ledgers": {
+        "ledger": 2,
+        "logs/authority": 9
+      },
+      "name": "testport1",
+      "pin": "d3151222e3c2c0a33d4ac625f6ebfbc73d6c421e",
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Documents/testport1",
+      "security_checks": [],
+      "signing": [
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Required: Mantis security review (google/mantis)",
+        "## Required: use the operator's installed skills \u2014 aggressively",
+        "## Family project audit"
+      ],
+      "dirty": null,
+      "docs": [
+        "demo_runbook.md",
+        "progress.md"
+      ],
+      "docs_count": 2,
+      "ledgers": {},
+      "name": "AWSO_BSPT-main",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Downloads/AWSO_BSPT-main",
+      "security_checks": [],
+      "signing": [
+        "ed25519",
+        "gpg",
+        "sha-256",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Reduced_CSDK_13",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<home>/Downloads/Reduced_CSDK_13",
+      "security_checks": [],
+      "signing": [
+        "blake3",
+        "sha256"
+      ]
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "citadel_compiler",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Documents/citadel_compiler",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Project8_Staging",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Reduced_CSDK_10_Staging",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "open_deadlock_core_10_D",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Documents/open_deadlock_core",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "open_deadlock_core_11_D",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Documents/open_deadlock_core11",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Reduced_CSDK_10_D",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Documents/Reduced CSDK 10",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Reduced_CSDK_12_D",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Documents/Reduced_CSDK_12",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "citadel_lua",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Downloads/citadel_lua",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Community_SDK_11",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Downloads/Community SDK 11",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Deadlock_Compiler_Assistant",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Downloads/Deadlock Compiler Assistant Tool",
+      "security_checks": [],
+      "signing": []
+    },
+    {
+      "agents": true,
+      "agents_has_planner_ruling": true,
+      "agents_rules": [
+        "**Permanent fixture, self-governance and current step \u2014 top of every family AGENTS.md.**",
+        "## Family project audit",
+        "**Permanent fixture:** The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work."
+      ],
+      "dirty": null,
+      "docs": [],
+      "docs_count": 0,
+      "ledgers": {},
+      "name": "Reduced_CSDK_12_Downloads",
+      "pin": null,
+      "probes": [],
+      "probes_count": 0,
+      "root": "<legacy-home>/Downloads/Reduced_CSDK_12",
+      "security_checks": [],
+      "signing": []
+    }
+  ],
+  "schema": "civilian-restore.family-sweep/1",
+  "security_checks_present": 9,
+  "stages": [
+    {
+      "digest": "blake3:bb75d58903223e52f38542ecd54d773980e197dcd1923435e657c571ea86c60e",
+      "failed_classes": [],
+      "refusal": null,
+      "stage": "a-engine-tunnel-session",
+      "state": "held"
+    },
+    {
+      "digest": "blake3:b48dc88130f54e2e90786559f36da57b6faa6ea4d9dce7fd05f6759cc8bec879",
+      "failed_classes": [],
+      "refusal": null,
+      "stage": "b-civ01-store",
+      "state": "held"
+    },
+    {
+      "digest": "blake3:220bc148d095722e590e94caf7d1cf73b5b8023dd7f7f8e0fbde1a3020066168",
+      "failed_classes": [],
+      "refusal": null,
+      "stage": "c-popit-package-and-desk",
+      "state": "held"
+    }
+  ]
+}

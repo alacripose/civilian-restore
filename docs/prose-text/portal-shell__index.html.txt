@@ -1,0 +1,1072 @@
+prose · portal-shell
+ ◇ prose · portal-shell
+ family index F:\Documents\portal-shell passed 1533 drawn string(s) · 853 hit(s) · 99 file(s) 
+ extractors
+ extractor files 
+ go 61 
+ html 2 
+ json 4 
+ md 12 
+ py 8 
+ the family rules, and what this project draws against each
+ rule holds hits here 
+ sentence budget a sentence is at most 18 words 
+ drawn string budget at most 12 words and 72 characters 
+ word bans actually, basically, bespoke, best-in-class, carefully, comprehensive, crucial, curated, cutting-edge, delve, dive, easily, effortless, elevate, embark, empower, extremely, foster, game-changer, harness, highly, holistic, innovative, intentionally, intricate, landscape, leverage, literally, meticulous, myriad, navigate, optimize, paradigm, pivotal, plethora, powerful, profound, purposefully, quickly, really, realm, remarkable, revolutionary, robust, seamless, simply, state-of-the-art, streamline, synergize, synergy, tapestry, testament, thoughtfully, transformative, truly, underscore, underscores, unleash, unlock, unparalleled, utilize, very, vibrant, world-class 58 
+ phrase bans a testament to; a variety of; a wide range of; and more; and much more; at its core; at the end of the day; dive into; embark on; everything you need; if you want to; if you're looking; in order to; in the landscape; in the realm of; in today's; is not just; isn't just; it is important to note; it is worth noting; it's important to note; it's worth noting; little more than; more than just; needless to say; not just; not only; not only that; note that; please note; so that you can; so you can; the fact that; the key is; this is where; we have got; we've got; when it comes to; whether you; without having to; you will find; you'll find 36 
+ punctuation no semicolon in copy, no trailing period on a label, no em dash 103 
+ voice no assistant voice: you can, lets you, use this to, this will, so you 5 
+ tell counted by the family checker 250 
+ ui-budget counted by the family checker 139 
+ structure counted by the family checker 107 
+ punctuation counted by the family checker 103 
+ sentence-budget counted by the family checker 60 
+ word counted by the family checker 58 
+ doc-sentence counted by the family checker 43 
+ phrase counted by the family checker 36 
+ em-dash counted by the family checker 26 
+ sentences counted by the family checker 24 
+ voice counted by the family checker 5 
+ label-invented counted by the family checker 2 
+ every string, by file
+ cmd/portal-shell/main.go (43 string(s)) 
+ line string budget rules 
+ 35 draw the shell surface as an ordinary window instead of docking the taskbar 13w/75c ui-budget 13w/75c 
+ 36 take the desktop over: cover it with the shell instead of docking beside Explorer 14w/81c ui-budget 14w/81c 
+ 37 replace the Windows taskbar instead of docking beside it 9w/56c ok 
+ 38 dock beside Explorer's taskbar instead of replacing it 8w/54c ok 
+ 39 check the bar is hidden, the band is taken and the bar returns on quit 15w/70c ui-budget 15w/70c 
+ 40 check the strip is reserved and a maximized window stops above it 12w/65c ok 
+ 41 draw the crossed strip without an app bar, so the check can fail 13w/64c ui-budget 13w/64c 
+ 42 drag one real window onto another through the surface, resize the split, and undock it again 16w/92c ui-budget 16w/92c 
+ 43 drag a real window by its title bar and dock it, using injected input 14w/69c ui-budget 14w/69c 
+ 44 create the shell surface, pump messages, then exit 8w/50c ok 
+ 45 how long -smoke keeps the surface on screen 8w/43c ok 
+ 46 launch the test application, drive it through the shell, then exit 11w/66c ok 
+ 47 drive the shell surface with posted clicks and keys, then quit 11w/62c ok 
+ 48 application the selftest launches and the demo starts from the launcher 11w/71c ok 
+ 49 how long to wait for the launched application's window 9w/54c ok 
+ 50 do not register the Ctrl+Alt+Q quit hotkey 7w/42c ok 
+ 51 palette to start in, by id or label (see -list-themes) 10w/54c ok 
+ 52 backdrop for the launcher and panels: blur or opaque 9w/52c ok 
+ 53 print the palette roster by kind and exit 8w/41c ok 
+ 54 open one internal tool's panel when the surface is created, by tool id, without input 15w/85c ui-budget 15w/85c 
+ 55 press a margin and a row, then a margin and a cell, and log each hit 16w/68c ui-budget 16w/68c 
+ 56 show one notice when the surface is created, as title|body 11w/58c ok 
+ 57 open the first tracked window's menu when the surface is created, without input 13w/79c ui-budget 13w/79c 
+ 58 open the launcher when the surface is created, without touching the pointer or the keyboard 15w/91c ui-budget 15w/91c 
+ 59 print the surface identity and document, then exit 8w/50c ok 
+ 60 directory for settings and other runtime state (default: state/ inside this repo) 12w/81c ui-budget 12w/81c 
+ 61 settings file path (default: <state>/settings.json) 6w/51c ok 
+ 87 unknown palette %q, run -list-themes for the roster\n 9w/53c ok 
+ 115 replacing the Windows taskbar 4w/29c ok 
+ 118 use only one of -windowed, -desktop and -dock 8w/45c structure: list-of-three 
+ 125 docked beside Explorer 3w/22c ok 
+ 130 docked beside Explorer 3w/22c ok 
+ 133 replacing the Windows taskbar 4w/29c ok 
+ 153 docktest: cannot read the work area before the shell starts: 10w/60c ok 
+ 164 docktest: primary work area before the shell starts: %s 9w/55c ok 
+ 195 surface refused: %s is not %s 6w/29c ok 
+ 196 is a different grammar 4w/22c ok 
+ 198 surface upgraded from legacy header %s 6w/38c ok 
+ 219 portal-shell: platform=%s mode=%s windows=%d state=%s\n 10w/55c ok 
+ 221 Portal 1w/6c ok 
+ 233 portal-shell: surface hwnd=%d\n 5w/31c ok 
+ 273 flow: the surface closed before the flow reported its steps 10w/59c ok 
+ 284 %-18s %-22s %s\n 4w/16c ok 
+ internal/apps/tools.go (2 string(s)) 
+ line string budget rules 
+ 24 Settings 1w/8c ok 
+ 25 About Portal 2w/12c ok 
+ internal/blake3/testdata/vectors.json (24 string(s)) 
+ line string budget rules 
+ 1 af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262 1w/64c ok 
+ 1 0b 1w/2c ok 
+ 1 caebfd3859f5380eff54715148444178be18edefa3d1ceae275982f1a2824a91 1w/64c ok 
+ 1 0b1219 1w/6c ok 
+ 1 7d7004cfaa1de4132d56405614418d6d7d1399963cc29531d526aec5802110e8 1w/64c ok 
+ 1 0b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bd 1w/126c ui-budget 1w/126c 
+ 1 a68845644b95d76470220497ff5f56375470e1a97f3b45c16917d65969489a83 1w/64c ok 
+ 1 0b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4 1w/128c ui-budget 1w/128c 
+ 1 7b9d6f37ace65c5d54426ae97fb07d6636d83b5631d8dcd2a928033abe343422 1w/64c ok 
+ 1 0b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cb 1w/130c ui-budget 1w/130c 
+ 1 1aa58c0b7b1381a71fa15ac3b0f5abba6afad0d316b327b3bcd0f67a05290726 1w/64c ok 
+ 1 0b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff06 1w/2046c ui-budget 1w/2046c 
+ 1 6e10aeae5916ba7f02828b86c83c2868b7fb81711226a4a21412669425b6c4f1 1w/64c ok 
+ 1 0b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff06 1w/2048c ui-budget 1w/2048c 
+ 1 3c58a877133ddefbccddfed1c3b44c0f9a9afe48d57ef1d7a86694eb328da840 1w/64c ok 
+ 1 0b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff06 1w/2050c ui-budget 1w/2050c 
+ 1 3e92708addefb89bdf8569b31159f3b0f28c2ba978c8c5b99327e2d243718376 1w/64c ok 
+ 1 0b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff06 1w/4096c ui-budget 1w/4096c 
+ 1 0d4a1a09801bc667e0352a86b433e88932f707bbbf51122359b027fbc8ab690d 1w/64c ok 
+ 1 0b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff06 1w/10000c ui-budget 1w/10000c 
+ 1 6c17ddf9dbccfffbb29b7543a54d4c0cfb71cfd097706d59b4453e4b9a731672 1w/64c ok 
+ 1 official vectors 2w/16c ok 
+ 1 af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262 1w/64c ok 
+ 1 6437b3ac38465133ffb63b75273a8db548c558465d79db03fd359c6cd5bd9d85 1w/64c ok 
+ internal/platform/mock/mock.go (8 string(s)) 
+ line string budget rules 
+ 137 mock: window %d does not exist 6w/30c ok 
+ 168 mock: window %d does not exist 6w/30c ok 
+ 188 mock: window %d does not exist 6w/30c ok 
+ 210 mock: window %d does not exist 6w/30c ok 
+ 229 mock: window %d does not exist 6w/30c ok 
+ 247 mock: window %d does not exist 6w/30c ok 
+ 297 mock: launch requires a path 5w/28c ok 
+ 315 mock: shortcut launch requires a path 6w/37c ok 
+ internal/platform/windows/launcher.go (7 string(s)) 
+ line string budget rules 
+ 28 windows: launch requires a program 5w/34c ok 
+ 34 windows: cannot find %s on PATH: %w 7w/35c ok 
+ 44 windows: encode command line: %w 5w/32c ok 
+ 50 windows: encode working directory: %w 5w/37c ok 
+ 60 windows: CreateProcessW(%s): %w 4w/31c ok 
+ 73 windows: shortcut launch requires a path 6w/40c ok 
+ 80 windows: shortcut %s: %w 4w/24c ok 
+ internal/platform/windows/manager.go (12 string(s)) 
+ line string budget rules 
+ 84 windows: window %d no longer exists 6w/35c ok 
+ 88 windows: could not restore window %d 6w/36c ok 
+ 93 windows: window %d stayed minimized 5w/35c ok 
+ 108 windows: window %d no longer exists 6w/35c ok 
+ 111 windows: could not minimize window %d 6w/37c ok 
+ 123 windows: window %d no longer exists 6w/35c ok 
+ 126 windows: could not restore window %d 6w/36c ok 
+ 138 windows: window %d no longer exists 6w/35c ok 
+ 141 windows: could not move window %d 6w/33c ok 
+ 153 windows: window %d no longer exists 6w/35c ok 
+ 157 windows: could not post WM_CLOSE to window %d 9w/45c ok 
+ 330 windows: window %d no longer exists 6w/35c ok 
+ internal/shell/archive_view.go (17 string(s)) 
+ line string budget rules 
+ 73 launcher 1w/8c ok 
+ 74 Portal launcher 2w/15c ok 
+ 77 Find 1w/4c ok 
+ 116 facts 1w/5c ok 
+ 117 Selection 1w/9c ok 
+ 123 No row is selected 4w/18c ok 
+ 129 Label 1w/5c ok 
+ 130 Kind 1w/4c ok 
+ 131 Source 1w/6c ok 
+ 132 Target 1w/6c ok 
+ 142 panel 1w/5c ok 
+ 144 Internal tool on %s 4w/19c ok 
+ 157 menu 1w/4c ok 
+ 167 notice 1w/6c ok 
+ 175 view-no-surface: a view needs the surface it draws 8w/50c ok 
+ 178 view-no-base: %s was not mutated from %s 7w/40c ok 
+ 181 view-no-interaction: %s names no rule its behaviour comes from 9w/62c ok 
+ internal/shell/compose.go (22 string(s)) 
+ line string budget rules 
+ 168 shell: window %d cannot be docked onto itself 8w/45c ok 
+ 172 shell: window %d is not tracked 6w/31c ok 
+ 176 shell: window %d is not tracked 6w/31c ok 
+ 179 shell: window %d cannot be docked onto a minimized window %d 11w/60c ok 
+ 182 shell: windows %d and %d are not both managed 9w/45c ok 
+ 228 docked %q onto the %s side of %q 8w/32c ok 
+ 273 undocked %q back to %s 5w/22c ok 
+ 290 shell: window %d cannot be docked onto itself 8w/45c ok 
+ 294 shell: window %d is not tracked 6w/31c ok 
+ 298 shell: window %d is not tracked 6w/31c ok 
+ 301 shell: window %d cannot be docked onto a minimized window %d 11w/60c ok 
+ 304 shell: windows %d and %d are not both managed 9w/45c ok 
+ 322 docked %q onto a pane of its own frame, left alone 11w/50c ok 
+ 396 docked %q onto the %s side of %q 8w/32c ok 
+ 398 docked %q's frame of %d panes onto the %s side of %q, tiling %s 14w/63c ui-budget 14w/63c 
+ 425 put the frame down at %s with %d pane(s) still docked 12w/53c ok 
+ 427 the frame did not move, %d pane(s) stay docked 10w/46c ok 
+ 465 pane %d put back at %s while the dock that placed it settles 13w/60c ui-budget 13w/60c 
+ 509 pane %d moved to %s, so its frame moved to %s and %d other pane(s) with it 18w/74c ui-budget 18w/74c 
+ 523 pane %d resized to %s, re-tiling %d neighbour(s) 9w/48c ok 
+ 730 layout: %d was asked for %s with no area, leaving it alone 12w/58c ok 
+ 750 shell: moving window %d to %s: %w 7w/33c ok 
+ internal/shell/drag.go (2 string(s)) 
+ line string budget rules 
+ 64 shell: window %d is not tracked 6w/31c ok 
+ 79 shell: window %d is not tracked 6w/31c ok 
+ internal/shell/drop.go (2 string(s)) 
+ line string budget rules 
+ 88 ◨ Dock Right 2w/12c ok 
+ 92 ⬓ Dock Bottom 2w/13c structure: emoji 
+ internal/shell/events.go (1 string(s)) 
+ line string budget rules 
+ 17 window %d closed 3w/16c ok 
+ internal/shell/frame.go (2 string(s)) 
+ line string budget rules 
+ 97 shell: window %d is not tracked 6w/31c ok 
+ 107 shell: window %d is not in a frame 8w/34c ok 
+ internal/shell/input.go (3 string(s)) 
+ line string budget rules 
+ 77 press %d,%d refused: the facts pane carries no control 10w/54c ok 
+ 86 press %d,%d refused: inside the launcher, off every row 10w/55c ok 
+ 89 press %d,%d refused: inside the panel, off every row 10w/52c ok 
+ internal/shell/launcher.go (7 string(s)) 
+ line string budget rules 
+ 47 Refresh windows and apps 4w/24c ok 
+ 63 Portal tool 2w/11c ok 
+ 188 no application matches %q 4w/25c ok 
+ 299 shell: unknown entry kind %d 5w/28c ok 
+ 309 shell: unknown launcher command %q 5w/34c ok 
+ 318 refresh failed: %v 3w/18c ok 
+ 321 refreshed: %d window(s), %d app(s) 7w/34c ok 
+ internal/shell/menu.go (8 string(s)) 
+ line string budget rules 
+ 32 Open 1w/4c ok 
+ 38 Minimize 1w/8c ok 
+ 39 Close 1w/5c ok 
+ 49 context menu refused: window %d is gone 7w/39c ok 
+ 57 context menu: %q 3w/16c ok 
+ 102 shell: no context menu is open 6w/30c ok 
+ 105 shell: context row %d is not in the menu 9w/40c ok 
+ 121 shell: context action %q is not declared 7w/40c ok 
+ internal/shell/outline.go (1 string(s)) 
+ line string budget rules 
+ 244 %w: %dx%d at %d,%d leaves %dx%d at %d,%d 10w/40c ok 
+ internal/shell/panel.go (14 string(s)) 
+ line string budget rules 
+ 27 Theme: %s (%s), click to cycle 6w/30c ok 
+ 28 Backdrop: %s, click to switch 5w/29c ok 
+ 29 Font size: %d pt [-] 4w/20c ok 
+ 30 Font size [+] 2w/13c ok 
+ 31 Taskbar auto-hide: %s 3w/21c ok 
+ 32 24-hour clock: %s 3w/17c ok 
+ 33 Show date: %s 3w/13c ok 
+ 37 Portal shell, a Go replacement for portal_simulator.py 8w/54c ok 
+ 38 Platform adapter: 2w/17c ok 
+ 39 Tracking %d external window(s) 5w/30c ok 
+ 40 Launcher lists real Start Menu shortcuts 6w/40c ok 
+ 41 Not yet ported: Console, Task Viewer, Model Router, Autonomy 9w/60c ok 
+ 59 shell: unknown panel action %q 5w/30c ok 
+ 75 unknown tool %q 3w/15c ok 
+ internal/shell/settings.go (8 string(s)) 
+ line string budget rules 
+ 14 unknown theme %q 3w/16c ok 
+ 15 %q is not in the roster 6w/23c ok 
+ 22 theme: %s (%s) 3w/14c ok 
+ 55 font size: %d pt 4w/16c ok 
+ 66 taskbar auto-hide: %s 3w/21c ok 
+ 77 24-hour clock: %s 3w/17c ok 
+ 88 show date: %s 3w/13c ok 
+ 101 settings not saved: %v 4w/22c ok 
+ internal/shell/shell.go (4 string(s)) 
+ line string budget rules 
+ 107 shell: a window manager is required 6w/35c ok 
+ 110 shell: a process launcher is required 6w/37c ok 
+ 124 Portal shell ready 3w/18c ok 
+ 162 tracking %d window(s), %d new, launcher holds %d app(s) 11w/55c ok 
+ internal/shell/surface.go (9 string(s)) 
+ line string budget rules 
+ 17 cell bar taskbar strip, reserved or replaced\n 8w/46c structure: list-of-three 
+ 18 cell button one tracked window\n 6w/32c ok 
+ 19 cell menu context rows for one window\n 8w/39c ok 
+ 20 cell toast one notice, optional window\n 7w/40c ok 
+ 21 action open activate, or restore when minimized\n 8w/49c ok 
+ 24 palette role body panel title meta border borderStrong ink muted accent alert alertBody\n 14w/89c ui-budget 14w/89c 
+ 25 toast role title body attention window\n 7w/40c ok 
+ 54 surface: create %s: %w 4w/22c ok 
+ 58 surface: write %s: %w 4w/21c ok 
+ internal/shell/toast.go (1 string(s)) 
+ line string budget rules 
+ 32 toast refused: no title 4w/23c ok 
+ internal/shell/windows.go (17 string(s)) 
+ line string budget rules 
+ 37 launch %s failed: %v 4w/20c ok 
+ 40 launched %s (pid %d) 4w/20c ok 
+ 51 launch %s failed: %v 4w/20c ok 
+ 55 launched %s (pid %d) 4w/20c ok 
+ 93 shell: %s within %s 4w/19c ok 
+ 113 no window for pid %d appeared 6w/29c ok 
+ 117 window appeared: %q at %s 5w/25c ok 
+ 137 no new window arrived on the event stream 8w/41c ok 
+ 140 window appeared: %q hwnd=%d pid=%d 7w/34c ok 
+ 155 window %d is still tracked 5w/26c ok 
+ 174 shell: window %d is not tracked 6w/31c ok 
+ 195 shell: window %d is not tracked 6w/31c ok 
+ 210 shell: window %d is not tracked 6w/31c ok 
+ 228 shell: window %d is not tracked 6w/31c ok 
+ 233 moved window %d to %s 5w/21c ok 
+ 242 shell: window %d is not tracked 6w/31c ok 
+ 258 shell: window %d is not tracked 6w/31c ok 
+ internal/state/locate.go (1 string(s)) 
+ line string budget rules 
+ 32 resolve state directory: %w 4w/27c ok 
+ internal/state/settings.go (5 string(s)) 
+ line string budget rules 
+ 75 state: read %s: %w 4w/18c ok 
+ 78 state: parse %s: %w 4w/19c ok 
+ 91 state: create %s: %w 4w/20c ok 
+ 95 state: encode settings: %w 4w/26c ok 
+ 99 state: write %s: %w 4w/19c ok 
+ internal/theme/popit_gen.go (39 string(s)) 
+ line string budget rules 
+ 11 Popit Blue 2w/10c ok 
+ 11 Popit Forge default 3w/19c ok 
+ 12 Yellow & Fuchsia 2w/16c ok 
+ 13 Navy & Blue 2w/11c ok 
+ 14 Deep Pink & Green 3w/17c ok 
+ 15 Blue & Pink 2w/11c ok 
+ 16 Violet & Deep Pink 3w/18c ok 
+ 17 Coral & Pale Green 3w/18c ok 
+ 18 Red & Green 2w/11c ok 
+ 19 Orange & Green 2w/14c ok 
+ 20 Flesh Pink & Leaf Green 4w/23c ok 
+ 21 Green & Pale Blue 3w/17c ok 
+ 22 Aqua & Blue 2w/11c ok 
+ 23 Pale Blue & Purple 3w/18c ok 
+ 24 Cool Island 2w/11c ok 
+ 25 Ice Cream Sprinkles 3w/19c ok 
+ 26 Candy Jar 2w/9c ok 
+ 27 Forest Surprise 2w/15c ok 
+ 28 Sliced Bread 2w/12c ok 
+ 29 Moonlight 1w/9c ok 
+ 30 Meditation 1w/10c ok 
+ 31 Rack Attack 2w/11c ok 
+ 32 Tennis Elbow 2w/12c ok 
+ 33 Volcanic Glacier 2w/16c ok 
+ 34 Dylan's Jalopy 2w/14c ok 
+ 35 Funkian 1w/7c ok 
+ 36 Night Time Coral 3w/16c ok 
+ 37 Twit Twoo 2w/9c ok 
+ 38 Candy Floss 2w/11c ok 
+ 39 Berry Fish Cake 3w/15c ok 
+ 40 Crispy Leaf 2w/11c ok 
+ 41 Brittle Thistle 2w/15c ok 
+ 42 Mint-Choc 1w/9c ok 
+ 43 Orchid Agent 2w/12c ok 
+ 44 Bon's Bons 2w/10c ok 
+ 45 Distant Light 2w/13c ok 
+ 46 Gingery Ninja 2w/13c ok 
+ 47 Precious Melody 2w/15c ok 
+ 51 LBP1 ships 13 entries (12 selectable + an unused black); LBP2 and Vita share 12; LBP3 carries those 12 (recoloured) plus 12 new ones, 24 total 25w/142c semicolon, sentence 25w, ui-budget 25w/142c 
+ internal/theme/roster.go (21 string(s)) 
+ line string budget rules 
+ 71 Brass Meridian 2w/14c ok 
+ 93 Archive 1w/7c ok 
+ 115 Family register 2w/15c ok 
+ 137 Popit suite 2w/11c ok 
+ 161 Deadlock default 2w/16c ok 
+ 182 Alpha parchment 2w/15c ok 
+ 203 Holo Dark 2w/9c ok 
+ 224 Holo Light 2w/10c ok 
+ 245 Material 1w/8c ok 
+ 266 iOS SpringBoard 2w/15c ok 
+ 287 TouchWiz 1w/8c ok 
+ 308 Classic 1w/7c ok 
+ 309 portal_shell/internal/theme (simulator era) 4w/43c ok 
+ 315 Modern 1w/6c ok 
+ 316 portal_shell/internal/theme (simulator era) 4w/43c ok 
+ 322 Traditional 1w/11c ok 
+ 323 portal_shell/internal/theme (simulator era) 4w/43c ok 
+ 329 Dark 1w/4c ok 
+ 330 portal_shell/internal/theme (simulator era) 4w/43c ok 
+ 336 Light 1w/5c ok 
+ 337 portal_shell/internal/theme (simulator era) 4w/43c ok 
+ internal/ui/win32ui/drag.go (5 string(s)) 
+ line string budget rules 
+ 99 preview: showing %s over hwnd=%d, %s, preview hwnd=%d, zone glyphs on the edges of %s 17w/85c ui-budget 17w/85c 
+ 129 preview: hidden, the pointer is over nothing to dock onto 10w/57c ok 
+ 144 drop on %s: %v 4w/14c ok 
+ 161 the %s side of hwnd=%d 6w/22c ok 
+ 165 its own button 3w/14c ok 
+ internal/ui/win32ui/frames.go (4 string(s)) 
+ line string budget rules 
+ 42 Portal pane band: %d 4w/20c ok 
+ 136 pane band for hwnd=%d unavailable (%v) 7w/38c ok 
+ 261 undock hwnd=%d: %v 4w/18c ok 
+ 310 frame on %s: %v 4w/15c ok 
+ internal/ui/win32ui/glyphs.go (1 string(s)) 
+ line string budget rules 
+ 95 Portal zone glyph: 3w/18c ok 
+ internal/ui/win32ui/overlay.go (2 string(s)) 
+ line string budget rules 
+ 112 overlaylayout: could not place %s at %d,%d %dx%d 9w/48c ok 
+ 118 overlay %s at %d,%d %dx%d 6w/25c ok 
+ internal/ui/win32ui/paint.go (3 string(s)) 
+ line string budget rules 
+ 48 Go shell on real Windows, right-click the bar or press Start 11w/60c ok 
+ 166 view %s: plate %v inside box %v 7w/31c ok 
+ 199 type to search installed apps 5w/29c ok 
+ internal/ui/win32ui/pointer.go (4 string(s)) 
+ line string budget rules 
+ 135 drag: asking what is under %d,%d: %v 8w/36c ok 
+ 142 drag: press at %d,%d on the title bar of hwnd=%d %q 13w/51c ui-budget 13w/51c 
+ 171 drag: moving hwnd=%d, so a release decides where it docks 11w/57c ok 
+ 196 drop on %s: %v 4w/14c ok 
+ internal/ui/win32ui/preview.go (1 string(s)) 
+ line string budget rules 
+ 49 Portal drop preview 3w/19c ok 
+ internal/ui/win32ui/window.go (28 string(s)) 
+ line string budget rules 
+ 221 win32ui: surface metrics unavailable (%dx%d) 5w/44c ok 
+ 262 replacing: the work area is short after hiding Explorer, reserving anyway 11w/73c ui-budget 11w/73c 
+ 264 replacing the Windows taskbar: hid Explorer's bar hwnd=%d and took the %dpx band it left 16w/88c ui-budget 16w/88c 
+ 267 replacing: no Explorer bar found, drawing the %dpx band alone 10w/61c ok 
+ 280 replaced: reserved %dpx at the bottom, work area now ends at y=%d 13w/65c ui-budget 13w/65c 
+ 283 docked: reserved %dpx, work area ends at y=%d, registered as an app bar 14w/71c ui-budget 14w/71c 
+ 288 docked: drawing %dpx without an app bar, so nothing is reserved 11w/63c ok 
+ 340 zone glyphs unavailable (%v), drags still dock without the edge buttons 11w/71c ok 
+ 351 pane bands unavailable (%v), docked panes have no frame decoration 10w/66c ok 
+ 363 pointer watch unavailable (%v), drags still dock from the taskbar 10w/65c ok 
+ 365 pointer watch: a drag of a window's title bar docks it, and its edges show the zone glyphs 18w/90c ui-budget 18w/90c 
+ 372 hotkey Ctrl+Alt+Q unavailable (%v), use the launcher's Quit row 9w/63c ok 
+ 374 quit hotkey: Ctrl+Alt+Q 3w/23c ok 
+ 444 backdrop: the body is painted inside the contour, with no compositor material 12w/77c ui-budget 12w/77c 
+ 460 probe: margin press at %d,%d against row %s 9w/43c ok 
+ 462 probe: launcher open after the margin press=%v 8w/46c ok 
+ 469 probe: row press at %d,%d against row %s 9w/40c ok 
+ 471 probe: panel open after the row press=%v 8w/40c ok 
+ 477 probe: bar margin press at %d,%d beside cell %s 10w/47c ok 
+ 479 probe: nothing activated by the bar margin press 8w/48c ok 
+ 482 probe: cell press at %d,%d against cell %s 9w/42c ok 
+ 484 probe: the cell press ran its action 7w/36c ok 
+ 502 refused %s: %v 3w/14c ok 
+ 560 surfacelayout: could not size the docked bar to %dpx 9w/52c ok 
+ 734 surfacelayout: moved %d times, now %v, drawing it where the system has 12w/70c ok 
+ 739 surfacelayout: moved to %v from %v, taking the edge again 10w/57c ok 
+ 785 win32ui: no displays reported 4w/29c ok 
+ 878 quit hotkey pressed 3w/19c ok 
+ internal/verify/dock.go (36 string(s)) 
+ line string budget rules 
+ 26 %w (shell status: %s) 4w/21c ok 
+ 30 verify: no shell surface to inspect 6w/35c ok 
+ 33 verify: no application given 4w/28c ok 
+ 38 verify: reading displays: %w 4w/28c ok 
+ 42 verify: no display reported 4w/27c ok 
+ 45 verify: no work area was measured before the surface started 10w/60c ok 
+ 57 surface hwnd=%d is %dx%d+%d+%d, want %dpx high across the bottom of the primary monitor %s 16w/90c ui-budget 16w/90c 
+ 60 hwnd=%d occupies %dx%d+%d+%d, the bottom %dpx of the primary monitor 11w/68c ok 
+ 69 work area shrank 3w/16c ok 
+ 69 work area %s ends at y=%d, want the strip's top y=%d: %dpx above the %dpx strip (before the shell started it ended at y=%d) 27w/123c sentence 27w, ui-budget 27w/123c 
+ 72 work area shrank 3w/16c ok 
+ 72 before y=%d, now y=%d: %dpx reserved, work area %s ends where the strip starts 16w/78c ui-budget 16w/78c 
+ 83 maximized window stops above the strip 6w/38c ok 
+ 88 maximized window stops above the strip 6w/38c ok 
+ 97 window %d was left open: %w 6w/27c ok 
+ 100 closed window %d after an earlier step failed 8w/45c ok 
+ 105 maximized window stops above the strip 6w/38c ok 
+ 105 win32: could not maximize hwnd=%d 6w/33c ok 
+ 109 maximized window stops above the strip 6w/38c ok 
+ 120 maximized window stops above the strip 6w/38c ok 
+ 120 %q maximized to %dx%d+%d+%d, so its usable area ends at y=%d; the shell's %dpx strip starts at y=%d, leaving %dpx under it 24w/122c semicolon, sentence 24w, ui-budget 24w/122c 
+ 123 maximized window stops above the strip 6w/38c ok 
+ 123 %q maximized to %dx%d+%d+%d: usable area ends at y=%d, exactly the strip's top y=%d, with only the %dpx resize border Windows adds to maximized windows over it 29w/159c sentence 29w, ui-budget 29w/159c 
+ 134 the strip held its reservation 5w/30c ok 
+ 140 the strip held its reservation 5w/30c ok 
+ 140 surface hwnd=%d is now %dx%d+%d+%d, not the %dx%d+%d+%d it reserved: its taskbar is drawn off the band it holds 20w/111c sentence 20w, ui-budget 20w/111c 
+ 144 the strip held its reservation 5w/30c ok 
+ 144 hwnd=%d is still the %dx%d+%d+%d band it reserved 1.5s later, with a maximized window over it 17w/93c ui-budget 17w/93c 
+ 150 closing %q: %w 3w/14c ok 
+ 160 reservation released on quit 4w/28c ok 
+ 164 reservation released on quit 4w/28c ok 
+ 172 the work area to come back 6w/26c ok 
+ 185 reservation released on quit 4w/28c ok 
+ 185 %w; the work area reads %s, want the %s it started with 12w/55c semicolon 
+ 188 reservation released on quit 4w/28c ok 
+ 188 work area back to %s with the %dpx reservation released after hwnd=%d closed 14w/76c ui-budget 14w/76c 
+ internal/verify/flow.go (14 string(s)) 
+ line string budget rules 
+ 25 verify: no application given 4w/28c ok 
+ 33 pid %d from %s 4w/14c ok 
+ 40 %q hwnd=%d bounds=%s 5w/20c ok 
+ 48 window %d was left open: %w 6w/27c ok 
+ 51 closed window %d after an earlier step failed 8w/45c ok 
+ 55 window pid %d does not match launched pid %d 9w/44c ok 
+ 61 window %d has no taskbar button 6w/31c ok 
+ 64 button present for %q 4w/21c ok 
+ 71 shell reports focused=%d ok=%v 6w/30c ok 
+ 74 shell foregrounds hwnd=%d 4w/25c ok 
+ 84 window reports minimized 3w/24c ok 
+ 94 window reports restored and focused 5w/35c ok 
+ 106 bounds now %s 3w/13c ok 
+ 116 window left the taskbar 4w/23c ok 
+ internal/verify/panes.go (136 string(s)) 
+ 76 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 37 %w (shell status: %s) 4w/21c ok 
+ 45 verify: no shell surface to drive 6w/33c ok 
+ 48 verify: no application given 4w/28c ok 
+ 60 two real windows 3w/16c ok 
+ 82 window %d was left open: %w 6w/27c ok 
+ 85 closed window %d after an earlier step failed 8w/45c ok 
+ 89 two real windows 3w/16c ok 
+ 89 %q hwnd=%d at %s and %q hwnd=%d at %s, launched from %s and arranged apart, neither over the other; the target is the front window, so it is the one the pointer is over 36w/168c semicolon, sentence 36w, ui-budget 36w/168c 
+ 97 drag begins on the taskbar button 6w/33c ok 
+ 97 window %d has no taskbar button in a %dx%d surface 10w/50c ok 
+ 102 drag begins on the taskbar button 6w/33c ok 
+ 102 win32: PostMessage(WM_LBUTTONDOWN) was refused for hwnd=%d 9w/58c ok 
+ 105 the shell to begin a gesture 6w/28c ok 
+ 109 drag begins on the taskbar button 6w/33c ok 
+ 109 %w (pressed %d,%d on hwnd=%d's button) 8w/38c ok 
+ 113 drag begins on the taskbar button 6w/33c ok 
+ 113 press at %d,%d in button %s of hwnd=%d started a gesture carrying hwnd=%d, still a click (moved=%v) 21w/99c sentence 21w, ui-budget 21w/99c 
+ 120 drop preview shows the target half 6w/34c ok 
+ 120 window %d is no longer tracked 6w/30c ok 
+ 127 drop preview shows the target half 6w/34c ok 
+ 133 drop preview shows the target half 6w/34c ok 
+ 137 the drop rule to choose the right half 8w/38c ok 
+ 146 drop preview shows the target half 6w/34c ok 
+ 146 %w (pointer posted at client %d,%d = screen %d,%d, inside %s; the rule says active=%v over=%v target=%d zone=%q, with the front window %s) 28w/138c semicolon, sentence 28w, ui-budget 28w/138c 
+ 152 drop preview shows the target half 6w/34c ok 
+ 152 no top-level window of class %q exists, so the preview never reached the screen 14w/79c ui-budget 14w/79c 
+ 161 the preview window to appear 5w/28c ok 
+ 170 drop preview shows the target half 6w/34c ok 
+ 170 preview hwnd=%d is not visible while a drop is over %q 12w/54c ok 
+ 173 drop preview shows the target half 6w/34c ok 
+ 173 preview hwnd=%d is %s, want %s, the right half of %s 12w/52c ok 
+ 177 drop preview shows the target half 6w/34c ok 
+ 177 the shell models the pane as %s but wants %s 10w/44c ok 
+ 180 drop preview shows the target half 6w/34c ok 
+ 180 preview hwnd=%d on screen at %s, exactly the pane %s that a drop on zone %q of %q would take 21w/92c sentence 21w, ui-budget 21w/92c 
+ 189 zone glyphs sit on the target's edges 7w/37c ok 
+ 196 zone glyphs sit on the target's edges 7w/37c ok 
+ 196 the %s glyph hwnd=%d is %s, outside %s 9w/38c ok 
+ 199 zone glyphs sit on the target's edges 7w/37c ok 
+ 199 the %s glyph hwnd=%d at %s takes the %s zone when released on 14w/61c ui-budget 14w/61c 
+ 204 zone glyphs sit on the target's edges 7w/37c ok 
+ 204 %s, each one inside %q's %s and taking its own zone when released on 14w/68c ui-budget 14w/68c 
+ 211 release docks it into a pane 6w/28c ok 
+ 211 win32: PostMessage(WM_LBUTTONUP) was refused for hwnd=%d 9w/56c ok 
+ 225 release docks it into a pane 6w/28c ok 
+ 235 release docks it into a pane 6w/28c ok 
+ 235 the pane the drop took is %s, want the %s half %s of the target 15w/63c ui-budget 15w/63c 
+ 238 release docks it into a pane 6w/28c ok 
+ 238 its neighbour's pane is %s, want %s 7w/35c ok 
+ 241 release docks it into a pane 6w/28c ok 
+ 241 window %d is really at %s, want %s: a pane reserves its %dpx band out of the window it holds 20w/92c sentence 20w, ui-budget 20w/92c, word: really 
+ 245 release docks it into a pane 6w/28c ok 
+ 245 its neighbour %d is really at %s, want %s 9w/41c word: really 
+ 248 release docks it into a pane 6w/28c ok 
+ 248 the frame reports %d and %d pane(s), want 2 in each pane's frame 14w/64c ui-budget 14w/64c 
+ 251 release docks it into a pane 6w/28c ok 
+ 251 the group tiles %s, want the target's own %s 9w/44c ok 
+ 254 release docks it into a pane 6w/28c ok 
+ 254 hwnd=%d moved to %s and hwnd=%d to %s, tiling the group region %s — real windows, moved through the platform, each one a %dpx band short of the top of its pane 33w/159c em-dash, sentence 33w, ui-budget 33w/159c 
+ 264 each pane carries its frame band 6w/32c ok 
+ internal/verify/probe.go (3 string(s)) 
+ line string budget rules 
+ 31 %s did not arrive within %s 6w/27c ok 
+ 51 window %d state 3w/15c ok 
+ 61 %w (last %+v) 3w/13c ok 
+ internal/verify/replace.go (30 string(s)) 
+ line string budget rules 
+ 37 %w (shell status: %s) 4w/21c ok 
+ 41 verify: no shell surface to inspect 6w/35c ok 
+ 44 verify: no application given 4w/28c ok 
+ 49 verify: no Windows taskbar was found to replace 8w/47c ok 
+ 57 Explorer's taskbar is hidden 4w/28c ok 
+ 57 hwnd=%d (%q) is still visible while the shell runs 10w/50c ok 
+ 59 Explorer's taskbar is hidden 4w/28c ok 
+ 59 hwnd=%d (%q) is not visible: the shell owns the bottom edge 12w/59c ok 
+ 75 the shell took the taskbar's band 6w/33c ok 
+ 75 surface hwnd=%d is %dx%d+%d+%d; Explorer's bar is %dpx high, so its resting band on %v is %dx%d+%d+%d (its live rect reads %dx%d+%d+%d while hidden) 25w/148c semicolon, sentence 25w, ui-budget 25w/148c 
+ 81 the shell took the taskbar's band 6w/33c ok 
+ 81 surface hwnd=%d is %dx%d+%d+%d, the bottom %dpx of %v where hwnd=%d rests when it is on screen 19w/94c sentence 19w, ui-budget 19w/94c 
+ 91 a maximized window stops above it 6w/33c ok 
+ 96 a maximized window stops above it 6w/33c ok 
+ 106 window %d was left open: %w 6w/27c ok 
+ 109 closed window %d after an earlier step failed 8w/45c ok 
+ 114 a maximized window stops above it 6w/33c ok 
+ 114 win32: could not maximize hwnd=%d 6w/33c ok 
+ 118 a maximized window stops above it 6w/33c ok 
+ 124 a maximized window stops above it 6w/33c ok 
+ 124 %q maximized to %dx%d+%d+%d, so its usable area ends at y=%d while the shell starts at y=%d, leaving %dpx under it 23w/114c sentence 23w, ui-budget 23w/114c 
+ 128 a maximized window stops above it 6w/33c ok 
+ 128 %q maximized to %dx%d+%d+%d: usable area ends at y=%d, the shell's top edge, with only the %dpx resize border over it 22w/117c sentence 22w, ui-budget 22w/117c 
+ 134 closing %q: %w 3w/14c ok 
+ 146 the taskbar comes back on quit 6w/30c ok 
+ 150 the taskbar comes back on quit 6w/30c ok 
+ 154 Explorer's taskbar to return 4w/28c ok 
+ 158 the taskbar comes back on quit 6w/30c ok 
+ 161 the taskbar comes back on quit 6w/30c ok 
+ 161 Explorer's bar hwnd=%d is visible again after the shell closed hwnd=%d 13w/70c ui-budget 13w/70c 
+ internal/verify/result.go (2 string(s)) 
+ line string budget rules 
+ 48 %2d. %-22s %s %s\n 5w/18c ok 
+ 50 \n%d/%d steps passed\n 4w/22c ok 
+ internal/verify/surface.go (68 string(s)) 
+ 8 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 29 %w (shell status: %s) 4w/21c ok 
+ 40 verify: no shell surface to drive 6w/33c ok 
+ 43 verify: no application given 4w/28c ok 
+ 48 verify: shell surface reports %dx%d 5w/35c ok 
+ 55 launcher app list 3w/17c ok 
+ 55 %d installed Start Menu entries 5w/31c ok 
+ 57 launcher app list 3w/17c ok 
+ 57 launcher enumerated no installed applications 5w/45c ok 
+ 65 launcher opens on right-click 4w/29c ok 
+ 69 launcher opens on right-click 4w/29c ok 
+ 72 launcher opens on right-click 4w/29c ok 
+ 72 taskbar right-click posted to hwnd=%d 6w/37c ok 
+ 76 wheel scrolls the launcher 4w/26c ok 
+ 80 wheel scrolls the launcher 4w/26c ok 
+ 83 wheel scrolls the launcher 4w/26c ok 
+ 83 three notches down and back up moved the visible window 10w/55c ok 
+ 88 typing filters the launcher 4w/27c ok 
+ 106 typing filters the launcher 4w/27c ok 
+ 109 typing filters the launcher 4w/27c ok 
+ 109 %q matched %q 3w/13c ok 
+ 115 launcher row starts the app 5w/27c ok 
+ 120 launcher row starts the app 5w/27c ok 
+ 123 launcher row starts the app 5w/27c ok 
+ 123 %q hwnd=%d pid=%d 5w/17c ok 
+ 132 window %d was left open: %w 6w/27c ok 
+ 135 closed window %d after an earlier step failed 8w/45c ok 
+ 155 precondition: the window is not the active button 8w/49c ok 
+ 162 precondition: the window is not the active button 8w/49c ok 
+ 165 precondition: the window is not the active button 8w/49c ok 
+ 166 Windows kept the launched window active (%v); minimized it through the shell 12w/76c semicolon, ui-budget 12w/76c 
+ 168 precondition: the window is not the active button 8w/49c ok 
+ 169 the shell's active window is %s 6w/31c ok 
+ 179 taskbar button focuses it 4w/25c ok 
+ 180 taskbar button minimizes it 4w/27c ok 
+ 181 taskbar button restores it again 5w/32c ok 
+ 187 window %d has no taskbar button in a %dx%d surface 10w/50c ok 
+ 209 click on its taskbar button (hwnd=%d) 7w/37c ok 
+ 211 , shell reports it focused 4w/26c ok 
+ 220 middle click closes it 4w/22c ok 
+ 220 window %d has no taskbar button 6w/31c ok 
+ 224 middle click closes it 4w/22c ok 
+ 231 middle click closes it 4w/22c ok 
+ 234 middle click closes it 4w/22c ok 
+ 234 hwnd=%d left the registry and its button 8w/40c ok 
+ 238 settings panel opens from the launcher 6w/38c ok 
+ 243 settings panel opens from the launcher 6w/38c ok 
+ 260 settings panel opens from the launcher 6w/38c ok 
+ 264 settings panel opens from the launcher 6w/38c ok 
+ 268 settings panel opens from the launcher 6w/38c ok 
+ 271 settings panel opens from the launcher 6w/38c ok 
+ 271 %q opened the settings panel 5w/28c ok 
+ 277 theme row persists to the repo 6w/30c ok 
+ 277 the settings panel has no theme row 7w/35c ok 
+ 281 theme row persists to the repo 6w/30c ok 
+ 285 theme row persists to the repo 6w/30c ok 
+ 292 theme row persists to the repo 6w/30c ok 
+ 296 theme row persists to the repo 6w/30c ok 
+ 296 %s does not record theme %q, or is outside the repo 11w/51c ok 
+ 299 theme row persists to the repo 6w/30c ok 
+ 299 %s -> %s saved to %s 5w/20c ok 
+ internal/verify/titledrag.go (108 string(s)) 
+ 48 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 33 %w (shell status: %s) 4w/21c ok 
+ 37 verify: no shell surface to drive 6w/33c ok 
+ 40 verify: no application given 4w/28c ok 
+ 48 two real windows 3w/16c ok 
+ 71 window %d was left open: %w 6w/27c ok 
+ 74 closed window %d after an earlier step failed 8w/45c ok 
+ 78 two real windows 3w/16c ok 
+ 78 %q hwnd=%d at %s and %q hwnd=%d at %s, launched from %s and arranged apart, neither over the other; the target is the front window, so it is the one the pointer is over 36w/168c semicolon, sentence 36w, ui-budget 36w/168c 
+ 87 the title bar is a drag handle 7w/30c ok 
+ 87 window %d is no longer tracked 6w/30c ok 
+ 92 the title bar is a drag handle 7w/30c ok 
+ 97 the title bar is a drag handle 7w/30c ok 
+ 101 the title bar is a drag handle 7w/30c ok 
+ 101 the shell says %d,%d is over hwnd=%d, want hwnd=%d at %s 14w/56c ui-budget 14w/56c 
+ 105 the title bar is a drag handle 7w/30c ok 
+ 105 hwnd=%d at %s answers %d,%d as its caption, and the shell reports it as the window under that point 21w/99c sentence 21w, ui-budget 21w/99c 
+ 112 a real title-bar press starts a gesture 7w/39c ok 
+ 112 window %d is no longer tracked 6w/30c ok 
+ 140 a real title-bar press starts a gesture 7w/39c ok 
+ 145 a real title-bar press starts a gesture 7w/39c ok 
+ 146 a press at %d,%d on hwnd=%d's title bar did not become a title-bar gesture (active=%v source=%d dragged=%v); the pointer was walked to %d,%d over %s 31w/148c semicolon, sentence 31w, ui-budget 31w/148c 
+ 150 a real title-bar press starts a gesture 7w/39c ok 
+ 150 the gesture carries hwnd=%d, want hwnd=%d 8w/41c ok 
+ 153 a real title-bar press starts a gesture 7w/39c ok 
+ 153 the gesture never passed its click threshold after walking to %d,%d 12w/67c ok 
+ 156 a real title-bar press starts a gesture 7w/39c ok 
+ 157 the dragged window is at %s, the same place it was arranged to (%s), so its own process never moved it and this flow would not be testing a real drag 31w/149c sentence 31w, ui-budget 31w/149c 
+ 161 a real title-bar press starts a gesture 7w/39c ok 
+ 161 pressed %d,%d on hwnd=%d's title bar and dragged to %d,%d: Windows moved the window to %s itself, and the shell reports a title-bar gesture (dragged=true, moved=true) carrying hwnd=%d 34w/183c sentence 34w, ui-budget 34w/183c 
+ 169 the drag leaves the target alone 6w/32c ok 
+ 170 the target hwnd=%d moved to %s while the pointer was over it; it was at %s. A window being dragged is moving itself, and its moves are not a pane resized by hand 34w/161c semicolon, ui-budget 34w/161c 
+ 175 the drag leaves the target alone 6w/32c ok 
+ 175 the shell has %s docked while the drag is still in flight 12w/57c ok 
+ 178 the drag leaves the target alone 6w/32c ok 
+ 178 with the button still down, hwnd=%d is still at %s and nothing is docked yet: the dragged window's own moves did not re-tile the window under the pointer 29w/153c sentence 29w, ui-budget 29w/153c 
+ 187 the preview and glyphs appear while dragging 7w/44c ok 
+ 187 no visible window of class %q exists while a title-bar drag is over %q 14w/70c ui-budget 14w/70c 
+ 193 the preview and glyphs appear while dragging 7w/44c ok 
+ 193 preview hwnd=%d is %s, want the pane %s that a drop on the right of %q takes 18w/76c ui-budget 18w/76c 
+ 198 the preview and glyphs appear while dragging 7w/44c ok 
+ 201 the preview and glyphs appear while dragging 7w/44c ok 
+ 201 preview hwnd=%d on screen at %s, exactly the pane %s the release takes, and %s 16w/78c ui-budget 16w/78c 
+ 211 the two windows to become panes 6w/31c ok 
+ 231 the release docks both windows side by side 8w/43c ok 
+ 231 %w (panes: %s) 3w/14c ok 
+ 242 the release docks both windows side by side 8w/43c ok 
+ 242 the group tiles %s, want the target's own %s 9w/44c ok 
+ 245 the release docks both windows side by side 8w/43c ok 
+ 245 the window that was under the pointer is %s, want the left pane's window area %s — the %s cell below its frame band %s 24w/118c em-dash, sentence 24w, ui-budget 24w/118c 
+ 249 the release docks both windows side by side 8w/43c ok 
+ 249 the window that was dragged is %s, want the right pane's window area %s — the %s cell below its frame band %s 22w/109c em-dash, sentence 22w, ui-budget 22w/109c 
+ 253 the release docks both windows side by side 8w/43c ok 
+ 253 the panes %s and %s do not meet at a single divider: %d and %d 15w/62c ui-budget 15w/62c 
+ 257 the release docks both windows side by side 8w/43c ok 
+ 257 the panes are %dpx and %dpx wide, not the two equal halves of %s 14w/64c ui-budget 14w/64c 
+ 260 the release docks both windows side by side 8w/43c ok 
+ 260 the panes %s and %s are not stacked as one row across %s 13w/56c ui-budget 13w/56c 
+ 263 the release docks both windows side by side 8w/43c ok 
+ 263 released at %d,%d: hwnd=%d is %s and hwnd=%d is %s — one row across %s, equal halves meeting at x=%d, each window filling its cell below a %dpx frame band, moved through the platform 37w/182c em-dash, sentence 37w, ui-budget 37w/182c 
+ 273 each pane carries its band 5w/26c ok 
+ internal/win32/appbar.go (3 string(s)) 
+ line string budget rules 
+ 72 win32: SHAppBarMessage(ABM_NEW) failed: %v 6w/42c ok 
+ 84 win32: SHAppBarMessage(ABM_QUERYPOS) failed: %v 6w/47c ok 
+ 109 win32: SHAppBarMessage(ABM_SETPOS) failed: %v 6w/45c ok 
+ internal/win32/input.go (7 string(s)) 
+ line string budget rules 
+ 69 win32: PostMessage(%#x) failed: %v 5w/34c ok 
+ 72 win32: PostMessage(%#x) failed: %v 5w/34c ok 
+ 81 win32: PostMessage(WM_MOUSEWHEEL) failed: %v 6w/44c ok 
+ 89 win32: PostMessage(WM_CHAR) failed: %v 6w/38c ok 
+ 97 win32: PostMessage(WM_MOUSEMOVE) failed: %v 6w/43c ok 
+ 107 win32: SetCursorPos(%d,%d) failed: %v 6w/37c ok 
+ 155 win32: PostMessage(WM_HOTKEY) failed: %v 6w/40c ok 
+ internal/win32/mousehook.go (3 string(s)) 
+ line string budget rules 
+ 67 win32: HookMouse needs a visitor to call 7w/40c ok 
+ 72 win32: a low-level mouse hook is already installed 8w/50c ok 
+ 85 win32: SetWindowsHookExW(WH_MOUSE_LL) failed: %v 7w/48c ok 
+ internal/win32/region.go (3 string(s)) 
+ line string budget rules 
+ 61 win32: CreatePolygonRgn failed 3w/30c ok 
+ 75 win32: SetWindowRgn failed: %v 4w/30c ok 
+ 84 win32: SetWindowRgn(null) failed: %v 5w/36c ok 
+ internal/win32/shell.go (2 string(s)) 
+ line string budget rules 
+ 83 win32: ShellExecuteExW(%s) failed: %v 5w/37c ok 
+ 97 win32: RegisterHotKey(%#x) failed: %v 5w/37c ok 
+ internal/win32/ui.go (7 string(s)) 
+ line string budget rules 
+ 174 win32: RegisterClassExW(%s) failed: %v 5w/38c ok 
+ 211 win32: CreateWindowExW(%s) failed: %v 5w/37c ok 
+ 220 win32: SetLayeredWindowAttributes failed: %v 4w/44c ok 
+ 233 win32: SetLayeredWindowAttributes(colour key) failed: %v 6w/56c ok 
+ 255 win32: CreateWindowExW(%s) failed: %v 5w/37c ok 
+ 297 win32: window %d did not answer WM_NCHITTEST: %v 9w/48c ok 
+ 347 win32: GetMessageW failed: %v 4w/29c ok 
+ internal/win32/win32.go (3 string(s)) 
+ line string budget rules 
+ 346 win32: could not activate %#x: foreground=%#x class=%q thread=%d ourThread=%d attached=%v targetMinimized=%v 17w/108c ui-budget 17w/108c 
+ 387 win32: EnumWindows failed: %v 4w/29c ok 
+ 456 win32: SetWinEventHook(%#x) failed: %v 5w/38c ok 
+ tools/gate.py (7 string(s)) 
+ line string budget rules 
+ 62 gofmt -l cmd internal 4w/21c ok 
+ 79 skip gofmt and build 4w/20c ok 
+ 80 print the steps and exit 5w/24c ok 
+ 64 all files formatted 3w/19c ok 
+ 90 gate: no toolchain at 4w/21c ok 
+ 90 - see the Toolchain section of README.md 6w/40c ok 
+ 64 unformatted, run go fmt ./... 4w/29c ok 
+ tools/gen_popit_theme.py (5 string(s)) 
+ line string budget rules 
+ 22 // Code generated by tools/gen_popit_theme.py from popit-blender/design/popit-pairs.json. DO NOT EDIT. // Four roles per palette, as popit's own source declares them: // primary menu backgrounds, slab fill // secondary m 57w/460c sentence 43w, ui-budget 57w/460c 
+ 53 // popitNote records the roster's own account of its generations. 9w/65c ok 
+ 54 const popitNote = %s 3w/20c ok 
+ 57 wrote %s: %d palettes from %s 6w/29c ok 
+ 41 {ID: %s, Label: %s, Group: %s, Primary: %s, Secondary: %s, Tertiary: %s, Emphasis: %s}, 14w/87c ui-budget 14w/87c 
+ tools/prose-fixtures/family-vocabulary.html (7 string(s)) 
+ line string budget rules 
+ 3 Stage table 2w/11c ok 
+ 3 Stage table 2w/11c ok 
+ 5 device passed 2w/13c ok 
+ 6 bootloader passed 2w/17c ok 
+ 7 shim-source-absent 1w/18c ok 
+ 8 kernel blocked 2w/14c ok 
+ 10 ledger row · receipt · refusal code · package digest · signed payload 9w/69c ok 
+ tools/prose-fixtures/invented-labels.html (8 string(s)) 
+ line string budget rules 
+ 3 Ambient Flow 2w/12c ok 
+ 3 Ambient Flow 2w/12c ok 
+ 4 Why this matters: the Sync Canvas keeps the lane calm. 10w/54c structure: meta-scaffold: why this matters 
+ 5 Pick 1w/4c ok 
+ 6 Anti-AI prose, declauded and slop-free ✨ 5w/40c structure: emoji, structure: list-of-three, structure: self-labelling: anti-ai 
+ 7 The write is provably safe. 5w/27c structure: rigor-claim: provably 
+ 8 ============ 0w/12c structure: banner 
+ 5 Focus Deck 2w/10c ok 
+ tools/prose-tells.json (960 string(s)) 
+ 900 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 2026-11-25T23:50:08+00:00 1w/25c ok 
+ 1 sha256:4c0ee236ed874c57daa346aa2d885a704bd35db969813370fe88672fb6352e7e 1w/71c ok 
+ 1 sha256:46bd34d83d764e24225de4ae96118687e310a91febcb03bddfbfa1a2087c8917 1w/71c ok 
+ 1 sha256:729f44a9c76480b5e10eb106b8772af9a9e630d30a20e1f3b32f0fdf934587f9 1w/71c ok 
+ 1 Rhetorical question plus fragment answer 5w/40c ok 
+ 1 register.md 1w/11c ok 
+ 1 Mostly by not finishing. 4w/24c tell:declauding:10 mostly by not 
+ 1 Rhetorical question plus fragment answer 5w/40c ok 
+ 1 register.md 1w/11c ok 
+ 1 So how does it fail? 5w/20c tell:declauding:10 so how does 
+ 1 Straw-man knockdown 2w/19c ok 
+ 1 register.md 1w/11c ok 
+ 1 It thinks twice as long 5w/23c tell:declauding:11 it thinks twice 
+ 1 Aphoristic closer 2w/17c ok 
+ 1 register.md 1w/11c ok 
+ 1 It is the kind of number that looks like evidence and is not 13w/60c ui-budget 13w/60c 
+ 1 It\s+is\s+the\s+kind\s+of\s+number\s+that\s+looks\s+like\s+evidence\s+and\s+is\ not 13w/83c ui-budget 13w/83c 
+ 1 Aphoristic closer 2w/17c ok 
+ 1 register.md 1w/11c ok 
+ 1 The bridge was the move, not novel math 8w/39c tell:declauding:12 the bridge was 
+ 1 Aphoristic closer 2w/17c ok 
+ 1 register.md 1w/11c ok 
+ 1 Verifier > judge by a wide margin 6w/33c ok 
+ 1 Verifier\s+>\s+judge\s+by\s+a\s+wide\ margin 7w/44c ok 
+ 1 Aphoristic closer 2w/17c ok 
+ 1 register.md 1w/11c ok 
+ 1 X is the load-bearing part 5w/26c tell:declauding:12 x is the 
+ 1 Aphoristic closer 2w/17c ok 
+ 1 register.md 1w/11c ok 
+ 1 the failure that looks like diligence 6w/37c tell:declauding:12 the failure that 
+ 1 Self-grading 1w/12c ok 
+ 1 register.md 1w/11c ok 
+ 1 That distinction changes what you would predict 7w/47c ok 
+ 1 That\ distinction\s+changes\s+what\s+you\s+would\s+predict 7w/58c ok 
+ 1 Self-grading 1w/12c ok 
+ 1 register.md 1w/11c ok 
+ 1 That is what the data shows 6w/27c tell:declauding:13 that is what 
+ 1 Self-grading 1w/12c ok 
+ 1 register.md 1w/11c ok 
+ 1 a distinction worth keeping separate 5w/36c ok 
+ 1 a\ distinction\s+worth\s+keeping\s+separate 5w/43c ok 
+ 1 Self-grading 1w/12c ok 
+ 1 register.md 1w/11c ok 
+ 1 not a relabel 3w/13c tell:declauding:13 not a relabel 
+ 1 Self-grading 1w/12c ok 
+ 1 register.md 1w/11c ok 
+ 1 this isn't just X, it's genuinely Y 7w/35c phrase: isn't just, tell:declauding:13 this isn't just 
+ 1 Self-grading 1w/12c ok 
+ 1 register.md 1w/11c ok 
+ 1 to be clear, this is rigorous because 7w/37c tell:declauding:48 to be clear 
+ 1 to\s+be\ clear,\s+this\s+is\s+rigorous\s+because 7w/48c ok 
+ 1 Self-grading 1w/12c ok 
+ 1 register.md 1w/11c ok 
+ 1 worth noting 2w/12c tell:declauding:13 worth noting 
+ 1 Performed humility 2w/18c ok 
+ 1 register.md 1w/11c ok 
+ 1 I'm not sure this is worth writing up, but 9w/42c structure: not-x-but-y, tell:declauding:14 i'm not sure 
+ 1 Performed humility 2w/18c ok 
+ 1 register.md 1w/11c ok 
+ 1 Probably nobody cares, but 4w/26c ok 
+ tools/prose-vocabulary.json (117 string(s)) 
+ 57 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 Words the family already owns. A label made of these is not invented and must survive the prose pass. The checker reads this file; no project copies it. 28w/152c semicolon, ui-budget 28w/152c 
+ 1 receipt 1w/7c ok 
+ 1 receipts 1w/8c ok 
+ 1 refusal 1w/7c ok 
+ 1 refusals 1w/8c ok 
+ 1 ledger 1w/6c ok 
+ 1 ledger row 2w/10c ok 
+ 1 authority 1w/9c ok 
+ 1 probe 1w/5c ok 
+ 1 probes 1w/6c ok 
+ 1 gate 1w/4c ok 
+ 1 ratchet 1w/7c ok 
+ 1 baseline 1w/8c ok 
+ 1 coverage 1w/8c ok 
+ 1 evidence 1w/8c ok 
+ 1 record 1w/6c ok 
+ 1 records 1w/7c ok 
+ 1 stage 1w/5c ok 
+ 1 stages 1w/6c ok 
+ 1 stage table 2w/11c ok 
+ 1 device 1w/6c ok 
+ 1 bootloader 1w/10c ok 
+ 1 shim 1w/4c ok 
+ 1 kernel 1w/6c ok 
+ 1 userspace 1w/9c ok 
+ 1 user space 2w/10c ok 
+ 1 boot 1w/4c ok 
+ 1 boot chain 2w/10c ok 
+ 1 codename 1w/8c ok 
+ 1 partition 1w/9c ok 
+ 1 image 1w/5c ok 
+ 1 fastboot 1w/8c ok 
+ 1 adb 1w/3c ok 
+ 1 package 1w/7c ok 
+ 1 packages 1w/8c ok 
+ 1 subscription 1w/12c ok 
+ 1 mutation 1w/8c ok 
+ 1 mutations 1w/9c ok 
+ 1 slot 1w/4c ok 
+ 1 payload 1w/7c ok 
+ 1 digest 1w/6c ok 
+ 1 manifest 1w/8c ok 
+ 1 identity 1w/8c ok 
+ 1 signature 1w/9c ok 
+ 1 signed 1w/6c ok 
+ 1 signing 1w/7c ok 
+ 1 envelope 1w/8c ok 
+ 1 publisher 1w/9c ok 
+ 1 window 1w/6c ok 
+ 1 windows 1w/7c ok 
+ 1 springboard 1w/11c ok 
+ 1 settings 1w/8c ok 
+ 1 popit 1w/5c ok 
+ 1 popit shell 2w/11c ok 
+ 1 popit-shell 1w/11c ok 
+ 1 portal shell 2w/12c ok 
+ 1 portal-shell 1w/12c ok 
+ 1 settings package 2w/16c ok 
+ 1 app package 2w/11c ok 
+ 1 app window 2w/10c ok 
+ tools/prose_lexicon.py (2 string(s)) 
+ line string budget rules 
+ 31 ^## (\d+)\. (.+)$ 1w/17c ok 
+ 161 lexicon-stale: tools/prose-tells.json does not match the installed skills; run python tools/prose_lexicon.py 12w/108c semicolon, ui-budget 12w/108c 
+ tools/prose_sweep.py (4 string(s)) 
+ line string budget rules 
+ 30 ^(?P<indent>[ \t]*)(?:#|//)[ \t]*(?P<body>.*)$ 6w/46c ok 
+ 107 one project; default is the whole roster 7w/40c semicolon 
+ 117 decorative line(s) in 4w/21c ok 
+ 124 line(s) would go 4w/16c ok 
+ tools/redact_paths.py (6 string(s)) 
+ line string budget rules 
+ 132 ^\s*(?:import os\b|from os import|import os,) 9w/45c ok 
+ 132 from os import 3w/14c ok 
+ 199 count what would change 4w/23c ok 
+ 200 rewrite the tracked files 4w/25c ok 
+ 203 include untracked files 3w/23c ok 
+ 193 (dry run; --apply writes) 4w/25c semicolon 
+ tools/secrets_gate.py (13 string(s)) 
+ line string budget rules 
+ 270 a sentence with no personal detail, and 127.0.0.1 stays allowed 10w/63c ok 
+ 84 (?<![\w-])(?:\+\d{1,3}[ -]?\d{2,4}[ -]?\d{3,4}[ -]?\d{3,4}|\d{2,4}[ -]\(\d{2,4}\)[ -]\d{3,4}[ -]?\d{2,4})(?![\w-]) 26w/114c sentence 26w, ui-budget 26w/114c 
+ 245 OPENSSH PRIVATE KEY----- 3w/24c ok 
+ 273 FAIL a clean line was refused 6w/29c ok 
+ 275 ok clean line passes 4w/20c ok 
+ 282 scan files; exit 1 on any finding 7w/33c semicolon 
+ 283 include untracked files 3w/23c ok 
+ 284 scan every commit reachable from any ref 7w/40c ok 
+ 285 print findings as json 4w/22c ok 
+ 286 prove each rule fires 4w/21c ok 
+ 287 the repository to scan, default the working directory 8w/53c ok 
+ 46 [A-Z ]*PRIVATE KEY----- 3w/23c ok 
+ 267 did not fire on its planted line 7w/32c ok 
+ tools/skills-baseline.json (41 string(s)) 
+ line string budget rules 
+ 1 2026-11-25T23:40:44+00:00 1w/25c ok 
+ 1 sha256:89f7ba51c212439280b624050959ea8ff5a7467df7bebaa1bb8378f1b844ea68 1w/71c ok 
+ 1 sha256:396dafe65a474619ac4d4a3cd07297e4a124f5797f6e88a7417543339c47eed9 1w/71c ok 
+ 1 sha256:cdf402dd10fdf75786c118438790ff5996b3ea16b6f1145ecf78d9b16f0e37b0 1w/71c ok 
+ 1 sha256:89f7ba51c212439280b624050959ea8ff5a7467df7bebaa1bb8378f1b844ea68 1w/71c ok 
+ 1 sha256:ee70d854fbb29f95bb951eac5644ef3154a7abc8896e2dc3cb642a1fcfc1b595 1w/71c ok 
+ 1 sha256:caac00f0d65c52444dfbdd1af435405f4027b36a6513b30f7a29b5454e247d0c 1w/71c ok 
+ 1 sha256:50fa4eed1afec81269952f18298b916934a3325cfff0cd2ae0964aa769f7f9a5 1w/71c ok 
+ 1 sha256:a974d18f2d623fc9215485ec4be4de879d1ecc724a1de9185e1b1cef327642cb 1w/71c ok 
+ 1 sha256:cefe39d07d99afce21709dfaec2eb75cfbbd278660f0a6e5614bffcdee6f8cca 1w/71c ok 
+ 1 sha256:731501096feb73999f4c88e83cca46fff92c586916772a8309001dfc6ad68869 1w/71c ok 
+ 1 sha256:f2a85030ae86586242836d5901cd9ec12eed9a36e1e92626a59eb68638e1fefb 1w/71c ok 
+ 1 sha256:b24ed586b13cca128a68e5f84599ddbff6c9cdfbec00cf36be574d7587e1cb53 1w/71c ok 
+ 1 sha256:c0f2a985f4d34dda7f39a2a0487005b187652fee3b5d961edf9d8a7b5cc288a0 1w/71c ok 
+ 1 sha256:fede1f371eefa32d4c251b072076bef4d5d62b5b2d7241539d3731b2ab53b213 1w/71c ok 
+ 1 sha256:94f224701636b56a20921398f143c957ff8e154fa96e0421a4778b548604853e 1w/71c ok 
+ 1 sha256:cd321e8b2e4937d1788c70dd7d8956bbad9301d0675351aa4d1dc55a532369e1 1w/71c ok 
+ 1 sha256:559da7d1326880be6c7cbb2eccee9366f3b12ad0bde77834126ee85eed3f24ac 1w/71c ok 
+ 1 sha256:866a0d8f19e9f0c8a07cbdfe7c8710278ace6f24190c177110fe0a735b0ff48e 1w/71c ok 
+ 1 sha256:4c0ee236ed874c57daa346aa2d885a704bd35db969813370fe88672fb6352e7e 1w/71c ok 
+ 1 sha256:0e3b25a08e53832e9c098bd71b67f9c1b6d0850a5da4358117fc001e60fc4aab 1w/71c ok 
+ 1 sha256:2fad3594e759016479f5ebbcc5ea965c3eebde05af3bb499e52527c63ebf0bba 1w/71c ok 
+ 1 sha256:d776961c71e29d519b11ad4ca2b77a65c99dea26e25f24a2b7b58fcef5ec8a21 1w/71c ok 
+ 1 sha256:c4128def39f27b7dab1fdec4a4af8aa8b5e38687b7493fedc057a4c569778b65 1w/71c ok 
+ 1 sha256:35cc5bea6269f6bd5d665394dcba20f76c3b521bf0817fcdba1f04de03967ae8 1w/71c ok 
+ 1 sha256:5d3fb1dda063676d0caf041ea6a9d747e78a6821ca3b88c46c7ecb5f895512fc 1w/71c ok 
+ 1 sha256:38ea0e3956ae28932de515e10a269ba4a805e2e610a80f59f56758807a60b9f4 1w/71c ok 
+ 1 sha256:42d3600f3e03a0db5c7c17cdf4a1a8306dcf6160a5c1a68ef4d0c29602cd17b7 1w/71c ok 
+ 1 sha256:dae6d431a14156aa833b247f5a906c6d14d3e22e94dc3a5f21a04b4501e0686e 1w/71c ok 
+ 1 sha256:b0c33dbec507e93bc26cb7f3321c08d1bc59e44bb1575fe2907765b0ac4bfaef 1w/71c ok 
+ 1 present 1w/7c ok 
+ 1 0.17.0 1w/6c ok 
+ 1 sha256:c19e33a1b83aab5078e1d5895cdfd232e87199414212db952dceeaa276b91470 1w/71c ok 
+ 1 sha256:4dda5f726df938227a4517a163ef0d4e8a2225c32aed1f40082956323f22051b 1w/71c ok 
+ 1 sha256:925f992b0633c0ec4c8dacd9f424b062f3cf8574ccf5a7c3bd4a31bd02c730e6 1w/71c ok 
+ 1 sha256:78a10417a62a43d3b179432b6e50409f178f30d6a37f69a599e435f1d6ff6459 1w/71c ok 
+ 1 sha256:c19e33a1b83aab5078e1d5895cdfd232e87199414212db952dceeaa276b91470 1w/71c ok 
+ 1 sha256:7dc0953c9fb23432b66bdae3ef593ce52dc0515581dad0c20ce199d20269fcbf 1w/71c ok 
+ 1 sha256:46bd34d83d764e24225de4ae96118687e310a91febcb03bddfbfa1a2087c8917 1w/71c ok 
+ 1 sha256:729f44a9c76480b5e10eb106b8772af9a9e630d30a20e1f3b32f0fdf934587f9 1w/71c ok 
+ 1 present 1w/7c ok 
+ tools/skills_audit.py (3 string(s)) 
+ line string budget rules 
+ 160 a directory holding fresh clones 5w/32c ok 
+ 161 apply the clone's declauding 4w/28c ok 
+ 182 skills-baseline-absent: run --pin before --check 5w/48c ok 
+ tools/ui_prose.py (161 string(s)) 
+ 101 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 459 label 1w/5c ok 
+ 460 detail 1w/6c ok 
+ 461 status 1w/6c ok 
+ 117 it is worth noting 4w/18c phrase: it is worth noting, tell:declauding:13 worth noting 
+ 117 it's worth noting 3w/17c phrase: it's worth noting, tell:declauding:13 worth noting, tell:phrases.md:79 it's worth noting 
+ 118 needless to say 3w/15c phrase: needless to say 
+ 118 at the end of the day 6w/21c phrase: at the end of the day, tell:phrases.md:80 at the end 
+ 119 more than just 3w/14c phrase: more than just 
+ 119 little more than 3w/16c phrase: little more than 
+ 133 it is important to note 5w/23c phrase: it is important to note 
+ 133 it's important to note 4w/22c phrase: it's important to note 
+ 133 when it comes to 4w/16c phrase: when it comes to, tell:phrases.md:81 when it comes 
+ 134 the fact that 3w/13c phrase: the fact that 
+ 134 a testament to 3w/14c phrase: a testament to, word: testament 
+ 134 a wide range of 4w/15c phrase: a wide range of 
+ 134 a variety of 3w/12c phrase: a variety of 
+ 134 in the realm of 4w/15c phrase: in the realm of, word: realm 
+ 135 in the landscape 3w/16c phrase: in the landscape, word: landscape 
+ 136 this is where 3w/13c phrase: this is where 
+ 136 not only that 3w/13c phrase: not only that 
+ 136 and much more 3w/13c phrase: and much more 
+ 136 everything you need 3w/19c phrase: everything you need 
+ 137 without having to 3w/17c phrase: without having to 
+ 137 so that you can 4w/15c phrase: so that you can 
+ 137 if you're looking 3w/17c phrase: if you're looking 
+ 138 if you want to 4w/14c phrase: if you want to 
+ 138 you will find 3w/13c phrase: you will find 
+ 146 why this matters 3w/16c structure: meta-scaffold: why this matters 
+ 146 why it matters 3w/14c structure: meta-scaffold: why it matters 
+ 146 how it works 3w/12c structure: meta-scaffold: how it works 
+ 146 how this works 3w/14c structure: meta-scaffold: how this works 
+ 147 what this means 3w/15c structure: meta-scaffold: what this means 
+ 147 what this does 3w/14c structure: meta-scaffold: what this does 
+ 147 the bottom line 3w/15c structure: meta-scaffold: the bottom line 
+ 148 the big picture 3w/15c structure: meta-scaffold: the big picture 
+ 148 the bigger picture 3w/18c structure: meta-scaffold: the bigger picture 
+ 149 under the hood 3w/14c structure: meta-scaffold: under the hood 
+ 149 in a nutshell 3w/13c structure: meta-scaffold: in a nutshell 
+ 149 here's the thing 3w/16c structure: meta-scaffold: here's the thing, tell:declauding:3 here's the thing 
+ 149 let's dive in 3w/13c structure: meta-scaffold: let's dive in, word: dive 
+ 149 let us dive in 4w/14c structure: meta-scaffold: let us dive in, word: dive 
+ 150 in this guide 3w/13c structure: meta-scaffold: this guide 
+ 151 as we'll see 3w/12c structure: meta-scaffold: as we'll see, tell:phrases.md:98 as we'll see 
+ 151 as we will see 4w/14c structure: meta-scaffold: as we will see 
+ 151 we will cover 3w/13c structure: meta-scaffold: we will cover 
+ 152 you will learn 3w/14c structure: meta-scaffold: you will learn 
+ 152 this page explains 3w/18c structure: meta-scaffold: this page explains 
+ 152 in other words 3w/14c structure: meta-scaffold: in other words 
+ 153 with that in mind 4w/17c structure: meta-scaffold: with that in mind 
+ 153 take a step back 4w/16c structure: meta-scaffold: take a step back, tell:phrases.md:48 take a step 
+ 161 \banti[- ](?:ai|slop)\b|\b(?:declauded|declauding|stop-slop|stop slop|slop-free|slop free|ai-free|ai free)\s+(?:prose|copy|writing|labels?|text|words?|sentences?)\b|\bslop-free\b 27w/178c sentence 27w, structure: self-labelling: slop-free, ui-budget 27w/178c 
+ 178 (?m)^[ \t]*(?:[#/;!]+[ \t]*)?[=\-*_~#]{6,}[ \t]*$ 5w/49c semicolon 
+ 191 \b(?:does not|doesn't|never|will not|cannot)\s+(?:guess|assume|be wrong)\b|\bprovably\b|\bby construction\b|\bguaranteed\b|\binvariant by\b 24w/139c sentence 24w, ui-budget 24w/139c 
+ 306 (?m)^[ \t]*(?:#|//|/\*|\*)[ \t]?(?P<text>.+?)[ \t]*(?:\*/)?$ 6w/60c ok 
+ 307 (?P<code>.*?[^:\s])[ \t]+(?://|#)[ \t]?(?P<text>\S.*)$ 8w/54c ok 
+ 311 \b(?:this|the)\s+(?:function|method|class|tool|script|helper|module|file)\s+(?:that|which)?\s*(?:is used to|returns|builds|reads|writes|creates|handles|manages|sets|gets|takes|opens)\b 31w/184c sentence 31w, ui-budget 31w/184c 
+ 442 \b(you can|you'll|you will|lets you|let you|allows you|use this to|this will|so you|helps you)\b 22w/96c sentence 22w, ui-budget 22w/96c 
+ 699 \b(?:and|or) so on\b 6w/20c ok 
+ 1073 copy-register-absent: no prose-requests.json names what this project was asked to carry, so every drawn string is counted unrequested 18w/133c ui-budget 18w/133c 
+ 1095 Label: "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen" 20w/133c sentence 20w, ui-budget 20w/133c 
+ documents
+ F:\Documents\portal-shell\AGENTS-LOG.md
+ F:\Documents\portal-shell\AGENTS.md
+ F:\Documents\portal-shell\iot-enterprise-shell-launcher.md
+ F:\Documents\portal-shell\README.md
+ F:\Documents\portal-shell\references.md
+ F:\Documents\portal-shell\REFUSED.md
+ F:\Documents\portal-shell\VOWS.md
+ F:\Documents\portal-shell\docs\agents-axis.md
+ F:\Documents\portal-shell\docs\DECISIONS.md
+ F:\Documents\portal-shell\docs\history\AGENTS.full.md
+ F:\Documents\portal-shell\docs\history\AGENTS.previous.md
+ F:\Documents\portal-shell\docs\probes\2026-11-25-skills-audit-and-prose-rules.md
+ read by F:\Documents\portal-shell\tools\ui_prose.py · rendered 2026-11-26T03:08:52Z

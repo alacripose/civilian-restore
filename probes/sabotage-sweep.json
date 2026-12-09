@@ -1,0 +1,5912 @@
+{
+  "at": "2026-11-29T22:05:09+00:00",
+  "digest": "blake3:88a9e9f61fd364fd275b027a7ef9513510899679cea478fd23f892462931719b",
+  "owner_questions": [
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "hits": 2
+        },
+        {
+          "file": "README.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/agents-axis.md",
+          "hits": 1
+        }
+      ],
+      "id": "Q01",
+      "pattern": "communication-delay",
+      "project": "deadlock-model-forge",
+      "question": "Which register closes communication-delay evidence in `deadlock-model-forge`, where 28 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "hits": 2
+        },
+        {
+          "file": "docs/agents-axis.md",
+          "hits": 2
+        },
+        {
+          "file": "docs/AUDIT-2026-10-24-the-one-rig.md",
+          "hits": 4
+        }
+      ],
+      "id": "Q02",
+      "pattern": "communication-delay",
+      "project": "shploingus-clean",
+      "question": "Which register closes communication-delay evidence in `shploingus-clean`, where 18 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "hits": 1
+        },
+        {
+          "file": "README.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/agents-axis.md",
+          "hits": 7
+        }
+      ],
+      "id": "Q03",
+      "pattern": "withheld-expertise",
+      "project": "deadlock-model-forge",
+      "question": "Which register closes withheld-expertise evidence in `deadlock-model-forge`, where 31 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/audit-threads-reading.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/EVIDENCE-AND-ACCEPTANCE.md",
+          "hits": 1
+        }
+      ],
+      "id": "Q04",
+      "pattern": "withheld-expertise",
+      "project": "civilian-restore",
+      "question": "Which register closes withheld-expertise evidence in `civilian-restore`, where 10 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "docs/android-4-holo-theme-schema.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/APPEARANCE.md",
+          "hits": 3
+        },
+        {
+          "file": "docs/HANDOFF.md",
+          "hits": 3
+        }
+      ],
+      "id": "Q05",
+      "pattern": "incomplete-instruction",
+      "project": "shploingus-clean",
+      "question": "Which register closes incomplete-instruction evidence in `shploingus-clean`, where 13 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "README.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/custom game.txt",
+          "hits": 1
+        },
+        {
+          "file": "docs/UI-HIG-SWEEP.md",
+          "hits": 5
+        }
+      ],
+      "id": "Q06",
+      "pattern": "incomplete-instruction",
+      "project": "deadlock-model-forge",
+      "question": "Which register closes incomplete-instruction evidence in `deadlock-model-forge`, where 9 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "docs/CLEAN-ROOM-PLAN-2026-10-11.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/DESIGN-SPEC.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/gun-rem-math-skill.md",
+          "hits": 2
+        }
+      ],
+      "id": "Q07",
+      "pattern": "needless-channels",
+      "project": "shploingus-clean",
+      "question": "Which register closes needless-channels evidence in `shploingus-clean`, where 8 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "docs/AXIS-MODULE.md",
+          "hits": 2
+        },
+        {
+          "file": "docs/SECURITY-RESTORATION-HANDOFF.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/V4-PLAN.md",
+          "hits": 1
+        }
+      ],
+      "id": "Q08",
+      "pattern": "needless-channels",
+      "project": "planet-shploingus",
+      "question": "Which register closes needless-channels evidence in `planet-shploingus`, where 4 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "docs/minecraft_ensouled_system1_cua_architecture_v3.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/minecraft_ensouled_system1_cua_architecture_v4.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/PHASE0_CONTRACTS.md",
+          "hits": 1
+        }
+      ],
+      "id": "Q09",
+      "pattern": "bottlenecked-assignment",
+      "project": "ala_civ_bots_prototype",
+      "question": "Which register closes bottlenecked-assignment evidence in `ala_civ_bots_prototype`, where 4 files carry it and no ledger row names the owner?"
+    },
+    {
+      "class": "owner",
+      "evidence": [
+        {
+          "file": "docs/CURRENT-EVIDENCE.md",
+          "hits": 1
+        },
+        {
+          "file": "docs/RESTORE-SEQUENCE.md",
+          "hits": 1
+        }
+      ],
+      "id": "Q10",
+      "pattern": "bottlenecked-assignment",
+      "project": "civilian-restore",
+      "question": "Which register closes bottlenecked-assignment evidence in `civilian-restore`, where 2 files carry it and no ledger row names the owner?"
+    }
+  ],
+  "pattern_files": {
+    "bottlenecked-assignment": 14,
+    "communication-delay": 207,
+    "incomplete-instruction": 55,
+    "needless-channels": 39,
+    "withheld-expertise": 162
+  },
+  "projects": 55,
+  "rows": [
+    {
+      "files_read": 1,
+      "name": "agent_god_build",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/agent_god_build",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "civ_target",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/civ_target",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 7,
+      "name": "ala-system",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/architecture.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/threat-model.md",
+              "hits": 1
+            }
+          ],
+          "total": 9
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 6,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "README.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/architecture.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/domain-glossary.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/threat-model.md",
+              "hits": 2
+            }
+          ],
+          "total": 10
+        }
+      },
+      "root": "<drive-F>/Documents/ala-system",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "alacripose-landing",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/Documents/alacripose-landing",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 5,
+      "name": "AWA3D",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            }
+          ],
+          "total": 3
+        },
+        "incomplete-instruction": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/adult_features.md",
+              "hits": 3
+            }
+          ],
+          "total": 3
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        }
+      },
+      "root": "<drive-F>/Documents/AWA3D",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 32,
+      "name": "brass-meridian",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 9,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/MISSION.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/QUESTIONS-6.0.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/REFUSALS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/ROADMAP.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SCOPE.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/T-0014-frontier-tracks.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/T-0015-scope-rebaseline.md",
+              "hits": 1
+            }
+          ],
+          "total": 14
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/REFUSALS.md",
+              "hits": 1
+            }
+          ],
+          "total": 3
+        }
+      },
+      "root": "<drive-F>/Documents/brass-meridian",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 9,
+      "name": "bspt",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/Business Autonomy System.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/MSW \u2014 the kernel.md",
+              "hits": 1
+            }
+          ],
+          "total": 5
+        },
+        "incomplete-instruction": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/# Implementation Plan \u2014 Portable Offline Pi + Ollama + TokenRouter\u2026.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/MAIN.md",
+              "hits": 2
+            }
+          ],
+          "total": 4
+        },
+        "needless-channels": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/Purpose.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "withheld-expertise": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        }
+      },
+      "root": "<drive-F>/Documents/bspt",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 38,
+      "name": "civilian-restore",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/CURRENT-EVIDENCE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/RESTORE-SEQUENCE.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "communication-delay": {
+          "files": 8,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/contradictions-and-supersessions.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/EVIDENCE-AND-ACCEPTANCE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/GAME-LEARNING-MEASUREMENT.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/RESTORE-0001-popit-shell-audit.md",
+              "hits": 4
+            },
+            {
+              "file": "tickets/RESTORE-0001-family-source-and-runtime-map.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/RESTORE-0006-cross-body-continuity-and-scale.md",
+              "hits": 1
+            },
+            {
+              "file": "probes/2026-11-29-deadlock-classic-scratch-session.md",
+              "hits": 1
+            }
+          ],
+          "total": 14
+        },
+        "incomplete-instruction": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/drive-coverage.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/RESTORE-0004-dialin-live-communication-and-interjection.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "needless-channels": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/OWNER-RULINGS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/RESTORE-SEQUENCE.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/RESTORE-0005-shared-app-substrate-and-devkit.md",
+              "hits": 1
+            }
+          ],
+          "total": 4
+        },
+        "withheld-expertise": {
+          "files": 10,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/audit-threads-reading.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/EVIDENCE-AND-ACCEPTANCE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/game-learning-integration.jsonl",
+              "hits": 6
+            },
+            {
+              "file": "docs/GAME-LEARNING-MEASUREMENT.md",
+              "hits": 6
+            },
+            {
+              "file": "docs/integration-status.jsonl",
+              "hits": 6
+            },
+            {
+              "file": "docs/RESTORE-0001-popit-shell-audit.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/RESTORE-SEQUENCE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/source-and-owner-map.md",
+              "hits": 1
+            },
+            {
+              "file": "probes/2026-11-29-family-project-stage-receipts.md",
+              "hits": 1
+            }
+          ],
+          "total": 27
+        }
+      },
+      "root": "<drive-F>/Documents/civilian-restore",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 9,
+      "name": "deadlock-classic",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 5,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/BOTS.md",
+              "hits": 5
+            },
+            {
+              "file": "docs/STATUS.md",
+              "hits": 3
+            },
+            {
+              "file": "tickets/TICKET-0002-civilian-bot-host.md",
+              "hits": 3
+            }
+          ],
+          "total": 13
+        }
+      },
+      "root": "<drive-F>/Documents/deadlock-classic",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 5,
+      "name": "income-engine",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/income-plan.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/income-plan.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "withheld-expertise": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/runbook.md",
+              "hits": 2
+            }
+          ],
+          "total": 3
+        }
+      },
+      "root": "<drive-F>/Documents/income-engine",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "laya-cua-agent",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/Documents/laya-cua-agent",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 9,
+      "name": "mako-ios6",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/STARTUP-BASELINE.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/Documents/mako-ios6",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 5,
+      "name": "mc3-client13",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/Documents/mc3-client13",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 2,
+      "name": "minidoc",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            }
+          ],
+          "total": 3
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        }
+      },
+      "root": "<drive-F>/Documents/minidoc",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 20,
+      "name": "popit-blender",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/T-0011-popit-colour-pairs.md",
+              "hits": 1
+            }
+          ],
+          "total": 5
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "README.md",
+              "hits": 2
+            }
+          ],
+          "total": 2
+        },
+        "withheld-expertise": {
+          "files": 8,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/T-0001-prototype-shell.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/T-0003-addon-theme.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/T-0004-seven-pages.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/T-0006-landing.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/T-0008-path-resolution.md",
+              "hits": 1
+            }
+          ],
+          "total": 8
+        }
+      },
+      "root": "<drive-F>/Documents/popit-blender",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 57,
+      "name": "popit-shell",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/external-agents.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "communication-delay": {
+          "files": 19,
+          "hits": [
+            {
+              "file": "docs/app-packages.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/family-development-policy.md",
+              "hits": 7
+            },
+            {
+              "file": "docs/family-failures.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0007-buttons-are-the-baseline.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0008-session-archive-and-evidence-are-desk-apps.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-25-apps-deliver-windows.md",
+              "hits": 4
+            },
+            {
+              "file": "data/probes/2026-11-25-dialin-rebuild-handover.md",
+              "hits": 2
+            },
+            {
+              "file": "data/probes/2026-11-25-family-prose-program.md",
+              "hits": 4
+            },
+            {
+              "file": "data/probes/2026-11-25-popit-ide-bridge.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-27-composer-read-is-agent-initiated.md",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-25-app-package-conventions.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-25-apps-deliver-their-windows.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-25-dialin-rebuild-ownership.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-25-family-prose-program.jsonl",
+              "hits": 2
+            },
+            {
+              "file": "logs/authority/2026-11-25-no-handrolled-window-recreations.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-26-control-baseline.jsonl",
+              "hits": 2
+            },
+            {
+              "file": "logs/authority/2026-11-26-desk-remote-signin.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-26-service-worker-never-serves-pages-as-scripts.jsonl",
+              "hits": 2
+            },
+            {
+              "file": "logs/authority/2026-11-26-session-archive-apps.jsonl",
+              "hits": 4
+            }
+          ],
+          "total": 40
+        },
+        "incomplete-instruction": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "tickets/TICKET-0009-composer-read-is-agent-initiated.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-25-external-agent-consent-call.md",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-27-composer-read-is-agent-initiated.jsonl",
+              "hits": 1
+            }
+          ],
+          "total": 3
+        },
+        "needless-channels": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/app-packages.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-25-dialin-rebuild-handover.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "withheld-expertise": {
+          "files": 10,
+          "hits": [
+            {
+              "file": "docs/app-packages.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/civilians-contracts.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/civilians.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/external-agents.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/family-failures.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-24-family-roster-material-bridge.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-24-secure-lan-phone-path.md",
+              "hits": 2
+            },
+            {
+              "file": "data/probes/2026-11-25-apps-deliver-windows.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-25-external-agent-consent-call.md",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-26-dialin-call-and-phone-line.jsonl",
+              "hits": 1
+            }
+          ],
+          "total": 12
+        }
+      },
+      "root": "<drive-F>/Documents/popit-shell",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 10,
+      "name": "portal-shell",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 3
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "logs/authority/2026-11-22-contour-build.jsonl",
+              "hits": 2
+            }
+          ],
+          "total": 8
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 3
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            }
+          ],
+          "total": 6
+        }
+      },
+      "root": "<drive-F>/Documents/portal-shell",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "stripe",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/Documents/stripe",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 3,
+      "name": "wayfinder-hand",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/protocol.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/protocol.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/Documents/wayfinder-hand",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Reduced_CSDK_10_F",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/Downloaded Files/Reduced CSDK 10",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 3,
+      "name": "goose-work",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/goose-work",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "gpui-probe",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/gpui-probe",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "mods",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/mods",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 25,
+      "name": "planet-shploingus",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 14,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/AFFECT.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/AGENT-INTEGRATION.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/AXIS-MODULE.md",
+              "hits": 5
+            },
+            {
+              "file": "docs/CIVILIANS.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/LIGHT-CONTRACT.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/MCP-SECURITY-RESEARCH-BRIEF.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/POLICY-CIVILIANS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-DECISIONS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-HANDOFF.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-REQUIREMENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/security_report_chatgpt.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/security_report_grok.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/V4-PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 29
+        },
+        "incomplete-instruction": {
+          "files": 6,
+          "hits": [
+            {
+              "file": "docs/ART-DIRECTION.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/POLICY-CIVILIANS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/RENDERER-PLAN.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-REQUIREMENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SHELL.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/V4-PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 10
+        },
+        "needless-channels": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "docs/AXIS-MODULE.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-HANDOFF.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/V4-PLAN.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/WORLD-MODEL.md",
+              "hits": 1
+            }
+          ],
+          "total": 5
+        },
+        "withheld-expertise": {
+          "files": 12,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/AGENT-INTEGRATION.md",
+              "hits": 6
+            },
+            {
+              "file": "docs/CIVILIANS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/MCP-SECURITY-REPORT-COMPARISON.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/MCP-SECURITY-RESEARCH-BRIEF.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/POLICY-CIVILIANS.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-DECISIONS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-HANDOFF.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-REQUIREMENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURITY-RESTORATION-STATUS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/security_report_grok.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/V4-PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 27
+        }
+      },
+      "root": "<drive-F>/planet-shploingus",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 9,
+      "name": "shploingus",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 5,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/AGENTS.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/ENVIRONMENT-BLOCKER.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/HANDOFF-NEXT-AGENT.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PORT-MAP.md",
+              "hits": 2
+            }
+          ],
+          "total": 8
+        },
+        "incomplete-instruction": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/ENVIRONMENT-BLOCKER.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "needless-channels": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/AGENTS.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/ENVIRONMENT-BLOCKER.md",
+              "hits": 1
+            }
+          ],
+          "total": 4
+        },
+        "withheld-expertise": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/HANDOFF-NEXT-AGENT.md",
+              "hits": 2
+            }
+          ],
+          "total": 2
+        }
+      },
+      "root": "<drive-F>/shploingus",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "shploingus-game",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/shploingus-game",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "shploingus-mod-sources",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<drive-F>/shploingus-mod-sources",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 2,
+      "name": "agent_god_files",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            }
+          ],
+          "total": 3
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        }
+      },
+      "root": "<home>/Documents/agent_god_files",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 33,
+      "name": "ala_civ_bots_prototype",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "docs/minecraft_ensouled_system1_cua_architecture_v3.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/minecraft_ensouled_system1_cua_architecture_v4.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PHASE0_CONTRACTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/VERB_CLASSIFIER_V1_IMPLEMENTATION_PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 4
+        },
+        "communication-delay": {
+          "files": 10,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "README.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/AUDIT_AGAINST_SECURE_SHELL.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/IMPLEMENTATION_STATUS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/minecraft_agent_chat_and_social_observability_addendum.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/minecraft_player_parity_extensible_needs_and_native_chat_addendum.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/minecraft_product_execution_directive_beyond_phase1.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/V9_FINDINGS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/WORLD_INTERACTION.md",
+              "hits": 1
+            }
+          ],
+          "total": 16
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "docs/minecraft_ensouled_system1_cua_architecture_v4.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/minecraft_headless_full_fidelity_fabric_client_addendum.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/minecraft_player_parity_extensible_needs_and_native_chat_addendum.md",
+              "hits": 1
+            }
+          ],
+          "total": 3
+        },
+        "withheld-expertise": {
+          "files": 10,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/additional-correction.txt",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/IMPLEMENTATION_STATUS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/minecraft_entity_ai_replacement_transition_plan.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/minecraft_fake_player_first_addendum.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/persistent_city_builder_tower_defense_design_analysis_v9.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PHASE0_CONTRACTS.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/UPSTREAM_ALIGNMENT.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/WORLD_INTERACTION.md",
+              "hits": 1
+            }
+          ],
+          "total": 13
+        }
+      },
+      "root": "<home>/Documents/ala_civ_bots_prototype",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 9,
+      "name": "ala_package_designer",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/shell-seam.md",
+              "hits": 1
+            }
+          ],
+          "total": 5
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/shell-seam.md",
+              "hits": 2
+            }
+          ],
+          "total": 4
+        }
+      },
+      "root": "<home>/Documents/ala_package_designer",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 91,
+      "name": "db-mc-indev",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 10,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/PLANS-INTEGRATED.md",
+              "hits": 4
+            },
+            {
+              "file": "tickets/TICKET-0002-goose-server.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0008-seed-worldgen.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0009-play-path.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0014-collision-remesh-debug-layers.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0015-debug-views-port.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0016-mesh-holes-flicker.md",
+              "hits": 2
+            },
+            {
+              "file": "logs/authority/2026-11-08-questions-500.jsonl",
+              "hits": 1
+            }
+          ],
+          "total": 17
+        },
+        "incomplete-instruction": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0013-cloud-deck-from-the-reference-model.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0029-midnight-club-3-deadlock-client.md",
+              "hits": 1
+            }
+          ],
+          "total": 3
+        }
+      },
+      "root": "<home>/Documents/db-mc-indev",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 136,
+      "name": "deadlock-model-forge",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 28,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/UI-PASS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/whatsallthis.txt",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0002-workbench-axis-retarget.md",
+              "hits": 4
+            },
+            {
+              "file": "tickets/TICKET-0008-multi-part-export-and-head-split.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0009-old-vpk-update.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0012-hierarchy-and-live-lods.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0015-bone-rules-ref-pose-clips.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0020-editor-surface-reachable.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0022-mods-pipeline-and-components.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0024-shared-detection.md",
+              "hits": 4
+            },
+            {
+              "file": "tickets/TICKET-0028-custom-chain-tails-animgraphs.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0029-tail-tiles-import-blind-spots.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0031-animation-tail-clarity-model-roster.md",
+              "hits": 3
+            },
+            {
+              "file": "tickets/TICKET-0032-components-non-hero-render-meshes.md",
+              "hits": 3
+            },
+            {
+              "file": "tickets/TICKET-0036-openshell-popit-pinned-baseline.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0037-scout-port-live-update-and-popit-animgraph.md",
+              "hits": 2
+            },
+            {
+              "file": "data/probes/2026-11-25-roster-is-not-an-allowlist.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-26-harness-folder-boundary.md",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-12-deadlock-model-forge.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-14-animation-tail-clarity.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-14-components-non-hero.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-14-mods-pipeline-components.jsonl",
+              "hits": 5
+            },
+            {
+              "file": "logs/authority/2026-11-14-pr1-supersession-check.jsonl",
+              "hits": 1
+            },
+            {
+              "file": "logs/authority/2026-11-15-shared-detection.jsonl",
+              "hits": 2
+            },
+            {
+              "file": "logs/authority/2026-11-20-authority-plane-and-folder.jsonl",
+              "hits": 1
+            }
+          ],
+          "total": 47
+        },
+        "incomplete-instruction": {
+          "files": 9,
+          "hits": [
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/custom game.txt",
+              "hits": 1
+            },
+            {
+              "file": "docs/UI-HIG-SWEEP.md",
+              "hits": 5
+            },
+            {
+              "file": "tickets/TICKET-0001-live-hero-addon.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0037-scout-port-live-update-and-popit-animgraph.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-24-scout-mesh-built.md",
+              "hits": 4
+            },
+            {
+              "file": "data/probes/2026-11-24-scout-port-installed.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-24-scout-ui-and-ag2-binding.md",
+              "hits": 2
+            },
+            {
+              "file": "logs/authority/2026-11-12-forge-real-mesh.jsonl",
+              "hits": 2
+            }
+          ],
+          "total": 18
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 31,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 7
+            },
+            {
+              "file": "docs/UI-PASS.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0009-old-vpk-update.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0012-hierarchy-and-live-lods.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0014-s2v-cli-resolution.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0017-cloth-suite-and-pages.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0019-import-builds-cloth.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0020-editor-surface-reachable.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0022-mods-pipeline-and-components.md",
+              "hits": 5
+            },
+            {
+              "file": "tickets/TICKET-0023-version-agnostic-backports.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0024-shared-detection.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0025-all-installs.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0026-list-columns.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0027-source2-ik-bake.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0028-custom-chain-tails-animgraphs.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0029-tail-tiles-import-blind-spots.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0030-live-tail-roster-probe-lane.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0031-animation-tail-clarity-model-roster.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0032-components-non-hero-render-meshes.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0033-automatic-tail-transfer.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0034-vpk-tracker.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0035-vpk-tracker-live-history.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0037-scout-port-live-update-and-popit-animgraph.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-23-scout-port-bake.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-23-scout-port-measured.md",
+              "hits": 2
+            },
+            {
+              "file": "data/probes/2026-11-23-scout-port-popit.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-24-scout-clip-bake.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-24-scout-ui-and-ag2-binding.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-25-old-vpk-updates-after-path-fix.md",
+              "hits": 1
+            }
+          ],
+          "total": 45
+        }
+      },
+      "root": "<home>/Documents/deadlock-model-forge",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 13,
+      "name": "dl-enclave",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/BOUNDARIES.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PACKAGE-FORMAT.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "communication-delay": {
+          "files": 9,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/CLIENT-UI.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/COVERAGE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/INTERACTION.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/INVENTORY.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/MCP-SURFACE.md",
+              "hits": 7
+            },
+            {
+              "file": "docs/PACKAGE-FORMAT.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 19
+        },
+        "incomplete-instruction": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/CLIENT-UI.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "needless-channels": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/BOUNDARIES.md",
+              "hits": 2
+            }
+          ],
+          "total": 2
+        },
+        "withheld-expertise": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/INVENTORY.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/MCP-SURFACE.md",
+              "hits": 2
+            }
+          ],
+          "total": 7
+        }
+      },
+      "root": "<home>/Documents/dl-enclave",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "one-lane",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<home>/Documents/one-lane",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 8,
+      "name": "openlock",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 3
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/DELIVERY.md",
+              "hits": 1
+            }
+          ],
+          "total": 7
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/PACKAGE-FORMATS.md",
+              "hits": 1
+            }
+          ],
+          "total": 4
+        }
+      },
+      "root": "<home>/Documents/openlock",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 20,
+      "name": "openlock_modern",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 5,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 4
+            },
+            {
+              "file": "README.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/CUA-DRIVER-DEBIAN-PLAN.md",
+              "hits": 3
+            },
+            {
+              "file": "tickets/TICKET-0002-tick-periods.md",
+              "hits": 1
+            }
+          ],
+          "total": 12
+        },
+        "incomplete-instruction": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/CUA-CLIENT-UI-PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "needless-channels": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/CUA-DRIVER-DEBIAN-PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "withheld-expertise": {
+          "files": 5,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/GOOSE-MINECRAFT.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/persistent_city_builder_tower_defense_design_analysis_v9.md",
+              "hits": 1
+            }
+          ],
+          "total": 7
+        }
+      },
+      "root": "<home>/Documents/openlock_modern",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 2,
+      "name": "portal_shell",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "README.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "README.md",
+              "hits": 2
+            }
+          ],
+          "total": 2
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<home>/Documents/portal_shell",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 14,
+      "name": "secure-shell",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 8,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 5
+            },
+            {
+              "file": "README.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/ARCHITECTURE.md",
+              "hits": 5
+            },
+            {
+              "file": "docs/FIRST-TEN-HOURS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/LEDGER.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PROOF-OF-WORK.md",
+              "hits": 5
+            },
+            {
+              "file": "docs/secure-shell-streamer-first-package-unification.md",
+              "hits": 2
+            }
+          ],
+          "total": 22
+        },
+        "incomplete-instruction": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "docs/DECISIONS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/FIRST-TEN-HOURS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/FORMAT-SOURCES-AUDIT.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/PLAN.md",
+              "hits": 1
+            }
+          ],
+          "total": 6
+        },
+        "needless-channels": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/PROOF-OF-WORK.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/secure-shell-streamer-first-package-unification.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SELECTIONS.md",
+              "hits": 1
+            }
+          ],
+          "total": 5
+        },
+        "withheld-expertise": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/GRADES.md",
+              "hits": 1
+            }
+          ],
+          "total": 4
+        }
+      },
+      "root": "<home>/Documents/secure-shell",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 35,
+      "name": "secure_shell_v2",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/SECURE-SHELL-RESTORE@1.HYPERGRILL.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-AGENT-BOOTSTRAP-API.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "communication-delay": {
+          "files": 13,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SECURE-SHELL-RESTORE@1.ARCHITECTURE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-RESTORE@1.CUA-CIVILIAN-ACCEPTANCE.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/SECURE-SHELL-RESTORE@1.IMPLEMENTATION-PLAN.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-AGENT-BOOTSTRAP-API.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-ARCHITECTURE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-CUA-CIVILIAN-ACCEPTANCE.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-FORMAT-IMPORT-AUDIT.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-IMPLEMENTATION-PLAN.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0009-stream-and-real-sources.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0010-r2-generation.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0013-four-substrates-and-the-client-window.md",
+              "hits": 3
+            }
+          ],
+          "total": 28
+        },
+        "incomplete-instruction": {
+          "files": 5,
+          "hits": [
+            {
+              "file": "docs/SECURE-SHELL-RESTORE@1.AGENT-BOOTSTRAP-API.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-AGENT-BOOTSTRAP-API.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-IMPLEMENTATION-PLAN.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0001-round-v2-4-and-publish.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0002-handoff-ratchet.md",
+              "hits": 1
+            }
+          ],
+          "total": 6
+        },
+        "needless-channels": {
+          "files": 4,
+          "hits": [
+            {
+              "file": "docs/SECURE-SHELL-HEALTH@1.FAILURE-LEDGER.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-AGENT-BOOTSTRAP-API.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-V2-FORMAT-IMPORT-AUDIT.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0018-six-stars-on-every-receipt.md",
+              "hits": 1
+            }
+          ],
+          "total": 4
+        },
+        "withheld-expertise": {
+          "files": 10,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 5
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/HYPERSKILL@0.1.0.LOADED.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-HEALTH@1.FAILURE-LEDGER.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/SECURE-SHELL-RESTORE@1.AGENT-BOOTSTRAP-API.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SECURE-SHELL-RESTORE@1.ARCHITECTURE.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0007-package-identity.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0011-debian-restore-drill.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0017-the-driver-learns-from-a-verified-outcome.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0018-six-stars-on-every-receipt.md",
+              "hits": 2
+            }
+          ],
+          "total": 18
+        }
+      },
+      "root": "<home>/Documents/secure_shell_v2",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 43,
+      "name": "shploingus-clean",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "docs/gun-rem-math-skill.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "communication-delay": {
+          "files": 18,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/AUDIT-2026-10-24-the-one-rig.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/CLEAN-ROOM-PLAN-2026-10-11.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/CLEAN-ROOM-PLAN-AUDIT-2026-10-14.md",
+              "hits": 9
+            },
+            {
+              "file": "docs/DESIGN-SPEC.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/FLUIDICS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/HANDOFF-2026-10-08-clouds.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/HANDOFF.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/HYPERGRILLING.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/LEDGER-COMPACT.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/MATERIALS.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/MISSING-SYSTEMS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/MODS-MAP.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/MODS-MATERIALS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/PLAN-2026-10-10-clean-room-and-the-api-layer.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PLAN-2026-10-23-the-one-rig.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/STATUS.md",
+              "hits": 1
+            }
+          ],
+          "total": 43
+        },
+        "incomplete-instruction": {
+          "files": 13,
+          "hits": [
+            {
+              "file": "docs/android-4-holo-theme-schema.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/APPEARANCE.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/HANDOFF.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/HYPERGRILLING.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/LEDGER-COMPACT.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/LEDGER.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/lighting-sky-and-moon.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/MATERIALS.md",
+              "hits": 5
+            },
+            {
+              "file": "docs/MISSING-SYSTEMS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PLAN-2026-10-10-clean-room-and-the-api-layer.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SHELL-PORT.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/STATUS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/TODO.md",
+              "hits": 1
+            }
+          ],
+          "total": 26
+        },
+        "needless-channels": {
+          "files": 8,
+          "hits": [
+            {
+              "file": "docs/CLEAN-ROOM-PLAN-2026-10-11.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/DESIGN-SPEC.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/gun-rem-math-skill.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/MODS-MAP.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PATCH-FORMAT.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PLAN-2026-10-08-cloud-cubes.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SHAPER-PROFILES.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/TODO.md",
+              "hits": 1
+            }
+          ],
+          "total": 9
+        },
+        "withheld-expertise": {
+          "files": 11,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/AUDIT-2026-10-24-the-one-rig.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/DESIGN-SPEC.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/FLUIDICS.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/GAIA_comprehensive.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/HANDOFF.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/HYPERGRILLING.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/LEDGER-COMPACT.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/MATERIALS.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/TODO.md",
+              "hits": 4
+            }
+          ],
+          "total": 16
+        }
+      },
+      "root": "<home>/Documents/shploingus-clean",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 6,
+      "name": "soul-lens",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 3,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 2
+            },
+            {
+              "file": "README.md",
+              "hits": 4
+            },
+            {
+              "file": "data/probes/2026-11-22-row-hidden-on-success.md",
+              "hits": 3
+            }
+          ],
+          "total": 9
+        },
+        "incomplete-instruction": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            },
+            {
+              "file": "data/probes/2026-11-22-heredoc-code-authoring.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        }
+      },
+      "root": "<home>/Documents/soul-lens",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 93,
+      "name": "testport1",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "tickets/TICKET-0018-duplicate-reader.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "communication-delay": {
+          "files": 13,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/CELL-TRANSPORT-DECISION.md",
+              "hits": 3
+            },
+            {
+              "file": "docs/PORT-BASELINE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/RULING-INDEX.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SCOPE-ACCOUNTING.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/testport1_plan_resynthesis.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0015-deterministic-selftest-record.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0023-workspace-recovery.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0026-shell-ledger.md",
+              "hits": 2
+            },
+            {
+              "file": "tickets/TICKET-0031-ledger-mount-entry.md",
+              "hits": 3
+            },
+            {
+              "file": "tickets/TICKET-0054-present.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0056-save-transactions.md",
+              "hits": 2
+            }
+          ],
+          "total": 23
+        },
+        "incomplete-instruction": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "tickets/TICKET-0016-ledger-commit-binding.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "needless-channels": {
+          "files": 2,
+          "hits": [
+            {
+              "file": "docs/CELL-ADDON-DECISION.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/SWF_CELL_PACKAGE_IMPLEMENTATION_PLAN_v3.md",
+              "hits": 1
+            }
+          ],
+          "total": 2
+        },
+        "withheld-expertise": {
+          "files": 9,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 4
+            },
+            {
+              "file": "docs/agents-axis.md",
+              "hits": 2
+            },
+            {
+              "file": "docs/MISSION-FRONTIER-2026-11-04.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PACKAGE-OWNERSHIP.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/PORT-BASELINE.md",
+              "hits": 1
+            },
+            {
+              "file": "docs/testport1_plan_resynthesis.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0005-package-landscape.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0022-near-misses.md",
+              "hits": 1
+            },
+            {
+              "file": "tickets/TICKET-0023-workspace-recovery.md",
+              "hits": 1
+            }
+          ],
+          "total": 13
+        }
+      },
+      "root": "<home>/Documents/testport1",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 4,
+      "name": "AWSO_BSPT-main",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "README.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 1,
+          "hits": [
+            {
+              "file": "AGENTS.md",
+              "hits": 1
+            }
+          ],
+          "total": 1
+        }
+      },
+      "root": "<home>/Downloads/AWSO_BSPT-main",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Reduced_CSDK_13",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<home>/Downloads/Reduced_CSDK_13",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "citadel_compiler",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Documents/citadel_compiler",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Project8_Staging",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Reduced_CSDK_10_Staging",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "open_deadlock_core_10_D",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Documents/open_deadlock_core",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "open_deadlock_core_11_D",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Documents/open_deadlock_core11",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Reduced_CSDK_10_D",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Documents/Reduced CSDK 10",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Reduced_CSDK_12_D",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Documents/Reduced_CSDK_12",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "citadel_lua",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Downloads/citadel_lua",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Community_SDK_11",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Downloads/Community SDK 11",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Deadlock_Compiler_Assistant",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Downloads/Deadlock Compiler Assistant Tool",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    },
+    {
+      "files_read": 1,
+      "name": "Reduced_CSDK_12_Downloads",
+      "patterns": {
+        "bottlenecked-assignment": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "communication-delay": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "incomplete-instruction": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "needless-channels": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        },
+        "withheld-expertise": {
+          "files": 0,
+          "hits": [],
+          "total": 0
+        }
+      },
+      "root": "<legacy-home>/Downloads/Reduced_CSDK_12",
+      "stages": [
+        {
+          "digest": "blake3:deebb33ba397bf36d9359c7dd79fad235516c25f505e5ca58b6cd65f893ddb2c",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "a-engine-tunnel-session",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:59425697ebaf1244089964826dd41fc71e019c7e88c96f1d4454d69ddfec3416",
+          "failed_classes": [
+            "popit-issue-1",
+            "axis-ticket",
+            "cua-receipt",
+            "settings-package",
+            "ui-audit-and-launch"
+          ],
+          "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+          "stage": "b-civ01-store",
+          "state": "not-held"
+        },
+        {
+          "digest": "blake3:41c5c60b94879a571dbda17f168c0dcfb73fe7aa767877fa6daa935509c5257a",
+          "failed_classes": [],
+          "refusal": "stage-not-entered:c-popit-package-and-desk",
+          "stage": "c-popit-package-and-desk",
+          "state": "not-entered"
+        }
+      ]
+    }
+  ],
+  "schema": "civilian-restore.family-sabotage-sweep/1",
+  "source": "the family OSS comparison in docs/CURRENT-EVIDENCE.md: Simple Sabotage Field Manual effects as capability-loss patterns, not intent"
+}

@@ -1,0 +1,61 @@
+{
+  "at": "2026-11-30T06:28:29+00:00",
+  "classes": {},
+  "counts": {
+    "civilian_restore": 0,
+    "files": 0,
+    "oversize_skipped": 0,
+    "popit_shell": 0
+  },
+  "day": "2026-11-30",
+  "desktop_databases": [
+    {
+      "db": "C:/Users/ala/.config/freebuff-desktop/projects/civilian-restore-b95c19d1-6a40-4a58-aa97-b13aa0a5486d/desktop-v2.db",
+      "messages": 0,
+      "project": "civilian-restore-b95c19d1-6a40-4a58-aa97-b13aa0a5486d",
+      "threads": 1
+    },
+    {
+      "db": "C:/Users/ala/.config/freebuff-desktop/projects/popit-shell-b201e662-7aff-4993-b8f2-f15f9c2b7927/desktop-v2.db",
+      "messages": 0,
+      "project": "popit-shell-b201e662-7aff-4993-b8f2-f15f9c2b7927",
+      "threads": 1
+    }
+  ],
+  "digest": "blake3:39199e0264ad4309b8c18796dc770469d39918a07833c57a19966fffd3457afa",
+  "external_binaries": [],
+  "files": [],
+  "heredoc_files": [],
+  "inline_shell_probes": {
+    "files": [],
+    "note": "inline python heredocs were run as harness commands while the kit was being wired; their text is not in the project database"
+  },
+  "ledger": {
+    "by_authority": {
+      "non-authoritative": 335
+    },
+    "by_kind": {
+      "act": 11,
+      "autology": 3,
+      "call": 54,
+      "family": 262,
+      "turn": 5
+    },
+    "head": "blake3:2a565e8315ac759a0c0a442eae7dd4684edbcbf19813d6420e8456b84c14a482",
+    "path": "F:/Documents/popit-shell/runlogs/cua-devkit/ledger.jsonl",
+    "rows": 335,
+    "state": "held"
+  },
+  "refusals": [
+    {
+      "code": "session-record-not-in-desktop-db",
+      "detail": [
+        "civilian-restore-b95c19d1-6a40-4a58-aa97-b13aa0a5486d",
+        "popit-shell-b201e662-7aff-4993-b8f2-f15f9c2b7927"
+      ],
+      "recovery": "the Freebuff desktop database for these projects holds a thread with no message rows, so this session's turn text cannot be read back from it; the account here is derived from the files and the kit ledger the session wrote"
+    }
+  ],
+  "schema": "civilian-restore.session-account/1",
+  "state": "refused"
+}

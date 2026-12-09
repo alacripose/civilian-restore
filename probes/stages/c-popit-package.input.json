@@ -1,0 +1,24 @@
+{
+  "schema": "civilian-restore.family-stage-input/1",
+  "stage": "c-popit-package-and-desk",
+  "state": "not-entered",
+  "input_evidence": [
+    "source: alacripose/popit-shell#1 acceptance A2, A5, A6, A45 (read 2026-11-29)",
+    "source: civilian-restore/docs/EVIDENCE-AND-ACCEPTANCE.md status vocabulary",
+    "not claimed: no devkit app package, no Settings dependency pin, no contour frame, no app-store entry, no HTTPS desk witness for deadlock-classic"
+  ],
+  "missing_classes": [
+    "settings-package: no Settings pin and no package digest for a deadlock-classic window app",
+    "dependency-closure: no declared exact Settings dependency",
+    "popit-issue-1 A2: no signed window app package with the four required regions",
+    "popit-issue-1 A5: no Restore-compatible dependency pin recorded on a package",
+    "popit-issue-1 A6: no exact-payload UI audit, launch proof, admission or client witness",
+    "popit-issue-1 A45: no https desk, ed25519 desk admission, single-use nonce or CUA-managed tunnel receipt",
+    "axis-ticket: no ticket for app registration, signing, publication or client measurement",
+    "cua-receipt: no driver receipt for any of the acts above"
+  ],
+  "owner_authorized_pending": [
+    "any publication of the app package or the desk origin",
+    "any identity or trust-root change needed to bind the two signer roles"
+  ]
+}

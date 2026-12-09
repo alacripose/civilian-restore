@@ -1,0 +1,346 @@
+{
+  "archive_counts": {
+    "empty": 2,
+    "family-archive": 15,
+    "third-party-reference": 643,
+    "total": 1035,
+    "unknown-project": 13,
+    "unreadable": 362
+  },
+  "archives": [
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<drive-F>/Documents/_evidence-archive/planet-shploingus/files/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 25092,
+      "contains": "portal_rust",
+      "lineage": "archive class: portal",
+      "path": "<drive-F>/Downloaded Files/portal_rust.zip",
+      "project": "portal_rust",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<drive-F>/planet-shploingus/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 127176904,
+      "contains": "node_modules, .gitignore, exceptions.txt, index.html",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/alacripose-landing.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 273904185,
+      "contains": "client, .git, .hermes, node_modules",
+      "lineage": "archive class: ala, laya",
+      "path": "<home>/AWA3D.zip",
+      "project": "client",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 46826823,
+      "contains": ".agents, agent_uploads, community-benchmarks, .git",
+      "lineage": "archive class: ala, bspt",
+      "path": "<home>/Bonsai-demo.zip",
+      "project": ".agents",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 82915,
+      "contains": "app, .ruff_cache, certs, docs",
+      "lineage": "archive class",
+      "path": "<home>/business-mind.zip",
+      "project": "app",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 7773512,
+      "contains": "seasons, cua_mc_bot, tests, .runtime",
+      "lineage": "archive class",
+      "path": "<home>/cua-mc-bot.zip",
+      "project": "seasons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/Documents/openlock/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 220013,
+      "contains": "vectors, reference_frames, source, OPENLOCK-CONFLUENT-DREAMS-INTERLINE-REV06.md",
+      "lineage": "archive class: family, openlock, popit",
+      "path": "<home>/Documents/popit_base/references/OPENLOCK-REV06-SOURCE-AND-VECTORS.zip",
+      "project": "vectors",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/Documents/portal_shell/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 225627,
+      "contains": "AWSO_BSPT-main, AGENTS.md",
+      "lineage": "archive class: ala, awso, bspt",
+      "path": "<home>/Downloads/AWSO_BSPT-main.zip",
+      "project": "AWSO_BSPT-main",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 45528,
+      "contains": "civilian-restore, AGENTS.md",
+      "lineage": "archive class: civilian, family",
+      "path": "<home>/Downloads/civilian-restore-starter.zip",
+      "project": "civilian-restore",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 482160107,
+      "contains": "AWA3D.zip, Bonsai-demo.zip, ala-system.zip, alacripose-landing.zip",
+      "lineage": "archive class: ala",
+      "path": "<home>/reference.zip",
+      "project": "AWA3D.zip",
+      "state": "family-archive"
+    }
+  ],
+  "at": "2026-11-29T01:49:15+00:00",
+  "count": 5,
+  "projects": [
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:49:13+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "agent_god_build",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/agent_god_build",
+      "signing": {
+        "files_read": 6,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:49:14+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "civ_target",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/civ_target",
+      "signing": {
+        "files_read": 2,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:49:14+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "goose-work",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 179
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/goose-work",
+      "signing": {
+        "files_read": 1,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:49:14+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "mods",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/mods",
+      "signing": {
+        "files_read": 0,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "glsl": 2,
+          "java": 1164,
+          "sh": 1
+        },
+        "top": [
+          [
+            "java",
+            1164
+          ],
+          [
+            "glsl",
+            2
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 1167
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:49:15+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "shploingus-mod-sources",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/shploingus-mod-sources",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      }
+    }
+  ],
+  "roots": [
+    "<drive-F>/agent_god_build",
+    "<drive-F>/goose-work",
+    "<drive-F>/shploingus-mod-sources",
+    "<drive-F>/civ_target",
+    "<drive-F>/mods"
+  ],
+  "schema": "civilian-restore.family-project-audit/1"
+}

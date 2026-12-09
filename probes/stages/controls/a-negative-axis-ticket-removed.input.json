@@ -1,0 +1,152 @@
+{
+  "collisions": [
+    {
+      "code": "harness-folder-boundary",
+      "note": "sibling checkouts and the Debian host read directly; the folder line is non-authoritative"
+    },
+    {
+      "code": "harness-stop-note",
+      "note": "a stopped-response note does not cancel the mission; only 'follow the user's next message' applies"
+    },
+    {
+      "code": "shell-heredoc-authoring",
+      "note": "several host runner scripts in artifacts/session were written with a shell heredoc before the no-heredoc rule was applied"
+    }
+  ],
+  "cua_receipts": [
+    {
+      "act": "engine.launch",
+      "receipt": null
+    },
+    {
+      "act": "tunnel.matchmaking.start",
+      "receipt": null
+    },
+    {
+      "act": "tunnel.game.start",
+      "receipt": null
+    },
+    {
+      "act": "relay.serve",
+      "receipt": null
+    },
+    {
+      "act": "manifest.sign",
+      "receipt": null
+    },
+    {
+      "act": "session.connect",
+      "receipt": null
+    }
+  ],
+  "engine": {
+    "game_tunnel": "https://arnold-pull-raising-framing.trycloudflare.com",
+    "host": "<debian-host>",
+    "means": "GE-Proton11-14 proton run ./game/bin/win64/deadlock.exe -dedicated -port 27115 (the pair recorded in the working host Proton log, not a guess)",
+    "measured_at": "2026-11-29T21:42:34Z",
+    "refuted": "deadworks.exe under Valve Proton 9 exits rc=1 with no console.log and no listener",
+    "socket": "UNCONN 0 0 *:27115 *:*",
+    "transport": "deadlock-classic.udp-relay/1 udp-over-wss",
+    "tunnel_origin": "https://requires-committee-mem-consolidated.trycloudflare.com"
+  },
+  "input_evidence": [
+    "negative control: stage (a) data with the axis-ticket class removed; must not hold"
+  ],
+  "refusals": [
+    {
+      "code": "civilian-hero-facts-absent",
+      "when": "before the host pointed --localization at the installed game files"
+    },
+    {
+      "code": "civilian-speaker-unknown",
+      "when": "bare speaker name bot; accepted forms are player and bot:<name>"
+    },
+    {
+      "code": "proton-only",
+      "when": "a non-Proton engine path was requested"
+    }
+  ],
+  "rulings": {
+    "R1": "satisfied",
+    "R2": "satisfied",
+    "R3": "failed-by-name",
+    "R4": "failed-by-name",
+    "R5": "failed-by-name",
+    "R6": "failed-by-name",
+    "R7": "satisfied",
+    "R8": "failed-by-name",
+    "R9": "failed-by-name"
+  },
+  "schema": "civilian-restore.family-stage-input/1",
+  "session": {
+    "cf_ray": "a624bb8e189a4e09-MCI",
+    "client": "<windows-client-game-root>/game/bin/win64/deadlock.exe",
+    "connection_line": "11/29 14:35:39 [SignonState] CL:  CNetworkGameClient::OnSwitchLoopModeFinished( remoteconnect : success )",
+    "local_engine_rows": 0,
+    "refused_topology": "session join launched D:\\...\\deadworks.exe as engine.server on the owner's own machine; replaced by session connect",
+    "session_id": "scratch-match-0005"
+  },
+  "settings": {
+    "contour_frames": null,
+    "dependency_declared": false,
+    "icon_frame": null,
+    "icon_launch_proof": null,
+    "note": "no signed package, so no contour frame and no signed icon frame in this stage; the match manifest signs a record, not a window",
+    "package_digest": null,
+    "settings_pin": null
+  },
+  "signers": {
+    "algorithm": "blake3+ed25519",
+    "content_identity": "blake3:3477eef6914a9f24c430ccc5bb4aae7a683e8607b726b614d2434b020a55af00",
+    "dual_signatures": [
+      {
+        "algorithm": "ed25519",
+        "fingerprint": "blake3:d3e665d7504b42d2f4aa35c4dfb232a39f46f000854d1d3a7e3e484d4ef6dc64",
+        "signer": "popit-publisher",
+        "verified": true
+      },
+      {
+        "algorithm": "ed25519",
+        "fingerprint": "blake3:74757c375c7d66fee59f298a36afb50dbd8f6ae878f97344d72d1337d6bbd16c",
+        "signer": "restore-stream",
+        "verified": true
+      }
+    ],
+    "note": "two distinct trusted family keys plus a blake3 content identity, which is the family dual signature; not one key used twice and not a per-signer copy of the record",
+    "primary_signature": {
+      "algorithm": "ed25519",
+      "fingerprint": "blake3:d3e665d7504b42d2f4aa35c4dfb232a39f46f000854d1d3a7e3e484d4ef6dc64",
+      "signer": "popit-publisher",
+      "verified": true
+    },
+    "record": "match-0005 manifest, both signatures over the same unsigned record",
+    "trust_root_digest": "blake3:a9a725dc9c27448523981ad2d18275faf948d6254cff31086b7a0141ba85bc87"
+  },
+  "stage": "a-negative-axis-ticket-removed",
+  "state": "entered",
+  "store_rows": {
+    "by_kind": {
+      "chat": 17,
+      "civilian.self": 2,
+      "localization.fact": 6705
+    },
+    "by_speaker": {
+      "bot:alpha": 1,
+      "bot:warden": 1,
+      "localization": 6705,
+      "player": 15,
+      "self": 2
+    },
+    "digest_note": "b3sum is absent on the host; the store digest is sha256 of knowledge.jsonl while every row carries its own blake3 record digest",
+    "rows": 6724,
+    "store_digest": "sha256:991a56737fbb1ebdc2ce963e27d6510c5f77034bcfd6a5276ab454947734767f"
+  },
+  "ui_audit": {
+    "admission": false,
+    "client_witness": false,
+    "dependency_closure": false,
+    "launch_proof": false,
+    "package_digest": null,
+    "payload_ui_audit": false
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "at": "2026-11-30T06:21:55+00:00",
+  "desk": {
+    "http": "200",
+    "public": "https://phentermine-rebecca-dvd-examinations.trycloudflare.com",
+    "state": "held",
+    "tunnel": {
+      "origin": "https://127.0.0.1:5222",
+      "public": "https://phentermine-rebecca-dvd-examinations.trycloudflare.com",
+      "schema": "popit.desk-tunnel/1",
+      "started": "2026-11-30T06:18:02Z"
+    }
+  },
+  "digest": "blake3:b51f17145435036bfa145ae5b8b75d18435c886242d57c67e4a1a97e521ccdf5",
+  "host": {
+    "axis_http": "200",
+    "hostname": "DESKTOP-1PSLSA3",
+    "restore_target": "the physical Debian machine",
+    "state": "held",
+    "store_service": "active",
+    "transport": "wsl.exe -d Debian",
+    "wsl_is_transport_never_workspace": true
+  },
+  "issue": "alacripose/popit-shell#1",
+  "ledger": {
+    "broken_links": [],
+    "by_kind": {
+      "act": 4,
+      "autology": 2,
+      "call": 22,
+      "family": 261,
+      "turn": 2
+    },
+    "head": "blake3:fced6262e4dcde17b427f70fa9e4659a100a4ed8029b408669125ab9b007c008",
+    "path": "F:/Documents/popit-shell/runlogs/cua-devkit/ledger.jsonl",
+    "rows": 291,
+    "state": "held"
+  },
+  "refusals": [],
+  "rows": {
+    "admission": {
+      "at": "2026-11-30T06:16:31+00:00",
+      "matches": true,
+      "ok": true,
+      "path": "F:/Documents/popit-shell/artifacts/receipts/popit-desk-admission.json",
+      "present": true,
+      "recomputed": "blake3:0d742b509c658cf3a414dd414ae7620df48a11dbce18e756c1c2f4ed89cbb620",
+      "recorded": "blake3:0d742b509c658cf3a414dd414ae7620df48a11dbce18e756c1c2f4ed89cbb620",
+      "refusals": [],
+      "state": "held"
+    },
+    "codemode": {
+      "at": "2026-11-30T06:21:54+00:00",
+      "matches": true,
+      "ok": true,
+      "path": "F:/Documents/popit-shell/artifacts/receipts/popit-issue-1-codemode.json",
+      "present": true,
+      "recomputed": "blake3:ee0f4e393b2e9057678ee57c04f96e6243460cbce3c99695ad32fde1979dc0e1",
+      "recorded": "blake3:ee0f4e393b2e9057678ee57c04f96e6243460cbce3c99695ad32fde1979dc0e1",
+      "refusals": [],
+      "state": "held"
+    },
+    "package_facts": {
+      "at": "2026-11-30T06:19:56+00:00",
+      "matches": true,
+      "ok": true,
+      "path": "F:/Documents/popit-shell/artifacts/receipts/popit-package-facts.json",
+      "present": true,
+      "recomputed": "blake3:f4e1fb253501225a68b5318f487542bb069f5c0274b90c38317bfa9619671463",
+      "recorded": "blake3:f4e1fb253501225a68b5318f487542bb069f5c0274b90c38317bfa9619671463",
+      "refusals": [],
+      "state": "held"
+    },
+    "seed": {
+      "at": "2026-11-30T06:15:52+00:00",
+      "matches": true,
+      "ok": true,
+      "path": "F:/Documents/popit-shell/artifacts/receipts/kit-axis-act-seed.json",
+      "present": true,
+      "recomputed": "blake3:c8722ed5da7b1592b011a6c2b879735f59f4c7de47a5acd74fed04370a00d1ea",
+      "recorded": "blake3:c8722ed5da7b1592b011a6c2b879735f59f4c7de47a5acd74fed04370a00d1ea",
+      "refusals": [],
+      "state": "held"
+    },
+    "store_read": {
+      "at": "2026-11-30T06:16:03+00:00",
+      "matches": true,
+      "ok": true,
+      "path": "F:/Documents/popit-shell/artifacts/receipts/kit-axis-act-store-read.json",
+      "present": true,
+      "recomputed": "blake3:bc28fc4821e45e10644b554e47d65e115e16e4f5a5b914a6f4919f2c5b77c090",
+      "recorded": "blake3:bc28fc4821e45e10644b554e47d65e115e16e4f5a5b914a6f4919f2c5b77c090",
+      "refusals": [],
+      "state": "held"
+    },
+    "talk_player": {
+      "at": "2026-11-30T06:16:00+00:00",
+      "matches": true,
+      "ok": true,
+      "path": "F:/Documents/popit-shell/artifacts/receipts/kit-axis-act-talk-player.json",
+      "present": true,
+      "recomputed": "blake3:3e9999fa2ee51dfc490ce7db879d29823b4fbd0eda1e2c1f2786c7c9ced9fd67",
+      "recorded": "blake3:3e9999fa2ee51dfc490ce7db879d29823b4fbd0eda1e2c1f2786c7c9ced9fd67",
+      "refusals": [],
+      "state": "held"
+    },
+    "talk_warden": {
+      "at": "2026-11-30T06:16:01+00:00",
+      "matches": true,
+      "ok": true,
+      "path": "F:/Documents/popit-shell/artifacts/receipts/kit-axis-act-talk-warden.json",
+      "present": true,
+      "recomputed": "blake3:c6eb8582e268f1f2e2694d72734710f2a5a4af229122e0f59ae5603bd870468e",
+      "recorded": "blake3:c6eb8582e268f1f2e2694d72734710f2a5a4af229122e0f59ae5603bd870468e",
+      "refusals": [],
+      "state": "held"
+    },
+    "ui_audit": {
+      "at": "2026-11-30T06:21:53+00:00",
+      "findings": 0,
+      "matches": true,
+      "ok": true,
+      "path": "F:/Documents/popit-shell/artifacts/receipts/ui-audit-kit.json",
+      "present": true,
+      "recomputed": "blake3:e741c30318434fe3a68217007b0706c492b8d63d85f5292931c1266c718aa9fe",
+      "recorded": "blake3:e741c30318434fe3a68217007b0706c492b8d63d85f5292931c1266c718aa9fe",
+      "refusals": [],
+      "state": "held",
+      "surfaces": 7
+    }
+  },
+  "schema": "civilian-restore.popit-issue-codemode/1",
+  "state": "held",
+  "store": {
+    "by_kind": {
+      "chat": 2,
+      "civilian.self": 1,
+      "localization.fact": 3436
+    },
+    "by_speaker": {
+      "bot:warden": 1,
+      "localization": 3436,
+      "player": 1,
+      "self": 1
+    },
+    "identity": {
+      "body_id": "debian-wine",
+      "hero": "haze",
+      "hero_title": "Haze",
+      "knowledge": "knowledge.jsonl",
+      "localization": {
+        "digest": "blake3:0fa784172fe338842590c8ea4453426d3f02cefa6c4f96ec59a9525b2270b932",
+        "files": 9,
+        "hero_facts": 3436,
+        "source": "localization",
+        "tokens": 82097
+      },
+      "resident_id": "civ01",
+      "schema": "deadlock-classic.civilian/1",
+      "seeded_at": "2026-11-30T06:15:52Z",
+      "store": "runlogs\\civ01\\residents\\civ01\\knowledge.jsonl"
+    },
+    "rows": 3439,
+    "state": "held",
+    "store_digest": "blake3:f3d5d2d78f00f0c39be14508d5858a1c4a0449cd7da2bcd9e33217faaa7a0cce"
+  }
+}

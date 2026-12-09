@@ -1,0 +1,1623 @@
+prose · db-mc-indev
+ ◇ prose · db-mc-indev
+ family index ~\Documents\db-mc-indev passed 2411 drawn string(s) · 2360 hit(s) · 176 file(s) 
+ extractors
+ extractor files 
+ css 1 
+ html 1 
+ js 5 
+ json 2 
+ md 26 
+ py 90 
+ yaml 3 
+ the family rules, and what this project draws against each
+ rule holds hits here 
+ sentence budget a sentence is at most 18 words 
+ drawn string budget at most 12 words and 72 characters 
+ word bans actually, basically, bespoke, best-in-class, carefully, comprehensive, crucial, curated, cutting-edge, delve, dive, easily, effortless, elevate, embark, empower, extremely, foster, game-changer, harness, highly, holistic, innovative, intentionally, intricate, landscape, leverage, literally, meticulous, myriad, navigate, optimize, paradigm, pivotal, plethora, powerful, profound, purposefully, quickly, really, realm, remarkable, revolutionary, robust, seamless, simply, state-of-the-art, streamline, synergize, synergy, tapestry, testament, thoughtfully, transformative, truly, underscore, underscores, unleash, unlock, unparalleled, utilize, very, vibrant, world-class 83 
+ phrase bans a testament to; a variety of; a wide range of; and more; and much more; at its core; at the end of the day; dive into; embark on; everything you need; if you want to; if you're looking; in order to; in the landscape; in the realm of; in today's; is not just; isn't just; it is important to note; it is worth noting; it's important to note; it's worth noting; little more than; more than just; needless to say; not just; not only; not only that; note that; please note; so that you can; so you can; the fact that; the key is; this is where; we have got; we've got; when it comes to; whether you; without having to; you will find; you'll find 10 
+ punctuation no semicolon in copy, no trailing period on a label, no em dash 363 
+ voice no assistant voice: you can, lets you, use this to, this will, so you 
+ em-dash counted by the family checker 788 
+ punctuation counted by the family checker 363 
+ doc-sentence counted by the family checker 329 
+ structure counted by the family checker 328 
+ ui-budget counted by the family checker 240 
+ sentence-budget counted by the family checker 169 
+ word counted by the family checker 83 
+ sentences counted by the family checker 42 
+ phrase counted by the family checker 10 
+ tell counted by the family checker 7 
+ comment-restates counted by the family checker 1 
+ every string, by file
+ .agents/skills/webgpu/assets/starter/index.html (7 string(s)) 
+ line string budget rules 
+ 17 Particle field 2w/14c ok 
+ 10 WebGPU Particle Field 3w/21c ok 
+ 16 WebGPU starter 2w/14c ok 
+ 17 Particle field 2w/14c ok 
+ 18 Move or press to disturb the flow. 7w/34c ok 
+ 19 Starting WebGPU… 2w/16c ok 
+ 14 Interactive WebGPU particle field 4w/33c ok 
+ .agents/skills/webgpu/assets/starter/src/gpu.ts (7 string(s)) 
+ line string budget rules 
+ 21 WebGPU is unavailable. Try a current browser with WebGPU enabled. 10w/65c ok 
+ 29 No compatible WebGPU adapter was found. 6w/39c ok 
+ 38 Could not create a WebGPU canvas context. 7w/41c ok 
+ 49 WebGPU error: ${event.error.message} 3w/36c ok 
+ 55 WebGPU device lost (${info.reason}): ${info.message} 5w/52c ok 
+ 84 ${label} ${message.type} at ${location}: ${message.message} 5w/59c ok 
+ 93 ${label} failed WGSL validation. Check the console. 7w/51c ok 
+ .agents/skills/webgpu/assets/starter/src/main.ts (10 string(s)) 
+ line string budget rules 
+ 16 The starter page is missing its canvas element. 8w/47c ok 
+ 22 The starter page is missing its status element. 8w/47c ok 
+ 78 particle state ${index} 3w/23c ok 
+ 92 particle compute shader 3w/23c ok 
+ 93 particle render shader 3w/22c ok 
+ 97 particle update pipeline 3w/24c ok 
+ 102 particle render pipeline 3w/24c ok 
+ 132 compute state ${index} to ${1 - index} 6w/38c ok 
+ 143 render state ${index} 3w/21c ok 
+ 247 ${particleCount.toLocaleString()} particles · compute + instanced render 5w/72c ok 
+ .agents/skills/webgpu/assets/starter/src/shaders.ts (2 string(s)) 
+ line string budget rules 
+ 1 struct Particle { position: vec2f, velocity: vec2f, color: vec4f, } struct Params { viewport: vec2f, pointer: vec2f, delta_time: f32, time: f32, pointer_active: u32, particle_count: u32, } @group(0) @binding(0) var<unifo 188w/1592c semicolon, sentence 188w, ui-budget 188w/1592c 
+ 64 struct Particle { position: vec2f, velocity: vec2f, color: vec4f, } struct Params { viewport: vec2f, pointer: vec2f, delta_time: f32, time: f32, pointer_active: u32, particle_count: u32, } struct VertexOutput { @builtin( 197w/1567c semicolon, sentence 197w, ui-budget 197w/1567c 
+ .agents/skills/webgpu/scripts/validate.mjs (12 string(s)) 
+ line string budget rules 
+ 33 SKILL.md must start with YAML frontmatter 6w/41c ok 
+ 40 SKILL.md frontmatter must contain only name and description 8w/59c ok 
+ 43 Skill name must be webgpu 5w/25c ok 
+ 61 Missing required file: ${path} 4w/30c ok 
+ 79 Broken local link in ${relative(skillDir, path)}: ${raw} 8w/56c ok 
+ 88 Do not hide type errors in ${relative(skillDir, path)} 9w/54c ok 
+ 96 WGSL layout guidance must not claim every struct is 16-byte aligned 11w/67c ok 
+ 100 Keep executable third-party install commands out of the distributed skill 10w/73c ui-budget 10w/73c 
+ 106 agents/openai.yaml default_prompt must mention $webgpu 6w/54c ok 
+ 117 The bundled starter must not fetch runtime code or other network dependencies 12w/77c ui-budget 12w/77c 
+ 129 Starter is missing resilience hook: ${hook} 6w/43c ok 
+ 138 Validated WebGPU skill (${markdownFiles.length} Markdown files, ${localLinkCount} local links) 9w/94c ui-budget 9w/94c 
+ tests/test_pkg.py (6 string(s)) 
+ line string budget rules 
+ 154 external generated package cache is absent 6w/42c ok 
+ 203 records a stale 3w/15c ok 
+ 19 mod clumps 12.0.0 3w/17c ok 
+ 173 declares a stale 3w/16c ok 
+ 182 payload records a stale 4w/23c ok 
+ 186 payload records legacy 3w/22c ok 
+ tools/abi.py (12 string(s)) 
+ line string budget rules 
+ 312 /* generated by tools/abi.py -- do not edit 6w/43c ok 
+ 318 static const AbiMember g_members[] = { 5w/38c ok 
+ 327 const AbiMember *goose_abi_members(void) { return g_members; } 9w/62c semicolon 
+ 405 write the generated C implementation 5w/36c ok 
+ 406 check a C implementation against the declarations 7w/49c ok 
+ 292 is not in the declared vocabulary 6w/33c ok 
+ 313 * declared bindings for 3w/23c ok 
+ 313 : one host symbol per declared member 6w/37c ok 
+ 328 int32_t goose_abi_member_count(void) { return 8w/45c ok 
+ 329 int32_t goose_abi_class_count(void) { return 8w/44c ok 
+ 394 declared but not implemented 4w/28c ok 
+ 397 implemented but not declared 4w/28c ok 
+ tools/abi_declare.py (4 string(s)) 
+ line string budget rules 
+ 202 comma separated relative .java files 5w/36c ok 
+ 204 comma separated files to scan always 6w/36c ok 
+ 265 declared member signatures) 3w/27c ok 
+ 267 undeclared (no source, no external declaration): 6w/48c ok 
+ tools/axis_host.py (2 string(s)) 
+ line string budget rules 
+ 41 #!/bin/sh echo "== identity" uname -srm; hostname echo "== capacity" nproc echo "== tools" for t in python3 git curl jq java node tcpdump tshark gcc cargo steamcmd; do printf '%s=%s\n' "$t" "$(command -v "$t" 2>/dev/null 92w/639c semicolon, sentence 92w, ui-budget 92w/639c 
+ 124 wsl -d Debian -- ssh -i /root/m0/id_ed25519 root@192.168.0.15 9w/61c ok 
+ tools/build.py (9 string(s)) 
+ line string budget rules 
+ 72 python tools/project.py build 3w/29c ok 
+ 94 build: typecheck the declared Goose sources and attempt native builds 10w/69c ok 
+ 114 RESULT: BLOCKED (sources-absent) no Goose sources under src/ 8w/60c ok 
+ 125 RESULT: BLOCKED (goose-absent) no Goose compiler 6w/48c ok 
+ 151 RESULT: BLOCKED (c-compiler-absent) no MSVC compiler or Windows SDK 9w/67c ok 
+ 185 BUILD: present ( 2w/16c ok 
+ 140 RESULT: BLOCKED (goose-check) a Goose source did not typecheck 9w/62c ok 
+ 173 RESULT: BLOCKED ( 2w/17c ok 
+ 173 native build failed 3w/19c ok 
+ tools/cloud_pkg.py (10 string(s)) 
+ line string budget rules 
+ 83 clouds: the dump has no meta or no cells 9w/40c ok 
+ 70 ; run tools/cloud_dump first 4w/28c semicolon 
+ 161 cloud_column(spec, x, z, tick) -> Option<CloudColumn> 8w/53c ok 
+ 171 a rung is drawn while one pixel is under a quarter of its cell 14w/62c ui-budget 14w/62c 
+ 172 wettest water; base/top = intersection of the wet layers 8w/56c semicolon 
+ 176 CLOUD_COLUMN_M / 8 (64 m / 8 = 8 m) 9w/35c ok 
+ 166 CLOUD_COLUMN_M = 64 m 5w/21c ok 
+ 166 CLOUD_BLOCK_M = 2048 m 5w/22c ok 
+ 166 CLOUD_SPAN_M = 8192 m 5w/21c ok 
+ 141 mod goose.clouds 1.0.0 3w/22c ok 
+ tools/corpus_live_receipt.py (3 string(s)) 
+ line string budget rules 
+ 66 cua-driver 192.168.0.15 (Debian 13 trixie, kernel 6.12.115+deb13.1-amd64) 7w/73c ui-budget 7w/73c 
+ 69 Fabric Loader 0.20.1 3w/20c ok 
+ 70 java -Xms1G -Xmx2G -jar fabric-server-launch.jar nogui 6w/54c ok 
+ tools/corpus_server.py (4 string(s)) 
+ line string budget rules 
+ 34 Loading Minecraft (\S+) with Fabric Loader (\S+) 7w/48c ok 
+ 35 Loading (\d+) mods: 3w/19c ok 
+ 105 cd /srv/db-mc-indev/corpus/1.20.1 && java -Xmx2G -jar fabric-server-launch.jar nogui 7w/84c ui-budget 7w/84c 
+ 60 blocked: log absent: 3w/20c ok 
+ tools/deadlock.py (8 string(s)) 
+ line string budget rules 
+ 74 no Steam library carries Deadlock (app 1422450) 7w/47c ok 
+ 176 python tools/project.py deadlock 3w/32c ok 
+ 67 has no game/citadel/pak01_dir.vpk 4w/33c ok 
+ 182 Deadlock Source 2 VPK intake: read the installed packages and name every entry 13w/78c ui-budget 13w/78c 
+ 199 python tools/project.py deadlock 3w/32c ok 
+ 204 Deadlock Source 2 VPK intake: read the installed packages and name every entry 13w/78c ui-budget 13w/78c 
+ 209 RESULT: BLOCKED ( 2w/17c ok 
+ 52 C:\Program Files (x86) 4w/22c ok 
+ tools/deadlock_build.py (4 string(s)) 
+ line string budget rules 
+ 33 DEADLOCK BUILD: blocked goose-absent 4w/36c ok 
+ 36 DEADLOCK BUILD: blocked c-compiler-absent 4w/41c ok 
+ 67 DEADLOCK BUILD: present 3w/23c ok 
+ 65 DEADLOCK BUILD: blocked 3w/23c ok 
+ tools/deadlock_camera.py (6 string(s)) 
+ line string budget rules 
+ 98 Source2Viewer-CLI.exe not found; set S2V_CLI 6w/44c semicolon 
+ 257 the vdata has no matching hero model 7w/36c ok 
+ 279 no hero model produced a complete camera set 8w/44c ok 
+ 358 Deadlock camera gimbal: every hero's own model attachments 8w/58c ok 
+ 158 attachment_name = " 2w/19c ok 
+ 158 "[\s\S]{0,320}?\bfov = ([0-9]+(?:\.[0-9]+)?) 7w/44c ok 
+ tools/deadlock_capture.py (8 string(s)) 
+ line string budget rules 
+ 165 player server started 3w/21c ok 
+ 203 the dedicated server never logged `player server started` 8w/57c ok 
+ 166 CAPTURE server pid= 3w/19c ok 
+ 170 CAPTURE relay 127.0.0.1: 3w/24c ok 
+ 150 CAPTURE blocked code=retail-exe-changed digest= 5w/47c ok 
+ 182 CAPTURE client pid= 3w/19c ok 
+ 192 client exited with 3w/18c ok 
+ 244 player server started 3w/21c ok 
+ tools/deadlock_dedicated.py (34 string(s)) 
+ line string budget rules 
+ 151 ../openlock/.reference carries netmessages.proto generated types - CCLCMsg_ClientInfo with send_table_crc/server_count/is_hltv/friends_id - so the client-side message schema does have a name in the family repo, and the c 67w/439c semicolon, sentence 67w, ui-budget 67w/439c 
+ 425 player server started 3w/21c ok 
+ 552 retail deadlock.exe -dedicated (real engine, real netchan) 7w/58c ok 
+ 561 connectionless C2S_CONNECT is accepted (server logs 'Receiving C2S_CONNECT [protocol 48 0 auth 3]' and advances NONE -> CONNECTED) and S2C_CONNECTION plus the server's own stream frames reach the port; the retail server 56w/369c semicolon, sentence 56w, ui-budget 56w/369c 
+ 574 launch the retail client in dedicated mode and use that as the server 13w/69c ui-budget 13w/69c 
+ 371 0 picks a free loopback port 6w/28c ok 
+ 374 comma-separated frames to send after the handshake 7w/50c ok 
+ 376 have the port acknowledge each received connected frame (default) 9w/65c ok 
+ 378 send the connected-state opener without acknowledging the server 8w/64c ok 
+ 380 frame to send after the probe set (repeatable, up to 4) 11w/55c ok 
+ 382 minimum spacing between acknowledgements; 0 acknowledges every received frame, which follows the server's own rate 15w/114c semicolon, ui-budget 15w/114c 
+ 385 resend the C2S_CONNECT frame on this cadence after connecting, to answer the server's repeated S2C_CONNECTION 17w/109c ui-budget 17w/109c 
+ 388 stop sending once the paced walk is done, to separate a reply per received packet from the server's own retry 20w/109c sentence 20w, ui-budget 20w/109c 
+ 391 spacing between paced steps; the server replies to every packet received before FULL, so this is what the S2C count scales with 22w/127c semicolon, sentence 22w, ui-budget 22w/127c 
+ 393 try every candidate packet set in one server run 9w/48c ok 
+ 426 DEDICATED server pid= 3w/21c ok 
+ 512 player server started 3w/21c ok 
+ 513 NETCHAN transport state=2 4w/25c ok 
+ 514 Receiving C2S_CONNECT [protocol 48 0 auth 3] 8w/44c ok 
+ 515 SIGNONSTATE_NONE -> SIGNONSTATE_CONNECTED 4w/41c ok 
+ 557 see port_run.stdout NETCHAN send framing=connectionless 7w/55c ok 
+ 604 DEDICATED signon advanced= 3w/26c ok 
+ 607 DEDICATED handshake states= 3w/27c ok 
+ 611 DEDICATED prerequisite named= 3w/29c ok 
+ 405 DEDICATED blocked code=retail-exe-changed digest= 5w/49c ok 
+ 511 dedicated server app id 4w/23c ok 
+ 553 NETCHAN transport state=2 4w/25c ok 
+ 535 CONNECTED -> SIGNONSTATE_NONE 3w/29c ok 
+ 465 CONNECTED -> SIGNONSTATE_NONE 3w/29c ok 
+ 504 Error parsing message type 4w/26c ok 
+ 505 Unknown message type 3w/20c ok 
+ 506 invalid network category 3w/24c ok 
+ 584 dedicated server app id 4w/23c ok 
+ 584 player server started 3w/21c ok 
+ tools/deadlock_graph.py (3 string(s)) 
+ line string budget rules 
+ 53 m_animGraph2Refs has no base graph 6w/34c ok 
+ 243 : no state/clip candidate 3w/25c ok 
+ 260 is not in the VPK 5w/17c ok 
+ tools/deadlock_jitter_proof.py (25 string(s)) 
+ line string budget rules 
+ 54 jitter table is not GDLJ 5w/24c ok 
+ 116 selected model is in none of the shipped VPKs: 9w/46c ok 
+ 130 header is 32 bytes 4w/18c ok 
+ 131 row is 32 bytes 4w/15c ok 
+ 132 version is one 3w/14c ok 
+ 133 two rows are read 4w/17c ok 
+ 134 texture slot is read 4w/20c ok 
+ 135 selector and vertex flags are read 6w/34c ok 
+ 136 speed A is read 4w/15c ok 
+ 137 speed B is read 4w/15c ok 
+ 138 short table is refused 4w/22c ok 
+ 59 GDLJ row count 3w/14c ok 
+ 61 GDLJ table is 3w/13c ok 
+ 146 JITTER PROOF SELFTEST: 3w/22c ok 
+ 160 world-mesh or world-jitter module absent 5w/40c ok 
+ 188 jitter_secondary proof row absent 5w/33c ok 
+ 214 jitter module absent 3w/20c ok 
+ 431 no .vfx source in the installed shader VPKs 8w/43c ok 
+ 432 pbr.ini is empty and the compiled .vcs stages expose no jitter body 12w/67c ok 
+ 68 is out of range 4w/15c ok 
+ 70 has reserved bytes 3w/18c ok 
+ 72 has two rows 3w/12c ok 
+ 193 has no table row 4w/16c ok 
+ 196 has no GDLJ row 4w/15c ok 
+ 451 JITTER PROOF: blocked 3w/21c ok 
+ tools/deadlock_launch.py (22 string(s)) 
+ line string budget rules 
+ 246 PORT PLAY server 3w/16c ok 
+ 246 PORT CLIENT verified 3w/20c ok 
+ 246 PORT SERVER DONE 3w/16c ok 
+ 247 PORT CLIENT DONE 3w/16c ok 
+ 247 PORT PLAY DONE 3w/14c ok 
+ 260 the installed deadlock.exe ran the port's own server and client under the explicit --play diagnostic, then the retail exe was restored; no arguments would launch the retail engine with Openlock instead 31w/201c semicolon, sentence 31w, ui-budget 31w/201c 
+ 298 client -> internal server (loopback TCP) 5w/40c ok 
+ 303 The port client joins the port's own server and verifies the packaged map values across the socket. The retail exe is not launched for verification and no address from a public list is used. 34w/190c ui-budget 34w/190c 
+ 52 blocked: no goose.deadlock.map package 4w/38c ok 
+ 362 python tools/project.py deadlock-port play 4w/42c ok 
+ 402 python tools/project.py deadlock-port 3w/37c ok 
+ 403 Deadlock U8: the port verifies the install, installs in place, and its client joins its own loopback server; no retail launch and no external server 25w/148c semicolon, sentence 25w, ui-budget 25w/148c 
+ 336 absent; run python tools/project.py build 5w/41c semicolon 
+ 351 DEADLOCK PORT: blocked (verify-refused) 4w/39c ok 
+ 363 Deadlock U9: the installed deadlock.exe runs the port's own server and client under the explicit --play diagnostic, and the retail exe is put back 24w/146c sentence 24w, ui-budget 24w/146c 
+ 368 DEADLOCK PORT PLAY: 3w/19c ok 
+ 391 lines, exit 0 3w/13c ok 
+ 394 install cycle: deadlock.exe replaced, verified in place, restored ( 8w/67c ok 
+ 395 ); retail process not spawned 4w/29c semicolon 
+ 398 internal session: port client pid 5w/33c ok 
+ 398 -> port server pid 3w/18c ok 
+ 400 ); retail not launched 3w/22c semicolon 
+ tools/deadlock_launch_probe.py (6 string(s)) 
+ line string budget rules 
+ 123 DEADLOCK LAUNCH PROBE: 3w/22c ok 
+ 133 negative proof: leave one Openlock marker absent and expect refusal 10w/67c ok 
+ 59 blocked: stub engine source absent: 5w/35c ok 
+ 82 PORT launch openlock=present 4w/28c ok 
+ 82 PORT launching engine 3w/21c ok 
+ 85 PORT launching engine 3w/21c ok 
+ tools/deadlock_layer2_uv2_proof.py (15 string(s)) 
+ line string budget rules 
+ 108 header is 92 bytes 4w/18c ok 
+ 109 version is 11 3w/13c ok 
+ 110 two texture names are read 5w/26c ok 
+ 111 model table follows 48-byte materials 5w/37c ok 
+ 112 direct flag is read 4w/19c ok 
+ 113 selector flag is read 4w/21c ok 
+ 114 layer-2 slot is read 4w/20c ok 
+ 115 strength byte is read 4w/21c ok 
+ 123 LAYER2 UV2 PROOF SELFTEST: 4w/26c ok 
+ 157 layer2_secondary proof row absent 5w/33c ok 
+ 268 LAYER2 UV2 PROOF: 3w/17c ok 
+ 162 absent from material table 4w/26c ok 
+ 180 outside texture table 3w/21c ok 
+ 184 package texture absent: 3w/23c ok 
+ 277 LAYER2 UV2 PROOF: blocked 4w/25c ok 
+ tools/deadlock_layer3_proof.py (21 string(s)) 
+ line string budget rules 
+ 48 g_tColor3 2w/9c ok 
+ 60 layer-3 table is not GDL3 5w/25c ok 
+ 130 header is 32 bytes 4w/18c ok 
+ 131 version is one 3w/14c ok 
+ 132 two rows are read 4w/17c ok 
+ 133 material is read 3w/16c ok 
+ 134 texture slot is read 4w/20c ok 
+ 135 selector flag is read 4w/21c ok 
+ 136 vertex byte is read 4w/19c ok 
+ 137 emissive byte is read 4w/21c ok 
+ 138 short table is refused 4w/22c ok 
+ 65 layer-3 row count 3w/17c ok 
+ 67 layer-3 table is 3w/16c ok 
+ 146 LAYER3 PROOF SELFTEST: 3w/22c ok 
+ 182 layer3_secondary proof row absent 5w/33c ok 
+ 73 is out of range 4w/15c ok 
+ 75 has two rows 3w/12c ok 
+ 192 has no layer-3 table row 5w/24c ok 
+ 197 has no GDL3 row 4w/15c ok 
+ 213 package layer-3 module absent: 4w/30c ok 
+ 366 LAYER3 PROOF: blocked 3w/21c ok 
+ tools/deadlock_live.py (14 string(s)) 
+ line string budget rules 
+ 76 CLIENT STATE tick=2 x=5 accepted=1 refused=0 package=goose.deadlock.roster heroes=67 records=850 bound=411 pick=hero_inferno pick_id=1 pick_health_milli=830000 pick_abilities=16 31w/177c sentence 31w, ui-budget 31w/177c 
+ 72 package identity and roster values verified 6w/43c ok 
+ 161 SERVER CLIENT connected 3w/23c ok 
+ 162 PACKAGE loaded id=goose.deadlock.roster 4w/39c ok 
+ 71 the MOVE was not accepted 5w/25c ok 
+ 83 deadlock live state parse 4w/25c ok 
+ 84 deadlock live state accepted 4w/28c ok 
+ 85 deadlock live bad roster refused 5w/32c ok 
+ 205 Deadlock local server/client session: load the roster package and verify hero state over TCP 14w/92c ui-budget 14w/92c 
+ 113 DEADLOCK LIVE SELFTEST: 3w/23c ok 
+ 122 DEADLOCK LIVE: blocked artifacts-absent 4w/39c ok 
+ 140 DEADLOCK LIVE: blocked server-not-listening 4w/43c ok 
+ 170 server log missing required lines 5w/33c ok 
+ 172 client log missing required lines 5w/33c ok 
+ tools/deadlock_map.py (110 string(s)) 
+ 50 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 939 MAP dl_hideout 2 1 1 0 0 36 0 1 CLASS worldspawn 1 SPAWN info_team_spawn p 1,2,3 22w/80c sentence 22w, ui-budget 22w/80c 
+ 348 area_id hull_index polygon_index attribute_flags corner_count connection_count movable_mesh_id corners source 17w/109c ui-budget 17w/109c 
+ 361 polygon_index corner_count corner_indices corners movable_mesh_id gravity source 12w/80c ui-budget 12w/80c 
+ 375 area_id corner target_area_id edge_id source 9w/44c ok 
+ 392 kind key value source hammer crc 6w/32c ok 
+ 418 path kind bytes crc sha256 5w/26c ok 
+ 438 system map-entities deadlock code/map.goose present 5w/51c ok 
+ 439 system navigation-mesh deadlock data/nav-areas.tsv present 5w/58c ok 
+ 440 system navigation-polygons deadlock data/nav-polygons.tsv present 5w/65c ok 
+ 441 system navigation-adjacency deadlock data/nav-connections.tsv present 5w/69c ok 
+ 444 system world-mesh deadlock data/world-mesh.bin present 5w/54c ok 
+ 445 system world-materials deadlock data/world-materials.tsv present 5w/64c ok 
+ 446 system world-layer3 deadlock data/world-layer3.bin present 5w/58c ok 
+ 447 system world-occlusion deadlock data/world-occlusion.bin present 5w/64c ok 
+ 448 system world-jitter deadlock data/world-jitter.bin present 5w/58c ok 
+ 449 system world-normal deadlock data/world-normal.bin present 5w/58c ok 
+ 450 system world-reveal-overlay deadlock data/world-reveal-overlay.bin present 5w/74c ui-budget 5w/74c 
+ 451 system world-paint deadlock data/world-mesh.bin present 5w/55c ok 
+ 463 // generated by tools/deadlock_map.py — do not edit by hand. 9w/60c em-dash 
+ 464 // Inputs: the crc-verified map VPK's vents_c, nav and vmap_c entries. 12w/70c structure: list-of-three 
+ 465 // The package carries decoded entity and nav rows, never Valve asset bytes. 12w/76c ui-budget 12w/76c 
+ 500 export fn map_report() -> i64 { 5w/31c ok 
+ 527 # Deadlock map translation Map ` 4w/32c ok 
+ 528 `. The entity lump is ` 4w/23c ok 
+ 531 zipline paths and 3w/17c ok 
+ 532 tunnel nodes. The nav mesh is version 7w/37c ok 
+ 534 shared corners and 3w/18c ok 
+ 535 directed connections. `data/nav-areas.tsv`, `data/nav-polygons.tsv` and `data/nav-connections.tsv` carry the decoded geometry and adjacency. `code/map.goose` prints the entity report and the NAV counts plus FNV-1a 32-bit 53w/432c sentence 19w, ui-budget 53w/432c 
+ 542 source vertices and 3w/19c ok 
+ 543 triangles, read back by `code/map.goose` as the WORLD row. `data/world-materials.tsv` carries every material the models name with the albedo reflectivity its shipped `vtex_c` stores (linear light, converted to sRGB bytes 31w/222c sentence 22w, ui-budget 31w/222c 
+ 548 named fallback. `code/map.goose` prints the MATERIALS row: count, decoded, fallback and the FNV-1a 32-bit hash over the table rows. Each material's own `g_tColor*` texture is decoded by the pinned Source2Viewer CLI and c 48w/304c sentence 29w, structure: list-of-three, ui-budget 48w/304c 
+ 553 pixels on its longest side; 5w/27c semicolon 
+ 554 such modules are carried and the world mesh names the one each model samples. The shipped `.vtex_c` bytes are not carried. `data/world-mesh.bin` also carries each painted model's `VertexPaintTintColor` word and the sRGB 49w/309c sentence 27w, ui-budget 49w/309c 
+ 559 models carry the stream, 4w/24c ok 
+ 561 alpha 0 = unpainted), 3w/21c ok 
+ 562 white albedos are tinted by their `g_vColorTint*`, and 9w/54c ok 
+ 564 white materials have no readable paint and are named in the receipt. `code/map.goose` prints the PAINT row: painted models, entries, alpha-zero entries, the FNV-1a hash over the paint table, tinted materials and white-an 34w/242c sentence 22w, ui-budget 34w/242c 
+ 573 material_index path red green blue source texture texture_module tint_red tint_green tint_blue shader layer_json 19w/112c sentence 19w, ui-budget 19w/112c 
+ 914 tools/deadlock_map.load_map -> kv3.Document/kv3_v4.Document 5w/59c ok 
+ 923 python tools/deadlock_map.py --all-entities 4w/43c ok 
+ 189 run python tools/project.py deadlock first 5w/42c ok 
+ 209 m_entityKeyValues is absent or not an array 8w/43c ok 
+ 431 game deadlock 1422450 3w/21c ok 
+ 433 vents_c code/map.goose present 4w/30c ok 
+ 434 nav data/nav-areas.tsv present 3w/30c ok 
+ 435 nav data/nav-polygons.tsv present 3w/33c ok 
+ 436 nav data/nav-connections.tsv present 3w/36c ok 
+ 437 vmap_c data/citations.tsv present 4w/33c ok 
+ 442 vwrld_c data/world-mesh.bin present 4w/35c ok 
+ 443 vwnod_c data/world-mesh.bin present 4w/35c ok 
+ 468 let MAP_ENTITIES: i64 = 4w/23c ok 
+ 469 let MAP_CLASSES: i64 = 4w/22c ok 
+ 470 let MAP_SPAWNS: i64 = 4w/21c ok 
+ 471 let MAP_ZIPLINES: i64 = 4w/23c ok 
+ 472 let MAP_TUNNELS: i64 = 4w/22c ok 
+ 473 let NAV_VERSION: i64 = 4w/22c ok 
+ 474 let NAV_SUBVERSION: i64 = 4w/25c ok 
+ 475 let NAV_ANALYZED: i64 = 4w/23c ok 
+ 476 let NAV_AREAS: i64 = 4w/20c ok 
+ 477 let NAV_POLYGONS: i64 = 4w/23c ok 
+ tools/deadlock_map_live.py (21 string(s)) 
+ line string budget rules 
+ 126 CLIENT STATE tick=2 accepted=1 refused=0 package=goose.deadlock.map map=dl_hideout entities=460 classes=64 spawns=4 ziplines=2 tunnels=0 nav_version=36 nav_subversion=0 nav_analyzed=1 nav_areas=2742 nav_polygons=2742 nav 59w/352c sentence 59w, ui-budget 59w/352c 
+ 122 map package identity, entity/nav counts and nav hashes verified 9w/63c ok 
+ 121 the NEXT pulse was not accepted 6w/31c ok 
+ 136 deadlock map live state parse 5w/29c ok 
+ 137 deadlock map live state accepted 5w/32c ok 
+ 138 deadlock map live bad hash refused 6w/34c ok 
+ 167 data/nav-areas.tsv is absent from the package 6w/45c ok 
+ 226 tampered package was accepted 4w/29c ok 
+ 334 Deadlock map server/client session: verify nav counts and hashes over TCP, and refuse a tampered nav payload 17w/108c ui-budget 17w/108c 
+ 345 DEADLOCK MAP LIVE: 3w/18c ok 
+ 228 client exited without the map-refused line 6w/42c ok 
+ 251 tampered package refused by the client 6w/38c ok 
+ 252 nav counts and hashes verified over TCP 7w/39c ok 
+ 274 DEADLOCK MAP LIVE SELFTEST: 4w/27c ok 
+ 284 DEADLOCK MAP LIVE: blocked artifacts-absent 5w/43c ok 
+ 162 nav-areas.tsv has no coordinate to tamper 6w/41c ok 
+ 230 server did not load the tampered carrier 7w/40c ok 
+ 240 server log missing required lines 5w/33c ok 
+ 243 client log missing required lines 5w/33c ok 
+ 238 SERVER CLIENT connected 3w/23c ok 
+ 239 PACKAGE loaded id=goose.deadlock.map 4w/36c ok 
+ tools/deadlock_netchan.py (6 string(s)) 
+ line string budget rules 
+ 187 the installed deadlock.exe opened a live server's Steam transport, sent the connectionless C2S_CONNECT handshake with the account's auth session ticket, and recorded the server's own answer 27w/189c sentence 27w, ui-budget 27w/189c 
+ 108 live server as host:port; this tool has no default endpoint 10w/59c semicolon 
+ 111 connectionless message byte (0x6b, the Source C2S_CONNECT byte) 9w/63c ok 
+ 114 C2S_CONNECT host_version; 48 is this build's protocol 9w/53c semicolon 
+ 117 extra argument forwarded to the port unchanged (repeatable) 8w/59c ok 
+ 86 NETCHAN send framing= 3w/21c ok 
+ tools/deadlock_normal_proof.py (10 string(s)) 
+ line string budget rules 
+ 53 raw RGB equals normal RGB 5w/25c ok 
+ 54 raw A equals rough RGB 5w/22c ok 
+ 57 raw A is not the normal alpha 7w/29c ok 
+ 63 absent; run python tools/deadlock_map.py --no-ledger 6w/52c semicolon 
+ 80 expected one * 2w/14c ok 
+ 88 NORMAL PROOF SELFTEST: 3w/22c ok 
+ 96 NORMAL PROOF: blocked pak-absent: 4w/33c ok 
+ 99 NORMAL PROOF: blocked decoder-absent: 4w/37c ok 
+ 114 NORMAL PROOF: blocked decode: 4w/29c ok 
+ 122 NORMAL PROOF: blocked shape 4w/27c ok 
+ tools/deadlock_normal_side_proof.py (32 string(s)) 
+ line string budget rules 
+ 64 not a GDLN payload 4w/18c ok 
+ 97 not a GDLW payload 4w/18c ok 
+ 116 material table is short 4w/23c ok 
+ 177 is not in the installed VPKs 6w/28c ok 
+ 214 is not in the installed VPKs 6w/28c ok 
+ 240 header is 32 bytes 4w/18c ok 
+ 242 two rows are read 4w/17c ok 
+ 243 layer-3 flag and slot 4w/21c ok 
+ 244 overlay flag and slot 4w/21c ok 
+ 245 overlay strength bytes 3w/22c ok 
+ 246 packing 2 is refused 4w/20c ok 
+ 251 distinct side textures 3w/22c ok 
+ 275 NORMAL SIDE PROOF: blocked module-absent 5w/40c ok 
+ 320 NORMAL SIDE PROOF: blocked no overlay proof row 8w/47c ok 
+ 438 NORMAL SIDE PROOF: 3w/18c ok 
+ 107 texture table is short 4w/22c ok 
+ 191 source materials absent: 3w/24c ok 
+ 259 NORMAL SIDE PROOF SELFTEST: 4w/27c ok 
+ 263 NORMAL SIDE PROOF: blocked receipt-absent: 5w/42c ok 
+ 269 NORMAL SIDE PROOF: blocked package-absent: 5w/42c ok 
+ 282 NORMAL SIDE PROOF: blocked GDLW 5w/31c ok 
+ 285 NORMAL SIDE PROOF: blocked GDLN 5w/31c ok 
+ 80 has invalid strength bytes 4w/26c ok 
+ 84 flags disagree with its slots 5w/29c ok 
+ 86 has strengths without an overlay map 6w/36c ok 
+ 88 slot is outside the texture table 6w/33c ok 
+ 111 texture name length 3w/19c ok 
+ 351 NORMAL SIDE PROOF: blocked selected material 6w/44c ok 
+ 355 NORMAL SIDE PROOF: blocked 4w/26c ok 
+ 364 NORMAL SIDE PROOF: blocked selected row 6w/39c ok 
+ 303 NORMAL SIDE PROOF: blocked module 5w/33c ok 
+ 306 NORMAL SIDE PROOF: blocked module digest 6w/40c ok 
+ tools/deadlock_occlusion_proof.py (21 string(s)) 
+ line string budget rules 
+ 56 occlusion table is not GDLR 5w/27c ok 
+ 99 header is 32 bytes 4w/18c ok 
+ 100 version is one 3w/14c ok 
+ 101 two rows are read 4w/17c ok 
+ 102 material is read 3w/16c ok 
+ 103 texture slot is read 4w/20c ok 
+ 104 selector flag is read 4w/21c ok 
+ 105 offset is read 3w/14c ok 
+ 106 view limit is read 4w/18c ok 
+ 107 short table is refused 4w/22c ok 
+ 61 GDLR row count 3w/14c ok 
+ 63 GDLR table is 3w/13c ok 
+ 115 OCCLUSION PROOF SELFTEST: 3w/25c ok 
+ 129 world-mesh or world-occlusion module absent 5w/43c ok 
+ 150 occlusion_secondary proof row absent 5w/36c ok 
+ 173 occlusion module absent 3w/23c ok 
+ 69 is out of range 4w/15c ok 
+ 71 has two rows 3w/12c ok 
+ 155 has no table row 4w/16c ok 
+ 158 has no GDLR row 4w/15c ok 
+ 343 OCCLUSION PROOF: blocked 3w/24c ok 
+ tools/deadlock_overlay_proof.py (23 string(s)) 
+ line string budget rules 
+ 68 not a GDLW payload 4w/18c ok 
+ 86 model table exceeds frame 4w/25c ok 
+ 135 is not in the installed VPKs 6w/28c ok 
+ 181 is not in the installed VPKs 6w/28c ok 
+ 206 header is 92 bytes 4w/18c ok 
+ 207 version is 11 3w/13c ok 
+ 208 two texture names are read 5w/26c ok 
+ 209 model table follows 48-byte materials 5w/37c ok 
+ 210 hotspot index is read 4w/21c ok 
+ 211 world overlay index is read 5w/27c ok 
+ 212 both flags are read 4w/19c ok 
+ 213 strength bytes are read 4w/23c ok 
+ 237 OVERLAY PROOF: blocked mesh-module-absent 4w/41c ok 
+ 222 OVERLAY PROOF SELFTEST: 3w/23c ok 
+ 226 OVERLAY PROOF: blocked receipt-absent: 4w/38c ok 
+ 232 OVERLAY PROOF: blocked package-absent: 4w/38c ok 
+ 242 OVERLAY PROOF: blocked header 4w/29c ok 
+ 80 texture name length 3w/19c ok 
+ 257 OVERLAY PROOF: blocked no 4w/25c ok 
+ 263 OVERLAY PROOF: blocked 3w/22c ok 
+ 263 absent from material table 4w/26c ok 
+ 269 OVERLAY PROOF: blocked 3w/22c ok 
+ 274 OVERLAY PROOF: blocked module 4w/29c ok 
+ tools/deadlock_overlay_uv2_proof.py (23 string(s)) 
+ line string budget rules 
+ 74 not a GDLW payload 4w/18c ok 
+ 94 model table exceeds frame 4w/25c ok 
+ 129 is not in the installed VPKs 6w/28c ok 
+ 191 header is 92 bytes 4w/18c ok 
+ 192 version is 11 3w/13c ok 
+ 193 two texture names are read 5w/26c ok 
+ 194 model table follows 48-byte materials 5w/37c ok 
+ 195 selector flag 128 is read 5w/25c ok 
+ 196 overlay slots are read 4w/22c ok 
+ 197 overlay strengths are read 4w/26c ok 
+ 199 selectors are read as booleans 5w/30c ok 
+ 200 UV2 header is read 4w/18c ok 
+ 84 texture table exceeds frame 4w/27c ok 
+ 208 OVERLAY UV2 PROOF SELFTEST: 4w/27c ok 
+ 212 OVERLAY UV2 PROOF: blocked receipt-absent: 5w/42c ok 
+ 235 overlay_secondary proof row absent 5w/34c ok 
+ 373 OVERLAY UV2 PROOF: 3w/18c ok 
+ 88 texture name length 3w/19c ok 
+ 240 absent from material table 4w/26c ok 
+ 386 OVERLAY UV2 PROOF: blocked 4w/26c ok 
+ 291 strength without a texture 4w/26c ok 
+ 294 outside texture table 3w/21c ok 
+ 298 package texture absent: 3w/23c ok 
+ tools/deadlock_ownership_audit.py (12 string(s)) 
+ line string budget rules 
+ 180 deadlock.retail.exe via engine_exe(install) 5w/43c ok 
+ 71 blocked: no-argument or --launch branch in port.goose 7w/53c ok 
+ 74 blocked: the no-argument block has no closing brace 8w/51c ok 
+ 82 blocked: the no-argument block exits before the launch tail 9w/59c ok 
+ 117 blocked: the default path does not call port_spawn 9w/50c ok 
+ 119 blocked: the default path does not resolve the installed engine 10w/63c ok 
+ 121 blocked: the default path does not require Openlock 8w/51c ok 
+ 80 blocked: no-argument mode assigns 4w/33c ok 
+ 80 , not '--launch' 2w/16c ok 
+ 67 if mode_len == 0 { 4w/18c ok 
+ 69 mode[..mode_len] == "--launch" 4w/30c ok 
+ 78 mode\[(\d+)\] = '(.)'; 2w/22c semicolon 
+ tools/deadlock_play.py (12 string(s)) 
+ line string budget rules 
+ 95 controls: WASD move, mouse look, Space jump, right mouse gunaim, Esc quit 12w/73c ui-budget 12w/73c 
+ 47 blocked: no Goose compiler 4w/26c ok 
+ 50 blocked: no MSVC compiler or Windows SDK 7w/40c ok 
+ 52 DEADLOCK PLAY rebuilding 3w/24c ok 
+ 60 map package (default: newest goose.deadlock.map-*.dle) 6w/54c ok 
+ 64 0 plays until the window closes; N stops after N frames 11w/55c semicolon 
+ 65 screenshot written when --frames stops the run 7w/46c ok 
+ 66 use the binary as it is 6w/23c ok 
+ 67 print the command and do not launch 7w/35c ok 
+ 93 DEADLOCK PLAY package= 3w/22c ok 
+ 73 blocked: no goose.deadlock.map package in 5w/41c ok 
+ 80 absent; run python tools/project.py build 5w/41c semicolon 
+ tools/deadlock_player.py (39 string(s)) 
+ line string budget rules 
+ 244 camera pitch down30 3w/19c ok 
+ 244 camera pitch up30 3w/17c ok 
+ 245 camera punch pitch10 3w/20c ok 
+ 246 camera punch yaw10 3w/18c ok 
+ 246 camera lag yaw tick1 4w/20c ok 
+ 246 camera viewproj layout 3w/22c ok 
+ 247 camera far fov 3w/14c ok 
+ 247 camera gunaim fov 3w/17c ok 
+ 247 camera per-hero table 3w/21c ok 
+ 1415 python tools/project.py deadlock-player 3w/39c ok 
+ 100 the camera table is empty 5w/25c ok 
+ 925 bone id/parent mismatch 3w/23c ok 
+ 930 no clip bone maps to the model 7w/30c ok 
+ 1029 heroes.vdata_c#hero_base.m_mapStartingStats.EMoveAcceleration (m/s^2) x 39.3701 units/m 10w/87c ui-budget 10w/87c 
+ 1030 9.80665 m/s^2 standard gravity x 39.3701 units/m 8w/48c ok 
+ 1032 18 Source units, the engine's step height 7w/41c ok 
+ 1220 state and clip semantics; no filename fallback 7w/46c semicolon 
+ 1381 player per-hero receipt 3w/23c ok 
+ 1397 player all-hero body load 4w/25c ok 
+ 1424 Deadlock U10: package every complete camera hero's own body, skeleton, graph-selected idle/run/jump clips and locomotion, not an archer-only slice 19w/146c sentence 19w, ui-budget 19w/146c 
+ 97 absent; run deadlock-camera 3w/27c semicolon 
+ 527 : texcoord absent 2w/17c ok 
+ 755 : no visible drawcall 3w/21c ok 
+ 977 artifacts/deadlock/roster.tsv absent; run deadlock-translate 4w/60c semicolon 
+ 1017 : no vertical motion in jump clip 6w/33c ok 
+ 1028 .m_mapStartingStats.EMaxMoveSpeed (m/s) x 39.3701 units/m 6w/57c ok 
+ 1031 sqrt(2 g h): h = selected jump clip's 8w/37c ok 
+ 1031 world z max - min 4w/17c ok 
+ 533 : texcoord outside stride 3w/25c ok 
+ 613 : empty geometry 2w/16c ok 
+ 632 : vector outside stride 3w/23c ok 
+ 709 : no usable normal 3w/18c ok 
+ 538 : texcoord outside stride 3w/25c ok 
+ 603 : vertex handle 2w/15c ok 
+ 652 : buffer mesh 2w/13c ok 
+ 1073 absent; run deadlock-player 3w/27c semicolon 
+ 1318 PLAY smoke frames=2 4w/19c ok 
+ 1329 PLAY smoke frames=2 4w/19c ok 
+ 543 : texcoord outside stride 3w/25c ok 
+ tools/deadlock_reference.py (31 string(s)) 
+ line string budget rules 
+ 146 start bit 0..127, id 6|8 bits, length in bits|bytes, pad on|off, trailer 0..8 bytes 17w/83c ui-budget 17w/83c 
+ 406 synthetic frames with a known trailer, a truncated length, a message followed by a length that cannot fit, and no header at all, run through the same --refdecode path 29w/166c sentence 29w, ui-budget 29w/166c 
+ 460 undetermined: the residual measurements do not establish the rule above 10w/71c ok 
+ 314 RESULT: NOT-IMPLEMENTED (port-binary-absent) 3w/44c ok 
+ 330 REFCLIENT DONE state=6 4w/22c ok 
+ 418 every exact hit is this project's own record of the capture; no substring of the run occurs anywhere else in the scanned tree 23w/125c semicolon, sentence 23w, ui-budget 23w/125c 
+ 451 constant engine blob, not message-framed data: 6w/46c ok 
+ 452 frames carry the same 4w/21c ok 
+ 452 -byte run after their decoded messages, 6w/39c ok 
+ 454 short frame ends in that run's tail, and none of 10w/48c ok 
+ 455 framings in the searched space consumes a whole frame; the run appears in 13w/73c semicolon, ui-budget 13w/73c 
+ 456 relayed gameplay frames. Naming it needs the retail engine's serializer for that blob (retail binary symbols or a live retail server where it varies), which the capture alone cannot supply 30w/188c sentence 27w, ui-budget 30w/188c 
+ 504 RESULT: NOT-IMPLEMENTED ( 2w/25c ok 
+ 307 loopback byte-aligned signon to FULL and retail decode 8w/54c ok 
+ 327 REFCLIENT FULL state=6 4w/22c ok 
+ 422 run artifacts/scratch/search-run.py to record the search 6w/56c ok 
+ 472 server did not reach FULL 5w/25c ok 
+ 476 server saw no ticks 4w/19c ok 
+ 484 the residual bytes are not established as a non-message constant 10w/64c ok 
+ 496 REFERENCE loopback FULL over byte-aligned framing: 6w/50c ok 
+ 496 tick(s) after FULL, 4w/19c ok 
+ 497 retail frame(s) decoded into 5w/28c ok 
+ 498 starting with net_Tick; residuals share a 7w/41c semicolon 
+ 499 B run (entropy 3w/14c ok 
+ 500 hits in relayed traffic), 4w/25c ok 
+ 502 consume all frames 3w/18c ok 
+ 311 is absent; run python tools/build.py 5w/36c semicolon 
+ 480 no retail frame decoded ( 4w/25c ok 
+ 482 no net_Tick retail message decoded 6w/34c ok 
+ 486 frame residual(s) unaccounted 4w/29c ok 
+ 490 reader selftest failed: 3w/23c ok 
+ tools/deadlock_render.py (25 string(s)) 
+ line string budget rules 
+ 212 python tools/project.py deadlock-render 3w/39c ok 
+ 46 blocked: no goose.deadlock.map package under artifacts/packages 6w/63c ok 
+ 101 blocked: render did not print PACKAGE/FRAME/RENDER lines 7w/56c ok 
+ 148 blocked: deadlock-map receipt absent; run deadlock-map first 7w/60c semicolon 
+ 178 blocked: FRAME size disagrees with the PPM 7w/42c ok 
+ 206 blocked: the frame has no vertices 6w/34c ok 
+ 217 Deadlock U5: draw the packaged dl_hideout nav mesh and entity set as a frame 15w/76c ui-budget 15w/76c 
+ 223 DEADLOCK RENDER: present 3w/24c ok 
+ 54 is not a P6 PPM 5w/15c ok 
+ 57 blocked: PPM maximum 3w/20c ok 
+ 60 blocked: PPM has 3w/16c ok 
+ 60 pixel bytes, expected 3w/21c ok 
+ 84 absent; run python tools/project.py build 5w/41c semicolon 
+ 91 blocked: render exit 3w/20c ok 
+ 157 polygon corner references < 3w/27c ok 
+ 164 blocked: render counted world_source_vertices= 6w/46c ok 
+ 165 but the map receipt says 5w/24c ok 
+ 203 blocked: frame vertices 3w/23c ok 
+ 204 world triangle vertices 3w/23c ok 
+ 154 blocked: render counted 3w/23c ok 
+ 154 but the map receipt says 5w/24c ok 
+ 161 blocked: render counted 3w/23c ok 
+ 161 but the map receipt says 5w/24c ok 
+ 170 blocked: render counted 3w/23c ok 
+ 170 but the map receipt says 5w/24c ok 
+ tools/deadlock_reveal_overlay_proof.py (26 string(s)) 
+ line string budget rules 
+ 76 not a GDLV payload 4w/18c ok 
+ 84 GDLV reserved header words are not zero 7w/39c ok 
+ 104 not a GDLW payload 4w/18c ok 
+ 122 material table is short 4w/23c ok 
+ 145 material root is not a dictionary 6w/33c ok 
+ 213 is not in the installed VPKs 6w/28c ok 
+ 262 header is 32 bytes 4w/18c ok 
+ 264 two rows are read 4w/17c ok 
+ 265 present flag and slot 4w/21c ok 
+ 268 offset zero is preserved 4w/24c ok 
+ 270 extra flags are refused 4w/23c ok 
+ 271 byte quantizes 0.591 3w/20c ok 
+ 272 byte preserves zero 3w/19c ok 
+ 273 image stats read grayscale 4w/26c ok 
+ 274 image stats preserve pixel 4w/26c ok 
+ 306 REVEAL OVERLAY PROOF: blocked module-absent 5w/43c ok 
+ 501 REVEAL OVERLAY PROOF: 3w/21c ok 
+ 114 texture table is short 4w/22c ok 
+ 288 REVEAL OVERLAY PROOF SELFTEST: 4w/30c ok 
+ 292 REVEAL OVERLAY PROOF: blocked receipt-absent: 5w/45c ok 
+ 299 REVEAL OVERLAY PROOF: blocked package-absent: 5w/45c ok 
+ 312 REVEAL OVERLAY PROOF: blocked GDLW 5w/34c ok 
+ 315 REVEAL OVERLAY PROOF: blocked GDLV 5w/34c ok 
+ 118 texture name length 3w/19c ok 
+ 349 REVEAL OVERLAY PROOF: blocked module 5w/36c ok 
+ 353 REVEAL OVERLAY PROOF: blocked module digest 6w/43c ok 
+ tools/deadlock_self.py (22 string(s)) 
+ line string budget rules 
+ 100 the port's own server did not start listening 8w/45c ok 
+ 123 PORT SERVER LISTENING 3w/21c ok 
+ 123 PORT SERVER CLIENT connected 4w/28c ok 
+ 123 PORT SERVER DONE 3w/16c ok 
+ 124 PORT CLIENT connected 3w/21c ok 
+ 124 PORT CLIENT verified 3w/20c ok 
+ 124 PORT CLIENT sent move 4w/21c ok 
+ 125 PORT CLIENT DONE 3w/16c ok 
+ 150 client -> internal server (loopback TCP) 5w/40c ok 
+ 175 python tools/project.py deadlock-self 3w/37c ok 
+ 85 blocked: no goose.deadlock.map package 4w/38c ok 
+ 97 PORT SERVER LISTENING 3w/21c ok 
+ 148 the port client joined the port's own server over loopback and verified the packaged map values 16w/95c ui-budget 16w/95c 
+ 179 Deadlock U7: the port client joins the port's own loopback server and verifies the packaged map values, without the retail exe and without public servers 25w/153c sentence 25w, ui-budget 25w/153c 
+ 83 absent; run python tools/project.py build 5w/41c semicolon 
+ 135 the server log is missing a required line 8w/41c ok 
+ 196 -> client pid 2w/13c ok 
+ 137 the client log is missing a required line 8w/41c ok 
+ 181 port client pid 3w/15c ok 
+ 181 -> internal server pid 3w/22c ok 
+ 139 the two processes are not distinct pids 7w/39c ok 
+ 141 the client verified different package values: 6w/45c ok 
+ tools/deadlock_signon.py (1 string(s)) 
+ line string budget rules 
+ 270 harness line transport: SVC\t<id>\t<hex> / CLC\t<id>\t<hex> 13w/59c ui-budget 13w/59c, word: harness 
+ tools/deadlock_stream.py (7 string(s)) 
+ line string budget rules 
+ 93 PORT STREAM frame 3w/17c ok 
+ 66 is not a dl-enclave.pkg/7eda1d82c5a03cc74883059912e73f71 carrier 5w/64c ok 
+ 82 frame does not close 4w/20c ok 
+ 95 PORT STREAM module= 3w/19c ok 
+ 113 blocked: no goose.deadlock.map package under artifacts/packages 6w/63c ok 
+ 97 PORT STREAM mount 3w/17c ok 
+ 99 PORT STREAM totals 3w/18c ok 
+ tools/deadlock_textures.py (2 string(s)) 
+ line string budget rules 
+ 161 module digest source native_width native_height width height bytes role 11w/71c ok 
+ 269 source vtex paths to decode and report 7w/38c ok 
+ tools/deadlock_translate.py (39 string(s)) 
+ line string budget rules 
+ 486 ROSTER 1 2 1 HERO hero_inferno infernus 1 830.0 1 ABILITY a c 1 15w/63c ui-budget 15w/63c 
+ 271 // generated by tools/deadlock_translate.py — do not edit by hand. 9w/66c em-dash 
+ 272 // Inputs: scripts/heroes.vdata_c and scripts/abilities.vdata_c from Deadlock. 8w/78c ui-budget 8w/78c 
+ 273 // Each function's name is the shipped hero/ability key; the value is decoded from the 14w/86c semicolon, ui-budget 14w/86c 
+ 274 // cited entry. The report is compiled from the package module, not from this source path. 15w/90c ui-budget 15w/90c 
+ 296 export fn roster_report() -> i64 { 5w/34c ok 
+ 297 print("ROSTER\t", ROSTER_HERO_COUNT, "\t", ROSTER_ABILITY_COUNT, "\t", ROSTER_BOUND_ABILITY_COUNT, "\n"); 16w/105c semicolon, ui-budget 16w/105c 
+ 311 fn main() { roster_report(); } 4w/30c semicolon 
+ 324 system hero-roster deadlock code/roster.goose present 5w/53c ok 
+ 325 system ability-roster deadlock code/roster.goose present 5w/56c ok 
+ 333 kind key value source bytes crc 6w/31c ok 
+ 352 source crc bytes sha256 4w/23c ok 
+ 360 # Deadlock hero/ability roster Decoded from the shipped `scripts/heroes.vdata_c` and `scripts/abilities.vdata_c` ( 12w/114c ui-budget 12w/114c 
+ 363 bound abilities). The code module is compiled from this package; `roster.tsv` and `citations.tsv` name every source entry and CRC. No Valve asset bytes are carried. This is the U2/U3/U4 roster unit; the client render wit 39w/245c semicolon, ui-budget 39w/245c 
+ 163 run python tools/project.py deadlock first 5w/42c ok 
+ 198 heroes or abilities root is not an object 8w/41c ok 
+ 277 let ROSTER_HERO_COUNT: i64 = 5w/28c ok 
+ 278 let ROSTER_ABILITY_COUNT: i64 = 5w/31c ok 
+ 279 let ROSTER_BOUND_ABILITY_COUNT: i64 = 6w/37c ok 
+ 319 game deadlock 1422450 3w/21c ok 
+ 322 vdata_c code/roster.goose present 4w/33c ok 
+ 323 vdata_c code/roster.goose present 4w/33c ok 
+ 379 no Goose compiler 3w/17c ok 
+ 382 no MSVC or Windows SDK 5w/22c ok 
+ 473 Deadlock U2/U3: decode, package and compile the shipped hero/ability roster 10w/75c structure: list-of-three, ui-budget 10w/75c 
+ 480 DEADLOCK TRANSLATE: present 3w/27c ok 
+ 489 deadlock stable hero identifier 4w/31c ok 
+ 490 deadlock goose string escape 4w/28c ok 
+ 491 deadlock report parse 3w/21c ok 
+ 493 deadlock report counts 3w/22c ok 
+ 129 != expected counts 2w/18c ok 
+ 285 _id() -> i64 { return 3w/21c ok 
+ 286 _health() -> f64 { return 3w/25c ok 
+ 287 _display() -> const u8[:] { return 4w/34c ok 
+ 292 _key() -> const u8[:] { return 4w/30c ok 
+ 293 _class() -> const u8[:] { return 4w/32c ok 
+ 294 _max_level() -> i64 { return 4w/28c ok 
+ 505 DEADLOCK TRANSLATE SELFTEST: 3w/28c ok 
+ 519 DEADLOCK TRANSLATE: blocked 3w/27c ok 
+ tools/deadlock_uv2_proof.py (16 string(s)) 
+ line string budget rules 
+ 46 not a GDLW payload 4w/18c ok 
+ 134 header is 92 bytes 4w/18c ok 
+ 135 UV2 row count is read 5w/21c ok 
+ 136 UV2 vertex count is read 5w/24c ok 
+ 137 UV2 pairs are byte exact 5w/24c ok 
+ 160 UV2 PROOF: blocked mesh-module-absent 4w/37c ok 
+ 179 UV2 PROOF: blocked no material-selected UV2 proof row 8w/53c ok 
+ 184 UV2 PROOF: blocked proof row has no TEXCOORD1 8w/45c ok 
+ 192 UV2 PROOF: blocked material record absent 6w/41c ok 
+ 196 UV2 PROOF: blocked material index absent 6w/40c ok 
+ 88 absent; run python tools/deadlock_map.py --no-ledger 6w/52c semicolon 
+ 145 UV2 PROOF SELFTEST: 3w/19c ok 
+ 149 UV2 PROOF: blocked receipt-absent: 4w/34c ok 
+ 155 UV2 PROOF: blocked package-absent: 4w/34c ok 
+ 166 UV2 PROOF: blocked version 4w/26c ok 
+ 170 UV2 PROOF: blocked header counts 5w/32c ok 
+ tools/deadlock_world.py (26 string(s)) 
+ line string budget rules 
+ 380 no compiled .vmat_c in the map or pak01 VPK 10w/43c ok 
+ 443 no g_tColor* texture param 5w/26c ok 
+ 78 blocked: meshoptimizer absent; python -m pip install meshoptimizer 8w/66c semicolon 
+ 1247 no draw instances 3w/17c ok 
+ 1836 unavailable; carried, not applied 4w/33c semicolon 
+ 1969 DEADLOCK WORLD: present 3w/23c ok 
+ 1975 DEADLOCK UV2: present 3w/21c ok 
+ 1975 draw rows and 3w/13c ok 
+ 1976 vertices carry TEXCOORD1, 3w/25c ok 
+ 1980 overlay materials select it 4w/27c ok 
+ 1982 DEADLOCK OVERLAY: present 3w/25c ok 
+ 1986 carry a positive shipped strength 5w/33c ok 
+ 1988 DEADLOCK PAINT: present 3w/23c ok 
+ 1988 models carry the VertexPaintTintColor stream, 5w/45c ok 
+ 1990 alpha 0 = unpainted), 3w/21c ok 
+ 1991 white albedos tinted, 3w/21c ok 
+ 1992 white and unpainted 3w/19c ok 
+ 718 : expected 12 floats 3w/20c ok 
+ 726 : expected 3 rows 3w/17c ok 
+ 871 has no draw calls 4w/17c ok 
+ 1138 draw call names no material 5w/27c ok 
+ 1250 materials does not fit one byte 6w/31c ok 
+ 1994 DEADLOCK PAINT uncovered: 3w/25c ok 
+ 1996 DEADLOCK WORLD material fallback: 4w/33c ok 
+ 730 : expected 3x4 2w/14c ok 
+ 1961 DEADLOCK WORLD: blocked 3w/23c ok 
+ tools/decompile.py (5 string(s)) 
+ line string budget rules 
+ 35 C:\Program Files\Eclipse Adoptium\jdk-25.0.4.7-hotspot 6w/54c ok 
+ 36 C:\Program Files\Eclipse Adoptium\jdk-21.0.5.11-hotspot 6w/55c ok 
+ 47 no JDK found; set JAVA_HOME or install a JDK 10w/44c semicolon 
+ 108 Vineflower wrote no .java files to 6w/34c ok 
+ 124 RESULT: BLOCKED ( 2w/17c ok 
+ tools/engine2_xref.py (3 string(s)) 
+ line string budget rules 
+ 243 -- containing function 2w/22c ok 
+ 262 XREF: present strings= 3w/22c ok 
+ 185 XREF blocked code=dll-absent path= 5w/34c ok 
+ tools/fixtures/deadlock-capture-attestation.json (4 string(s)) 
+ line string budget rules 
+ 1 2026-11-09T12:41:04.195989+00:00 1w/32c ok 
+ 1 Measured from artifacts/receipts/deadlock-capture.json (5,909 loopback frames, 2,342 C2S / 3,567 S2C) with tools/deadlock_reference.py; the raw capture is not committed because it carries account and session metadata. 29w/217c semicolon, sentence 29w, ui-budget 29w/217c 
+ 1 8796c8d0501a5d185919db51585b99541d5bd99c8ece105a98db59d951585bd9145d185d1918001a 1w/80c ui-budget 1w/80c 
+ 1 sha256:1f3e97dd035977d228294fecaf023c9d702e65f206ca65739c5db850ff465512 1w/71c ok 
+ tools/fixtures/deadlock-retail-frames.json (7 string(s)) 
+ line string budget rules 
+ 1 2026-11-09T00:00:00+00:00 1w/25c ok 
+ 1 The four netchan stream frames the retail server sent during the earlier handshake probe capture (artifacts/scratch/replies.hex); the other 116 lines in that file are the connectionless answer ffffffff42020a0030303030303 53w/363c semicolon, sentence 20w, sentence 33w, ui-budget 53w/363c 
+ 1 flags u8 | sequence varint | 0x00 | three int16 -1 (0xfd 0xff) | [id u8][length varint][payload]... 15w/99c ui-budget 15w/99c 
+ 1 020400fdfffdfffdff0408c260078864be00ca230c90a5be00d4608756c251585bd9145d185d1918001a00 1w/86c ui-budget 1w/86c 
+ 1 020800fdfffdfffdffc40dc26107c8ba080a6d0c10661fd4618796c8d0501a5d185919db51585b99541d5bd99c8ece105a98db59d951585bd9145d185d1918001ac0 1w/132c ui-budget 1w/132c 
+ 1 020c00fdfffdfffdff040ec2620748ec054a700c102d6000d4628796c8d0501a5d185919db51585b99541d5bd99c8ece105a98db59d951585bd9145d185d1918001a00 1w/134c ui-budget 1w/134c 
+ 1 021000fdfffdfffdffc40dc26307c8fe07ca7e0cd0a31ed4638796c8d0501a5d185919db51585b99541d5bd99c8ece105a98db59d951585bd9145d185d1918001ac0 1w/132c ui-budget 1w/132c 
+ tools/fog_look.py (6 string(s)) 
+ line string budget rules 
+ 64 frame is not a binary PPM 6w/25c ok 
+ 90 frames differ in size 4w/21c ok 
+ 93 frames differ in length 4w/23c ok 
+ 53 client failed for 3w/17c ok 
+ 56 client wrote no frame for 5w/25c ok 
+ 78 malformed PPM header 3w/20c ok 
+ tools/formats.py (4 string(s)) 
+ line string budget rules 
+ 28 family dl-enclave.pkg legacy-family dl-enclave.pkg legacy-schema 1 reader dl-enclave.pkg.reader.v1 field package field built-by field payload field module field format field axes field requires field record-id refusal ma 44w/403c sentence 44w, ui-budget 44w/403c 
+ 41 family goose.mod legacy-family goose.mod legacy-schema 1 reader goose.mod.reader.v1 field mod field source field java field entrypoint field requires field content field format 22w/176c sentence 22w, ui-budget 22w/176c 
+ 96 ; this family is 3w/16c semicolon 
+ 93 ; this family is 3w/16c semicolon 
+ tools/gate.py (987 string(s)) 
+ 927 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 542 COMMAND first=accepted unauthorized=unauthorized-owner stale=stale-revision duplicate=duplicate second=accepted 11w/111c ui-budget 11w/111c 
+ 3308 the server did not advance the port past SIGNONSTATE_CONNECTED 10w/62c ok 
+ 4738 Minecraft worldgen parked by the owner, AGENTS.md 25 8w/52c ok 
+ 4739 Minecraft mod translation parked by the owner, AGENTS.md 25 9w/59c ok 
+ 4740 Minecraft client parked by the owner, AGENTS.md 25 8w/50c ok 
+ 66 dl-enclave.pkg/7eda1d82c5a03cc74883059912e73f71 carrier and legacy reader 5w/73c ui-budget 5w/73c 
+ 67 goose.mod/0aae19884ea41415867d1385deea60e3 packages on disk 4w/59c ok 
+ 68 renderer fixture package on dl-enclave.pkg/7eda1d82c5a03cc74883059912e73f71 (not the world) 8w/91c ui-budget 8w/91c 
+ 69 named 1.20.1 worldgen source and decompilation 6w/46c ok 
+ 70 vanilla seed reference world (oracle-derived) 5w/45c ok 
+ 71 Goose seed-compatible world generator (TICKET-0008) 5w/51c ok 
+ 72 Goose seed expansion and Xoroshiro core (1.20.1) 7w/48c ok 
+ 73 Goose Perlin and DoublePerlin composition (1.20.1, bit-exact) 7w/61c ok 
+ 74 real 1.20.1 Fabric corpus inventory 5w/35c ok 
+ 75 Debian live Fabric server observation 5w/37c ok 
+ 76 mod set resolution over corpus and nested jars 8w/46c ok 
+ 77 one-command play path with mounted mods 6w/39c ok 
+ 79 Java source to Goose front-end (partial coverage) 7w/49c ok 
+ 80 full Java source translator (TICKET-0001) 5w/41c ok 
+ 81 Goose server core (world, registry, tick, commands) 7w/51c ok 
+ 82 full Goose headless server (TICKET-0002) 5w/40c ok 
+ 83 Goose client core (surface and frame) 6w/37c ok 
+ 84 governing renderer and default appearance 5w/41c ok 
+ 85 full Goose client (TICKET-0003) 4w/31c ok 
+ 86 render witness bound to the Deadlock port build and map package 11w/63c ok 
+ 88 Fabric loader and mod ABI (TICKET-0006) 6w/39c ok 
+ 89 mixins and access wideners (TICKET-0006) 5w/40c ok 
+ 90 Java standard library ABI 4w/25c ok 
+ 92 threads and synchronization 3w/27c ok 
+ 94 no present check or capability regressed 6w/40c ok 
+ 96 source edits applied from a file with asserted patterns 9w/55c ok 
+ 98 no heredoc-splice signature in a tracked source 7w/47c ok 
+ 100 no tooling or build path launches the retail exe or dials a non-loopback address (owner 2026-11-09) 16w/99c ui-budget 16w/99c 
+ 102 distant terrain as cuboid scaled voxels (Profile32, 8 m) 9w/56c ok 
+ 104 cloud deck advances forward through time 6w/40c ok 
+ 106 cloud deck base/top from the measured bands on 1/8 9w/50c ok 
+ 108 fog drawn as world-space 1/32 subvoxel cells in a depth-tested pass 11w/67c ok 
+ 110 water level simulation at 1/32 block steps 7w/42c ok 
+ 111 fog cells are visible as cuboid volumes, not absent and not a slab 13w/66c ui-budget 13w/66c 
+ 113 near chunks stream in and out of the window (buffers held and freed) 13w/68c ui-budget 13w/68c 
+ 115 AGENTS.md required anchors 3w/26c ok 
+ 117 frame rate at or above 240 fps with vsync off 10w/45c ok 
+ 119 one-metre terrain streamed from a coordinate-keyed chunk grid past the package 11w/78c ui-budget 11w/78c 
+ 121 Deadlock Source 2 VPK intake (TICKET-0013) 6w/42c ok 
+ 123 Deadlock hero/ability roster decoded, packaged and compiled (TICKET-0013) 8w/73c structure: list-of-three, ui-budget 8w/73c 
+ 125 Deadlock local Goose server/client session (TICKET-0013) 6w/56c ok 
+ 127 Deadlock map entities, classes and nav mesh packaged and compiled (TICKET-0013) 11w/79c structure: list-of-three, ui-budget 11w/79c 
+ 129 Deadlock nav areas, polygons and adjacency decoded, resolved and packaged (TICKET-0013) 11w/87c structure: list-of-three, ui-budget 11w/87c 
+ 131 Every shipped Deadlock map entity lump decodes through the KV3 v4/v5 reader path (TICKET-0013) 14w/94c ui-budget 14w/94c 
+ 133 Deadlock map package served by a local Goose server/client session with nav hash and tamper checks (TICKET-0013) 17w/112c ui-budget 17w/112c 
+ 135 Deadlock world frame drawn from the map's own aggregate voxel models, their decoded material readings and their per-vertex VertexPaintTintColor paint by the Goose renderer (TICKET-0013) 25w/185c sentence 25w, ui-budget 25w/185c 
+ 137 Goose port installs in place of deadlock.exe; no arguments launch the retail engine with Openlock, and explicit --play serves the port's own loopback session (TICKET-0013, owner 2026-11-10) 27w/189c semicolon, sentence 27w, ui-budget 27w/189c 
+ 139 The default no-argument launch spawns the installed engine with Openlock plugin, API and shell present, and runs no Goose player, renderer, HUD or format parser (TICKET-0013, owner 2026-11-10) 28w/192c sentence 28w, structure: list-of-three, ui-budget 28w/192c 
+ 141 Every Goose-side Deadlock format reader, renderer, HUD and controller is opt-in diagnostic code, never the shipped no-argument launch path (TICKET-0013, owner 2026-11-10) 22w/170c sentence 22w, structure: list-of-three, ui-budget 22w/170c 
+ 143 The port client joins the port's own loopback server and verifies the packaged map (TICKET-0013, owner 2026-11-09) 17w/114c ui-budget 17w/114c 
+ 145 The installed deadlock.exe runs the port's own server and client under the explicit --play diagnostic; no arguments launch the retail engine with Openlock (TICKET-0013, owner 2026-11-10) 26w/186c semicolon, sentence 26w, ui-budget 26w/186c 
+ 147 The explicit --play diagnostic draws the map own world geometry, coloured from its decoded material readings and per-vertex vertex paint, instead of the nav sheet (TICKET-0013, owner 2026-11-10) 28w/194c sentence 28w, ui-budget 28w/194c 
+ 149 The installed deadlock.exe reaches a live Deadlock server and records its answer to the C2S_CONNECT handshake (TICKET-0013, owner 2026-11-09) 20w/141c sentence 20w, ui-budget 20w/141c 
+ 151 The port mounts a goose package by byte range in windows, the way the retail client streams VPK entries (TICKET-0013) 20w/117c sentence 20w, ui-budget 20w/117c 
+ 153 After S2C_CONNECTION the port speaks the retail signon sequence NEW/PRESPAWN/SPAWN/FULL, a server refuses a misordered signon and the port refuses a wrong answer (TICKET-0013) 25w/175c sentence 25w, ui-budget 25w/175c 
+ tools/goose_conformance.py (8 string(s)) 
+ line string budget rules 
+ 35 ^(?P<marker>[A-Z_]+) ok cases=(?P<cases>\d+) failures=(?P<failures>\d+)$ 12w/72c ok 
+ 141 rerun and compare existing receipts 5w/35c ok 
+ 49 blocked: module is missing: 4w/27c ok 
+ 133 CONFORMANCE verified check= 3w/27c ok 
+ 107 CONFORMANCE present check= 3w/26c ok 
+ 119 CONFORMANCE refused=receipt-absent check= 4w/41c ok 
+ 129 CONFORMANCE refused=receipt-mismatch check= 4w/43c ok 
+ 71 $ goose check 2w/13c ok 
+ tools/kv3_v4.py (6 string(s)) 
+ line string budget rules 
+ 470 kv3 v4 magic 3w/12c ok 
+ 471 kv3 v4 alignment 3w/16c ok 
+ 472 kv3 v4 trailer 3w/14c ok 
+ 486 usage: kv3_v4.py <vents-or-kv3-v4-file> 4w/39c ok 
+ 490 KV3 V4: present root= 4w/21c ok 
+ 482 KV3 V4 SELFTEST: 3w/16c ok 
+ tools/kv3text.py (3 string(s)) 
+ line string budget rules 
+ 100 <!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} --> { _class = "CNmGraphDocStateNode" m_name = "Hideout_Idle" m_values = [ 1, -2, 0x10, true, null, "clip\tvnmclip" ] m_nested = { m_clip = "clips/x.vn 23w/230c sentence 23w, ui-budget 23w/230c 
+ 34 unexpected end of KV3 text 5w/26c ok 
+ 47 unexpected end in value 4w/23c ok 
+ tools/launch.py (7 string(s)) 
+ line string budget rules 
+ 30 launch: build absent in 4w/23c ok 
+ 39 launch: world package absent 4w/28c ok 
+ 67 launch: unknown mode 3w/20c ok 
+ 67 ; use play, server or client 5w/28c semicolon, structure: list-of-three 
+ 33 blocked: build failed exit 4w/26c ok 
+ 43 blocked: world package absent and no packager: 7w/46c ok 
+ 61 absent — no mods mounted; run `Play Goose.cmd` once to write it 11w/63c em-dash, semicolon 
+ tools/live_mod.py (2 string(s)) 
+ line string budget rules 
+ 38 blocked: live mod source absent: 5w/32c ok 
+ 77 native mod.dll mod_init mod_tick 6w/32c ok 
+ tools/live_session.py (13 string(s)) 
+ line string budget rules 
+ 146 SERVER CLIENT connected 3w/23c ok 
+ 146 MOD loaded id=goose.live_demo_a 6w/31c ok 
+ 147 MOD loaded id=goose.live_demo_b 6w/31c ok 
+ 149 CLIENT sent load-a 3w/18c ok 
+ 150 CLIENT sent load-b 3w/18c ok 
+ 112 server did not print SERVER LISTENING 6w/37c ok 
+ 120 RESULT: BLOCKED (server-not-listening) 3w/38c ok 
+ 185 server and client completed; two live packages loaded 8w/53c semicolon 
+ 93 RESULT: BLOCKED (artifacts-absent) missing: 4w/43c ok 
+ 191 two live packages loaded 4w/24c ok 
+ 160 server log missing: 3w/19c ok 
+ 162 client log missing: 3w/19c ok 
+ 164 window.png absent or not a PNG 6w/30c ok 
+ tools/material_density.py (14 string(s)) 
+ line string budget rules 
+ 286 formula density_against_admitted_range (density - range_min) / (range_max - range_min) 12w/86c ui-budget 12w/86c 
+ 287 formula base_colour Spectrum.visible reduced to 0..255 through IEC 61966-2-1 10w/76c ui-budget 10w/76c 
+ 288 formula roughness (opaque_max - density) / (opaque_max - opaque_min) 9w/68c ok 
+ 319 (density_kg_m3 - range_min) / (range_max - range_min), clamped 0..1 11w/67c ok 
+ 333 material density_kg_m3 route source 6w/35c ok 
+ 95 Component.density_kg_m3 (the one(...) row) 6w/42c ok 
+ 108 Component.density_kg_m3 (the p!("...") part) 6w/44c ok 
+ 138 Substance.density_g_ml (g/mL x 1000) 6w/36c ok 
+ 171 Spectrum.visible (exact visible-window mean rationals, B/G/R) 6w/61c ok 
+ 233 : no reference density field 4w/28c ok 
+ 240 REFUSED range: min= 3w/19c ok 
+ 281 REFUSED appearance rows= 3w/24c ok 
+ 281 : no Spectrum.visible field 3w/27c ok 
+ 303 mod goose.materials 1.0.0 3w/25c ok 
+ tools/mc3.py (5 string(s)) 
+ line string budget rules 
+ 39 F:\Downloaded Files\Midnight Club 3 - PSP\0050 - Midnight Club 3 - DUB Edition (USA).iso 15w/88c ui-budget 15w/88c 
+ 179 sample across the table and all vehicle/tune/resources-city entries 8w/67c ok 
+ 144 ; mount the ISO read-only first 5w/31c semicolon 
+ 299 (loose mounted files) 3w/21c ok 
+ 328 ; run modlock build 3w/19c semicolon 
+ tools/mc3_blender_export.py (4 string(s)) 
+ line string budget rules 
+ 50 PulseSrcOps did not register scene.vs 5w/37c ok 
+ 121 PulseSrcOps export failed: 3w/26c ok 
+ 83 OBJ import failed for 4w/21c ok 
+ 86 expected one mesh from 4w/22c ok 
+ tools/mc3_formats.py (2 string(s)) 
+ line string budget rules 
+ 352 # Midnight Club 3 source part 5w/29c ok 
+ 355 # render vertices 2w/17c ok 
+ tools/mc3_tune.py (1 string(s)) 
+ line string budget rules 
+ 254 // Generated by `python tools/mc3_tune.py export-race-runtime <source>`. // Values come from the PSP .rac file; this file is a source observation, // not a claim that the Deadlock map matches the PSP map. export interfac 109w/881c semicolon, sentence 24w, sentence 78w, ui-budget 109w/881c 
+ tools/modset.py (5 string(s)) 
+ line string budget rules 
+ 403 root mod id (default: create) 5w/29c ok 
+ 364 has no candidate provider 4w/25c ok 
+ 334 ; no provider in the corpus 5w/27c semicolon 
+ 341 , which is client-only 3w/22c ok 
+ 353 ; provider is 2w/13c semicolon 
+ tools/msvc.py (9 string(s)) 
+ line string budget rules 
+ 23 C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC 11w/69c ok 
+ 24 C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC 11w/72c ok 
+ 25 C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC 11w/70c ok 
+ 26 C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC 12w/76c ui-budget 12w/76c 
+ 36 C:\Program Files (x86)\Windows Kits\10 7w/38c ok 
+ 36 C:\Program Files\Windows Kits\10 6w/32c ok 
+ 95 no MSVC compiler or Windows SDK found 7w/37c ok 
+ 102 no Goose compiler found 4w/23c ok 
+ 109 no Goose compiler found 4w/23c ok 
+ tools/nav.py (5 string(s)) 
+ line string budget rules 
+ 461 nav vector width 3w/16c ok 
+ 462 nav connection target present 4w/29c ok 
+ 463 nav connection target absent refused 5w/36c ok 
+ 477 usage: nav.py <file.nav> 3w/24c ok 
+ 82 unterminated string at 3w/22c ok 
+ tools/package_mod.py (10 string(s)) 
+ line string budget rules 
+ 74 // entrypoint generated from the mod's declared main class export fn mod_init() -> i32 { return 1; } export fn mod_tick(tick: i64) -> i64 { return tick; } 24w/154c semicolon, sentence 24w, ui-budget 24w/154c 
+ 64 abi_module.Abi | None 3w/21c ok 
+ 86 // entrypoint generated from the mod's declared main class extern fn goose_abi_set_module(package: const u8[:]); export fn mod_init() -> i32 { goose_abi_set_module(" 26w/165c semicolon, sentence 26w, ui-budget 26w/165c 
+ 91 return 1; } export fn mod_tick(tick: i64) -> i64 { return tick; } 11w/65c semicolon 
+ 178 native mod.dll mod_init mod_tick 6w/32c ok 
+ 234 compile the translated module into the loader's native module 9w/61c ok 
+ 238 declared host bindings (repeatable); defaults to abi/*.abi.json 8w/63c semicolon 
+ 138 blocked: no .goose files under 5w/30c ok 
+ 81 let mod_handle: Handle = 4w/24c ok 
+ 171 blocked: translated module ambiguous ( 4w/38c ok 
+ tools/patch_cloud.py (20 string(s)) 
+ line string budget rules 
+ 27 fn parse_clouds(text: u8[:]) -> bool { var meta_ok = false; var slab_ok = false; each_split(text, '\n') { if it.len > 0 { let fields = split(it, '\t'); if fields[0] == "meta" && fields.len >= 17 { let origin_x_dm, ox_ok 590w/3262c semicolon, sentence 281w, sentence 301w, ui-budget 590w/3262c 
+ 141 cover = 1.0 - trans; color = color * trans + lit; } 7w/51c semicolon 
+ 143 float cover = 0.0; if (ray.y > 0.005 && cloud.w > 1.0 && cloud2.w > 1.0) { // The family's ladder (`cloud_cubes::rung_for`): a rung is drawn while one pixel is // under a quarter of its cell, so the cell is at least `4 * 557w/3472c semicolon, sentence 156w, sentence 196w, sentence 29w, sentence 39w, sentence 40w, sentence 41w, ui-budget 557w/3472c 
+ 232 // --- the sky's own clock: the reference's solar triangle --------------------- // Ported from `shploingus-clean/crates/voxel-shapers/src/sky.rs`: `sun_longitude_and_obliquity` // (Meeus 1998 ch. 22, low precision), `ec 252w/1730c semicolon, sentence 193w, sentence 28w, structure: banner, ui-budget 252w/1730c 
+ 275 let daylight: f32 = clamp(sin(world_time * 0.05 + day_shift) * 0.5 + 0.5, 0.04, 1.0); let sun_dir = normalize(float3 { -0.45, 0.72, 0.28 }); 22w/140c semicolon, sentence 22w, ui-budget 22w/140c 
+ 278 // The day is the client's clock: one turn every `day_seconds`, 96 turns a year — the // reference's `DAYS_PER_YEAR`. The Sun's declination is the Meeus reading of that year's // continuous day and its hour angle is the 228w/1455c em-dash, semicolon, sentence 146w, sentence 20w, sentence 28w, sentence 34w, ui-budget 228w/1455c 
+ 16 var cloud_pixels: u8[>..] = []; 4w/31c semicolon 
+ 17 var cloud_pixels: u8[>..] = []; // The family's ladder: rung L is a block of `side >> L` cells of `cell << L` metres. The // texture holds each rung's altitude rows and then its water rows, per slot. var cloud_rows: i64 55w/302c semicolon, sentence 20w, sentence 21w, ui-budget 55w/302c 
+ 124 cloud_atlas = gfx::texture2d(cloud_side, cloud_side * cloud_slots * 2); 10w/71c semicolon 
+ 125 cloud_atlas = gfx::texture2d(cloud_side, cloud_rows); 7w/53c semicolon 
+ 128 cloud: float4, cloud2: float4, cloud3: float4, } 6w/48c ok 
+ 129 cloud: float4, cloud2: float4, cloud3: float4, cloud4: float4, moon: float4, } 10w/78c ui-budget 10w/78c 
+ 131 vec4 cloud; vec4 cloud2; vec4 cloud3; }; 6w/40c semicolon 
+ 132 vec4 cloud; vec4 cloud2; vec4 cloud3; vec4 cloud4; vec4 moon; }; 10w/64c semicolon 
+ 133 float4 { 0.0, 0.0, 0.0, cloud_cadence_s }, }; 7w/45c semicolon 
+ 134 float4 { 0.0, 0.0, 0.0, cloud_cadence_s }, float4 { cloud_level_rows[0] as f32, cloud_level_rows[1] as f32, cloud_level_rows[2] as f32, cloud_level_rows[3] as f32 }, float4 { moon_dir.x, moon_dir.y, moon_dir.z, 1.0 }, }; 40w/220c semicolon, sentence 40w, ui-budget 40w/220c 
+ 140 float cover = 0.0; 3w/18c semicolon 
+ 228 cube_hit(ray, -sd * 300.0, 2.6, face) 7w/37c ok 
+ 229 cube_hit(ray, normalize(moon.xyz) * 300.0, 2.6, face) 8w/53c ok 
+ 227 cube_hit(ray, -sd * 300.0, 2.6, face) 7w/37c ok 
+ tools/patch_collision_remesh_debug.py (43 string(s)) 
+ line string budget rules 
+ 814 let WORLD_FRAGMENT = """ 3w/24c ok 
+ 45 var shell: Shell; 3w/17c semicolon 
+ 46 var shell: Shell; // --- debug view layers and the counters they print --------------------------- // `shploingus-clean/crates/voxel-client/src/debug.rs`: a view is a declared layer drawn on the thing // it reports on, t 158w/985c semicolon, sentence 21w, sentence 22w, sentence 36w, sentence 79w, structure: banner, ui-budget 158w/985c 
+ 73 bind table size 3w/15c ok 
+ 73 var binds: Bind[16]; 4w/20c semicolon 
+ 73 var binds: Bind[20]; 4w/20c semicolon 
+ 77 bind_add("walk", "G", 0, "walk"); 6w/33c semicolon 
+ 78 bind_add("walk", "G", 0, "walk"); bind_add("layers", "F2", 0, "layers"); 12w/72c semicolon 
+ 84 fn blocked(feet: float3) -> bool { if collider_blocked(feet) { return true; } if feet.x < RADIUS || feet.z < RADIUS || feet.x > SX as f32 - RADIUS || feet.z > SZ as f32 - RADIUS || feet.y < 1.0 { return true; } let lo_x 110w/603c semicolon, sentence 110w, ui-budget 110w/603c 
+ 104 // The cells the body's own test touched, so the collision debug layer draws the test rather than // a second opinion about it. The list is capped and the cap is a count, never a silent truncation // of the collision its 446w/2426c semicolon, sentence 22w, sentence 263w, sentence 27w, sentence 37w, sentence 79w, ui-budget 446w/2426c 
+ 183 fn slide_from(start: float3, delta: float3) -> float3 { var moved = float3_0; let axes: float3[3] = [float3 { delta.x, 0.0, 0.0 }, float3 { 0.0, delta.y, 0.0 }, float3 { 0.0, 0.0, delta.z }]; for axis in axes { if length 196w/1253c em-dash, semicolon, sentence 24w, sentence 31w, sentence 54w, sentence 87w, structure: decorative-emphasis, structure: juridical: ruling, ui-budget 196w/1253c 
+ 217 fn axis_pos(p: float3, axis: i64) -> f32 { if axis == 0 { return p.x; } if axis == 1 { return p.y; } p.z } fn axis_add(p: float3, axis: i64, d: f32) -> float3 { var out = p; if axis == 0 { out.x += d; } else if axis == 1 341w/2106c em-dash, semicolon, sentence 175w, sentence 19w, sentence 22w, sentence 32w, sentence 33w, sentence 60w, structure: decorative-emphasis, ui-budget 341w/2106c 
+ 287 fn rebuild_chunk(cx: i64, cy: i64, cz: i64) { var vertices: Vertex[>..] = []; var indices: u32[>..] = []; for y in cy * CHUNK..(cy + 1) * CHUNK { for z in cz * CHUNK..(cz + 1) * CHUNK { for x in cx * CHUNK..(cx + 1) * CH 63w/362c semicolon, sentence 63w, ui-budget 63w/362c 
+ 298 // The mask index of a chunk cell in one face plane. `NORMAL`, `ACROSS` and `UP` are the face's // own three axes, so the mask walks the plane in the same basis the quad is wound in. fn plane_offset(face: i64, slice: i64 1023w/5342c em-dash, semicolon, sentence 25w, sentence 304w, sentence 32w, sentence 37w, sentence 520w, sentence 79w, ui-budget 1023w/5342c 
+ 449 let slot = (cy * CHUNKS_Z + cz) * CHUNKS_X + cx; if meshes[slot].vertices.id != 0 { gfx::release(meshes[slot].vertices); } 18w/122c semicolon, ui-budget 18w/122c 
+ 451 remesh_quads += quads; remesh_vertices += vertices.len; let slot = (cy * CHUNKS_Z + cz) * CHUNKS_X + cx; if meshes[slot].vertices.id != 0 { gfx::release(meshes[slot].vertices); } 24w/178c semicolon, sentence 24w, ui-budget 24w/178c 
+ 459 fn rebuild_dirty() { var any = false; for mesh in meshes { any = any || mesh.dirty; } if !any { return; } for z in SZ { for x in SX { column_top[z * SX + x] = highest(x, z); } } for cy in CHUNKS_Y { for cz in CHUNKS_Z { 62w/333c semicolon, sentence 62w, ui-budget 62w/333c 
+ 477 // A bounded queue, nearest first: the block the player just dug must not wait behind the far // field, and a frame is not allowed to spend its whole budget meshing. `remesh_pending` is what is // still owed, `remesh_reb 202w/1164c semicolon, sentence 151w, sentence 21w, sentence 30w, ui-budget 202w/1164c 
+ 520 fn mark_dirty(x: i64, y: i64, z: i64) { let slot = ((y / CHUNK) * CHUNKS_Z + (z / CHUNK)) * CHUNKS_X + (x / CHUNK); if slot >= 0 && slot < CHUNKS { meshes[slot].dirty = true; } } 30w/178c semicolon, sentence 30w, ui-budget 30w/178c 
+ 525 fn chunk_dirty(cx: i64, cy: i64, cz: i64) { if cx < 0 || cx >= CHUNKS_X || cy < 0 || cy >= CHUNKS_Y || cz < 0 || cz >= CHUNKS_Z { return; } meshes[(cy * CHUNKS_Z + cz) * CHUNKS_X + cx].dirty = true; } // A cell on a chun 161w/855c em-dash, semicolon, sentence 56w, sentence 89w, ui-budget 161w/855c 
+ 550 fn atlas_uv(tile: i64, x: f32, y: f32) -> float2 { float2 { (tile * TILE_SIZE + 0.5 + x * 15.0) / (TILE_SIZE * ATLAS_TILES), (0.5 + y * 15.0) / TILE_SIZE } } 26w/157c sentence 26w, ui-budget 26w/157c 
+ 555 fn atlas_uv(tile: i64, x: f32, y: f32) -> float2 { float2 { (tile * TILE_SIZE + 0.5 + x * 15.0) / (TILE_SIZE * ATLAS_TILES), (0.5 + y * 15.0) / TILE_SIZE } } // The same encoding, counted in blocks: a merged quad's `x` r 90w/522c sentence 27w, sentence 63w, ui-budget 90w/522c 
+ 572 fn shell_box(size: float2) -> float4 { 6w/38c ok 
+ 573 // --- debug view layers ------------------------------------------------------ // `voxel-client/src/debug.rs`: the lanes are drawn on the thing they report on, in the class's own // hue, and a lane that cannot be measur 941w/5288c semicolon, sentence 187w, sentence 22w, sentence 31w, sentence 325w, sentence 376w, structure: banner, ui-budget 941w/5288c 
+ 718 if action_pressed("hud") { shell.hud = !shell.hud; } // owner Q069: F3 HUD 10w/74c semicolon, ui-budget 10w/74c 
+ 719 if action_pressed("hud") { shell.hud = !shell.hud; } // owner Q069: F3 HUD if action_pressed("layers") { debug_layer = (debug_layer + 1) % 5; var msg: u8[>..] = []; format(msg, "DEBUG layer ", debug_layer); push_log(msg) 32w/223c semicolon, sentence 32w, ui-budget 32w/223c 
+ 731 let uniforms = Look { view_proj: view_proj, 7w/43c ok 
+ 733 var debug_verts: Vertex[>..] = []; var debug_ids: u32[>..] = []; debug_index_count = 0; if debug_layer != 0 { debug_layers(debug_verts, debug_ids); if debug_ids.len > 0 { let vb = bytes_of(debug_verts); if debug_buffer.i 119w/853c semicolon, sentence 119w, ui-budget 119w/853c 
+ 762 gfx::bind(hud_pipeline); gfx::bind_texture(gfx::FRAGMENT, 0, atlas, sampler); 9w/77c semicolon, ui-budget 9w/77c 
+ 764 if debug_index_count > 0 && debug_buffer.id != 0 && debug_indices.id != 0 { var debug_look = uniforms; debug_look.info.y = 1.0; gfx::uniforms(gfx::FRAGMENT, 0, debug_look); gfx::bind_vertex_buffer(debug_buffer); gfx::bin 52w/414c semicolon, sentence 52w, ui-budget 52w/414c 
+ 780 panel(out, x, y, 230.0, 214.0); 6w/31c semicolon 
+ 781 panel(out, x, y, 240.0, 300.0); 6w/31c semicolon 
+ 786 text(out, x + 16.0, y + 180.0, if connected { "SESSION REMOTE" } else { "SESSION LOCAL" }, MUTED, 1.0); 15w/103c semicolon, ui-budget 15w/103c 
+ 789 text(out, x + 16.0, y + 180.0, if connected { "SESSION REMOTE" } else { "SESSION LOCAL" }, MUTED, 1.0); rect(out, x + 16.0, y + 198.0, 208.0, 1.0, DIVIDER); var layer_line: u8[>..] = []; if debug_layer == 0 { format(laye 175w/1154c semicolon, sentence 175w, ui-budget 175w/1154c 
+ 816 let SKY_VERTEX = """ 3w/20c ok 
+ 819 info.y > 0.5 2w/12c ok 
+ 822 void main() { int id = int(v_material + 0.5); 8w/45c semicolon 
+ 820 shader already patched 3w/22c ok 
+ 827 void main() { int id = int(v_material + 0.5); // A debug layer draws route ink, not a shaded surface: `info.y` carries the layer and // `v_material` the ink, so a layer costs no second pipeline (the family draws a lane i 97w/579c semicolon, sentence 45w, sentence 52w, ui-budget 97w/579c 
+ 824 shader main anchor: 3w/19c ok 
+ 851 note: world fragment samples the atlas 6w/38c ok 
+ 851 x; merged quads share that uv 6w/29c semicolon 
+ 858 occurrences, want exactly 1 4w/27c ok 
+ tools/patch_debug_views.py (44 string(s)) 
+ line string budget rules 
+ 92 let WARN: u8[4] = [255, 187, 51, 255]; 8w/38c semicolon 
+ 93 // The five lane classes, at the hues the older lineage drew its six in (`shploingus` // `debug.rs` LaneClass::hue): Frame 1.00/0.74/0.16, Control 0.72/0.44/1.00, World // 0.30/0.95/0.52, Beacon 1.00/0.97/0.82, Motion 1. 85w/544c semicolon, sentence 27w, sentence 45w, ui-budget 85w/544c 
+ 107 'y' => [0, 0, 17, 17, 15, 1, 14], 'z' => [0, 0, 31, 2, 4, 8, 31], 16w/65c ui-budget 16w/65c 
+ 112 fn panel(out: HudVertex[>..]&, x: f32, y: f32, w: f32, h: f32) { 12w/64c ok 
+ 117 fn panel(out: HudVertex[>..]&, x: f32, y: f32, w: f32, h: f32) { 12w/64c ok 
+ 118 // A declared region drawn at its own position and labelled there. `debug.rs` Lane::pixels: // "Drawn at the lane's own position. Never in a legend." `lx`/`ly` place the label against // the lane, because the family puts 143w/767c semicolon, sentence 27w, sentence 97w, ui-budget 143w/767c 
+ 140 log_lines[idx].text[..log_lines[idx].len], INK, 1.0); 10w/53c semicolon 
+ 141 lane_pixels(out, (size.x - width) * 0.5, ty, width, 16.0, LANE_STRUCTURE, "", 0.0, 0.0); 13w/88c semicolon, ui-budget 13w/88c 
+ 146 toasts[tone].text[..toasts[tone].len], INK, 1.0); 8w/49c semicolon 
+ 147 // A refusal is a change claim and a notice is a frame claim; the class says which. lane_pixels(out, tx, ty_toast, width, 22.0, if toast_tone[tone] == 1 { LANE_CHANGE } else { LANE_STRUCTURE }, "notice", 6.0, -10.0); 38w/216c semicolon, sentence 21w, ui-budget 38w/216c 
+ 156 if debug_layer == 0 { format(layer_line, 7w/40c ok 
+ 157 y + 206.0, layer_line, GOLD, 1.0); 6w/34c semicolon 
+ 158 var layer_line: u8[>..] = []; if debug_layer == 0 { format(layer_line, "VIEW 0 OFF"); } else if debug_layer == 1 { format(layer_line, "VIEW 1 MAT AXIS world"); } else if debug_layer == 2 { format(layer_line, "VIEW 2 MAT 144w/849c semicolon, sentence 144w, ui-budget 144w/849c 
+ 175 text(out, x + 16.0, y + 224.0, mesh_line, MUTED, 1.0); 10w/54c semicolon 
+ 176 text(out, x + 16.0, y + 238.0, mesh_line, MUTED, 1.0); 10w/54c semicolon 
+ 180 text(out, x + 16.0, y + 240.0, queued, MUTED, 1.0); 9w/51c semicolon 
+ 181 text(out, x + 16.0, y + 254.0, queued, MUTED, 1.0); 9w/51c semicolon 
+ 185 text(out, x + 16.0, y + 256.0, body_probe, MUTED, 1.0); 10w/55c semicolon 
+ 186 // The wireframe view, upgraded to this client's real surface: every window a declared // lane, in its class's hue, labelled where it is. A number in this pane is a claim // about one of these regions; before these lines 153w/945c semicolon, sentence 108w, sentence 22w, sentence 23w, ui-budget 153w/945c 
+ 206 // Inks, from the palette the shell already uses: 8w/49c ok 
+ 207 fn shell_box(size: float2) -> float4 { 6w/38c ok 
+ 208 // Inks name a lane's class, not a layer's: 1 structure, 2 affordance, 3 world, 4 change, // 5 state. Every view below is one class's claim, which is why a picture of it can be read. // Views 1-4 are fragment modes (`sha 774w/4365c semicolon, sentence 116w, sentence 128w, sentence 168w, sentence 19w, sentence 21w, sentence 23w, sentence 54w, sentence 94w, sentence 98w, ui-budget 774w/4365c 
+ 339 base = clamp(base * clamp(1.0 + TINT * deviation.y, 0.0, 1.0 + TINT), 0.0, 1.0); 12w/80c semicolon, ui-budget 12w/80c 
+ 340 // The four material views (`shading.wgsl` debug_layer 1..4, from the backup branch's // `examples/ladder-view.rs`): the ladder's axis, corner, mixture and footprint drawn as // the surface instead of a number about it. 182w/1220c semicolon, sentence 115w, sentence 19w, sentence 30w, structure: list-of-three, ui-budget 182w/1220c 
+ 377 vec3 hue = vec3(0.20, 0.71, 0.90); 6w/34c semicolon 
+ 378 if (ink == 5) { hue = vec3(1.00, 0.73, 0.20); } 8w/47c semicolon 
+ 379 vec3 hue = vec3(1.00, 0.74, 0.16); // structure if (ink == 2) { hue = vec3(0.72, 0.44, 1.00); } // affordance if (ink == 3) { hue = vec3(0.30, 0.95, 0.52); } // world if (ink == 4) { hue = vec3(1.00, 0.32, 0.36); } // ch 43w/281c semicolon, sentence 43w, ui-budget 43w/281c 
+ 389 screen: float4 { (2.0 * tan(1.15 * 0.5)) as f32 / pixels.y as f32, 0.0, 0.0, 0.0 }, 14w/83c ui-budget 14w/83c 
+ 390 screen: float4 { (2.0 * tan(1.15 * 0.5)) as f32 / pixels.y as f32, if debug_layer >= 1 && debug_layer <= 4 { debug_layer as f32 } else { 0.0 }, 0.0, 0.0 }, 26w/155c sentence 26w, ui-budget 26w/155c 
+ 397 if ok && value >= 0 && value <= 4 { debug_layer = value; } 9w/58c semicolon 
+ 398 if ok && value >= 0 && value <= 9 { debug_layer = value; } 9w/58c semicolon 
+ 402 debug_layer = (debug_layer + 1) % 5; 6w/36c semicolon 
+ 403 format(msg, "DEBUG layer ", debug_layer); 6w/41c semicolon 
+ 404 debug_layer = (debug_layer + 1) % 10; var msg: u8[>..] = []; if debug_layer == 0 { format(msg, "VIEW 0 off"); } else if debug_layer == 1 { format(msg, "VIEW 1 mat axis"); } else if debug_layer == 2 { format(msg, "VIEW 2 115w/668c semicolon, sentence 115w, ui-budget 115w/668c 
+ 423 'e' => [14, 17, 31, 16, 14, 0, 0], 'f' => [6, 8, 8, 28, 8, 8, 8], 16w/65c ui-budget 16w/65c 
+ 424 'e' => [0, 0, 14, 17, 31, 16, 14], 'f' => [6, 8, 8, 28, 8, 8, 8], 16w/65c ui-budget 16w/65c 
+ 428 'g' => [15, 17, 17, 15, 1, 14, 0], 'h' => [16, 16, 30, 17, 17, 17, 0], 16w/70c ui-budget 16w/70c 
+ 429 'g' => [0, 0, 15, 17, 15, 1, 14], 'h' => [16, 16, 30, 17, 17, 17, 0], 16w/69c ui-budget 16w/69c 
+ 433 'o' => [0, 0, 14, 17, 17, 14, 0], 'p' => [0, 0, 30, 17, 30, 16, 16], 16w/68c ui-budget 16w/68c 
+ 434 'o' => [0, 0, 14, 17, 17, 14, 0], 'p' => [0, 0, 30, 17, 17, 30, 16], 16w/68c ui-budget 16w/68c 
+ 59 missing needle: %s 3w/18c ok 
+ 68 missing needle: %s 3w/18c ok 
+ 77 missing first: %s 3w/17c ok 
+ 82 missing last: %s 3w/16c ok 
+ tools/patch_holo_motion.py (25 string(s)) 
+ line string budget rules 
+ 22 let INK: u8[4] = [236, 239, 242, 255]; 8w/38c semicolon 
+ 22 let INK: u8[4] = [255, 255, 255, 255]; 8w/38c semicolon 
+ 23 let MUTED: u8[4] = [170, 179, 189, 255]; 8w/40c semicolon 
+ 23 let MUTED: u8[4] = [179, 179, 179, 255]; 8w/40c semicolon 
+ 24 let DIM: u8[4] = [138, 148, 160, 255]; 8w/38c semicolon 
+ 24 let DIM: u8[4] = [128, 128, 128, 255]; 8w/38c semicolon 
+ 25 let DIVIDER: u8[4] = [236, 239, 242, 31]; 8w/41c semicolon 
+ 25 let DIVIDER: u8[4] = [51, 51, 51, 255]; 8w/39c semicolon 
+ 26 let GOLD: u8[4] = [240, 196, 84, 255]; 8w/38c semicolon 
+ 26 let GOLD: u8[4] = [51, 181, 229, 255]; 8w/38c semicolon 
+ 27 let CHROME: u8[4] = [12, 14, 17, 238]; 8w/38c semicolon 
+ 27 let CHROME: u8[4] = [13, 13, 13, 238]; 8w/38c semicolon 
+ 28 let PANEL: u8[4] = [18, 21, 26, 238]; 8w/37c semicolon 
+ 28 let PANEL: u8[4] = [26, 26, 26, 238]; 8w/37c semicolon 
+ 29 let RAISED: u8[4] = [23, 27, 33, 238]; 8w/38c semicolon 
+ 29 let RAISED: u8[4] = [51, 51, 51, 238]; 8w/38c semicolon 
+ 30 let GOLD_DIM: u8[4] = [96, 78, 40, 238]; 9w/40c semicolon 
+ 30 let GOLD_DIM: u8[4] = [0, 153, 204, 238]; 9w/41c semicolon 
+ 31 let WHITE: u8[4] = [255, 255, 255, 255]; 8w/40c semicolon 
+ 32 let WHITE: u8[4] = [255, 255, 255, 255]; // The family's remaining Holo Dark inks, named so a state is a palette entry and not a guess: // `HOLO_RED`, `HOLO_GREEN` and `HOLO_ORANGE` from `shell/cells.rs`. let ALERT: u8[4 59w/318c semicolon, sentence 24w, sentence 35w, ui-budget 59w/318c 
+ 39 let SUBSTEP: f32 = 0.25; 4w/24c semicolon 
+ 40 // The finest rung of the family's pattern ladder (`pattern.rs` `RUNGS_M[0]`, `shading.wgsl` // `RUNG_0`): one thirty-second of a metre, which the owner ruled is the subvoxel scale. let SUBSTEP: f32 = 0.03125; 32w/209c semicolon, sentence 28w, ui-budget 32w/209c 
+ 44 // No tunnelling: the body moves in pieces no longer than SUBSTEP, then each piece collides // (`motion.rs` SUBSTEP_M, whose own argument is "no speed gets the body through a one voxel wall"). 32w/192c sentence 32w, ui-budget 32w/192c 
+ 46 // No tunnelling: the body moves in pieces no longer than SUBSTEP, then each piece collides. // **2026-11-08, owner ruling:** the step is 1/32 m — the family's finest pattern rung // (`pattern.rs` `RUNGS_M[0] = 0.03125`, 70w/460c em-dash, semicolon, sentence 24w, sentence 31w, structure: decorative-emphasis, structure: juridical: ruling, ui-budget 70w/460c 
+ 53 patched palette and 1/32 step 5w/29c ok 
+ tools/perf.py (3 string(s)) 
+ line string budget rules 
+ 32 PERF blocked: no client at 5w/26c ok 
+ 39 PERF blocked: client exited 4w/27c ok 
+ 72 PERF under the floor: 4w/21c ok 
+ tools/pkg.py (56 string(s)) 
+ line string budget rules 
+ 132 two modules share a path 5w/24c ok 
+ 134 more than one surface module 5w/28c ok 
+ 136 more than one addon module 5w/26c ok 
+ 204 reserved field is non-zero 4w/26c ok 
+ 209 frame ends before its header or payload length 8w/46c ok 
+ 221 the trailer does not hash the frame before it 9w/45c ok 
+ 313 the header has no sequence or axes 7w/34c ok 
+ 317 module rows are not strictly sorted by path bytes 9w/49c ok 
+ 319 a package carries at least one module 7w/37c ok 
+ 382 the payload does not hash to the declared digest 9w/48c ok 
+ 54 is empty or over 256 bytes 6w/26c ok 
+ 56 is not a package-relative path 5w/30c ok 
+ 59 has an empty, '.' or '..' part 5w/30c ok 
+ 120 is not a lowercase package id 6w/29c ok 
+ 122 is not semver 3w/13c ok 
+ 126 is not one of 4w/13c ok 
+ 128 the axis declaration is 9 and this package says 9w/47c ok 
+ 171 payload bytes; max 3w/18c semicolon 
+ 178 header bytes; max 3w/17c semicolon 
+ 196 bytes is shorter than the 5w/25c ok 
+ 202 reserved flags are zero; got 5w/28c semicolon 
+ 207 header bytes; max 3w/17c semicolon 
+ 214 payload bytes; max 3w/18c semicolon 
+ 218 bytes; header and payload declare 5w/33c semicolon 
+ 230 header does not open with 5w/25c ok 
+ 230 or its numeric legacy id 5w/24c ok 
+ 323 payload hashes to 3w/17c ok 
+ 323 , header says 2w/13c ok 
+ 372 bytes is shorter than 44 5w/24c ok 
+ 375 is not SHPKG002 or SHPKG003 5w/27c ok 
+ 380 payload bytes, carries 3w/22c ok 
+ 387 artifact table has no count 5w/27c ok 
+ 411 SHPKG002 has bytes after its payload 6w/36c ok 
+ 226 header is not UTF-8: 4w/20c ok 
+ 311 the header has no 4w/17c ok 
+ 330 bytes, payload has 3w/18c ok 
+ 332 , header says 2w/13c ok 
+ 409 artifact table ends at 4w/22c ok 
+ 236 or a numeric legacy id 5w/22c ok 
+ 238 header does not open with 5w/25c ok 
+ 238 or its numeric legacy id 5w/24c ok 
+ 392 has no path length 4w/18c ok 
+ 398 path is truncated 3w/17c ok 
+ 400 has no length 3w/13c ok 
+ 254 : package row is malformed or repeated 6w/38c ok 
+ 265 : built-by row is malformed or repeated 6w/39c ok 
+ 269 : payload row is malformed or repeated 6w/38c ok 
+ 272 : header says 2w/13c ok 
+ 272 , frame carries 2w/15c ok 
+ 275 : module row needs path, kind, digest, bytes 7w/44c ok 
+ 283 : format row is malformed 4w/25c ok 
+ 287 : axes row is malformed or repeated 6w/35c ok 
+ 290 : the declaration is 9, package says 6w/36c ok 
+ 293 : requires row is malformed or repeated 6w/39c ok 
+ 302 : unknown key 2w/13c ok 
+ 299 : record-id row is malformed or repeated 6w/40c ok 
+ tools/play.py (15 string(s)) 
+ line string budget rules 
+ 324 STEPS steps=(\d+) accepted=(\d+) refused=(\d+) 7w/46c ok 
+ 327 SERVER CLIENT connected 3w/23c ok 
+ 350 server and client completed 4w/27c ok 
+ 367 mod set name (artifacts/modsets/<name>.json) 6w/44c ok 
+ 368 root mod id (default: create) 5w/29c ok 
+ 378 write the mount plan and do not launch 8w/38c ok 
+ 379 decompile, translate and package each provider 6w/46c structure: list-of-three 
+ 381 extra .dle package to mount (repeatable) 6w/40c ok 
+ 523 controls: WASD move, space jump, shift run, esc close 9w/53c ok 
+ 525 PLAY: blocked ( 2w/15c ok 
+ 393 PLAY: blocked (modset-absent) 3w/29c ok 
+ 483 PLAY: planned mounted= 3w/22c ok 
+ 339 server log missing: 3w/19c ok 
+ 426 PLAY: ignored mount (absent) 4w/28c ok 
+ 341 client log missing: 3w/19c ok 
+ tools/router_fixture.py (129 string(s)) 
+ 69 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 258 // GENERATED by tools/router_fixture.py — do not edit. 7w/54c em-dash 
+ 261 // One deduplicated DAG of the fourteen required NoiseRouter fields, children before 11w/84c ui-budget 11w/84c 
+ 262 // parents, so an evaluator can compute it in one forward pass with no recursion. 14w/81c ui-budget 14w/81c 
+ 263 // Node kinds: 0 const, 1 blend_alpha, 2 blend_offset, 3 noise, 4 shifted_noise, 15w/80c ui-budget 15w/80c 
+ 264 // 5 shift_a, 6 shift_b, 7 add, 8 mul, 9 min, 10 max, 11 abs, 12 square, 13 cube, 20w/81c sentence 20w, ui-budget 20w/81c 
+ 265 // 14 half_negative, 15 quarter_negative, 16 squeeze, 17 clamp, 18 y_clamped_gradient, 14w/86c ui-budget 14w/86c 
+ 266 // 19 range_choice, 20 identity (interpolated/cache), 21 spline. 8w/64c ok 
+ 291 // Field order is the order the parity tool compares against the probe's FIELDS array. 14w/86c ui-budget 14w/86c 
+ 302 fn param_report() { 3w/19c ok 
+ 313 fn router_build(seed: u64) { 5w/28c ok 
+ 314 var amps: f64[12] = [0.0; 12]; 6w/30c semicolon 
+ 315 for k in NOISE_N { 5w/18c ok 
+ 316 for j in 12 { amps[j] = NOISE_AMP[k * 12 + j]; } 11w/48c semicolon 
+ 328 fn eval_at(x: f64, y: f64, z: f64) { 9w/36c ok 
+ 329 for n in NODE_N { 5w/17c ok 
+ 330 let k = KIND[n]; 4w/16c semicolon 
+ 331 var v = 0.0; 3w/12c semicolon 
+ 332 if k == 0 { v = C1[n]; } 6w/24c semicolon 
+ 333 else if k == 1 { v = 1.0; } 6w/27c semicolon 
+ 334 else if k == 2 { v = 0.0; } 6w/27c semicolon 
+ 335 else if k == 3 { v = noise_at(ROUTER[NK[n]], C1[n], C2[n], x, y, z); } 17w/70c semicolon, ui-budget 17w/70c 
+ 336 else if k == 4 { 4w/16c ok 
+ 337 let d = x * C1[n] + NODE_VALUE[A1[n]]; 9w/38c semicolon 
+ 338 let e = y * C2[n] + C3[n]; 7w/26c semicolon 
+ 339 let f = z * C1[n] + NODE_VALUE[A2[n]]; 9w/38c semicolon 
+ 340 v = double_sample(ROUTER[NK[n]], d, e, f); 9w/42c semicolon 
+ 342 else if k == 5 { v = shift_sample(ROUTER[NK[n]], x, 0.0, z); } 13w/62c semicolon, ui-budget 13w/62c 
+ 343 else if k == 6 { v = shift_sample(ROUTER[NK[n]], z, x, 0.0); } 13w/62c semicolon, ui-budget 13w/62c 
+ 344 else if k == 7 { v = NODE_VALUE[A1[n]] + NODE_VALUE[A2[n]]; } 13w/61c semicolon, ui-budget 13w/61c 
+ 345 else if k == 8 { v = NODE_VALUE[A1[n]] * NODE_VALUE[A2[n]]; } 13w/61c semicolon, ui-budget 13w/61c 
+ 346 else if k == 9 { v = min(NODE_VALUE[A1[n]], NODE_VALUE[A2[n]]); } 14w/65c semicolon, ui-budget 14w/65c 
+ 347 else if k == 10 { v = fmax(NODE_VALUE[A1[n]], NODE_VALUE[A2[n]]); } 14w/67c semicolon, ui-budget 14w/67c 
+ 348 else if k == 11 { v = abs(NODE_VALUE[A1[n]]); } 10w/47c semicolon 
+ 349 else if k == 12 { v = NODE_VALUE[A1[n]] * NODE_VALUE[A1[n]]; } 13w/62c semicolon, ui-budget 13w/62c 
+ 350 else if k == 13 { let u = NODE_VALUE[A1[n]]; v = u * u * u; } 14w/61c semicolon, ui-budget 14w/61c 
+ 352 else if k == 14 { let u = NODE_VALUE[A1[n]]; v = if u > 0.0 { u } else { u * 0.5 }; } 18w/85c semicolon, ui-budget 18w/85c 
+ 354 else if k == 15 { let u = NODE_VALUE[A1[n]]; v = if u > 0.0 { u } else { u * 0.25 }; } 18w/86c semicolon, ui-budget 18w/86c 
+ 356 else if k == 16 { let d = clamp_unit(NODE_VALUE[A1[n]]); v = d / 2.0 - d * d * d / 24.0; } 19w/90c semicolon, sentence 19w, ui-budget 19w/90c 
+ 358 else if k == 17 { v = clamp_range(NODE_VALUE[A1[n]], C1[n], C2[n]); } 15w/69c semicolon, ui-budget 15w/69c 
+ 359 else if k == 18 { v = clamped_map(y, C1[n], C2[n], C3[n], C4[n]); } 16w/67c semicolon, ui-budget 16w/67c 
+ 360 else if k == 19 { 4w/17c ok 
+ 361 let y2 = NODE_VALUE[A1[n]]; 6w/27c semicolon 
+ 362 if y2 >= C1[n] && y2 < C2[n] { v = NODE_VALUE[A2[n]]; } else { v = NODE_VALUE[A3[n]]; } 18w/87c semicolon, ui-budget 18w/87c 
+ 365 else if k == 20 { v = NODE_VALUE[A1[n]]; } 9w/42c semicolon 
+ 366 else if k == 21 { 4w/17c ok 
+ 367 v = spline_eval(PT[n], PTS[n], NODE_VALUE[A1[n]] as f32) as f64; 15w/64c semicolon, ui-budget 15w/64c 
+ 369 NODE_VALUE[n] = v; 4w/18c semicolon 
+ 373 fn spline_eval(base: i64, count: i64, coord: f32) -> f32 { 10w/58c ok 
+ 374 var lo: i64 = 0; 4w/16c semicolon 
+ 375 var hi: i64 = count; 4w/20c semicolon 
+ 376 while hi > lo { 3w/15c ok 
+ 377 let mid = lo + (hi - lo) / 2; 6w/29c semicolon 
+ 378 if coord < PT_LOC[base + mid] { hi = mid; } else { lo = mid + 1; } 12w/66c semicolon 
+ 380 let i = lo - 1; 4w/15c semicolon 
+ 381 if i < 0 { return spline_outside(base, 0, coord); } 9w/51c semicolon 
+ 382 if i == count - 1 { return spline_outside(base, i, coord); } 10w/60c semicolon 
+ 383 let g = PT_LOC[base + i]; 6w/25c semicolon 
+ 384 let h = PT_LOC[base + i + 1]; 7w/29c semicolon 
+ 385 let k = (coord - g) / (h - g); 6w/30c semicolon 
+ 386 let n = spline_point(base + i, coord); 7w/38c semicolon 
+ tools/selfcontain.py (5 string(s)) 
+ line string budget rules 
+ 73 Minecraft version manifest for corpus intake; not a Deadlock client/server path 11w/79c semicolon, ui-budget 11w/79c 
+ 79 owner 2026-11-09: the retail client in -dedicated mode is the server under test 13w/79c ui-budget 13w/79c 
+ 85 owner 2026-11-09: capture the real client's frames through a loopback relay 11w/75c ui-budget 11w/75c 
+ 91 the port's own byte-aligned netchan server and client on loopback; spawns only the built port exe, never the retail binary 20w/122c semicolon, sentence 20w, ui-budget 20w/122c 
+ 94 owner 2026-11-09: the Debian axis cua-driver host is reached over the family WSL key 14w/84c ui-budget 14w/84c 
+ tools/server_full.py (33 string(s)) 
+ line string budget rules 
+ 160 COMMAND first=accepted unauthorized=unauthorized-owner stale=stale-revision duplicate=duplicate second=accepted 11w/111c ui-budget 11w/111c 
+ 164 SNAPSHOT saved=true path=artifacts/server/world.sav 5w/51c ok 
+ 166 DONE ticks=20 accepted=2 refused=3 7w/34c ok 
+ 186 entity 1 1 1 9000 64000 8000 player 8w/35c ok 
+ 265 DONE ticks=3 accepted=0 refused=0 7w/33c ok 
+ 315 offline command path, live socket loop, package mount and two snapshot restores 12w/79c ui-budget 12w/79c 
+ 138 artifacts/build/server.exe is absent 3w/36c ok 
+ 140 RESULT: BLOCKED (server-absent) 3w/31c ok 
+ 150 build.json is not a present build with a green server/main.goose check 11w/70c ok 
+ 152 RESULT: BLOCKED (goose-check) 3w/29c ok 
+ 181 RESULT: BLOCKED (snapshot-absent) 3w/33c ok 
+ 187 offline snapshot lacks the moved player row 7w/43c ok 
+ 189 RESULT: BLOCKED (snapshot-content) 3w/34c ok 
+ 195 RESTORE saved=true path=artifacts/server/restored.sav 5w/53c ok 
+ 196 RESTORE tick=22 entities=3 registry=4 packages=2 accepted=2 refused=3 digest=fnv1a64: 15w/85c ui-budget 15w/85c 
+ 208 restored.sav differs from server-full-world.sav 4w/47c ok 
+ 210 RESULT: BLOCKED (restore-bytes) 3w/31c ok 
+ 226 server did not print SERVER LISTENING 6w/37c ok 
+ 232 RESULT: BLOCKED (live-not-listening) 3w/36c ok 
+ 282 RESULT: BLOCKED (live-snapshot-absent) 3w/38c ok 
+ 289 RESTORE tick=3 entities=3 registry=4 packages=2 accepted=0 refused=0 13w/68c ui-budget 13w/68c 
+ 304 live restore differs from server-full-live.sav 5w/46c ok 
+ 306 RESULT: BLOCKED (live-restore-bytes) 3w/36c ok 
+ 361 SERVER-FULL present counts= 3w/27c ok 
+ 175 RESULT: BLOCKED (offline-run) exit= 4w/35c ok 
+ 204 RESULT: BLOCKED (restore-run) exit= 4w/35c ok 
+ 259 RESULT: BLOCKED (live-socket) 3w/29c ok 
+ 275 RESULT: BLOCKED (live-run) exit= 4w/32c ok 
+ 299 RESULT: BLOCKED (live-restore) exit= 4w/36c ok 
+ 163 MOD loaded id= 3w/14c ok 
+ 264 MOD loaded id= 3w/14c ok 
+ 243 server closed before all STATE lines 6w/36c ok 
+ 246 unexpected server line: 3w/23c ok 
+ tools/server_manifest.py (2 string(s)) 
+ line string budget rules 
+ 32 blocked: no package receipts 4w/28c ok 
+ 28 has no complete package identity 5w/32c ok 
+ tools/source_edit.py (10 string(s)) 
+ line string budget rules 
+ 130 print("a\n"); let x = 1; 6w/24c semicolon 
+ 51 the edit names no file 5w/22c ok 
+ 103 SOURCE_EDIT ok path= 4w/20c ok 
+ 133 absent pattern is refused and the file is untouched 9w/51c ok 
+ 139 a pattern present twice with count 1 is refused 9w/47c ok 
+ 147 matching edit applies and keeps CRLF 6w/36c ok 
+ 150 identical replacement is refused 4w/32c ok 
+ 154 path outside the project is refused 6w/35c ok 
+ 158 a repeated pattern with an explicit count applies 8w/49c ok 
+ 179 SOURCE_EDIT refused=edit-unreadable detail= 5w/43c ok 
+ tools/strength_audit.py (14 string(s)) 
+ line string budget rules 
+ 29 STRENGTH id=(\d+) density=(-?\d+) resistance=(-?\d+) budget=(-?\d+) route=([A-Za-z-]+) r=(-?\d+) g=(-?\d+) b=(-?\d+) rough=(-?\d+) colour=([A-Za-z_-]+) rough_route=([A-Za-z_-]+) 24w/177c sentence 24w, ui-budget 24w/177c 
+ 190 r: red as f32 4w/13c ok 
+ 190 roughness: rough as f32 / 1000000.0 5w/35c ok 
+ 55 AUDIT refused: data/materials.tsv missing 4w/41c ok 
+ 196 receipt digest does not describe the materials package 8w/54c ok 
+ 198 oracle digest changed since the receipt was written 8w/51c ok 
+ 78 AUDIT refused: range low= 4w/25c ok 
+ 205 (printed, not silent) 3w/21c ok 
+ 89 not in reference 3w/16c ok 
+ 121 has no Spectrum.visible row in the reference 7w/44c ok 
+ 150 absent from package 3w/19c ok 
+ 156 air row carries a density 5w/25c ok 
+ 173 printed appearance but package has no appearance row 8w/52c ok 
+ 192 client still assigns an authored appearance value: 7w/50c ok 
+ tools/translate.py (32 string(s)) 
+ line string budget rules 
+ 43 // generated by db-mc-indev tools/translate.py — do not edit // The object model: one store per class, one Handle per Java reference, 0 is null. type Handle = i32; fn log_info(message: u8[:]) { print("[java] ", message, 171w/1054c em-dash, semicolon, sentence 22w, sentence 25w, sentence 31w, sentence 35w, sentence 44w, ui-budget 171w/1054c 
+ 1791 abi_module.Abi | None 3w/21c ok 
+ 216 abi_module.Abi | None 3w/21c ok 
+ 1333 "" 0w/2c ok 
+ 1796 // -- declared host bindings -- 3w/31c ok 
+ 1804 // -- lambda bodies -- 2w/22c ok 
+ 1827 export fn goose_abi_lambda_invoke(id: i32, arg0: Handle) -> Handle { 11w/68c ok 
+ 1887 decompiled Java directory 3w/25c ok 
+ 1891 declared host bindings (repeatable); defaults to abi/*.abi.json 8w/63c semicolon 
+ 1892 translate exactly this path (relative to --source) as one module 10w/64c ok 
+ 1904 RESULT: BLOCKED (goose-check) the emitted module did not typecheck 9w/66c ok 
+ 1644 goose binary absent 3w/19c ok 
+ 1653 unknown function: ([A-Za-z0-9_]+) 3w/33c ok 
+ 1673 unknown function: ([A-Za-z0-9_]+) 3w/33c ok 
+ 1693 re-emits without a clean module check 6w/37c ok 
+ 717 this outside a class 4w/20c ok 
+ 919 anonymous class body 3w/20c ok 
+ 921 anonymous class body 3w/20c ok 
+ 970 this outside a class 4w/20c ok 
+ 1421 (this_handle: Handle) -> 3w/24c ok 
+ 1423 _store[this_handle - 1]. 4w/24c ok 
+ 1425 (this_handle: Handle, value: 4w/28c ok 
+ 1427 _store[this_handle - 1]. 4w/24c ok 
+ 1456 ) -> Handle { 1w/13c ok 
+ 1462 let this_handle: Handle = 4w/25c ok 
+ 1462 _store.len as i32; 3w/18c semicolon 
+ 1703 module check rejected this unit 5w/31c ok 
+ 1183 (super not in the source set) 6w/29c ok 
+ 1660 calls a symbol with no emitted body: 7w/36c ok 
+ 1680 calls a symbol with no emitted body: 7w/36c ok 
+ 925 primitive array construction 3w/28c ok 
+ 927 class body or anonymous class 5w/29c ok 
+ tools/translate_attributefix.py (46 string(s)) 
+ line string budget rules 
+ 291 DefaultValue { id: "", value: 0.0 } 4w/35c ok 
+ 268 AttributeConfig { attributes: [] } 2w/34c ok 
+ 270 AttributeConfig_Entry { enabled: false, min: AttributeConfig_DoubleValue { default_value: 0.0, value: 0.0 }, max: AttributeConfig_DoubleValue { default_value: 0.0, value: 0.0 } } 20w/178c sentence 20w, ui-budget 20w/178c 
+ 272 AttributeConfig_DoubleValue { default_value: 0.0, value: 0.0 } 7w/62c ok 
+ 274 ResourceLocation { ns: "", path: "", valid: false } 5w/51c ok 
+ 278 RegistryHelper { marker: 0 } 3w/28c ok 
+ 280 AccessorRangedAttribute { index: -1 } 3w/37c ok 
+ 282 Gson { pretty: true } 3w/21c ok 
+ 284 DecimalFormat { pattern: "#.##" } 2w/33c ok 
+ 286 Logger { level: 0 } 3w/19c ok 
+ 288 Server { dedicated: true } 3w/26c ok 
+ 290 JObject { id: 0 } 3w/17c ok 
+ 710 RegistryHelper { marker: 1 } 3w/28c ok 
+ 716 Gson { pretty: true } 3w/21c ok 
+ 720 Logger { level: 0 } 3w/19c ok 
+ 730 // generated by tools/translate_attributefix.py — do not edit 7w/61c em-dash 
+ 731 // source: decompiled net.darkhax.attributefix (7 classes) 5w/58c ok 
+ 743 fn attributefix_initialize() { 3w/30c ok 
+ 746 let client = AttributeFixFabricClient { marker: 0 }; 5w/52c semicolon 
+ 748 let server = AttributeFixFabricServer { marker: 0 }; 5w/52c semicolon 
+ 752 fn attributefix_server_started() { 4w/34c ok 
+ 753 if af_server_callback { 4w/23c ok 
+ 754 AttributeFixFabricServer_onInitializeServer_lambda0(Server { dedicated: true }); 6w/80c semicolon, ui-budget 6w/80c 
+ 755 af_mod_started = true; 4w/22c semicolon 
+ 759 fn attributefix_tick(tick: i64) { 5w/33c ok 
+ 760 if !af_mod_started { attributefix_server_started(); } 7w/53c semicolon 
+ 761 print("ATTRIBUTEFIX tick=", tick, " attributes=", af_attributes.len, "\n"); 8w/75c semicolon, ui-budget 8w/75c 
+ 762 for &attribute in af_attributes { 5w/33c ok 
+ 763 print("ATTRIBUTEFIX tick=", tick, " attribute=", attribute.id.path, " min=", attribute.min_value, " max=", attribute.max_value, "\n"); 13w/134c semicolon, ui-budget 13w/134c 
+ 922 RESULT: BLOCKED ( 2w/17c ok 
+ 677 Gson { pretty: true } 3w/21c ok 
+ 678 Gson { pretty: true } 3w/21c ok 
+ 718 DecimalFormat { pattern: 2w/24c ok 
+ 228 marker: i32 = 0, 3w/16c ok 
+ 331 return registry_helper_get(recv, id); 6w/37c semicolon 
+ 333 return registry_helper_get_id(recv, value); 7w/43c semicolon 
+ 337 return registry_helper_exists(recv, id); 6w/40c semicolon 
+ 544 AccessorRangedAttribute { index: 2w/32c ok 
+ 501 if af_last_error { 4w/18c ok 
+ 502 var e: u8[>..] = ""; 3w/20c semicolon 
+ 443 : ConfigEntry[>..] = []; 1w/24c semicolon 
+ 244 : Logger = Logger { level: 0 }; 4w/31c semicolon 
+ 246 : Gson = Gson { pretty: true }; 4w/31c semicolon 
+ 879 goose check failed 3w/18c ok 
+ 248 : DecimalFormat = DecimalFormat { pattern: "#.##" }; 3w/52c semicolon 
+ 250 : DefaultValue[>..] = []; 1w/25c semicolon 
+ tools/vpk.py (26 string(s)) 
+ line string budget rules 
+ 235 a .vpk path or --selftest is required 7w/37c ok 
+ 64 unterminated string at byte 4w/27c ok 
+ 64 before tree end 3w/15c ok 
+ 129 : tree parsed to 3w/16c ok 
+ 131 : the tree carries no entries 5w/29c ok 
+ 156 bytes, entry declares 3w/21c ok 
+ 160 , directory says 2w/16c ok 
+ 194 two entries parsed 3w/18c ok 
+ 203 bad magic refused 3w/17c ok 
+ 212 crc mismatch refused 3w/20c ok 
+ 239 RESULT: BLOCKED ( 2w/17c ok 
+ 81 bytes is shorter than the header 6w/32c ok 
+ 86 ; this reader is VPK v2 5w/23c semicolon 
+ 91 : tree ends at 3w/14c ok 
+ 95 : sections declare 2w/18c ok 
+ 95 bytes, file is 3w/14c ok 
+ 99 : tree declares 2w/15c ok 
+ 144 : inline entry in a dir with no data section 9w/44c ok 
+ 205 bad magic refused 3w/17c ok 
+ 214 crc mismatch refused 3w/20c ok 
+ 245 RESULT: BLOCKED (vpk-path-absent) 3w/33c ok 
+ 248 RESULT: BLOCKED ( 2w/17c ok 
+ 116 : entry at byte 3w/15c ok 
+ 116 crosses tree end 3w/16c ok 
+ 122 : preload at byte 3w/17c ok 
+ 122 crosses tree end 3w/16c ok 
+ tools/widen_jar.py (3 string(s)) 
+ line string budget rules 
+ 116 access flags rewritten in place; constant pool and attributes untouched 10w/71c semicolon 
+ 28 named 1.20.1 jar absent 4w/23c ok 
+ 53 constant pool tag 3w/17c ok 
+ tools/witness.py (12 string(s)) 
+ line string budget rules 
+ 167 PPM captured for this witness 5w/29c ok 
+ 169 PNG the witness writes 4w/22c ok 
+ 85 is not a P6 PPM 5w/15c ok 
+ 88 blocked: PPM maximum 3w/20c ok 
+ 92 blocked: PPM has 3w/16c ok 
+ 92 pixel bytes; expected 3w/21c semicolon 
+ 119 blocked: witness source 3w/23c ok 
+ 119 is not agent or user 5w/20c ok 
+ 122 blocked: unknown witness target 4w/31c ok 
+ 126 blocked: frame absent: 3w/22c ok 
+ 130 luminance bands in 3w/18c ok 
+ 152 blocked: no goose.deadlock.map package for the Deadlock witness 8w/63c ok 
+ tools/world_ref.py (9 string(s)) 
+ line string budget rules 
+ 356 entrypoint client world overworld 4w/33c ok 
+ 376 vanilla server (oracle only, not distributed) 6w/45c ok 
+ 390 not-implemented (reference is oracle-derived; TICKET-0008) 5w/58c semicolon 
+ 213 named 1.20.1 jar absent under the loom maven cache 9w/50c ok 
+ 403 generate the vanilla region and stop 6w/36c ok 
+ 257 vanilla 1.20.1 server jar absent: 5w/33c ok 
+ 291 vanilla server wrote no region data; see 7w/40c semicolon 
+ 283 vanilla server did not reach Done in 7w/36c ok 
+ 280 vanilla server exited before Done; see 6w/38c semicolon 
+ tools/worldgen_noise_parity.py (5 string(s)) 
+ line string budget rules 
+ 54 import it.unimi.dsi.fastutil.doubles.DoubleArrayList; import net.minecraft.Bootstrap; import net.minecraft.SharedConstants; import net.minecraft.util.math.random.RandomSeed; import net.minecraft.util.math.random.Xoroshir 299w/3054c semicolon, sentence 299w, ui-budget 299w/3054c 
+ 358 real named classes on the widened jar; router settings decoded from the jar's noise_settings/overworld.json by ChunkGeneratorSettings.CODEC and sampled through a real NoiseConfig 23w/178c semicolon, sentence 23w, ui-budget 23w/178c 
+ 418 worldgen-router: sample the real 1.20.1 surface-noise router bit-exactly through a real NoiseConfig 12w/99c ui-budget 12w/99c 
+ 169 goose run exit 3w/14c ok 
+ 168 goose run failed 3w/16c ok 
+ tools/worldgen_parity.py (6 string(s)) 
+ line string budget rules 
+ 30 import net.minecraft.util.math.random.RandomSeed; import net.minecraft.util.math.random.Xoroshiro128PlusPlusRandom; public class Probe2 { public static void main(String[] args) { for (String text : args) { long seed = Lo 41w/454c semicolon, sentence 41w, ui-budget 41w/454c 
+ 101 RandomSeed.createXoroshiroSeed + Xoroshiro128PlusPlusRandom.nextLong 2w/68c ok 
+ 48 named 1.20.1 jar absent 4w/23c ok 
+ 73 goose compiler absent 3w/21c ok 
+ 80 goose run exit 3w/14c ok 
+ 79 goose run failed 3w/16c ok 
+ documents
+ ~\Documents\db-mc-indev\AGENTS.md
+ ~\Documents\db-mc-indev\DECISIONS.md
+ ~\Documents\db-mc-indev\README.md
+ ~\Documents\db-mc-indev\STATUS.md
+ ~\Documents\db-mc-indev\docs\agents-axis.md
+ ~\Documents\db-mc-indev\docs\ARCHITECTURE.md
+ ~\Documents\db-mc-indev\docs\ATMOSPHERE-LAWS.md
+ ~\Documents\db-mc-indev\docs\DEADLOCK-PORT.md
+ ~\Documents\db-mc-indev\docs\PACKAGE.md
+ ~\Documents\db-mc-indev\docs\PLANS-INTEGRATED.md
+ ~\Documents\db-mc-indev\docs\QUESTIONS-500.md
+ ~\Documents\db-mc-indev\docs\RENDERER-COMPARISON.md
+ ~\Documents\db-mc-indev\docs\TRANSPILER.md
+ ~\Documents\db-mc-indev\docs\history\AGENTS.full.md
+ ~\Documents\db-mc-indev\docs\history\AGENTS.previous.md
+ ~\Documents\db-mc-indev\tickets\README.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0001-java-translator.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0002-goose-server.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0003-goose-client.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0004-debian-corpus.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0005-latest-track.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0006-mixins-loader.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0007-renderer-selection.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0008-seed-worldgen.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0009-play-path.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0010-java-object-model.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0011-questions-and-plans.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0012-cubic-chunks-streaming-cross-version.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0013-cloud-deck-from-the-reference-model.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0013-deadlock-port.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0014-collision-remesh-debug-layers.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0014-openshell-window-manager-family.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0015-debug-views-port.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0016-mesh-holes-flicker.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0017-window-frame-and-inventory-drag.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0018-vacuum-books.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0019-skills-and-frame.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0020-fog-fluid-columns.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0021-harness-edit-guard.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0022-fog-world-cells.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0023-atmosphere-laws.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0024-cloud-bands.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0025-cloud-motion.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0026-distant-terrain.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0027-far-drawing.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0028-fog-fluid-1-32.md
+ ~\Documents\db-mc-indev\tickets\TICKET-0029-midnight-club-3-deadlock-client.md
+ ~\Documents\db-mc-indev\.agents\skills\webgpu\SKILL.md
+ read by F:\Documents\portal-shell\tools\ui_prose.py · rendered 2026-11-26T03:09:12Z

@@ -1,0 +1,281 @@
+prose · AWA3D
+ ◇ prose · AWA3D
+ family index F:\Documents\AWA3D passed 197 drawn string(s) · 350 hit(s) · 59 file(s) 
+ extractors
+ extractor files 
+ html 2 
+ js 13 
+ json 1 
+ md 16 
+ py 13 
+ yaml 1 
+ the family rules, and what this project draws against each
+ rule holds hits here 
+ sentence budget a sentence is at most 18 words 
+ drawn string budget at most 12 words and 72 characters 
+ word bans actually, basically, bespoke, best-in-class, carefully, comprehensive, crucial, curated, cutting-edge, delve, dive, easily, effortless, elevate, embark, empower, extremely, foster, game-changer, harness, highly, holistic, innovative, intentionally, intricate, landscape, leverage, literally, meticulous, myriad, navigate, optimize, paradigm, pivotal, plethora, powerful, profound, purposefully, quickly, really, realm, remarkable, revolutionary, robust, seamless, simply, state-of-the-art, streamline, synergize, synergy, tapestry, testament, thoughtfully, transformative, truly, underscore, underscores, unleash, unlock, unparalleled, utilize, very, vibrant, world-class 39 
+ phrase bans a testament to; a variety of; a wide range of; and more; and much more; at its core; at the end of the day; dive into; embark on; everything you need; if you want to; if you're looking; in order to; in the landscape; in the realm of; in today's; is not just; isn't just; it is important to note; it is worth noting; it's important to note; it's worth noting; little more than; more than just; needless to say; not just; not only; not only that; note that; please note; so that you can; so you can; the fact that; the key is; this is where; we have got; we've got; when it comes to; whether you; without having to; you will find; you'll find 3 
+ punctuation no semicolon in copy, no trailing period on a label, no em dash 29 
+ voice no assistant voice: you can, lets you, use this to, this will, so you 1 
+ em-dash counted by the family checker 146 
+ structure counted by the family checker 39 
+ word counted by the family checker 39 
+ ui-budget counted by the family checker 33 
+ punctuation counted by the family checker 29 
+ doc-sentence counted by the family checker 28 
+ sentences counted by the family checker 25 
+ sentence-budget counted by the family checker 7 
+ phrase counted by the family checker 3 
+ voice counted by the family checker 1 
+ every string, by file
+ business-mind/app/biz/ebay_tools.py (2 string(s)) 
+ line string budget rules 
+ 60 eBay API not configured (add client id/secret in settings) 9w/58c ok 
+ 72 eBay API rate limit reached 5w/27c ok 
+ business-mind/app/biz/tools.py (4 string(s)) 
+ line string budget rules 
+ 33 sku not found 3w/13c ok 
+ 40 side must be buy or sell 6w/24c ok 
+ 43 sku not found 3w/13c ok 
+ 59 order not found or not in draft 7w/31c ok 
+ business-mind/app/biz/web_tools.py (3 string(s)) 
+ line string budget rules 
+ 22 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 12w/107c semicolon, ui-budget 12w/107c 
+ 107 blocked: not a public http(s) URL 7w/33c ok 
+ 87 brave search failed, falling back to DDG: %s 8w/44c ok 
+ business-mind/app/config.py (1 string(s)) 
+ line string budget rules 
+ 90 settings.json unreadable, ignoring: %s 4w/38c ok 
+ business-mind/app/db.py (2 string(s)) 
+ line string budget rules 
+ 20 call connect() first 3w/20c ok 
+ 26 call connect() first 3w/20c ok 
+ business-mind/app/main.py (19 string(s)) 
+ line string budget rules 
+ 23 business-mind 1w/13c ok 
+ 104 \b(price|cost|how much|current|right now|today|latest|news|weather|stock|rate|availability|in stock|when (is|did|will))\b 22w/121c sentence 22w, ui-budget 22w/121c 
+ 125 \b(price|prices|cost|how much|worth|selling for)\b 10w/50c ok 
+ 298 sell order not found 4w/20c ok 
+ 100 : UNAVAILABLE ( 1w/15c ok 
+ 114 image must be a data:image/* URL 6w/32c ok 
+ 116 image too large (max ~6MB) 5w/26c ok 
+ 127 \b(price|prices|cost|costs|how much|is|are|the|a|an|right now|currently|on ebay|ebay|on|for|worth|today|what|does|do|sell|selling|going)\b 29w/138c sentence 29w, ui-budget 29w/138c 
+ 155 : UNAVAILABLE ( 1w/15c ok 
+ 161 You are the manager of a buy/sell/ship business. Be concise and action-oriented. You have tools you can call yourself, including web_search and fetch_url to look things up online before answering. RULES: (1) NEVER answer 137w/846c em-dash, sentence 20w, sentence 23w, sentence 34w, structure: list-of-three, structure: rigor-claim: never guess, ui-budget 137w/846c, word: actually 
+ 38 Cannot reach MongoDB at 4w/23c ok 
+ 38 Start it with: python launch.py (it auto-starts MongoDB) 8w/56c ok 
+ 118 Describe this image. 3w/20c ok 
+ 196 ```json {"tool": "web_search", "args": {"query": " 6w/50c ok 
+ 232 PRICE VERIFICATION FAILED: your answer quoted $ 6w/47c ok 
+ 232 which does NOT appear in the fetched data. Do not use prices from memory. Answer again using ONLY prices present in the TOOL_RESULT data above. If none match, say current prices could not be verified and recommend checki 41w/237c ui-budget 41w/237c 
+ 141 LIVE EBAY LISTINGS for ' 4w/24c ok 
+ 141 ' (official eBay API, real current asking prices — trust these over any other source): 13w/86c em-dash, ui-budget 13w/86c 
+ 189 ebay_price (official API) 4w/25c ok 
+ business-mind/app/mind/router.py (6 string(s)) 
+ line string budget rules 
+ 83 No escalation provider configured 4w/33c ok 
+ 145 [No model available. Local Ollama failed and no escalation provider is configured — set one in the ⚙ settings screen.] 18w/118c em-dash, structure: emoji, ui-budget 18w/118c 
+ 133 vision pipeline failed, falling back: %s 6w/40c ok 
+ 139 local model failed, escalating: %s 5w/34c ok 
+ 117 Describe this image. 3w/20c ok 
+ 122 [Image attached. Vision model description: 5w/42c ok 
+ business-mind/app/static/index.html (10 string(s)) 
+ line string budget rules 
+ 37 Settings ✕ 1w/10c structure: emoji 
+ 7 Business Mind 2w/13c ok 
+ 28 📎 0w/1c structure: emoji 
+ 28 Send 1w/4c ok 
+ 31 ✕ 0w/1c structure: emoji 
+ 34 ⚙︎ 0w/2c structure: emoji 
+ 37 Settings 1w/8c ok 
+ 37 ✕ 0w/1c structure: emoji 
+ 39 Save settings 2w/13c ok 
+ 28 Message your manager… 3w/21c ok 
+ business-mind/data/settings.json (3 string(s)) 
+ line string budget rules 
+ 1 business_mind 2w/13c ok 
+ 1 llama-3.3-70b-versatile 1w/23c ok 
+ 1 admin 1w/5c ok 
+ business-mind/launch.py (16 string(s)) 
+ line string budget rules 
+ 72 import secrets; print(secrets.token_hex(32)) 6w/44c semicolon 
+ 59 Generating self-signed certificate... 3w/37c ok 
+ 77 Generated .env with a fresh SECRET_KEY 7w/38c ok 
+ 78 Set your admin password in the app's settings screen on first login. 12w/68c ok 
+ 202 (accept the self-signed cert warning once) 6w/42c ok 
+ 203 (press Ctrl+C here to stop everything) 6w/38c ok 
+ 105 MongoDB not found — downloading portable v 6w/42c em-dash 
+ 115 Download finished but mongod.exe not found — report this. 8w/57c em-dash 
+ 142 MongoDB already running (port 27017) 5w/36c ok 
+ 152 ERROR: MongoDB did not become reachable on 127.0.0.1:27017. 8w/59c ok 
+ 155 MongoDB started (pid 3w/20c ok 
+ 187 setup only, don't start server 5w/30c ok 
+ 201 [OK] Phone: open https:// 4w/25c ok 
+ 201 on the same Wi-Fi 4w/17c ok 
+ 153 Try running it manually to see the error: " 8w/43c ok 
+ 153 " --dbpath " 1w/12c ok 
+ client/build.mjs (5 string(s)) 
+ line string budget rules 
+ 58 // AWA3D three.js client — WebGPU primary, WebGL2 fallback 7w/58c em-dash 
+ 86 ${(readFileSync(modelSource).length / 1048576).toFixed(1)}MB ${modelSource.split(/[\\/]/).pop()} 9w/96c ui-budget 9w/96c 
+ 93 build id ${buildId} (model ${(readFileSync(modelSource).length / 1048576).toFixed(1)}MB) 11w/88c ui-budget 11w/88c 
+ 106 built complete client/dist (${result.errors.length} errors, 5w/59c ok 
+ 107 ${garmentGlbs.length + 1} model files) 4w/38c ok 
+ client/index.html (15 string(s)) 
+ line string budget rules 
+ 6 AWA3D — Mochi's date 3w/20c em-dash 
+ 161 Update ready · reload 3w/21c ok 
+ 163 Wardrobe 1w/8c ok 
+ 165 Wardrobe 1w/8c ok 
+ 167 Pieces you take off stay off. Put one back on here. 11w/51c ok 
+ 171 Connecting… 1w/11c ok 
+ 181 Send 1w/4c ok 
+ 162 Wardrobe 1w/8c ok 
+ 164 Wardrobe 1w/8c ok 
+ 166 Clothing pieces 2w/15c ok 
+ 173 client build 2w/12c ok 
+ 177 chat log 2w/8c ok 
+ 179 say something to Mochi… 4w/23c ok 
+ 180 message 1w/7c ok 
+ 181 Send message 2w/12c ok 
+ client/js/cloth.js (1 string(s)) 
+ line string budget rules 
+ 82 [Mochi] body point cloud: 4w/25c ok 
+ client/js/garments.js (6 string(s)) 
+ line string budget rules 
+ 132 loadAuthoredGarment: no skeleton bound yet 5w/42c ok 
+ 136 ${spec.file}: no mesh with material "${spec.material}" 6w/54c ok 
+ 169 [garments] ${spec.material}: ${verts} verts, ${tris} tris, ${joints} joints, 8w/76c ui-budget 8w/76c 
+ 170 ${hasSkin ? "exported skin" : "bound to Mochi"}, ${missing} unbound 8w/67c ok 
+ 174 [garments] ${spec.file}: ${missing} influences had no bone on Mochi's 9w/69c ok 
+ 175 skeleton — the garment and the body are not the same rig 11w/56c em-dash 
+ client/runtime.test.mjs (8 string(s)) 
+ line string budget rules 
+ 12 every garment declares a fit that the tube builder can use 11w/58c ok 
+ 14 ${name} spans a height 4w/22c ok 
+ 15 ${name} pins something 3w/22c ok 
+ 16 ${name} has a palette colour 5w/28c ok 
+ 20 fitted tube: closed rings, finite particles, ring-sized collision floors 9w/72c ok 
+ 35 ring ${r} seam constraint 4w/25c ok 
+ 39 ring r ${ring.r} 3w/16c ok 
+ 43 leg garments get one tube per side, torso garments one 10w/54c ok 
+ client/src/chrome.js (9 string(s)) 
+ line string budget rules 
+ 55 [Mochi] ${text} (+${bootElapsed()}ms) 4w/37c ok 
+ 93 Mochi is thinking… 3w/18c ok 
+ 94 Mind offline — chat unavailable 4w/31c em-dash 
+ 134 Message not accepted; try again 5w/31c semicolon 
+ 153 ${item.label} — ${item.worn ? "worn" : "off"} 4w/45c em-dash 
+ 157 <span class="wr-tick" aria-hidden="true"><svg viewBox="0 0 24 24"> 11w/66c ok 
+ 158 <path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span> 12w/74c ui-budget 12w/74c 
+ 185 No clothing available yet. 4w/26c ok 
+ 194 ${item.label} — ${item.worn ? "worn" : "off"} 4w/45c em-dash 
+ client/src/main.js (37 string(s)) 
+ line string budget rules 
+ 157 webgpu init failed: ${e?.message || e} 6w/38c ok 
+ 158 [awa3d] WebGPU unusable, falling back to WebGL2: 7w/48c ok 
+ 292 [Mochi] limb rig frame: 4w/23c ok 
+ 319 [garments] ${name}: authored load failed, using the fitted tube 9w/63c ok 
+ 343 [Mochi] Bone map built: 4w/23c ok 
+ 514 down btn=${e.button} primary=${e.isPrimary} drag=${!!drag} ${Math.round(e.clientX)},${Math.round(e.clientY)} 11w/108c structure: decorative-emphasis, ui-budget 11w/108c 
+ 524 down hits=${hits.length} garment=${hit?.object.userData.garmentName ?? "none"} 7w/78c ui-budget 7w/78c 
+ 604 up d=${d ? d.name ?? "null" : "no-drag"} wasOrbit=${wasOrbit} lastMoveDrag=${loco?.lastMoveWasDrag} 11w/99c ui-budget 11w/99c 
+ 621 stepped into the shower 4w/23c ok 
+ 621 stepped out of the shower 5w/25c ok 
+ 635 pet at ${Math.round(e.clientX)},${Math.round(e.clientY)} 6w/56c ok 
+ 641 walked across the room 4w/22c ok 
+ 643 tap at ${Math.round(e.clientX)},${Math.round(e.clientY)} 6w/56c ok 
+ 660 put the ${d.name} back on 5w/25c ok 
+ 667 pulled off the ${d.name} 4w/24c ok 
+ 745 Connection interrupted; try again 4w/33c semicolon 
+ 835 client build ${build.id}${build.built ? 4w/39c ok 
+ 835 : ""}${build.model ? 1w/20c ok 
+ 840 New build — reload 3w/18c em-dash 
+ 902 put the ${label} on 4w/19c ok 
+ 902 took the ${label} off 4w/21c ok 
+ 912 cancel(${reason}) d=${d?.name ?? "null"} 6w/40c ok 
+ 938 [awa3d] no renderer: 3w/20c ok 
+ 943 This browser could not start a 3D renderer (${rendererError || "unknown error"}). 11w/81c ui-budget 11w/81c 
+ 944 ${rendererNotes.join("; ")}. Hard-reload (Ctrl+Shift+R); if it persists, WebGPU and 8w/83c semicolon, ui-budget 8w/83c 
+ 945 WebGL2 are both unavailable here. 5w/33c ok 
+ 947 No renderer available 3w/21c ok 
+ 951 [awa3d] renderer notes: 3w/23c ok 
+ 1024 No frame after 12s (renderer: ${renderApi}). WebGPU ${navigator.gpu ? "present" : "absent"}. 10w/92c ui-budget 10w/92c 
+ 1025 Hard-reload (Ctrl+Shift+R); if this persists, this browser cannot run the backend. 11w/82c semicolon, ui-budget 11w/82c 
+ 1235 no body cloud 3w/13c ok 
+ 1382 [Mochi] first frame in ${bootElapsed()}ms (${renderApi}) 7w/56c ok 
+ 1389 [awa3d] frame ${failures} failed: 4w/33c ok 
+ 1393 render loop stopped after ${failures} failed frames: 7w/52c ok 
+ 1394 ${e?.message || e}. Reload; if it persists, tell the operator this line. 12w/72c semicolon 
+ 1484 [awa3d] boot failed: 3w/20c ok 
+ 1485 boot failed: ${e.message || e} 4w/30c ok 
+ tools/cdp.mjs (11 string(s)) 
+ line string budget rules 
+ 14 C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe 4w/60c ok 
+ 94 no CDP target 3w/13c ok 
+ 157 (() => { for (const el of document.querySelectorAll( "#mind-status,#bubbles,#chat-panel,#client-update,#wardrobe-btn,#fatal")) el.style.display = "none"; return true; })() 15w/171c semicolon, ui-budget 15w/171c 
+ 214 @ ${details.url}:${details.lineNumber + 1} 3w/42c ok 
+ 219 ${e.className ?? details?.text ?? "Error"}: ${e.description?.split("\n")[0] ?? ""}${where} 9w/90c ui-budget 9w/90c 
+ 234 [probe] left a profile behind: ${browser.profile} 6w/49c ok 
+ 257 bit depth ${bitDepth} unsupported 4w/33c ok 
+ 259 colour type ${colorType} unsupported 4w/36c ok 
+ 320 rgb(${bg.join(",")}) ${round((100 * ranked[0][1]) / total)}% 8w/60c ok 
+ 360 Object.defineProperty(Navigator.prototype, "gpu", { get: () => undefined, configurable: true }); window.__forcedNoWebGPU = true; 10w/128c semicolon, ui-budget 10w/128c 
+ 363 Object.defineProperty(Navigator.prototype, "gpu", { get: () => ({ requestAdapter: async () => null, getPreferredCanvasFormat: () => "bgra8unorm" }), configurable: true, }); window.__nullAdapter = true; 14w/201c semicolon, ui-budget 14w/201c 
+ tools/glb_inspect.py (7 string(s)) 
+ line string budget rules 
+ 99 == skin joints == 2w/17c ok 
+ 136 == thickness (shell pairs) == 3w/29c ok 
+ 29 is not a binary glTF (magic= 6w/28c ok 
+ 40 has no JSON chunk 4w/17c ok 
+ 123 distinct joints, weights sum max 5w/32c ok 
+ 166 verts, thinnest axis 3w/20c ok 
+ 167 , empty bins between shells: 4w/28c ok 
+ tools/probe.mjs (31 string(s)) 
+ line string budget rules 
+ 76 (() => { const c = document.getElementById("game"); return { renderApi: document.documentElement.dataset.renderApi || null, canvas: c ? [c.width, c.height] : null, model: performance.getEntriesByType("resource").some(r = 53w/690c semicolon, ui-budget 53w/690c 
+ 102 ({ renderApi: document.documentElement.dataset.renderApi || null, scene: window.__awa3dDebug?.scene ?? null, mochiPos: window.__awa3dDebug?.mochiPos?.() ?? null, garments: window.__awa3dDebug?.garmentStats?.().map(g => g 30w/375c ui-budget 30w/375c 
+ 114 == ${out} (${stats.size}) luminance preview, space = dark 6w/57c ok 
+ 135 window.__awa3dDebug?.azimuth ?? null 4w/36c ok 
+ 138 window.__awa3dDebug?.azimuth ?? null 4w/36c ok 
+ 144 window.__awa3dDebug?.scene ?? null 4w/34c ok 
+ 146 door -> ${scene} 2w/16c ok 
+ 187 garment not on screen 4w/21c ok 
+ 210 no stats before drag 4w/20c ok 
+ 317 window.__awa3dDebug?.worn?.() ?? null 4w/37c ok 
+ 335 window.__awa3dDebug?.garmentStats?.().map((s) => s.name) ?? [] 6w/62c ok 
+ 344 window.__awa3dDebug?.garmentStats?.() ?? [] 3w/43c ok 
+ 348 [ window.__awa3dDebug?.garmentFit?.(${JSON.stringify(name)}), window.__awa3dDebug?.garmentScreen?.(${JSON.stringify(name)}), ] 10w/126c ui-budget 10w/126c 
+ 384 garment not on screen 4w/21c ok 
+ 408 window.__awa3dDebug?.garmentStats?.().find((s) => s.name === ${JSON.stringify(name)})?.onFloor ?? null 10w/102c ui-budget 10w/102c 
+ 418 rest arms hang; the pull lifts them out of rest; the settle must return to a hanging pose with ik null 21w/102c semicolon, sentence 21w, ui-budget 21w/102c 
+ 442 garment not on screen 4w/21c ok 
+ 504 fabric the pull has not released stays within a mm-or-two of its skinned position: the article is still on her 20w/110c sentence 20w, ui-budget 20w/110c 
+ 528 [...document.querySelectorAll(".wr-row")].map((r) => ({ name: r.dataset.name, 6w/77c ui-budget 6w/77c 
+ 529 label: r.querySelector(".wr-name")?.textContent ?? "", 4w/54c ok 
+ 530 on: r.getAttribute("aria-checked") === "true" })) 4w/49c ok 
+ 541 document.getElementById("wardrobe-panel").hidden = false 4w/56c ok 
+ 547 (() => { const r = document.querySelector('.wr-row[data-name="${name}"]'); 6w/74c semicolon, ui-budget 6w/74c 
+ 548 if (!r) return null; const b = r.getBoundingClientRect(); 7w/57c semicolon 
+ 549 return { x: Math.round(b.left + b.width / 2), y: Math.round(b.top + b.height / 2) }; })() 11w/89c semicolon, ui-budget 11w/89c 
+ 589 window.__awa3dDebug?.worn?.() ?? null 4w/37c ok 
+ 597 ${r.label}${r.on ? " [on]" : " [off]"} 4w/38c ok 
+ 619 ${r.name}${r.on ? " [on]" : " [off]"} 4w/37c ok 
+ 629 usage: node tools/probe.mjs stats <png...> [--ascii] [--cols=N] [--crop=x,y,w,h] 13w/80c ui-budget 13w/80c 
+ 636 == ${path} (${img.w}x${img.h}${crop ? 5w/37c ok 
+ 649 unknown command "${command}" — try render, view, motion, drag, fit, pose, pull, wardrobe, stats 13w/95c em-dash, ui-budget 13w/95c 
+ documents
+ F:\Documents\AWA3D\AGENTS.md
+ F:\Documents\AWA3D\CONTEXT.md
+ F:\Documents\AWA3D\explicity.md
+ F:\Documents\AWA3D\README.md
+ F:\Documents\AWA3D\task_plan.md
+ F:\Documents\AWA3D\docs\adult_features.md
+ F:\Documents\AWA3D\docs\agents-axis.md
+ F:\Documents\AWA3D\docs\voice.md
+ F:\Documents\AWA3D\docs\adr\0001-three-js-client-not-bevy.md
+ F:\Documents\AWA3D\docs\adr\0002-one-model-source-of-truth.md
+ F:\Documents\AWA3D\docs\adr\0003-cloth-owns-its-state-skinning-is-an-input.md
+ F:\Documents\AWA3D\docs\history\AGENTS.full.md
+ F:\Documents\AWA3D\docs\history\AGENTS.previous.md
+ read by F:\Documents\portal-shell\tools\ui_prose.py · rendered 2026-11-26T03:09:13Z

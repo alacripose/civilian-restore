@@ -1,0 +1,4 @@
+WRITE task-0570 ok 
+RUN None refused exit None
+
+EXIT 1

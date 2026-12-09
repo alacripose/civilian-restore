@@ -1,0 +1,298 @@
+{
+  "at": "2026-12-01T15:27:48+00:00",
+  "count": 58,
+  "digest": "blake3:05db7c63279a68b48f3cb7b864bcc6a56f91a12d2ad0a9f47b1706fec05ddbb2",
+  "rows": [
+    {
+      "host": "desktop",
+      "name": "agent_god_build",
+      "root": "<drive-F>/agent_god_build"
+    },
+    {
+      "host": "desktop",
+      "name": "agent_god_files",
+      "root": "<home>/Documents/agent_god_files"
+    },
+    {
+      "host": "desktop",
+      "name": "ala-system",
+      "root": "<drive-F>/Documents/ala-system"
+    },
+    {
+      "host": "desktop",
+      "name": "ala_civ_bots_prototype",
+      "root": "<home>/Documents/ala_civ_bots_prototype"
+    },
+    {
+      "host": "desktop",
+      "name": "ala_package_designer",
+      "root": "<home>/Documents/ala_package_designer"
+    },
+    {
+      "host": "desktop",
+      "name": "alacripose-landing",
+      "root": "<drive-F>/Documents/alacripose-landing"
+    },
+    {
+      "host": "desktop",
+      "name": "AWA3D",
+      "root": "<drive-F>/Documents/AWA3D"
+    },
+    {
+      "host": "desktop",
+      "name": "AWSO_BSPT-main",
+      "root": "<home>/Downloads/AWSO_BSPT-main"
+    },
+    {
+      "host": "desktop",
+      "name": "brass-meridian",
+      "root": "<drive-F>/Documents/brass-meridian"
+    },
+    {
+      "host": "desktop",
+      "name": "bspt",
+      "root": "<drive-F>/Documents/bspt"
+    },
+    {
+      "host": "desktop",
+      "name": "citadel_compiler",
+      "root": "<legacy-home>/Documents/citadel_compiler"
+    },
+    {
+      "host": "desktop",
+      "name": "citadel_lua",
+      "root": "<legacy-home>/Downloads/citadel_lua"
+    },
+    {
+      "host": "desktop",
+      "name": "civ_target",
+      "root": "<drive-F>/civ_target"
+    },
+    {
+      "host": "desktop",
+      "name": "civilian-restore",
+      "root": "<drive-F>/Documents/civilian-restore"
+    },
+    {
+      "host": "desktop",
+      "name": "Community_SDK_11",
+      "root": "<legacy-home>/Downloads/Community SDK 11"
+    },
+    {
+      "host": "desktop",
+      "name": "db-mc-indev",
+      "root": "<home>/Documents/db-mc-indev"
+    },
+    {
+      "host": "desktop",
+      "name": "deadlock-classic",
+      "root": "<drive-F>/Documents/deadlock-classic"
+    },
+    {
+      "host": "desktop",
+      "name": "deadlock-model-forge",
+      "root": "<home>/Documents/deadlock-model-forge"
+    },
+    {
+      "host": "desktop",
+      "name": "Deadlock_Compiler_Assistant",
+      "root": "<legacy-home>/Downloads/Deadlock Compiler Assistant Tool"
+    },
+    {
+      "host": "debian",
+      "name": "debian-cua-devkit",
+      "root": "<debian>/home/alacrity/cua-devkit"
+    },
+    {
+      "host": "debian",
+      "name": "debian-popit-driver",
+      "root": "<debian>/home/alacrity/popit-driver"
+    },
+    {
+      "host": "debian",
+      "name": "debian-popit-shell",
+      "root": "<debian>/home/alacrity/civilian-restore"
+    },
+    {
+      "host": "desktop",
+      "name": "dl-enclave",
+      "root": "<home>/Documents/dl-enclave"
+    },
+    {
+      "host": "desktop",
+      "name": "goose-work",
+      "root": "<drive-F>/goose-work"
+    },
+    {
+      "host": "desktop",
+      "name": "gpui-probe",
+      "root": "<drive-F>/gpui-probe"
+    },
+    {
+      "host": "desktop",
+      "name": "income-engine",
+      "root": "<drive-F>/Documents/income-engine"
+    },
+    {
+      "host": "desktop",
+      "name": "laya-cua-agent",
+      "root": "<drive-F>/Documents/laya-cua-agent"
+    },
+    {
+      "host": "desktop",
+      "name": "mako-ios6",
+      "root": "<drive-F>/Documents/mako-ios6"
+    },
+    {
+      "host": "desktop",
+      "name": "mc3-client13",
+      "root": "<drive-F>/Documents/mc3-client13"
+    },
+    {
+      "host": "desktop",
+      "name": "minidoc",
+      "root": "<drive-F>/Documents/minidoc"
+    },
+    {
+      "host": "desktop",
+      "name": "mods",
+      "root": "<drive-F>/mods"
+    },
+    {
+      "host": "desktop",
+      "name": "one-lane",
+      "root": "<home>/Documents/one-lane"
+    },
+    {
+      "host": "desktop",
+      "name": "open_deadlock_core_10_D",
+      "root": "<legacy-home>/Documents/open_deadlock_core"
+    },
+    {
+      "host": "desktop",
+      "name": "open_deadlock_core_11_D",
+      "root": "<legacy-home>/Documents/open_deadlock_core11"
+    },
+    {
+      "host": "desktop",
+      "name": "openlock",
+      "root": "<home>/Documents/openlock"
+    },
+    {
+      "host": "desktop",
+      "name": "openlock_modern",
+      "root": "<home>/Documents/openlock_modern"
+    },
+    {
+      "host": "desktop",
+      "name": "planet-shploingus",
+      "root": "<drive-F>/planet-shploingus"
+    },
+    {
+      "host": "desktop",
+      "name": "popit-blender",
+      "root": "<drive-F>/Documents/popit-blender"
+    },
+    {
+      "host": "desktop",
+      "name": "popit-shell",
+      "root": "<drive-F>/Documents/popit-shell"
+    },
+    {
+      "host": "desktop",
+      "name": "portal-shell",
+      "root": "<drive-F>/Documents/portal-shell"
+    },
+    {
+      "host": "desktop",
+      "name": "portal_shell",
+      "root": "<home>/Documents/portal_shell"
+    },
+    {
+      "host": "desktop",
+      "name": "Project8_Staging",
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging"
+    },
+    {
+      "host": "desktop",
+      "name": "Reduced_CSDK_10_D",
+      "root": "<legacy-home>/Documents/Reduced CSDK 10"
+    },
+    {
+      "host": "desktop",
+      "name": "Reduced_CSDK_10_F",
+      "root": "<drive-F>/Downloaded Files/Reduced CSDK 10"
+    },
+    {
+      "host": "desktop",
+      "name": "Reduced_CSDK_10_Staging",
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10"
+    },
+    {
+      "host": "desktop",
+      "name": "Reduced_CSDK_12_D",
+      "root": "<legacy-home>/Documents/Reduced_CSDK_12"
+    },
+    {
+      "host": "desktop",
+      "name": "Reduced_CSDK_12_Downloads",
+      "root": "<legacy-home>/Downloads/Reduced_CSDK_12"
+    },
+    {
+      "host": "desktop",
+      "name": "Reduced_CSDK_13",
+      "root": "<home>/Downloads/Reduced_CSDK_13"
+    },
+    {
+      "host": "desktop",
+      "name": "secure-shell",
+      "root": "<home>/Documents/secure-shell"
+    },
+    {
+      "host": "desktop",
+      "name": "secure_shell_v2",
+      "root": "<home>/Documents/secure_shell_v2"
+    },
+    {
+      "host": "desktop",
+      "name": "shploingus",
+      "root": "<drive-F>/shploingus"
+    },
+    {
+      "host": "desktop",
+      "name": "shploingus-clean",
+      "root": "<home>/Documents/shploingus-clean"
+    },
+    {
+      "host": "desktop",
+      "name": "shploingus-game",
+      "root": "<drive-F>/shploingus-game"
+    },
+    {
+      "host": "desktop",
+      "name": "shploingus-mod-sources",
+      "root": "<drive-F>/shploingus-mod-sources"
+    },
+    {
+      "host": "desktop",
+      "name": "soul-lens",
+      "root": "<home>/Documents/soul-lens"
+    },
+    {
+      "host": "desktop",
+      "name": "stripe",
+      "root": "<drive-F>/Documents/stripe"
+    },
+    {
+      "host": "desktop",
+      "name": "testport1",
+      "root": "<home>/Documents/testport1"
+    },
+    {
+      "host": "desktop",
+      "name": "wayfinder-hand",
+      "root": "<drive-F>/Documents/wayfinder-hand"
+    }
+  ],
+  "schema": "civilian-restore.family-roster/1"
+}

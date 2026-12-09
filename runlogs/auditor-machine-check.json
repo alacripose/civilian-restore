@@ -1,0 +1,682 @@
+{
+  "auditor": {
+    "debian": [
+      {
+        "digest": "blake3:3a7dbe7b500e0153e500ded1234ef0bf67b399c06bdc6c87c9b38fa89a4b6e7d",
+        "evidence": "/home/alacrity/civilian-restore/AGENTS.md",
+        "finding": "none",
+        "project": "debian-popit-shell",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:61c6ecbf8e818712d6cb60746fc09cd555bffa6dd431fd0c934f6b925f457d51",
+        "evidence": "/home/alacrity/cua-devkit/AGENTS.md",
+        "finding": "none",
+        "project": "debian-cua-devkit",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:5e030940422a7436a9335bee937d15c5e7fabbfc3e1b359aa8cfddb22228076d",
+        "evidence": "/home/alacrity/popit-driver/AGENTS.md",
+        "finding": "none",
+        "project": "debian-popit-driver",
+        "state": "held"
+      }
+    ],
+    "items": [
+      {
+        "digest": "blake3:85fea3aaf77c4b3c45b338bbec90e6e6ee04014360a70a9c25687059cc679429",
+        "evidence": "family AGENTS.md blocks and Debian registers",
+        "finding": "none",
+        "id": "fixture-notation",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:f6a96fef35f758d382ab96ec68cc6f5257b289ff95d311693a48c33ae5e59117",
+        "evidence": "docs/family-projects.json and Debian registers",
+        "finding": "none",
+        "id": "roster",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:f7d9536b42c416b6029bd1ef013b045f0a037ee6ddbb4bc163a188d89516ad27",
+        "evidence": "probes/sweep.json",
+        "finding": "none",
+        "id": "sweep",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:a8d0f1c31a3f9f88381cd85e090344936b66774dd8249262afb3b7d1b8fbbeb8",
+        "evidence": "popit-shell/toast.py and live listener table",
+        "finding": "bare-http-surface",
+        "id": "transport",
+        "state": "refused"
+      },
+      {
+        "digest": "blake3:52d3ae238f4bf7b6ae29830cde653739e6f75d82761651438cdf5905560ac8a6",
+        "evidence": "popit-shell/runlogs/voice/receipts.jsonl and signing code",
+        "finding": "signature-absent",
+        "id": "signatures",
+        "state": "refused"
+      },
+      {
+        "digest": "blake3:c8b7a4add69a827e798809149f991da811a8649b99c34e0ffeb7d8473b15b131",
+        "evidence": "six-item evidence table",
+        "finding": "none",
+        "id": "report-completeness",
+        "state": "held"
+      }
+    ],
+    "projects": [
+      {
+        "digest": "blake3:84bf57f137e6cf4216a892f943f8315282d9479b62ad3ba2b43ece7ae049fdf2",
+        "evidence": "F:/agent_god_build/AGENTS.md",
+        "finding": "none",
+        "project": "agent_god_build",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:87abc8d5f07853746a87fb0c0cf883fdf3e045084ea2a20b11fae8b89658e1b5",
+        "evidence": "F:/civ_target/AGENTS.md",
+        "finding": "none",
+        "project": "civ_target",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:857338268be1d8af87488ab4e651f59ef5d49a6ea53aa10a9f48ddb2efefa431",
+        "evidence": "F:/Documents/ala-system/AGENTS.md",
+        "finding": "none",
+        "project": "ala-system",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:ae54aaef851b8108b74e4fcb1097a5ccef08c8c1495cd2fa1e88a9db2f1c2c5b",
+        "evidence": "F:/Documents/alacripose-landing/AGENTS.md",
+        "finding": "none",
+        "project": "alacripose-landing",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:79f41f4de357d2f50bfbd097674de77b309c7c94057e0415841b346400509844",
+        "evidence": "F:/Documents/AWA3D/AGENTS.md",
+        "finding": "none",
+        "project": "AWA3D",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:e6ac0784e11499fc247f483095cda9e65dc56d8c217d11cafa2dd821c2f6edf9",
+        "evidence": "F:/Documents/brass-meridian/AGENTS.md",
+        "finding": "none",
+        "project": "brass-meridian",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:89915cd8017e5a6ce261ec507844e4ed2587920d70b52a0a75ba3c2af231d913",
+        "evidence": "F:/Documents/bspt/AGENTS.md",
+        "finding": "none",
+        "project": "bspt",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:00e4d6131a2067be681416295135fb64b95585d27541c194229889f1a9f8c705",
+        "evidence": "F:/Documents/civilian-restore/AGENTS.md",
+        "finding": "none",
+        "project": "civilian-restore",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:b8145b357f6a8ba935c6a471538d04d3eac56e2a9300afd34b2107cae07e57f1",
+        "evidence": "F:/Documents/deadlock-classic/AGENTS.md",
+        "finding": "none",
+        "project": "deadlock-classic",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:1207be6a22fa99420bcc9d7a30c344a3b9bb9d97b7ffa73ce9ffb729613b747f",
+        "evidence": "F:/Documents/income-engine/AGENTS.md",
+        "finding": "none",
+        "project": "income-engine",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:2b7d6da835768f0f47ddf528edbaf4d0887d45fb0ab01569a4af3b6b29dece95",
+        "evidence": "F:/Documents/laya-cua-agent/AGENTS.md",
+        "finding": "none",
+        "project": "laya-cua-agent",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:8320cc80dceae3adbdf4b1096a41ec6046603f5758843d08e1dd7d2d329acf5b",
+        "evidence": "F:/Documents/mako-ios6/AGENTS.md",
+        "finding": "none",
+        "project": "mako-ios6",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:f354a881ee34e85fd33532170edaec18d6d014cd827ce773e4178d4dd0e51860",
+        "evidence": "F:/Documents/mc3-client13/AGENTS.md",
+        "finding": "none",
+        "project": "mc3-client13",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:99be8ce37f4bad8a5efa5d87bd4213107598a3218ac325b6e301add6d2331f0d",
+        "evidence": "F:/Documents/minidoc/AGENTS.md",
+        "finding": "none",
+        "project": "minidoc",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:fab02745db6fbbf2f9f68ab3751dc03341b6a62704f1f1fcd9b530cb8c958bb6",
+        "evidence": "F:/Documents/popit-blender/AGENTS.md",
+        "finding": "none",
+        "project": "popit-blender",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:dbef0e99c5f7e8f8c5723b81aa649df60afc5d4c440408f6be384f0a749c0e6c",
+        "evidence": "F:/Documents/popit-shell/AGENTS.md",
+        "finding": "none",
+        "project": "popit-shell",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:a62f06544aabf1bf6fac1267c1f7fcfe11683b1ba3cd0de8d478d61c5d800de8",
+        "evidence": "F:/Documents/portal-shell/AGENTS.md",
+        "finding": "none",
+        "project": "portal-shell",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:02e5e75ee7c6436b7c75584dc8e96075ef784bb09a3146582d3726c1f97a5f7e",
+        "evidence": "F:/Documents/stripe/AGENTS.md",
+        "finding": "none",
+        "project": "stripe",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:f07a7c62ed88b126e50b68eef329511f843c911c9dda3a83bbd0228e858942b4",
+        "evidence": "F:/Documents/wayfinder-hand/AGENTS.md",
+        "finding": "none",
+        "project": "wayfinder-hand",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:ac3b97c83339d11f9395bcb66a02fca50400f2584412221764a3430f6713360f",
+        "evidence": "F:/Downloaded Files/Reduced CSDK 10/AGENTS.md",
+        "finding": "none",
+        "project": "Reduced_CSDK_10_F",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:65d15ebce4b0da35ca218430b206d95e5ec24f672017c2714a1ff540a1a05c6b",
+        "evidence": "F:/goose-work/AGENTS.md",
+        "finding": "none",
+        "project": "goose-work",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:b107d8111173c0b2e8a33f42629c176fd50383c0f295c0eb90c297793b281f28",
+        "evidence": "F:/gpui-probe/AGENTS.md",
+        "finding": "none",
+        "project": "gpui-probe",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:c5329c1a50eb1a1c3f6a2f1622b568fad5c5de56f014329ed64d3ae2671df021",
+        "evidence": "F:/mods/AGENTS.md",
+        "finding": "none",
+        "project": "mods",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:7b35537ae06d3243e750d95219876339cf948c7305535715a3adec94327bacab",
+        "evidence": "F:/planet-shploingus/AGENTS.md",
+        "finding": "none",
+        "project": "planet-shploingus",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:45d9238becad477be8812903da2f8e988cf738c53b0deacc97545d3cb59fdb3f",
+        "evidence": "F:/shploingus/AGENTS.md",
+        "finding": "none",
+        "project": "shploingus",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:36500f2af47bd8b4d66ac64d176f7b81e09deec25b3d24fae4ec84d0e5c2df46",
+        "evidence": "F:/shploingus-game/AGENTS.md",
+        "finding": "none",
+        "project": "shploingus-game",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:f50f4b605fbd4c721c96c246ea673152e5111207d0860995a15d2252479087e7",
+        "evidence": "F:/shploingus-mod-sources/AGENTS.md",
+        "finding": "none",
+        "project": "shploingus-mod-sources",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:93daa4d101d7326a8667935861df5864b4fa9100aab91499adcc396a6b6624ac",
+        "evidence": "C:/Users/ala/Documents/agent_god_files/AGENTS.md",
+        "finding": "none",
+        "project": "agent_god_files",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:f09ea8780582aaeafc80c9e0eafebd7dd743c81993734ff893d3d70854adf796",
+        "evidence": "C:/Users/ala/Documents/ala_civ_bots_prototype/AGENTS.md",
+        "finding": "none",
+        "project": "ala_civ_bots_prototype",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:e2cf6435ba242342cc444ca54f8b4eb8e9a95e3315dc4039b15b79d1b07cd085",
+        "evidence": "C:/Users/ala/Documents/ala_package_designer/AGENTS.md",
+        "finding": "none",
+        "project": "ala_package_designer",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:3689f482fde45d9670dec05551ae63487fc4bf48fd1c33882e9db3fcea2e3ddd",
+        "evidence": "C:/Users/ala/Documents/db-mc-indev/AGENTS.md",
+        "finding": "none",
+        "project": "db-mc-indev",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:3dede045e3bb28ae7444c42aeebbf3ad703e127047737e598b2270dbcd054417",
+        "evidence": "C:/Users/ala/Documents/deadlock-model-forge/AGENTS.md",
+        "finding": "none",
+        "project": "deadlock-model-forge",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:c923ecdca5c0bdb90757edd59965229dea4fbfbf539c7ebf3b4cf6c9a0eb64eb",
+        "evidence": "C:/Users/ala/Documents/dl-enclave/AGENTS.md",
+        "finding": "none",
+        "project": "dl-enclave",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:de9acf957ba702c035ccf0902884432504b298491656a87ac160e5a44674a700",
+        "evidence": "C:/Users/ala/Documents/one-lane/AGENTS.md",
+        "finding": "none",
+        "project": "one-lane",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:8b0c115de3e0266d69e19de16f89df32e572d97da74cf6cdc50a82e87dac898a",
+        "evidence": "C:/Users/ala/Documents/openlock/AGENTS.md",
+        "finding": "none",
+        "project": "openlock",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:f64a7164c67fb9fa2aacad2967eff11c61038d10546a0aec2e6ce82877f29d86",
+        "evidence": "C:/Users/ala/Documents/openlock_modern/AGENTS.md",
+        "finding": "none",
+        "project": "openlock_modern",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:642a0d35d47787dff0c748c18c2b3dd4ed458392d7b29f561b1b20bcc924087f",
+        "evidence": "C:/Users/ala/Documents/portal_shell/AGENTS.md",
+        "finding": "none",
+        "project": "portal_shell",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:1f074390ef6a8247fb14e33d6c0157d20f38d013baba4481bafc2766cbc63ba2",
+        "evidence": "C:/Users/ala/Documents/secure-shell/AGENTS.md",
+        "finding": "none",
+        "project": "secure-shell",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:db9b0536d92ad205721229aef13dad3631aa366ad8a32af23ed0e031976c2e53",
+        "evidence": "C:/Users/ala/Documents/secure_shell_v2/AGENTS.md",
+        "finding": "none",
+        "project": "secure_shell_v2",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:c55193f21bef6f4cce551f5a7f13b948d15f09b2cf37cdf3c3e0e7301a75ab2d",
+        "evidence": "C:/Users/ala/Documents/shploingus-clean/AGENTS.md",
+        "finding": "none",
+        "project": "shploingus-clean",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:3b4b41170349bd257de34c9b4c52329bb096b768a64bc4cc09be7d27ea04e6f7",
+        "evidence": "C:/Users/ala/Documents/soul-lens/AGENTS.md",
+        "finding": "none",
+        "project": "soul-lens",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:bbca6ef5692fb86d80fd502b2df6e9e13de2f79597967f3b5609d64b85e9e5e6",
+        "evidence": "C:/Users/ala/Documents/testport1/AGENTS.md",
+        "finding": "none",
+        "project": "testport1",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:ba0947298114475bcddffc83a2cbdfd068315991cce13ffd5fdbf10811f6e1fb",
+        "evidence": "C:/Users/ala/Downloads/AWSO_BSPT-main/AGENTS.md",
+        "finding": "none",
+        "project": "AWSO_BSPT-main",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:ea944d80c85e16ab1c224df32fe9ab905daa14b496167ab5cd4d60ab5a66bafe",
+        "evidence": "C:/Users/ala/Downloads/Reduced_CSDK_13/AGENTS.md",
+        "finding": "none",
+        "project": "Reduced_CSDK_13",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:e37e8fac2e6c183b6c353540ffda2c6fdb26b2a31038b31e38f4f3ff0e2f0d0f",
+        "evidence": "D:/Users/alacrity/Documents/citadel_compiler/AGENTS.md",
+        "finding": "none",
+        "project": "citadel_compiler",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:2af1e90778b7cb35bf12e63f6f2a1cd3beaf497a2adac1d19f7d785928ecb12f",
+        "evidence": "D:/Users/alacrity/Documents/Documents/deadlockpreview/Project8Staging/AGENTS.md",
+        "finding": "none",
+        "project": "Project8_Staging",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:69caae024dd8031fd9cc43ed3feecaf054c61e46ad748a9100a2146d9fb339c6",
+        "evidence": "D:/Users/alacrity/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10/AGENTS.md",
+        "finding": "none",
+        "project": "Reduced_CSDK_10_Staging",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:d588b6f19d090f98a0655d21eea9d073ddfe6791760c6f05de5efd500586d221",
+        "evidence": "D:/Users/alacrity/Documents/open_deadlock_core/AGENTS.md",
+        "finding": "none",
+        "project": "open_deadlock_core_10_D",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:df022d314f5aabec872f06e97a01bd6ad043c24a522056c03e83079cb691102a",
+        "evidence": "D:/Users/alacrity/Documents/open_deadlock_core11/AGENTS.md",
+        "finding": "none",
+        "project": "open_deadlock_core_11_D",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:268efbc60bb9800017cff7c43e0a5b7734e4eade08aa6a7850c0a1726c653b0f",
+        "evidence": "D:/Users/alacrity/Documents/Reduced CSDK 10/AGENTS.md",
+        "finding": "none",
+        "project": "Reduced_CSDK_10_D",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:2caf8d736041cce159fdcbaa2b6e208df28c0c5a7ae4fcc8e613b50d135b622e",
+        "evidence": "D:/Users/alacrity/Documents/Reduced_CSDK_12/AGENTS.md",
+        "finding": "none",
+        "project": "Reduced_CSDK_12_D",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:6cbbdc641ac394e45d6fb8c692f856aa9bce7282e41c4f11de44a876f415a108",
+        "evidence": "D:/Users/alacrity/Downloads/citadel_lua/AGENTS.md",
+        "finding": "none",
+        "project": "citadel_lua",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:97f8ff8803f36aefa705faa7a446364e01f2dcb3eb3a543905522ea66509430f",
+        "evidence": "D:/Users/alacrity/Downloads/Community SDK 11/AGENTS.md",
+        "finding": "none",
+        "project": "Community_SDK_11",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:48135fbdae40a891921d25db9a21e4d8dfc34bc3d40566def4fd7c6c671dfda2",
+        "evidence": "D:/Users/alacrity/Downloads/Deadlock Compiler Assistant Tool/AGENTS.md",
+        "finding": "none",
+        "project": "Deadlock_Compiler_Assistant",
+        "state": "held"
+      },
+      {
+        "digest": "blake3:8c12cbd0d423d0692251083aaef20ea8b5af18309891df59cb4c49d6c0884875",
+        "evidence": "D:/Users/alacrity/Downloads/Reduced_CSDK_12/AGENTS.md",
+        "finding": "none",
+        "project": "Reduced_CSDK_12_Downloads",
+        "state": "held"
+      }
+    ],
+    "schema": "civilian-restore.auditor/1",
+    "signatures": {
+      "code": [
+        {
+          "digest": "blake3:60ca6c926698cd38ba056b6e5730508064781dab4463cd7cad35d225c3ce841f",
+          "dual": false,
+          "path": "envelope.py"
+        },
+        {
+          "digest": "blake3:f2e93c7064012ec41a9ee2fb4feb73d1dccaf3660e9e00a44e627122569d7bbd",
+          "dual": false,
+          "path": "app_package.py"
+        },
+        {
+          "digest": "blake3:ed90c93745780313cc2f4dbda6f82b31833231c61acc67d5bbde5d7eda01e5cb",
+          "dual": false,
+          "path": "settings_package.py"
+        }
+      ],
+      "digest": "blake3:52d3ae238f4bf7b6ae29830cde653739e6f75d82761651438cdf5905560ac8a6",
+      "evidence": [
+        "F:\\Documents\\popit-shell\\runlogs\\voice\\receipts.jsonl"
+      ],
+      "finding": "signature-absent",
+      "legacy": 1350,
+      "rows": 1350,
+      "samples": [
+        {
+          "digest": "sha256:fcc8afdecb905b984579adb3",
+          "engine": "windows-sapi",
+          "finding": "signature-absent",
+          "id": "voice-0001",
+          "profile": "assistant"
+        },
+        {
+          "digest": "sha256:49fc09d92ce84abb6aefc809",
+          "engine": "windows-sapi",
+          "finding": "signature-absent",
+          "id": "voice-0002",
+          "profile": "assistant"
+        },
+        {
+          "digest": "sha256:dfb03d8ad16cd0994519d58f",
+          "engine": "windows-sapi",
+          "finding": "signature-absent",
+          "id": "voice-0003",
+          "profile": "cua-chat"
+        },
+        {
+          "digest": "sha256:074d02657a156241a99f38da",
+          "engine": "windows-sapi",
+          "finding": "signature-absent",
+          "id": "voice-0004",
+          "profile": "cua-chat"
+        },
+        {
+          "digest": "sha256:948712a0b150e73eef2b09c8",
+          "engine": "windows-sapi",
+          "finding": "signature-absent",
+          "id": "voice-0005",
+          "profile": "civilian"
+        }
+      ],
+      "state": "refused",
+      "unsigned": 1350
+    },
+    "state": "refused",
+    "transport": {
+      "digest": "blake3:a8d0f1c31a3f9f88381cd85e090344936b66774dd8249262afb3b7d1b8fbbeb8",
+      "evidence": [
+        "popit-shell/toast.py",
+        "live-listener-table"
+      ],
+      "finding": "bare-http-surface",
+      "findings": [
+        {
+          "code": "loopback-http-surface",
+          "evidence": "live-listener",
+          "listen": "127.0.0.1:8777"
+        },
+        {
+          "code": "bare-http-surface",
+          "evidence": "live-listener",
+          "listen": "192.168.0.2:5209"
+        },
+        {
+          "code": "bare-http-surface",
+          "evidence": "live-listener",
+          "listen": "192.168.0.2:5208"
+        },
+        {
+          "code": "loopback-http-surface",
+          "evidence": "live-listener",
+          "listen": "127.0.0.1:5207"
+        },
+        {
+          "code": "bare-http-surface",
+          "evidence": "toast.py:2939",
+          "listen": "source-bind:None"
+        },
+        {
+          "code": "bare-http-surface",
+          "evidence": "toast.py:2945",
+          "listen": "source-bind:None"
+        }
+      ],
+      "rows": [
+        {
+          "address": "127.0.0.1",
+          "command": "\"C:\\Users\\ala\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe\" runlogs/driver/secure_loop.py --serve --port 8790 ",
+          "loopback": true,
+          "pid": 26376,
+          "port": 8790,
+          "source": "live-listener",
+          "tls": true
+        },
+        {
+          "address": "127.0.0.1",
+          "command": "C:\\Users\\ala\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe -m http.server 8777 --bind 127.0.0.1",
+          "loopback": true,
+          "pid": 25996,
+          "port": 8777,
+          "source": "live-listener",
+          "tls": false
+        },
+        {
+          "address": "127.0.0.1",
+          "command": "pythonw  \"F:\\Documents\\popit-shell\\toast.py\"",
+          "loopback": true,
+          "pid": 22564,
+          "port": 5222,
+          "source": "live-listener",
+          "tls": true
+        },
+        {
+          "address": "127.0.0.1",
+          "command": "pythonw  \"F:\\Documents\\popit-shell\\toast.py\"",
+          "loopback": true,
+          "pid": 22564,
+          "port": 5211,
+          "source": "live-listener",
+          "tls": true
+        },
+        {
+          "address": "192.168.0.2",
+          "command": "pythonw  \"F:\\Documents\\popit-shell\\toast.py\"",
+          "loopback": false,
+          "pid": 22564,
+          "port": 5210,
+          "source": "live-listener",
+          "tls": true
+        },
+        {
+          "address": "192.168.0.2",
+          "command": "pythonw  \"F:\\Documents\\popit-shell\\toast.py\"",
+          "loopback": false,
+          "pid": 22564,
+          "port": 5209,
+          "source": "live-listener",
+          "tls": false
+        },
+        {
+          "address": "192.168.0.2",
+          "command": "pythonw  \"F:\\Documents\\popit-shell\\toast.py\"",
+          "loopback": false,
+          "pid": 22564,
+          "port": 5208,
+          "source": "live-listener",
+          "tls": false
+        },
+        {
+          "address": "127.0.0.1",
+          "command": "pythonw  \"F:\\Documents\\popit-shell\\toast.py\"",
+          "loopback": true,
+          "pid": 22564,
+          "port": 5207,
+          "source": "live-listener",
+          "tls": false
+        }
+      ],
+      "source": [
+        {
+          "address": "source-bind",
+          "command": "toast, args.archive_port, bind=lan_bind, archive=True",
+          "loopback": false,
+          "pid": 0,
+          "port": null,
+          "source": "toast.py:2939",
+          "tls": false
+        },
+        {
+          "address": "source-bind",
+          "command": "toast, args.lan_port, bind=lan_bind",
+          "loopback": false,
+          "pid": 0,
+          "port": null,
+          "source": "toast.py:2945",
+          "tls": false
+        }
+      ],
+      "state": "refused"
+    }
+  },
+  "auditor_missing": [],
+  "debian_errors": {},
+  "debian_failed": [],
+  "debian_missing": [],
+  "debian_projects": 3,
+  "debian_route": "carried",
+  "debian_stale": [],
+  "digest": "blake3:a5bfccd60184bd12bfe4a6bd0804bc73c35a27e0ede53a265f702bca4e37ba1a",
+  "effort_caveats": [],
+  "fixture_header_digest": "blake3:85fea3aaf77c4b3c45b338bbec90e6e6ee04014360a70a9c25687059cc679429",
+  "fixture_header_missing": [],
+  "fixture_header_stale": [],
+  "fixture_missing": [],
+  "heredoc_files": [],
+  "liveness_misreports": [],
+  "missing": [],
+  "registers_missing": [],
+  "stale": [],
+  "star_census_absent": [],
+  "state": "refused",
+  "work_surface_missing": [],
+  "wsl_missing": []
+}

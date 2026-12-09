@@ -1,0 +1,14 @@
+[
+  {
+    "call_id": "desk-fsread-0001",
+    "tool": "fs.read",
+    "task": {"path": "/srv/popit-shell/posix_port.py", "max_bytes": 400},
+    "why": "does fs.read reach the host's filesystem or simulates"
+  },
+  {
+    "call_id": "desk-screen-0001",
+    "tool": "screen.capture",
+    "task": {},
+    "why": "does screen.capture reach the host's :0 display"
+  }
+]

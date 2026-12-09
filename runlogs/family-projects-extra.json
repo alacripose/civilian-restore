@@ -1,0 +1,411 @@
+{
+  "at": "2026-11-29T01:22:31+00:00",
+  "count": 6,
+  "projects": [
+    {
+      "code": {
+        "by_language": {
+          "rs": 1
+        },
+        "top": [
+          [
+            "rs",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:22:05+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "gpui-probe",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "F:/gpui-probe",
+      "signing": {
+        "files_read": 3,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "cpp": 1,
+          "rs": 91,
+          "sh": 1
+        },
+        "top": [
+          [
+            "rs",
+            91
+          ],
+          [
+            "cpp",
+            1
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 93
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 4545,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:22:05+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "115fdf743b2458fcee7bdad10062f62d2dcc2ebc",
+        "remote": null
+      },
+      "name": "planet-shploingus",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "F:/planet-shploingus",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 4,
+          "sha256": 8
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "ps1": 2,
+          "py": 51,
+          "rs": 258
+        },
+        "top": [
+          [
+            "rs",
+            258
+          ],
+          [
+            "py",
+            51
+          ],
+          [
+            "ps1",
+            2
+          ]
+        ],
+        "total": 311
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 3536,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:22:06+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "1f47a7adc01b4a74761103f144e5f5442d096527",
+        "remote": null
+      },
+      "name": "shploingus",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 4,
+        "examples": [
+          "docs/design_reference/docs/design/audits/target-slice-0/probe.txt",
+          "docs/design_reference/prototypes/cap001-projection/probe.py",
+          "docs/design_reference/tools/icons/_probe_lens.py",
+          "docs/original_reference/assets/reference/galaxy-s4-icon-pack/DebugProbesKt.bin"
+        ]
+      },
+      "root": "F:/shploingus",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 2,
+          "sha256": 29
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "mjs": 5,
+          "py": 16,
+          "rs": 84,
+          "sh": 1
+        },
+        "top": [
+          [
+            "rs",
+            84
+          ],
+          [
+            "py",
+            16
+          ],
+          [
+            "mjs",
+            5
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 106
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 3517,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:22:06+00:00",
+      "git": {
+        "branch": "shploingus",
+        "dirty": true,
+        "head": "c5f78d6dfa6973719c5baa1405bf020724f8d74bf8c1d9ed02b01c1c3ae4628f",
+        "remote": null
+      },
+      "name": "shploingus-game",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "references/ala-landing/tools/a11y_probe.mjs",
+          "references/ala-landing/tools/npr_probe.mjs",
+          "references/ala-landing/tools/probe.mjs"
+        ]
+      },
+      "root": "F:/shploingus-game",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "sha-256": 10,
+          "sha256": 35
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "cpp": 373,
+          "h": 244,
+          "js": 3,
+          "py": 378,
+          "sh": 28,
+          "ts": 50
+        },
+        "top": [
+          [
+            "py",
+            378
+          ],
+          [
+            "cpp",
+            373
+          ],
+          [
+            "h",
+            244
+          ],
+          [
+            "ts",
+            50
+          ],
+          [
+            "sh",
+            28
+          ],
+          [
+            "js",
+            3
+          ]
+        ],
+        "total": 1079
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 2396,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:22:17+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": null,
+        "head": "296b59d2f73c8f04a805df29c2fa97655adace78",
+        "remote": "https://github.com/Niko1221/Strata.git"
+      },
+      "name": "Strata",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "CMakeLists.txt"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 13,
+        "examples": [
+          "bench/gfx906_qsa_query_swizzle_probe.cpp",
+          "bench/results/2026-10-03-windows-groups/PROBE.md",
+          "bench/results/2026-10-03-windows-groups/probe-results.json",
+          "bench/results/2026-10-03-windows-groups/windows_processor_groups_affinity_probe.py",
+          "bench/results/2026-10-04-community-2x-rtx3060/raw/pcie-probe.json",
+          "bench/results/2026-10-06-community-rtx4090-toolcall-hotfix/probe_parser_corpus.py",
+          "bench/results/2026-10-06-community-rtx4090-toolcall-hotfix/probe_restart_waiters.py",
+          "bench/results/2026-10-06-community-rtx4090-toolcall-hotfix/probe_toolcall.py"
+        ]
+      },
+      "remote": "https://github.com/Niko1221/Strata.git",
+      "root": "F:/Strata",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 1,
+          "sha256": 1
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "c": 1,
+          "go": 1,
+          "js": 1,
+          "rs": 107,
+          "sql": 2,
+          "ts": 2
+        },
+        "top": [
+          [
+            "rs",
+            107
+          ],
+          [
+            "sql",
+            2
+          ],
+          [
+            "ts",
+            2
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "go",
+            1
+          ],
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 114
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:22:31+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": null,
+        "head": "59a5c4a93bfcb11e501d81a06cd4492c01f1f890",
+        "remote": "https://github.com/Helms-AI/structurizr-rs.git"
+      },
+      "name": "structurizr-rs",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/Helms-AI/structurizr-rs.git",
+      "root": "F:/structurizr-rs",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      }
+    }
+  ],
+  "roots": [
+    "F:/gpui-probe",
+    "F:/planet-shploingus",
+    "F:/shploingus",
+    "F:/shploingus-game",
+    "F:/structurizr-rs",
+    "F:/Strata",
+    "<home>/Bonsai-demo",
+    "<home>/Desktop"
+  ],
+  "schema": "civilian-restore.family-project-audit/1"
+}

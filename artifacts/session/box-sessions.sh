@@ -1,0 +1,1 @@
+ls /srv/deadlock-classic/session/sessions 2>/dev/null | head; echo ---; python3 -c "import json,glob;[print(f, (json.load(open(f)).get("engine") or {}).get("game_tunnel"), "id=",json.load(open(f)).get("session_id")) for f in glob.glob("/srv/deadlock-classic/session/sessions/*.json")]"

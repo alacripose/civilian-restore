@@ -1,0 +1,539 @@
+{
+  "app": "Freebuff Desktop, signed in, on the Debian machine's DISPLAY=:0",
+  "at": "2026-11-30T08:47:24+00:00",
+  "capabilities": {
+    "input.pointer.button": "optional integer 1..3, left/right click",
+    "input.wheel": "declared in the driver registry and live (patched by patch_driver_registry.py, driver restarted, /v1/tools lists it)",
+    "verified_by": "handoff-focus-1, handoff-capture-1, handoff-capture-2, handoff-window-list"
+  },
+  "captures": {
+    "handoff-01.png": {
+      "bytes": 311688,
+      "digest": "blake3:cdcc9b56c3a6694dff9126a571fa90724bd95d88dc94c61f7e654d7b92201d17",
+      "path": "artifacts/renders/handoff-01.png"
+    },
+    "handoff-02.png": {
+      "bytes": 308778,
+      "digest": "blake3:eab7be2820d67739f65425fe6689dcdba3315e122e6fe947569fdeec85c41aae",
+      "path": "artifacts/renders/handoff-02.png"
+    },
+    "handoff-03.png": {
+      "bytes": 336985,
+      "digest": "blake3:f8672325ad3b2cf9f21c9fc9021f69d5123ba6eaac466026794a6e3b0d4a1ebe",
+      "path": "artifacts/renders/handoff-03.png"
+    },
+    "handoff-viewer.png": {
+      "bytes": 324312,
+      "digest": "blake3:04931bb216e2b1d666c4864232efe4d2798aafcdeee1178996bf769711c14671",
+      "path": "artifacts/renders/handoff-viewer.png"
+    },
+    "inv-00.png": {
+      "bytes": 332322,
+      "digest": "blake3:d41180213b4f2c441fcc12e0d9efd8370f33dd2074b8014d6647a071a8649d1c",
+      "path": "artifacts/renders/inv-00.png"
+    },
+    "inv-01.png": {
+      "bytes": 334213,
+      "digest": "blake3:38d7ffef7891a99932976d6a95a9f1fff3be57f4dfa94cfc73bae7bf9aa13beb",
+      "path": "artifacts/renders/inv-01.png"
+    },
+    "inv-02.png": {
+      "bytes": 329303,
+      "digest": "blake3:ca82faa2daa06a1fc36a7d94f10c62783620b2ac24c53223cd4d25a93676c299",
+      "path": "artifacts/renders/inv-02.png"
+    },
+    "inv-04.png": {
+      "bytes": 329705,
+      "digest": "blake3:f520289cd6d6fb05c112e5ef6edb259cadbc147a9307b33b610ebf9983a59fd7",
+      "path": "artifacts/renders/inv-04.png"
+    },
+    "inv-05.png": {
+      "bytes": 304915,
+      "digest": "blake3:b699f000cd7d04e6a475b1b53bf42413c424307e9cf7c474b98ac3c43c5c5398",
+      "path": "artifacts/renders/inv-05.png"
+    },
+    "inv-06.png": {
+      "bytes": 323902,
+      "digest": "blake3:1228fa57fd0d7afaff88369eb8965279e9c93d7e57153c5cc3147de46db9635c",
+      "path": "artifacts/renders/inv-06.png"
+    },
+    "inv-07-after.png": {
+      "bytes": 333613,
+      "digest": "blake3:5b0d8ab80b39684d821980316ab0e0e8faecc8ba94917e273ef5524365148a71",
+      "path": "artifacts/renders/inv-07-after.png"
+    },
+    "inv-07-before.png": {
+      "bytes": 331581,
+      "digest": "blake3:eef16dfb70f6004dfd4088b4dadb7a6a1e9720214cea639aa2d683d4ed2b0a24",
+      "path": "artifacts/renders/inv-07-before.png"
+    },
+    "inv-08.png": {
+      "bytes": 333357,
+      "digest": "blake3:71daa2732b15699c1ce279beb4113a2f65dd3f1b197ac660f1fe8cec85536303",
+      "path": "artifacts/renders/inv-08.png"
+    },
+    "inv-09.png": {
+      "bytes": 304804,
+      "digest": "blake3:26c79e1be4eb5c6ed8e939ad502a842a2d4400f7d75b93fa926a3e03033704a3",
+      "path": "artifacts/renders/inv-09.png"
+    },
+    "inv-10.png": {
+      "bytes": 368406,
+      "digest": "blake3:889f6cccb10995ae96af6df111fcb18e462deae2bbe83311076d0ad2d70a0fdd",
+      "path": "artifacts/renders/inv-10.png"
+    },
+    "inv-11.png": {
+      "bytes": 330749,
+      "digest": "blake3:623532c400b19eacfc2ebbbb2fc9fd5093769a67ee49af4248c85a43abc98347",
+      "path": "artifacts/renders/inv-11.png"
+    },
+    "inv-12.png": {
+      "bytes": 306577,
+      "digest": "blake3:ceed2d5f9e377c5626f6c11e6b87c908ae6fd041ebb42ccc99c3d980e3da762a",
+      "path": "artifacts/renders/inv-12.png"
+    },
+    "inv-13.png": {
+      "bytes": 345931,
+      "digest": "blake3:e40ae100f84879dd865e3308996fc93eff3491c29438c7c81e8601837be54f64",
+      "path": "artifacts/renders/inv-13.png"
+    },
+    "inv-14.png": {
+      "bytes": 327041,
+      "digest": "blake3:daa420501506880655d94a6e1d82e0135350a5105c749139160ded68f97af7e9",
+      "path": "artifacts/renders/inv-14.png"
+    },
+    "inv-15.png": {
+      "bytes": 20844,
+      "digest": "blake3:c3707446a939bfaa65b1448ac44476bc7878af24631966799fd0997fc10ed9a9",
+      "path": "artifacts/renders/inv-15.png"
+    },
+    "inv-16.png": {
+      "bytes": 20845,
+      "digest": "blake3:9c3253bec25a745b908c85d95f9fb865f3e0e98215fb22433208719694a7bed2",
+      "path": "artifacts/renders/inv-16.png"
+    },
+    "walk-01.png": {
+      "bytes": 346770,
+      "digest": "blake3:cfe6055d943bdabb63c04b30b3de91ba405b025c90adfad1b6dc3ee75cc2a45f",
+      "path": "artifacts/renders/walk-01.png"
+    },
+    "walk-02.png": {
+      "bytes": 366822,
+      "digest": "blake3:73b7e79dd35116a9958578d6811db78078cfac3f5c20a4a9584b475a5a828b7b",
+      "path": "artifacts/renders/walk-02.png"
+    },
+    "walk-03.png": {
+      "bytes": 376808,
+      "digest": "blake3:83eb83934be509591b3f3b557ec674be4638d8d5b23359449e122c490f8d6f70",
+      "path": "artifacts/renders/walk-03.png"
+    },
+    "walk-04.png": {
+      "bytes": 374674,
+      "digest": "blake3:159bc7eff4c3e433c4e751743b5254e4bf3de65623d8d7966de4714fa8965748",
+      "path": "artifacts/renders/walk-04.png"
+    },
+    "walk-05.png": {
+      "bytes": 367201,
+      "digest": "blake3:1205adda226b6678d7dbade70c9f4e56d554df457f887a1874db955f8c79c99c",
+      "path": "artifacts/renders/walk-05.png"
+    },
+    "walk-06.png": {
+      "bytes": 376714,
+      "digest": "blake3:71ba51aee167507e776fa6002c071bc4607ed4a63fbd2cae2e6a74fa08245b09",
+      "path": "artifacts/renders/walk-06.png"
+    },
+    "walk-07.png": {
+      "bytes": 377960,
+      "digest": "blake3:c8286a8fad9c77158cb19c2ff69f51500797c00c33397cc10f583ec97f9c8ff9",
+      "path": "artifacts/renders/walk-07.png"
+    },
+    "walk-08.png": {
+      "bytes": 366785,
+      "digest": "blake3:48d8ed2946a17de87a4b67bced6cc6420fad59fe2711502a79c8a6a97a9aaf48",
+      "path": "artifacts/renders/walk-08.png"
+    },
+    "walk-09.png": {
+      "bytes": 376619,
+      "digest": "blake3:94522ea81ba635070116d6cdd654230a81310ab0a1736368e50cbba8aee45252",
+      "path": "artifacts/renders/walk-09.png"
+    },
+    "walk-10.png": {
+      "bytes": 372973,
+      "digest": "blake3:2e3dd710d550b37d7a1c3daa410ad7c4fd57abde7d6a3167fb8777148eeb4f4a",
+      "path": "artifacts/renders/walk-10.png"
+    },
+    "walk-11.png": {
+      "bytes": 385060,
+      "digest": "blake3:4a35baa06adcb766d1ce2fe796ff792315bc44e889f6103df2cb2d9d27feff15",
+      "path": "artifacts/renders/walk-11.png"
+    },
+    "walk-12.png": {
+      "bytes": 374571,
+      "digest": "blake3:8c73a4f6fccea05494952b494520ab7822f152f9925a2e3ae71a8772a166b878",
+      "path": "artifacts/renders/walk-12.png"
+    },
+    "walk-13.png": {
+      "bytes": 381581,
+      "digest": "blake3:c18ffa0f6520bdb29af8f2ce3c9a7076c8c1f4b1ad929e39cfd0aa62211bd157",
+      "path": "artifacts/renders/walk-13.png"
+    },
+    "walk-14.png": {
+      "bytes": 21153,
+      "digest": "blake3:4e2ba11acf167190781e088aa37ca9c067462c50f568db2642d6fa0e54b1b7b1",
+      "path": "artifacts/renders/walk-14.png"
+    },
+    "walk-15.png": {
+      "bytes": 21108,
+      "digest": "blake3:5549e2480bfa660326fa48f1287e03da79cb9452ec5d595ed4b498a326d95ef0",
+      "path": "artifacts/renders/walk-15.png"
+    },
+    "walk-16.png": {
+      "bytes": 340109,
+      "digest": "blake3:c466f967e914f67528d1f9e8118124c61d8ebbdfcffb5029dcba40926dc9190a",
+      "path": "artifacts/renders/walk-16.png"
+    },
+    "walk-17.png": {
+      "bytes": 252746,
+      "digest": "blake3:121f23ae3c20eac7425c3c29d77a0629a5535f44546d38262847760889a9da87",
+      "path": "artifacts/renders/walk-17.png"
+    },
+    "walk-18.png": {
+      "bytes": 21092,
+      "digest": "blake3:2792ce4058706e69ecddd034f8eb471f0ca6ff193184d8032997e14b2939717f",
+      "path": "artifacts/renders/walk-18.png"
+    },
+    "walk-19.png": {
+      "bytes": 294662,
+      "digest": "blake3:a17b64c6a5b9d6908f7ad2fbe9c769f50b9059b3199f2b0c1e255c31be4e7313",
+      "path": "artifacts/renders/walk-19.png"
+    },
+    "walk-20.png": {
+      "bytes": 294089,
+      "digest": "blake3:acabf1941f789ebef56a5be3a4fc5298078e309fa2fa13d15822ef4ca5a3bec5",
+      "path": "artifacts/renders/walk-20.png"
+    }
+  },
+  "digest": "blake3:4c4896aec2b14c655476b06e99122aed309df96f9d8d5902840df7b1bc0b6746",
+  "driver": "POST /v1/tasks on 127.0.0.1:8765 -> call_body -> Policy.authorize -> host_display",
+  "focus": {
+    "note": "measured when the act ran; window ids belong to one app launch and change on every restart (later launches were 39845938, 39845954, 39845956), so a sender must resolve the window with window.list instead of reusing an id. The outer 39845891 window refuses (display-adapter-refused) because it does not take input",
+    "observed": {
+      "activated": "raise",
+      "active": "39845937",
+      "focus_is_target": true,
+      "focused": "39845937"
+    },
+    "resolved_by": "inv-focus-w39845937",
+    "window": "39845937"
+  },
+  "handoff": {
+    "digest": "blake3:2ee36a9292c871240bc9e7ce6c7ca6f145aa96ece381a972afd0d3fe36721436",
+    "message_digest": "blake3:632aa8b7792d2d9114175fc8b1a0d758d5fd688de23cafa98f9409e289edef2a",
+    "message_receipt": "popit-shell/artifacts/handoffs/2026-11-30-debian-freebuff-message.json",
+    "receipt": "popit-shell/artifacts/handoffs/2026-11-30-debian-freebuff.json",
+    "state": "refused",
+    "viewer": "127.0.0.1::5900 (cua-driver:0)"
+  },
+  "projects": [
+    {
+      "archive_hint": null,
+      "captures": [
+        "inv-01-capture",
+        "inv-04-capture",
+        "inv-06-capture",
+        "walk-08-capture"
+      ],
+      "empty_label": null,
+      "id": "f084a8c9-7d34-4ca0-a572-293e758e83af",
+      "key": "f084a8c97d34fca0",
+      "location": "cloud",
+      "name": "civilian-restore",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-08-capture",
+          "title": "Civilian Restore Popit-Shell Task"
+        },
+        {
+          "archive_after": "draft",
+          "archive_before": "draft",
+          "backed_by": "inv-06-capture",
+          "title": "New chat (draft, created by inv-06-openproj)"
+        }
+      ]
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "walk-10-capture",
+        "walk-12-capture",
+        "walk-13-capture"
+      ],
+      "empty_label": null,
+      "id": "868a08f4-5bc5-42db-aeb1-1a08511879e3",
+      "key": "868a08f45bc5b2db",
+      "location": "cloud",
+      "name": "popit-shell",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-12-capture",
+          "title": "Popit-shell Desk Ap\u2026 (truncated)"
+        }
+      ]
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "walk-12-capture"
+      ],
+      "empty_label": "No chats yet",
+      "id": "3328d7d1-f748-4747-af7b-47e6d2d8c555",
+      "key": "3328d7d1f748e747",
+      "location": "cloud",
+      "name": "openlock",
+      "observed": true,
+      "threads": []
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "walk-12-capture"
+      ],
+      "empty_label": "No chats yet",
+      "id": "b163194f-10a9-43ce-ae06-c5d152afe1ef",
+      "key": "b163194f10a983ce",
+      "location": "cloud",
+      "name": "shploingus-clean",
+      "observed": true,
+      "threads": []
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "inv-01-capture",
+        "walk-10-capture",
+        "walk-13-capture"
+      ],
+      "empty_label": null,
+      "id": "16d69031-619a-4ac3-a1e5-a9234842dadc",
+      "key": "16d69031619a8ac3",
+      "location": "cloud",
+      "name": "deadlock-model-forge",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-13-capture",
+          "title": "C Drive Space A\u2026 (truncated)"
+        },
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-13-capture",
+          "title": "Updating Deadlock\u2026 (truncated)"
+        },
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-13-capture",
+          "title": "Stray Command Wi\u2026 (truncated)"
+        },
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-13-capture",
+          "title": "Fresh Windows She\u2026 (truncated)"
+        },
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-13-capture",
+          "title": "Openlock Live Si\u2026 (truncated)"
+        },
+        {
+          "archive_after": "unobserved",
+          "archive_before": "unobserved",
+          "backed_by": "walk-13-capture",
+          "title": "(further rows behind the row's 'Show more')"
+        }
+      ]
+    },
+    {
+      "archive_hint": "row tooltip '1 chat, 1 archived' (walk-12-capture)",
+      "captures": [
+        "walk-01-capture",
+        "walk-07-capture",
+        "walk-11-capture",
+        "walk-12-capture"
+      ],
+      "empty_label": null,
+      "id": "5d885ddd-3d05-4697-a4d6-d18d1ca68b37",
+      "key": "5d885ddd3d050697",
+      "location": "cloud",
+      "name": "db-mc-indev",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-12-capture",
+          "title": "Goose Compiler Pr\u2026 (truncated)"
+        }
+      ]
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "walk-01-capture",
+        "walk-11-capture",
+        "walk-12-capture"
+      ],
+      "empty_label": null,
+      "id": "091cb334-a791-495f-a4ac-f815d971cd25",
+      "key": "091cb334a791095f",
+      "location": "cloud",
+      "name": "openlock_modern",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-01-capture",
+          "title": "Prototyping Game"
+        }
+      ]
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "walk-01-capture",
+        "walk-07-capture",
+        "walk-11-capture"
+      ],
+      "empty_label": null,
+      "id": "154a45ed-87de-43c2-aefc-bc81896a1daa",
+      "key": "154a45ed87ded3c2",
+      "location": "cloud",
+      "name": "secure_shell_v2",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-11-capture",
+          "title": "Secure Shell Next V\u2026 (truncated)"
+        }
+      ]
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "walk-01-capture",
+        "walk-11-capture"
+      ],
+      "empty_label": null,
+      "id": "b4dd0690-f0b4-4216-a736-e5a9865147d1",
+      "key": "b4dd0690f0b4b216",
+      "location": "cloud",
+      "name": "testport1",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-11-capture",
+          "title": "Read Doc File Not\u2026 (truncated)"
+        }
+      ]
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "walk-01-capture",
+        "walk-11-capture"
+      ],
+      "empty_label": null,
+      "id": "471e559b-4646-4a9a-a73c-2b464ef08720",
+      "key": "471e559b46465a9a",
+      "location": "cloud",
+      "name": "ala_civ_bots_prototype",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-11-capture",
+          "title": "V4 Architecture V9"
+        },
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-11-capture",
+          "title": "Minecraft 1.20.1 Ga\u2026 (truncated)"
+        }
+      ]
+    },
+    {
+      "archive_hint": null,
+      "captures": [
+        "inv-01-capture",
+        "walk-08-capture",
+        "walk-09-capture"
+      ],
+      "empty_label": null,
+      "id": "f51083d6-4b2f-4c86-b24b-b950a1da44dd",
+      "key": "f51083d6-4b2f-4c",
+      "location": "local",
+      "name": "Untitled",
+      "observed": true,
+      "threads": [
+        {
+          "archive_after": "active",
+          "archive_before": "active",
+          "backed_by": "walk-08-capture",
+          "title": "New chat"
+        }
+      ]
+    }
+  ],
+  "projects_observed": 11,
+  "projects_total": 11,
+  "reconciliation": {
+    "app_projects": 11,
+    "inventory_projects": 11,
+    "placeholder_rows": 1,
+    "thread_rows_total": 16,
+    "thread_rows_transcribed": 15,
+    "threads_with_archive_state": 15
+  },
+  "refusals": [
+    {
+      "code": "archived-rows-unreached",
+      "detail": "the project row tooltip for db-mc-indev reads '1 chat, 1 archived' (walk-12-capture), so archived rows exist, but no archived row was ever rendered: the thread context menu is reachable (walk-05-capture shows Pin, Rename, Mark unread, Fork chat, Side chat, Archive, Share for an active row) and no Unarchive item was shown because no archived row was open. Opening the per-project menu reloaded the app instead of rendering it (walk-14/walk-18 show the splash) while the thread was running its own turn"
+    },
+    {
+      "code": "show-more-unexpanded",
+      "detail": "deadlock-model-forge shows five rows plus a 'Show more' control; the rows behind it are not transcribed (walk-13-capture)"
+    },
+    {
+      "code": "thread-draft-created",
+      "detail": "inv-06-openproj (297,282) created a draft 'New chat' in civilian-restore; left in place because deleting it would be a guess at the UI, not an observation"
+    },
+    {
+      "code": "archive-state-partial",
+      "detail": "archive state is recorded only where a capture shows the row; every archived thread remains unobserved and no unarchive act was performed"
+    },
+    {
+      "code": "chat-mode-misread-withdrawn",
+      "detail": "an earlier version of this probe said the Debian app was signed out. That was withdrawn: the app was in Chat mode. Clicking Code (handoff-03-codemode) restored the Projects sidebar (handoff-03.png); the orchestrator's 401s are real but do not mean signed out"
+    }
+  ],
+  "schema": "civilian-restore.freebuff-project-inventory/1",
+  "state": "refused"
+}

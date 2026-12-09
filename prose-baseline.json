@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "all": 1564,
+    "doc-sentence": 432,
+    "em-dash": 94,
+    "phrase": 6,
+    "punctuation": 159,
+    "sentence-budget": 93,
+    "sentences": 123,
+    "structure": 370,
+    "ui-budget": 253,
+    "word": 34
+  },
+  "root": "F:\\Documents\\civilian-restore",
+  "schema": "popit.prose-baseline/1",
+  "visible": 1557
+}

@@ -1,0 +1,10 @@
+basicConstraints = critical, CA:FALSE
+keyUsage = critical, digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth, clientAuth
+subjectAltName = @alt
+
+[alt]
+DNS.1 = cua-driver
+DNS.2 = cua-driver.local
+IP.1 = 192.168.0.15
+IP.2 = 127.0.0.1

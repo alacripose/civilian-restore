@@ -1,0 +1,343 @@
+{
+  "at": "2026-11-29T21:45:55+00:00",
+  "classes": {
+    "audit-digests": {
+      "post": {
+        "block_digest": "blake3:cd351dee552f5ea1fc9ecf11546a4e6e65ff447ab5a7a718a7a9aea23e46800e",
+        "docs/FAMILY-PROJECT-AUDIT.md": "blake3:14ebff3d9621eb42b3a78583db2548f29335b334618b3b1adc3c4571d89b52a7",
+        "docs/family-projects.json": "blake3:283c37a30a04a2ab849ab0d33ca9850860438ecce9e9b5cc3b6a33c171f2c135",
+        "projects": 55
+      },
+      "pre": {
+        "block_digest": "blake3:cd351dee552f5ea1fc9ecf11546a4e6e65ff447ab5a7a718a7a9aea23e46800e",
+        "docs/FAMILY-PROJECT-AUDIT.md": "blake3:14ebff3d9621eb42b3a78583db2548f29335b334618b3b1adc3c4571d89b52a7",
+        "docs/family-projects.json": "blake3:283c37a30a04a2ab849ab0d33ca9850860438ecce9e9b5cc3b6a33c171f2c135",
+        "projects": 55
+      },
+      "refusal": null,
+      "shifted": false,
+      "state": "satisfied"
+    },
+    "axis-ticket": {
+      "acts": [],
+      "missing": [],
+      "refusal": "axis-ticket-absent:no-acts-recorded",
+      "state": "failed-by-name"
+    },
+    "civilian-restore-conventions": {
+      "conventions": "AGENTS.md + docs/EVIDENCE-AND-ACCEPTANCE.md",
+      "docs": [
+        "ARCHITECTURE.md",
+        "CURRENT-EVIDENCE.md",
+        "EVIDENCE-AND-ACCEPTANCE.md",
+        "FAMILY-CSDK-CHECKOUTS.md",
+        "FAMILY-FIXTURE-COVERAGE.md",
+        "FAMILY-PROJECT-AUDIT.md",
+        "GAME-LEARNING-AUDIT.md",
+        "GAME-LEARNING-MEASUREMENT.md",
+        "OWNER-RULINGS.md",
+        "PROJECT-OWNERSHIP.md",
+        "QUESTIONING-LINEAGE.md",
+        "RESTORE-0001-execution-receipt.md",
+        "RESTORE-0001-popit-shell-audit.md",
+        "RESTORE-SEQUENCE.md",
+        "audit-threads-reading.md",
+        "contradictions-and-supersessions.md",
+        "drive-coverage.md",
+        "first-vertical-slice-selection.md",
+        "issue-1-ingestion-receipt.md",
+        "production-path-map.md",
+        "proposed-tickets.md",
+        "source-and-owner-map.md"
+      ],
+      "kept_probes": [
+        "2026-11-29-deadlock-classic-scratch-session.md",
+        "2026-11-29-family-project-stage-receipts.md"
+      ],
+      "refusal": null,
+      "state": "satisfied",
+      "worktree": {
+        "branch": "master",
+        "dirty": true,
+        "head": null,
+        "state": "recorded"
+      }
+    },
+    "cua-receipt": {
+      "acts": [
+        {
+          "act": "engine.launch",
+          "receipt": null
+        },
+        {
+          "act": "tunnel.matchmaking.start",
+          "receipt": null
+        },
+        {
+          "act": "tunnel.game.start",
+          "receipt": null
+        },
+        {
+          "act": "relay.serve",
+          "receipt": null
+        },
+        {
+          "act": "manifest.sign",
+          "receipt": null
+        },
+        {
+          "act": "session.connect",
+          "receipt": null
+        }
+      ],
+      "missing": [
+        "engine.launch",
+        "tunnel.matchmaking.start",
+        "tunnel.game.start",
+        "relay.serve",
+        "manifest.sign",
+        "session.connect"
+      ],
+      "refusal": "cua-receipt-absent:engine.launch,tunnel.matchmaking.start,tunnel.game.start,relay.serve,manifest.sign,session.connect",
+      "state": "failed-by-name"
+    },
+    "engine": {
+      "measured_at": "2026-11-29T21:42:34Z",
+      "refusal": null,
+      "socket": "UNCONN 0 0 *:27115 *:*",
+      "state": "satisfied",
+      "transport": "deadlock-classic.udp-relay/1 udp-over-wss",
+      "tunnel_origin": "https://requires-committee-mem-consolidated.trycloudflare.com"
+    },
+    "family-registers": {
+      "post": {
+        "block_digest": "blake3:cd351dee552f5ea1fc9ecf11546a4e6e65ff447ab5a7a718a7a9aea23e46800e",
+        "docs/FAMILY-PROJECT-AUDIT.md": "blake3:14ebff3d9621eb42b3a78583db2548f29335b334618b3b1adc3c4571d89b52a7",
+        "docs/family-projects.json": "blake3:283c37a30a04a2ab849ab0d33ca9850860438ecce9e9b5cc3b6a33c171f2c135",
+        "projects": 55
+      },
+      "pre": {
+        "block_digest": "blake3:cd351dee552f5ea1fc9ecf11546a4e6e65ff447ab5a7a718a7a9aea23e46800e",
+        "docs/FAMILY-PROJECT-AUDIT.md": "blake3:14ebff3d9621eb42b3a78583db2548f29335b334618b3b1adc3c4571d89b52a7",
+        "docs/family-projects.json": "blake3:283c37a30a04a2ab849ab0d33ca9850860438ecce9e9b5cc3b6a33c171f2c135",
+        "projects": 55
+      },
+      "refusal": null,
+      "source": "docs/family-projects.json + docs/FAMILY-PROJECT-AUDIT.md",
+      "state": "satisfied"
+    },
+    "harness-collisions": {
+      "collisions": [
+        {
+          "code": "harness-folder-boundary",
+          "note": "sibling checkouts and the Debian host read directly; the folder line is non-authoritative"
+        },
+        {
+          "code": "harness-stop-note",
+          "note": "a stopped-response note does not cancel the mission; only 'follow the user's next message' applies"
+        },
+        {
+          "code": "shell-heredoc-authoring",
+          "note": "several host runner scripts in artifacts/session were written with a shell heredoc before the no-heredoc rule was applied"
+        }
+      ],
+      "refusal": null,
+      "state": "satisfied"
+    },
+    "popit-issue-1": {
+      "refusal": "popit-ruling-not-satisfied:R3,R4,R5,R6,R8,R9",
+      "rulings": [
+        {
+          "binding": "restore owns package identity, canonical blake3 coverage, revisions and the family dual signature (blake3 content identity plus two distinct ed25519 signatures over the same record), admission, stream and mount",
+          "id": "R1",
+          "refusal": null,
+          "source": "alacripose/popit-shell#1",
+          "status": "satisfied"
+        },
+        {
+          "binding": "popit keeps the settings publisher ed25519 trust path and blake3 implementation and adds no second store, signer, reader or renderer",
+          "id": "R2",
+          "refusal": null,
+          "source": "alacripose/popit-shell#1",
+          "status": "satisfied"
+        },
+        {
+          "binding": "the settings package is the sole ui authority: four-region window, controls, contour, theme, layout, motion and dpi",
+          "id": "R3",
+          "refusal": "popit-ruling-failed-by-name:R3",
+          "source": "alacripose/popit-shell#1",
+          "status": "failed-by-name"
+        },
+        {
+          "binding": "a verified signature does not make a package launchable, and an icon frame is signed only when the package proves the launch it opens",
+          "id": "R4",
+          "refusal": "popit-ruling-failed-by-name:R4",
+          "source": "alacripose/popit-shell#1",
+          "status": "failed-by-name"
+        },
+        {
+          "binding": "exact-payload ui audit, launch proof, dependency closure, admission and client witness are separate required checks",
+          "id": "R5",
+          "refusal": "popit-ruling-failed-by-name:R5",
+          "source": "alacripose/popit-shell#1",
+          "status": "failed-by-name"
+        },
+        {
+          "binding": "every mutating act is an axis-ticketed cua driver act and a model cannot self-authorize",
+          "id": "R6",
+          "refusal": "popit-ruling-failed-by-name:R6",
+          "source": "alacripose/popit-shell#1",
+          "status": "failed-by-name"
+        },
+        {
+          "binding": "no agent-authored source comments or docstrings",
+          "id": "R7",
+          "refusal": null,
+          "source": "alacripose/popit-shell#1",
+          "status": "satisfied"
+        },
+        {
+          "binding": "no heredoc for code, data or records",
+          "id": "R8",
+          "refusal": "popit-ruling-failed-by-name:R8",
+          "source": "alacripose/popit-shell#1",
+          "status": "failed-by-name"
+        },
+        {
+          "binding": "a45: remote https reuses the signed popit desk with ed25519 admission, single-use nonce and a cua-managed tunnel bound into one receipt",
+          "id": "R9",
+          "refusal": "popit-ruling-failed-by-name:R9",
+          "source": "alacripose/popit-shell#1",
+          "status": "failed-by-name"
+        }
+      ],
+      "source": "alacripose/popit-shell#1",
+      "state": "failed-by-name"
+    },
+    "refusals": {
+      "refusal": null,
+      "refusals": [
+        {
+          "code": "civilian-hero-facts-absent",
+          "when": "before the host pointed --localization at the installed game files"
+        },
+        {
+          "code": "civilian-speaker-unknown",
+          "when": "bare speaker name bot; accepted forms are player and bot:<name>"
+        },
+        {
+          "code": "proton-only",
+          "when": "a non-Proton engine path was requested"
+        }
+      ],
+      "state": "satisfied"
+    },
+    "settings-package": {
+      "contour_frames": null,
+      "dependency_declared": false,
+      "icon_frame": null,
+      "icon_launch_proof": null,
+      "package_digest": null,
+      "refusal": "settings-package-absent:settings_pin,package_digest,contour_frames,icon_frame,icon_launch_proof",
+      "settings_pin": null,
+      "state": "failed-by-name"
+    },
+    "signers": {
+      "algorithm": "blake3+ed25519",
+      "content_identity": "blake3:3477eef6914a9f24c430ccc5bb4aae7a683e8607b726b614d2434b020a55af00",
+      "dual_signatures": [
+        {
+          "algorithm": "ed25519",
+          "fingerprint": "blake3:d3e665d7504b42d2f4aa35c4dfb232a39f46f000854d1d3a7e3e484d4ef6dc64",
+          "signer": "popit-publisher",
+          "verified": true
+        },
+        {
+          "algorithm": "ed25519",
+          "fingerprint": "blake3:74757c375c7d66fee59f298a36afb50dbd8f6ae878f97344d72d1337d6bbd16c",
+          "signer": "restore-stream",
+          "verified": true
+        }
+      ],
+      "note": "two distinct trusted family keys plus a blake3 content identity, which is the family dual signature; not one key used twice and not a per-signer copy of the record",
+      "primary": {
+        "algorithm": "ed25519",
+        "fingerprint": "blake3:d3e665d7504b42d2f4aa35c4dfb232a39f46f000854d1d3a7e3e484d4ef6dc64",
+        "signer": "popit-publisher",
+        "verified": true
+      },
+      "record": "match-0005 manifest, both signatures over the same unsigned record",
+      "refusal": null,
+      "state": "satisfied",
+      "trust_root_digest": "blake3:a9a725dc9c27448523981ad2d18275faf948d6254cff31086b7a0141ba85bc87"
+    },
+    "store-rows": {
+      "by_kind": {
+        "chat": 17,
+        "civilian.self": 2,
+        "localization.fact": 6705
+      },
+      "by_speaker": {
+        "bot:alpha": 1,
+        "bot:warden": 1,
+        "localization": 6705,
+        "player": 15,
+        "self": 2
+      },
+      "refusal": null,
+      "rows": 6724,
+      "state": "satisfied",
+      "store_digest": "sha256:991a56737fbb1ebdc2ce963e27d6510c5f77034bcfd6a5276ab454947734767f"
+    },
+    "ui-audit-and-launch": {
+      "checks": {
+        "admission": false,
+        "client_witness": false,
+        "dependency_closure": false,
+        "launch_proof": false,
+        "payload_ui_audit": false
+      },
+      "package_digest": null,
+      "refusal": "ui-audit-and-launch-absent:payload_ui_audit,launch_proof,dependency_closure,admission,client_witness",
+      "state": "failed-by-name"
+    }
+  },
+  "digest": "blake3:6d761aaf77a1793e6dd2ef97198eccbb276d98e60fecf7a9ac8376811b339308",
+  "failed_classes": [
+    "popit-issue-1",
+    "axis-ticket",
+    "cua-receipt",
+    "settings-package",
+    "ui-audit-and-launch"
+  ],
+  "input": [
+    "negative control: stage (a) data with the axis-ticket class removed; must not hold"
+  ],
+  "input_schema": "civilian-restore.family-stage-input/1",
+  "refusal": "stage-not-held:popit-issue-1,axis-ticket,cua-receipt,settings-package,ui-audit-and-launch",
+  "refusals": [
+    {
+      "class": "popit-issue-1",
+      "refusal": "popit-ruling-not-satisfied:R3,R4,R5,R6,R8,R9"
+    },
+    {
+      "class": "axis-ticket",
+      "refusal": "axis-ticket-absent:no-acts-recorded"
+    },
+    {
+      "class": "cua-receipt",
+      "refusal": "cua-receipt-absent:engine.launch,tunnel.matchmaking.start,tunnel.game.start,relay.serve,manifest.sign,session.connect"
+    },
+    {
+      "class": "settings-package",
+      "refusal": "settings-package-absent:settings_pin,package_digest,contour_frames,icon_frame,icon_launch_proof"
+    },
+    {
+      "class": "ui-audit-and-launch",
+      "refusal": "ui-audit-and-launch-absent:payload_ui_audit,launch_proof,dependency_closure,admission,client_witness"
+    }
+  ],
+  "schema": "civilian-restore.family-project-stage/1",
+  "stage": "a-negative-axis-ticket-removed",
+  "state": "not-held"
+}

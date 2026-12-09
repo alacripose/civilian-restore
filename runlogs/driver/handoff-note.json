@@ -1,0 +1,4 @@
+{
+  "brief": "Order note from the coordinator: the card queued after this one is the superseded first brief. Its counts are wrong (it says 16 rows each backed by a walk capture). The corrected card is the one to act on: 11 projects, 15 transcribed thread rows plus one placeholder, and the open refusals archived-rows-unreached, show-more-unexpanded, thread-draft-created, archive-state-partial.",
+  "digest": "blake3:acc5fb55e0bd7469553d66c120a728f2574c2d0badb36eaeeb0b50185b33f01a"
+}

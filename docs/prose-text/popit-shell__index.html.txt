@@ -1,0 +1,1452 @@
+prose · popit-shell
+ ◇ prose · popit-shell
+ family index F:\Documents\popit-shell passed 1739 drawn string(s) · 741 hit(s) · 104 file(s) 
+ extractors
+ extractor files 
+ css 10 
+ html 14 
+ js 19 
+ json 6 
+ md 10 
+ py 28 
+ the family rules, and what this project draws against each
+ rule holds hits here 
+ sentence budget a sentence is at most 18 words 
+ drawn string budget at most 12 words and 72 characters 
+ word bans actually, basically, bespoke, best-in-class, carefully, comprehensive, crucial, curated, cutting-edge, delve, dive, easily, effortless, elevate, embark, empower, extremely, foster, game-changer, harness, highly, holistic, innovative, intentionally, intricate, landscape, leverage, literally, meticulous, myriad, navigate, optimize, paradigm, pivotal, plethora, powerful, profound, purposefully, quickly, really, realm, remarkable, revolutionary, robust, seamless, simply, state-of-the-art, streamline, synergize, synergy, tapestry, testament, thoughtfully, transformative, truly, underscore, underscores, unleash, unlock, unparalleled, utilize, very, vibrant, world-class 33 
+ phrase bans a testament to; a variety of; a wide range of; and more; and much more; at its core; at the end of the day; dive into; embark on; everything you need; if you want to; if you're looking; in order to; in the landscape; in the realm of; in today's; is not just; isn't just; it is important to note; it is worth noting; it's important to note; it's worth noting; little more than; more than just; needless to say; not just; not only; not only that; note that; please note; so that you can; so you can; the fact that; the key is; this is where; we have got; we've got; when it comes to; whether you; without having to; you will find; you'll find 3 
+ punctuation no semicolon in copy, no trailing period on a label, no em dash 145 
+ voice no assistant voice: you can, lets you, use this to, this will, so you 1 
+ ui-budget counted by the family checker 161 
+ punctuation counted by the family checker 145 
+ structure counted by the family checker 127 
+ em-dash counted by the family checker 106 
+ sentences counted by the family checker 64 
+ doc-sentence counted by the family checker 60 
+ sentence-budget counted by the family checker 40 
+ word counted by the family checker 33 
+ phrase counted by the family checker 3 
+ comment-restates counted by the family checker 1 
+ voice counted by the family checker 1 
+ every string, by file
+ docs/contour.js (7 string(s)) 
+ line string budget rules 
+ 103 M ${xy(loop[0][0], loop[0][1])} 8w/31c ok 
+ 110 C ${xy(dsx + (seg[0] - sx) * scale, dsy + (seg[1] - sy) * scale)}, 12w/66c ok 
+ 111 ${xy(dex + (seg[2] - ex) * scale, dey + (seg[3] - ey) * scale)}, ${xy(dex, dey)} 14w/80c ui-budget 14w/80c 
+ 183 :scope > .contour-material 2w/26c ok 
+ 192 :scope > .contour-frame 2w/23c ok 
+ 204 0 0 ${w} ${h} 4w/13c ok 
+ 253 rgba(0, 0, 0, 0) 5w/16c ok 
+ docs/contour.json (1 string(s)) 
+ line string budget rules 
+ 1 F:/Documents/portal-shell/internal/shell/outline.go, measured from the page 9 PDF content stream 9w/96c ui-budget 9w/96c 
+ docs/index.html (60 string(s)) 
+ line string budget rules 
+ 96 CUA v2.7.3 holds 6 stars over 9 axes 8w/36c ok 
+ 109 The record 2w/10c ok 
+ 112 The machine 2w/11c ok 
+ 116 The stars 2w/9c ok 
+ 120 The gate 2w/8c ok 
+ 127 Pinned numbers 2w/14c ok 
+ 147 Run it 2w/6c ok 
+ 161 Your shell, on your phone 5w/25c ok 
+ 6 popit-shell on Debian 13 4w/24c ok 
+ 95 Debian 13 reading 3w/17c ok 
+ 96 CUA v2.7.3 holds 6 stars over 9 axes 8w/36c ok 
+ 97 This machine scores the repository 10 in band red 9w/49c ok 
+ 100 The pin is 7.67 by 11.00 px on 4 surfaces 10w/41c ok 
+ 103 Download the release 3w/20c ok 
+ 104 Source and gate 3w/15c ok 
+ 109 The record 2w/10c ok 
+ 112 The machine 2w/11c ok 
+ 113 Debian 13 runs CUA v2.7.3 on linux 7w/34c ok 
+ 116 The stars 2w/9c ok 
+ 117 6 stars run from presence to continuity 7w/39c ok 
+ 120 The gate 2w/8c ok 
+ 121 The gate runs 74 checks, first is family-look-pinned 8w/52c ok 
+ 127 Pinned numbers 2w/14c ok 
+ 130 Corner, every surface 3w/21c ok 
+ 130 7.67 by 11.00 px 4w/16c ok 
+ 131 Clip pad 2w/8c ok 
+ 131 0.5 px 2w/6c ok 
+ 132 Frame pad 2w/9c ok 
+ 132 1.5 px 2w/6c ok 
+ 133 Stroke 1w/6c ok 
+ 133 1 px 2w/4c ok 
+ 134 Strip height 2w/12c ok 
+ 134 48 px 2w/5c ok 
+ 135 Profile 1w/7c ok 
+ 135 8 cubics 2w/8c ok 
+ 136 Surfaces 1w/8c ok 
+ 136 4 draw the one corner 5w/21c ok 
+ 137 Machine 1w/7c ok 
+ 137 Debian 13 CUA v2.7.3 4w/20c ok 
+ 138 Gate checks 2w/11c ok 
+ 138 74 named 2w/8c ok 
+ 139 Stars and axes 3w/14c ok 
+ 139 6 over 9 3w/8c ok 
+ 140 Machine score 2w/13c ok 
+ 140 10 in band red 4w/14c ok 
+ 142 The reading is b3ae7bfdc65e over three routes 7w/45c ok 
+ 147 Run it 2w/6c ok 
+ 149 PySide6>=6.8 Pillow>=10 pywin32>=306 # Every signed surface (app packages, the settings document, agent tickets) names its # bytes with BLAKE3, so the gate and any checkout that verifies a package need it. blake3>=0.4 py 37w/233c sentence 33w, ui-budget 37w/233c 
+ 157 Windows 10 or 11 with Python 3.13 7w/33c ok 
+ 161 Your shell, on your phone 5w/25c ok 
+ 163 This page is public and stays that way: it publishes no address, key or name. The shell answers to its own network name on your LAN, and the address you keep here is stored in this browser alone — never in this page, nev 46w/241c em-dash, sentence 31w, structure: list-of-three, ui-budget 46w/241c 
+ 167 Shell address 2w/13c ok 
+ 170 Open the shell 3w/14c ok 
+ 171 Forget 1w/6c ok 
+ 173 The shell issues its own certificate for 7w/40c ok 
+ 173 popit.local 1w/11c ok 
+ 173 and the machine's LAN address. A phone on that network accepts it once, then adds the SpringBoard to its home screen; agents reach the same shell through a one-time invite and a signed registration. 34w/198c semicolon, sentence 29w, ui-budget 34w/198c 
+ 179 Debian 13 wrote this page from its own readings 9w/47c ok 
+ 179 The look in prose 4w/17c ok 
+ 99 The pin is 7.67 by 11.00 px on 4 surfaces 10w/41c ok 
+ docs/landing-copy.json (26 string(s)) 
+ line string budget rules 
+ 1 b3ae7bfdc65e12ca0cd716e195984a9fce182f781f09368370efa28ce42c255a 1w/64c ok 
+ 1 d44c73d8c9c6e5f3c5c5ab9a91d5f3eb64dad573956518d36e6829a4d75c3d36 1w/64c ok 
+ 1 Debian 13 2w/9c ok 
+ 1 CUA v2.7.3 2w/10c ok 
+ 1 linux 1w/5c ok 
+ 1 red 1w/3c ok 
+ 1 presence 1w/8c ok 
+ 1 continuity 1w/10c ok 
+ 1 popit-shell on Debian 13 4w/24c ok 
+ 1 Debian 13 reading 3w/17c ok 
+ 1 CUA v2.7.3 holds 6 stars over 9 axes 8w/36c ok 
+ 1 This machine scores the repository 10 in band red 9w/49c ok 
+ 1 The pin is 7.67 by 11.00 px on 4 surfaces 10w/41c ok 
+ 1 Download the release 3w/20c ok 
+ 1 Source and gate 3w/15c ok 
+ 1 The machine 2w/11c ok 
+ 1 Debian 13 runs CUA v2.7.3 on linux 7w/34c ok 
+ 1 The stars 2w/9c ok 
+ 1 6 stars run from presence to continuity 7w/39c ok 
+ 1 The gate 2w/8c ok 
+ 1 The gate runs 74 checks, first is family-look-pinned 8w/52c ok 
+ 1 Pinned numbers 2w/14c ok 
+ 1 The reading is b3ae7bfdc65e over three routes 7w/45c ok 
+ 1 Run it 2w/6c ok 
+ 1 Windows 10 or 11 with Python 3.13 7w/33c ok 
+ 1 Debian 13 wrote this page from its own readings 9w/47c ok 
+ tools/app_package_probe.py (8 string(s)) 
+ line string budget rules 
+ 89 clean measurement recorded 3w/26c ok 
+ 75 a surface with overlapping controls was signed 7w/46c ok 
+ 151 the changed file verified 4w/25c ok 
+ 164 a key outside the registry verified 6w/35c ok 
+ 212 import { attach } from "/package.js"; import "/probe-undeclared-dependency.js"; attach("dialin"); 8w/97c semicolon, ui-budget 8w/97c 
+ 222 // a desk that paints its own copy 7w/34c ok 
+ 313 an unknown app was served 5w/25c ok 
+ 70 probe: two controls on one box 6w/30c ok 
+ tools/app_store.py (4 string(s)) 
+ line string budget rules 
+ 97 popit shelf · github landing pages 5w/34c ok 
+ 55 store-no-driver: no CUA driver is attached to develop or sign packages 11w/70c ok 
+ 46 store-offline: /api/toast/apps answered 3w/39c ok 
+ 84 the bridge surface 3w/18c ok 
+ tools/bar_pin.json (75 string(s)) 
+ 15 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 9.17,33.73 2w/10c ok 
+ 1 14.83,34.50 2w/11c ok 
+ 1 105.17,34.50 2w/12c ok 
+ 1 110.83,33.73 2w/12c ok 
+ 1 115.58,33.73 2w/12c ok 
+ 1 117.59,29.58 2w/12c ok 
+ 1 117.59,23.50 2w/12c ok 
+ 1 118.50,13.83 2w/12c ok 
+ 1 118.50,22.17 2w/12c ok 
+ 1 117.59,12.50 2w/12c ok 
+ 1 117.59,6.42 2w/11c ok 
+ 1 115.58,2.27 2w/11c ok 
+ 1 110.83,2.27 2w/11c ok 
+ 1 105.17,1.50 2w/11c ok 
+ 1 14.83,1.50 2w/10c ok 
+ 1 9.17,2.27 2w/9c ok 
+ 1 4.42,2.27 2w/9c ok 
+ 1 2.41,6.42 2w/9c ok 
+ 1 2.41,12.50 2w/10c ok 
+ 1 1.50,22.17 2w/10c ok 
+ 1 1.50,13.83 2w/10c ok 
+ 1 2.41,23.50 2w/10c ok 
+ 1 2.41,29.58 2w/10c ok 
+ 1 4.42,33.73 2w/10c ok 
+ 1 9.17,33.73 2w/10c ok 
+ 1 9.17,37.73 2w/10c ok 
+ 1 14.83,38.50 2w/11c ok 
+ 1 175.17,38.50 2w/12c ok 
+ 1 180.83,37.73 2w/12c ok 
+ 1 185.58,37.73 2w/12c ok 
+ 1 187.59,33.58 2w/12c ok 
+ 1 187.59,27.50 2w/12c ok 
+ 1 188.50,17.83 2w/12c ok 
+ 1 188.50,22.17 2w/12c ok 
+ 1 187.59,12.50 2w/12c ok 
+ 1 187.59,6.42 2w/11c ok 
+ 1 185.58,2.27 2w/11c ok 
+ 1 180.83,2.27 2w/11c ok 
+ 1 175.17,1.50 2w/11c ok 
+ 1 14.83,1.50 2w/10c ok 
+ 1 9.17,2.27 2w/9c ok 
+ 1 4.42,2.27 2w/9c ok 
+ 1 2.41,6.42 2w/9c ok 
+ 1 2.41,12.50 2w/10c ok 
+ 1 1.50,22.17 2w/10c ok 
+ 1 1.50,17.83 2w/10c ok 
+ 1 2.41,27.50 2w/10c ok 
+ 1 2.41,33.58 2w/10c ok 
+ 1 4.42,37.73 2w/10c ok 
+ 1 9.17,37.73 2w/10c ok 
+ 1 9.17,37.73 2w/10c ok 
+ 1 14.83,38.50 2w/11c ok 
+ 1 250.17,38.50 2w/12c ok 
+ 1 255.83,37.73 2w/12c ok 
+ 1 260.58,37.73 2w/12c ok 
+ 1 262.59,33.58 2w/12c ok 
+ 1 262.59,27.50 2w/12c ok 
+ 1 263.50,17.83 2w/12c ok 
+ 1 263.50,22.17 2w/12c ok 
+ 1 262.59,12.50 2w/12c ok 
+ tools/call_client_gate.py (16 string(s)) 
+ line string budget rules 
+ 192 Gate Caller altered 3w/19c ok 
+ 114 the page names its Popit surface 6w/32c ok 
+ 119 the CSS has no rounded-rectangle declaration 6w/44c ok 
+ 121 the paint layer takes the contour clip 7w/38c ok 
+ 123 the page loads and fills the contour 7w/36c ok 
+ 126 the companion exposes its bridge and health 7w/43c ok 
+ 128 the landing page names the cross-machine TLS path 8w/49c ok 
+ 130 the public companion refuses unlisted bridge routes 7w/51c ok 
+ 133 CORS is tied to the exact published origin 8w/42c ok 
+ 137 signing, trust and replay are in the package 8w/44c structure: list-of-three 
+ 141 no private key in the published tree 7w/36c ok 
+ 154 visible sentences checked 3w/25c ok 
+ 139 BEGIN PRIVATE KEY 3w/17c ok 
+ 190 a replay was admitted 4w/21c ok 
+ 198 a tampered name was admitted 5w/28c ok 
+ 205 an absent registry was accepted 5w/31c ok 
+ tools/call_client_gate_ui.html (15 string(s)) 
+ line string budget rules 
+ 27 Call client gate 3w/16c ok 
+ 29 Checks 1w/6c ok 
+ 30 Prose 1w/5c ok 
+ 31 Envelope 1w/8c ok 
+ 32 Report 1w/6c ok 
+ 6 Popit · call client gate 4w/24c ok 
+ 27 ◆ 0w/1c ok 
+ 27 Call client gate 3w/16c ok 
+ 27 loading 1w/7c ok 
+ 29 Checks 1w/6c ok 
+ 30 Prose 1w/5c ok 
+ 31 Envelope 1w/8c ok 
+ 32 Report 1w/6c ok 
+ 32 waiting 1w/7c ok 
+ 34 POPIT CALL · SIGNED ENVELOPE V1 · LOCAL REPORT 7w/46c ok 
+ tools/capacity_audit.py (11 string(s)) 
+ line string budget rules 
+ 155 <!doctype html> <html lang="en"> <head> <meta charset="utf-8" /> <title>Popit capacity audit</title> <style> :root { --ground: #0c0e11; --ink: #e7e3d8; --muted: #8d8a80; --gold: #f0c454; --edge: #23262b; --bad: #e2765f; 310w/2597c semicolon, sentence 190w, sentence 51w, sentence 63w, structure: list-of-three, ui-budget 310w/2597c 
+ 57 out of context 3w/14c ok 
+ 61 running (?:low|out) of (?:time|capacity|context) 7w/48c ok 
+ 62 out of (?:time|budget) 4w/22c ok 
+ 63 next (?:turn|session) I(?:'ll| will) 6w/36c ok 
+ 64 for now,? (?:I(?:'ll| will) )?stop 6w/34c ok 
+ 65 too (?:long|large) to 4w/21c ok 
+ 66 context (?:ran|is) (?:out|full) 5w/31c ok 
+ 72 verbatim|owner's rule|the rule\b 6w/32c ok 
+ 147 name the unit the cut work belongs to (`python tools/capacity_audit.py ack <digest> <unit>`) or do the work 18w/107c ui-budget 18w/107c 
+ 317 capacity audit on http://127.0.0.1: 4w/35c ok 
+ tools/capacity_ui/index.html (11 string(s)) 
+ line string budget rules 
+ 29 &#9671; capacity audit &middot; reading 5w/39c semicolon 
+ 5 Popit capacity audit 3w/20c ok 
+ 29 &#9671; 1w/7c semicolon 
+ 29 capacity audit &middot; 3w/23c semicolon 
+ 30 reading 1w/7c ok 
+ 33 Work cut for context, capacity or session length is refused unless the record names the unit that still owes it. 20w/112c sentence 20w, structure: list-of-three, ui-budget 20w/112c 
+ 36 state 1w/5c ok 
+ 36 record 1w/6c ok 
+ 36 excerpt 1w/7c ok 
+ 36 unit 1w/4c ok 
+ 37 reading&hellip; 2w/15c semicolon 
+ tools/civilian_audit.py (7 string(s)) 
+ line string budget rules 
+ 87 orchestration, UI, receipts and gates 5w/37c structure: list-of-three 
+ 88 Debian host, CUA runtime and tool bridges 7w/41c ok 
+ 89 listening, transcription and audio evidence 5w/43c structure: list-of-three 
+ 90 resident behaviour, voices and lived state 6w/42c structure: list-of-three 
+ 91 storage, supply, call ledger and name roster 7w/44c ok 
+ 282 code, docs, PDFs and structured data under the family Documents roots 11w/69c structure: list-of-three 
+ 365 civilian audit on http://127.0.0.1: 4w/35c ok 
+ tools/civilian_audit_ui.html (25 string(s)) 
+ line string budget rules 
+ 46 Civilian architecture · family audit 4w/36c ok 
+ 60 Working lanes 2w/13c ok 
+ 65 Term coverage 2w/13c ok 
+ 70 Projects 1w/8c ok 
+ 75 Highest-signal files 2w/20c ok 
+ 6 Civilian architecture audit 3w/27c ok 
+ 45 ◆ 0w/1c ok 
+ 46 Civilian architecture · family audit 4w/36c ok 
+ 47 reading index 2w/13c ok 
+ 51 — 0w/1c em-dash 
+ 51 files indexed 2w/13c ok 
+ 52 — 0w/1c em-dash 
+ 52 code 1w/4c ok 
+ 53 — 0w/1c em-dash 
+ 53 docs 1w/4c ok 
+ 54 — 0w/1c em-dash 
+ 54 PDFs 1w/4c ok 
+ 55 — 0w/1c em-dash 
+ 55 matching 1w/8c ok 
+ 56 — 0w/1c em-dash 
+ 56 scan seconds 2w/12c ok 
+ 60 Working lanes 2w/13c ok 
+ 65 Term coverage 2w/13c ok 
+ 70 Projects 1w/8c ok 
+ 75 Highest-signal files 2w/20c ok 
+ tools/controls_audit.py (1 string(s)) 
+ line string budget rules 
+ 103 Read the app sheets for button divergence. 7w/42c ok 
+ tools/dialin_call.py (7 string(s)) 
+ line string budget rules 
+ 58 python envelope.py trust --public 4w/33c ok 
+ 58 --name "Buffy harness" 3w/22c word: harness 
+ 66 dialin-call: this caller key is not in envelope-trust.json; enrol it with `python envelope.py trust` before placing a call 18w/122c semicolon, ui-budget 18w/122c 
+ 114 dialin-call: this action needs --session from `join` 7w/52c ok 
+ 63 dialin-call: no caller key at 5w/29c ok 
+ 63 ; run `keygen` first 3w/20c semicolon 
+ 135 no turn came back on the call 7w/29c ok 
+ tools/dialin_driver.py (15 string(s)) 
+ line string budget rules 
+ 166 You are Qwen, the Debian machine specialist in the owner's family. You are on a telephone call with Alacrity, the owner, and Buffy, the host agent. Measured on this box in this call: {facts}. Write any thinking you need 200w/1079c phrase: is not just, semicolon, sentence 20w, sentence 46w, structure: list-of-three, ui-budget 200w/1079c 
+ 44 \b(?:it'?s|this is) not (?:about )?[^.,]{2,40},? (?:it'?s|but)\b 13w/64c ui-budget 13w/64c 
+ 45 \b(?:does not|doesn'?t|never) (?:guess|hallucinate|speculate)\b 10w/63c ok 
+ 46 \b(?:let'?s|here'?s (?:what|how|the thing)|in this (?:section|piece))\b 14w/71c ui-budget 14w/71c 
+ 47 \b(?:this (?:document|section|answer|response)|below,? (?:you|we))\b 10w/68c ok 
+ 48 \b(?:pursuant to|hereinafter|hereto|shall be deemed)\b 9w/54c ok 
+ 52 \b(?:as an ai|i cannot|i can'?t help with that|i'?m unable to)\b 17w/64c ui-budget 17w/64c 
+ 53 ^(?:okay|hmm|alright|so)\b|\bthe user (?:is asking|said|wants|might)\b 13w/70c ui-budget 13w/70c 
+ 193 How your own civilian record stands this turn: 8w/46c ok 
+ 196 . Rewrite without them. 3w/23c ok 
+ 265 dialin-driver: name the desk with POPIT_ORIGIN or --origin 9w/58c ok 
+ 74 the driver key could not be read: 7w/33c ok 
+ 195 Your previous attempt used these banned shapes: 7w/47c ok 
+ 250 I measured nothing I can add to that yet. The words the box offered broke the family's ban on 19w/93c ui-budget 19w/93c 
+ 86 the driver key could not sign: 6w/30c ok 
+ tools/dialin_push.py (3 string(s)) 
+ line string budget rules 
+ 61 mkdir -p ~/.dialin && : > 3w/25c ok 
+ 65 && chmod 600 2w/12c ok 
+ 47 2>/dev/null | cut -d' ' -f1 5w/27c ok 
+ tools/dialin_ring.py (7 string(s)) 
+ line string budget rules 
+ 37 Qwen on the Debian box 5w/22c ok 
+ 139 aiortc produced no audio track from the tone file 9w/49c ok 
+ 154 this box has no contact yet; run `enroll` with a one-time code first 13w/68c semicolon, ui-budget 13w/68c 
+ 208 dialin-ring: name the desk with --origin or POPIT_ORIGIN 9w/56c ok 
+ 60 the box key could not be read: 7w/30c ok 
+ 212 dialin-ring: enroll needs the one-time code the desk minted 9w/59c ok 
+ 72 the box key could not sign: 6w/27c ok 
+ tools/external_call_verify.py (6 string(s)) 
+ line string budget rules 
+ 45 v=0 o=- 4611731400430051336 2 IN IP4 127.0.0.1 s=- t=0 0 a=group:BUNDLE 0 a=mid:0 m=audio 9 UDP/TLS/RTP/SAVPF 111 a=sendrecv 24w/124c sentence 24w, ui-budget 24w/124c 
+ 167 to answer you with your own context 7w/35c ok 
+ 93 keep the scratch workspace 4w/26c ok 
+ 95 stop while the phone is ringing, so the owner surface can be seen 13w/65c ui-budget 13w/65c 
+ 106 agent public key: 3w/17c ok 
+ 221 all external-agent checks passed 4w/32c ok 
+ tools/family_failures.py (16 string(s)) 
+ line string budget rules 
+ 246 # Family failures, swept from the ledgers and the hypergrilling documents 10w/73c ui-budget 10w/73c 
+ 251 ## Sources read 2w/15c ok 
+ 253 | root | state | files | rows | 4w/31c ok 
+ 258 ## Every named code, most repeated first 6w/40c ok 
+ 259 | code | rows | projects | first example | 5w/42c ok 
+ 277 <!doctype html> <html lang="en"><head><meta charset="utf-8"><title>family failures</title> <link rel="stylesheet" href="/contour-theme.css"><link rel="stylesheet" href="/toast.css"> </head><body> <section class="toast" d 57w/474c sentence 57w, ui-budget 57w/474c 
+ 285 rows</span></header> <div class="tabs" data-contour data-region="status"><span class="chip"> 12w/92c ui-budget 12w/92c 
+ 287 named codes · 2w/13c ok 
+ 287 </span></div> <div class="body" data-contour data-region="body"> <ul id="failure-sources" class="facts"> 13w/104c ui-budget 13w/104c 
+ 289 </ul> <table id="failure-table" class="facts"><tbody> 7w/53c ok 
+ 290 </tbody></table> </div> <footer class="foot" data-contour="card" data-region="foot"> <span id="failure-foot"> 13w/109c ui-budget 13w/109c 
+ 293 · every ledger surface plus the hypergrilling documents</span> </footer> </section></body></html> 12w/97c ui-budget 12w/97c 
+ 249 named codes · 2w/13c ok 
+ 327 SWEEP serve http://127.0.0.1: 3w/29c ok 
+ 364 SWEEP probe blocked 3w/19c ok 
+ 365 SWEEP probe present rows= 4w/25c ok 
+ tools/family_look.json (17 string(s)) 
+ line string budget rules 
+ 1 2026-11-22 1w/10c ok 
+ 1 contour.json, the page 9 profile, used as one nine-slice on every surface 12w/73c ui-budget 12w/73c 
+ 1 one corner for every surface, never scaled to the surface's own size 12w/68c ok 
+ 1 ui/contour.js contourPath(w, h, FRAME_PAD) 6w/42c ok 
+ 1 ui/contour.js contourPath(w, h, FRAME_PAD) 6w/42c ok 
+ 1 ui/contour.js contourPath(w, h, FRAME_PAD) 6w/42c ok 
+ 1 ui/contour.js contourWindowPath(w, h) which delegates to contourPath(w, h, pad) 11w/79c ui-budget 11w/79c 
+ 1 window.py contour_region at pad 0.0, outside the drawn outline 10w/62c ok 
+ 1 the body paints through a path clip at 0.5, so the fill edge is the contour 16w/75c ui-budget 16w/75c 
+ 1 the frame is the same contour stroked at 1 px, inset 1.5, drawn whole 14w/69c ui-budget 14w/69c 
+ 1 the window mask never cuts the outline; it sits at the window box 13w/65c semicolon, ui-budget 13w/65c 
+ 1 contour-not-stretched 1w/21c ok 
+ 1 contour-crown-inside-frame 1w/26c ok 
+ 1 contour-crown-outside-frame 1w/27c ok 
+ 1 window-frame-is-the-profile 1w/27c ok 
+ 1 frame-not-clipped 1w/17c ok 
+ 1 taskbar-pinned 1w/14c ok 
+ tools/freshness.py (33 string(s)) 
+ line string budget rules 
+ 142 python tools/app_package_probe.py && python tools/toast_probe.py 7w/64c ok 
+ 227 ); served page 2w/14c semicolon 
+ 231 re-sign the desk from the settings package and serve the window page 12w/68c ok 
+ 242 keep the SpringBoard reading /api/toast/apps; do not store tile identities 10w/74c semicolon, ui-budget 10w/74c 
+ 324 <!doctype html> <html lang="en"><head><meta charset="utf-8" /> <title>Popit freshness</title> <style> :root { --ground:#0c0e11; --panel:#14100b; --gold:#f0c454; --ink:#e8e2d4; --meta:#9c8a6b; --line:#2a2012; } body { mar 144w/1406c semicolon, sentence 144w, ui-budget 144w/1406c 
+ 347 </p> <p id="stale-count" class="count"> 6w/39c ok 
+ 348 rows</p> <table id="freshness-table"><thead><tr><th>Family</th><th>State</th><th>Subject</th> <th>Measured</th><th>Driver act</th></tr></thead><tbody> 26w/150c sentence 26w, ui-budget 26w/150c 
+ 350 </tbody></table> <h2>Driver acts</h2><ul id="driver-acts"> 9w/58c ok 
+ 91 the generated page matches its reading and pins 8w/47c ok 
+ 104 no GitHub workflow here; the landing page is served from docs/ 11w/62c semicolon 
+ 105 add .github/workflows/pages.yml, or keep docs/ as the published copy 9w/68c ok 
+ 136 no probe receipt is kept beside the surfaces 8w/44c ok 
+ 141 than the surfaces 3w/17c ok 
+ 166 append the next unit's authority row under logs/authority/ 8w/58c ok 
+ 240 tiles paint the joined identity from the registry at load 10w/57c ok 
+ 241 a tile is stored instead of derived from its package 10w/52c ok 
+ 271 python tools/prose_family.py report && python tools/prose_family.py probe 8w/73c ui-budget 8w/73c 
+ 441 : use report, serve or probe 5w/28c structure: list-of-three 
+ 100 a workflow publishes or checks this project 7w/43c ok 
+ 101 python tools/gate.py && push the workflow's own run 7w/51c ok 
+ 111 the shell did not answer /api/toast/apps 6w/40c ok 
+ 150 no authority row exists for this project 7w/40c ok 
+ 165 newest authority row is 4w/23c ok 
+ 173 the landing store has never been generated 7w/42c ok 
+ 259 no prose document or receipt is kept 7w/36c ok 
+ 260 python tools/prose_family.py report && python tools/prose_family.py probe 8w/73c ui-budget 8w/73c 
+ 270 than the family checker 4w/23c ok 
+ 286 cua driver: ingest the staged prose profile into /opt/cua-driver/artifacts/corpus 9w/81c ui-budget 9w/81c 
+ 436 freshness on http://127.0.0.1: 3w/30c ok 
+ 127 cua driver: audit 3w/17c ok 
+ 127 ) and republish 2w/15c ok 
+ 297 cua driver: stage %s under /srv/ingest/family-prose and ingest it 9w/65c ok 
+ 121 from the settings window, then audit it 7w/39c ok 
+ tools/gate.py (196 string(s)) 
+ 136 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 169 the family look pin matches what the surfaces draw 9w/50c ok 
+ 179 the pinned family look is no longer the drawn one 10w/49c ok 
+ 199 the landing page is generated from the pinned look 9w/50c ok 
+ 239 the taskbar's outline is the one the owner accepted 9w/51c ok 
+ 271 every app button paints from the pinned baseline 8w/48c ok 
+ 272 a local button padding, height or motion 7w/40c structure: list-of-three 
+ 285 spinning loaders keep round geometry instead of becoming squares 9w/64c ok 
+ 291 .toast > .contour-frame 2w/23c ok 
+ 295 the toast frame is outside the flex column 8w/42c ok 
+ 298 a relative contour SVG takes the body's height and pushes the readings off screen 14w/81c ui-budget 14w/81c 
+ 310 the toast clips instead of scrolling 6w/36c ok 
+ 313 the window is a pinned surface, not a scroll container 10w/54c ok 
+ 317 the call desk carries only controls that act on the live call 12w/61c ok 
+ 321 the retired assistant, driver and civilian buttons were a miscount of how civilians work 14w/88c structure: list-of-three, ui-budget 14w/88c 
+ 338 contour, material and motion are one family sheet both apps load 11w/64c structure: list-of-three 
+ 345 a surface with its own copy of the theme drifts from the family 13w/63c ui-budget 13w/63c 
+ 349 the published DPI and roles scale every app that reads the package 12w/66c ok 
+ 353 a DPI that only writes a variable leaves the desk at 100% 12w/57c ok 
+ 357 every app surface reads the signed package and the settings theme 11w/65c ok 
+ 362 an app that does not read its signed identity is not a family package 14w/69c ui-budget 14w/69c 
+ 377 signing, tamper, trust and unknown-name refusals are measured, not assumed 10w/74c structure: list-of-three, ui-budget 10w/74c 
+ 387 a package is signed only after its surface measures clean 10w/57c ok 
+ 393 an unchecked surface is signed as if it could be drawn 11w/54c ok 
+ 397 the SpringBoard frame loads the existing phone home, and its apps hand back 13w/75c ui-budget 13w/75c 
+ 415 the home is the phone page the family already serves, not a second launcher 14w/75c ui-budget 14w/75c 
+ 425 a civilian address has a slower floor than a driver line 11w/56c ok 
+ 464 every synthesized voice uses the pinned Piper baseline or the AWA3D host voice 13w/78c ui-budget 13w/78c 
+ 497 the bar carries only the shell's own home, settings, pin and close controls 13w/75c structure: list-of-three, ui-budget 13w/75c 
+ 504 no chip, app button or hosted surface sits in the window's bar 12w/62c ok 
+ 507 an app package injected a control into the window's bar 10w/55c ok 
+ 547 landing, ci, audits, failures, ledgers, refusals, packages and tiles are rows 11w/77c structure: list-of-three, ui-budget 11w/77c 
+ 559 a stale landing, audit, receipt, ledger, refusal, package or tile is a driver act 14w/81c structure: list-of-three, ui-budget 14w/81c 
+ 586 the capacity audit scans authority rows, probes and docs and serves its reading 13w/79c structure: list-of-three, ui-budget 13w/79c 
+ 597 a capacity excuse is refused unless the record names the unit that still owes it 15w/80c ui-budget 15w/80c 
+ 733 the settings app keeps its frames, materials, motion, palettes and DPI 11w/70c structure: list-of-three 
+ 736 a package window is not a replacement for the settings the owner already had 14w/76c ui-budget 14w/76c 
+ 783 const CLIP_PAD = ([0-9.]+); 4w/27c semicolon 
+ 787 the clip is inset by at least half the frame's width 11w/52c ok 
+ 794 the padding is applied by the path 7w/34c ok 
+ 797 the path does not apply the padding 7w/35c ok 
+ 801 the clip and the frame use whole pixels 8w/39c ok 
+ 804 a fractional box puts the one pixel frame on a half pixel 12w/57c ok 
+ 808 every clipped surface is stroked with the same path 9w/51c ok 
+ 811 the clip and the frame must be one path 9w/39c ok 
+ 820 a straight edge lands on a half pixel 8w/37c ok 
+ 834 the profile closes on its start point 7w/37c ok 
+ 844 the path is not mapped by a separate factor per axis 11w/52c ok 
+ 848 the view maps the profile per axis instead of cutting it faithfully 12w/67c ok 
+ 852 the view refuses a crown that leaves its own frame 10w/50c ok 
+ 855 the runtime has no guard against an outline that is clipped 11w/59c ok 
+ 860 the window mask sits outside the drawn outline so neither edge is cut 13w/69c ui-budget 13w/69c 
+ 863 the mask cuts the window's own stroke 7w/37c ok 
+ 869 the window frame takes the accepted corner, the one a bar button uses 13w/69c ui-budget 13w/69c 
+ 875 the window frame scales the contour instead of drawing it 10w/57c ok 
+ 903 the drawing's profile fills a narrow surface, a wide one and a huge one 14w/71c ui-budget 14w/71c 
+ 914 the window keeps its crown, centred 6w/35c ok 
+ 925 a large window's corner stays a corner 7w/38c ok 
+ 935 .card { border-radius: 6px; } 3w/29c semicolon 
+ 936 el.style.clipPath = 'polygon(0 0, 100% 0, 100% 100%)'; 8w/54c semicolon 
+ 937 <div class="card">no contour here</div> 7w/39c ok 
+ tools/hangup_probe.py (11 string(s)) 
+ line string budget rules 
+ 196 data-popit on the page 4w/22c ok 
+ 282 the hang-up did not read as completed work 8w/42c ok 
+ 94 <!doctype html><meta charset=utf-8> <title>hang-up probe</title> <style> :root{{--ground:#0c0e11;--gold:#f0c454;--ink:#e8e6e1;--dim:#9aa0a6;--line:#23262b}} body{{background:var(--ground);color:var(--ink);font:14px/1.5 A 140w/1129c semicolon, sentence 140w, ui-budget 140w/1129c 
+ 144 hang-up probe on http://127.0.0.1: 4w/34c ok 
+ 195 surface-absent: no page answered 4w/32c ok 
+ 247 probe: hang-up drill 3w/20c ok 
+ 117 <tr><td colspan=3>no drill recorded yet</td></tr> 10w/49c ok 
+ 194 byte(s) of page 4w/15c ok 
+ 269 second hang-up returned 3w/23c ok 
+ 88 <tr><td class=mono>{check}</td><td class={cls}>{state}</td><td>{detail}</td></tr> 15w/81c ui-budget 15w/81c 
+ 280 closed with proof 3w/17c ok 
+ tools/landing.py (60 string(s)) 
+ line string budget rules 
+ 155 Download the release 3w/20c ok 
+ 156 Source and gate 3w/15c ok 
+ 166 Windows 10 or 11 with Python 3.13 7w/33c ok 
+ 269 <!doctype html> <html lang="en"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1"> <title> 18w/139c ui-budget 18w/139c 
+ 274 </title> <meta name="description" content=" 5w/43c ok 
+ 275 "> <meta name="openlock-build" content=" 4w/40c ok 
+ 276 "> <style> :root { --paper: #d9c9a6; --brass: #b08d57; --brass-lit: #e2c188; --ink: #0b0906; --panel: #14100b; --line: rgba(176, 141, 87, 0.32); } * { box-sizing: border-box; } html, body { margin: 0; background: var(--i 515w/4003c semicolon, sentence 179w, sentence 262w, sentence 71w, ui-budget 515w/4003c 
+ 364 </h1> <p class="lede"> 4w/22c ok 
+ 365 </p> <figure class="surface hero" data-contour="card"> <img src="hero.png" alt=" 11w/80c ui-budget 11w/80c 
+ 367 "> <figcaption class="caption"> 3w/31c ok 
+ 368 </figcaption> </figure> <div class="links"> <a class="surface" data-contour="card" href=" 11w/89c ui-budget 11w/89c 
+ 371 </span></a> <a class="surface" data-contour="card" href=" 8w/57c ok 
+ 372 </span></a> </div> </header> <section> <h2>The record</h2> <div class="grid"> 12w/77c ui-budget 12w/77c 
+ 379 </div> </section> <section> <h2> 4w/32c ok 
+ 384 </h2> <div class="surface panel" data-contour="card"> <table> 8w/61c ok 
+ 387 </table> <p class="caption"> 4w/28c ok 
+ 389 </p> </div> </section> <section> <h2> 5w/37c ok 
+ 394 </h2> <div class="surface run" data-contour="card"> <pre> 8w/57c ok 
+ 396 </pre> </div> <p class="caption"> 5w/33c ok 
+ 398 </p> </section> <section id="shell"> <h2>Your shell, on your phone</h2> <div class="surface panel" data-contour="card"> <p class="caption">This page is public and stays that way: it publishes no address, key or name. The 167w/1106c em-dash, semicolon, sentence 33w, sentence 36w, sentence 98w, structure: list-of-three, ui-budget 167w/1106c 
+ 420 <a href="family-look.md">The look in prose</a></footer> </main> <script type="module"> // The assets are named by their own bytes, so a page and the module it asks for cannot be from // two different builds: a fresh page 57w/337c sentence 51w, ui-budget 57w/337c 
+ 425 "; await loadContour("./contour.json?v= 4w/39c semicolon 
+ 426 "); fillContours(document); // Every surface is measured again when its box changes, exactly as the shell does it. const again = () => fillContours(document); new ResizeObserver(again).observe(document.body); window.addE 256w/2358c semicolon, sentence 19w, sentence 22w, sentence 23w, sentence 29w, sentence 32w, sentence 38w, sentence 76w, ui-budget 256w/2358c 
+ 575 landing page is the machine's reading of the pinned look 10w/56c ok 
+ 153 This machine scores the repository 5w/34c ok 
+ 160 stars run from 3w/14c ok 
+ 162 The gate runs 3w/13c ok 
+ 162 checks, first is 3w/16c ok 
+ 164 The reading is 3w/14c ok 
+ 164 over three routes 3w/17c ok 
+ 167 wrote this page from its own readings 7w/37c ok 
+ 174 Corner, every surface 3w/21c ok 
+ 183 Stars and axes 3w/14c ok 
+ 200 landing-prose-missing: the family prose checker is not on disk 9w/62c ok 
+ 500 rebuilt docs/ from the stored copy, build 7w/41c ok 
+ 518 wrote docs/ from 3w/16c ok 
+ 524 docs/landing-copy.json is missing, run python tools/landing.py on the machine 9w/77c ui-budget 9w/77c 
+ 79 did not answer at 4w/17c ok 
+ 180 draw the one corner 4w/19c ok 
+ 218 import { reviewProse } from 3w/27c ok 
+ 218 ;import { readFileSync } from "node:fs";const issues = reviewProse(readFileSync( 8w/80c semicolon, ui-budget 8w/80c 
+ 220 , "utf8"));if (issues.length) { console.error(JSON.stringify(issues)); process.exit(1); } 8w/89c semicolon, ui-budget 8w/89c 
+ 262 <article class="card surface" data-contour="card"> <h3> 7w/55c ok 
+ 536 landing-copy-unsealed: the stored reading digest is missing 7w/59c ok 
+ 538 landing-copy-stale: the copy no longer matches the reading or the pins 11w/70c ok 
+ 541 landing-prose-unsealed: the copy was never prose checked 7w/56c ok 
+ 546 docs/index.html is missing 3w/26c ok 
+ 550 landing-rounded-rectangle: a rounded rectangle is not the contour 8w/65c ok 
+ 552 landing-not-contoured: the page does not draw the contour 8w/57c ok 
+ 563 docs/sw.js is missing, run python tools/landing.py 6w/50c ok 
+ 568 landing-assets-unversioned: the module URL is not the module's own bytes 10w/72c ok 
+ 570 landing-drawing-unversioned: the drawing URL is not the drawing's own bytes 10w/75c ui-budget 10w/75c 
+ 83 returned no json, 3w/17c ok 
+ 226 landing-prose-refused: prose.mjs said 3w/37c ok 
+ 543 landing-prose-changed: the copy is not the text that was checked 10w/64c ok 
+ 548 docs/index.html is stale against its copy, run python tools/landing.py 9w/70c ok 
+ 565 docs/sw.js is not this build's worker 6w/37c ok 
+ 211 no string was read 4w/18c ok 
+ 555 is missing, run python tools/landing.py 5w/39c ok 
+ 560 is not the source 4w/17c ok 
+ tools/mic_whisper.py (23 string(s)) 
+ line string budget rules 
+ 27 {"event": "status", "detail": "starting microphone helper"} 6w/59c ok 
+ 34 thanks for watching 3w/19c ok 
+ 34 thank you for watching 4w/22c ok 
+ 35 thank you so much for watching 6w/30c ok 
+ 36 i'll see you in the next video 7w/30c ok 
+ 36 see you in the next video 6w/25c ok 
+ 37 i will see you in the next video 8w/32c ok 
+ 37 see you next time 4w/17c ok 
+ 37 i'll see you next time 5w/22c ok 
+ 38 see you in the next one 6w/23c ok 
+ 38 i'll see you in the next one 7w/28c ok 
+ 51 thanks for watching 3w/19c ok 
+ 51 see you in the next video 6w/25c ok 
+ 83 loading whisper-tiny.en for live speech 5w/39c ok 
+ 57 thank you for watching 4w/22c ok 
+ 57 thanks for watching 3w/19c ok 
+ 58 see you in the next video 6w/25c ok 
+ 58 i'll see you in the next video 7w/30c ok 
+ 59 see you next time 4w/17c ok 
+ 59 i'll see you next time 5w/22c ok 
+ 60 see you in the next one 6w/23c ok 
+ 60 i'll see you in the next one 7w/28c ok 
+ 161 default capture device 3w/22c ok 
+ tools/popit_bridge.py (3 string(s)) 
+ line string budget rules 
+ 37 pass --target, --url or POPIT_BRIDGE_URL 7w/40c structure: list-of-three 
+ 69 idempotency key; one key names one act 7w/38c semicolon 
+ 98 pass at least one --action 5w/26c ok 
+ tools/prose_family.py (38 string(s)) 
+ line string budget rules 
+ 491 :root{--ground:#0c0e11;--ink:#e7e3d8;--muted:#8d8a80;--gold:#f0c454;--edge:#23262b;--bad:#e2765f;--ok:#8dc98a} *{box-sizing:border-box} body{margin:0;background:var(--ground);color:var(--ink);font:14px/1.55 "Archivo","Se 123w/1222c semicolon, sentence 123w, ui-budget 123w/1222c 
+ 469 curl -sk -m 120 -o /tmp/ 6w/24c ok 
+ 469 ' && mkdir -p 2w/13c ok 
+ 470 && tar -xzf /tmp/ 3w/17c ok 
+ 519 <!doctype html> <html lang="en"> <head> <meta charset="utf-8" /> <title> 10w/72c ok 
+ 520 </style> </head> <body 3w/22c ok 
+ 550 <h2>the family rules, and what this project draws against each</h2> 12w/67c ok 
+ 566 <h2>every string, by file</h2> 6w/30c ok 
+ 623 <header><h1><span class="mark">&#9671;</span> prose &middot; the family</h1></header><main> 14w/91c semicolon, ui-budget 14w/91c 
+ 624 <p>One rule set, read from <span class="mono">portal-shell/tools/ui_prose.py</span>. A sentence carries one idea and at most twenty-four words. A drawn string is at most eighteen words and ninety-two characters.</p> 34w/215c ui-budget 34w/215c 
+ 884 the spinner's keyframes are in the signed sheet 8w/47c ok 
+ 393 absent; the driver stages it 5w/28c semicolon 
+ 536 <header><h1><span class="mark">&#9671;</span> prose &middot; 9w/60c semicolon 
+ 538 <nav><a href="/api/toast/prose/doc/../index.html">family index</a><span class="mono"> 10w/85c ui-budget 10w/85c 
+ 541 </span> <span class="mono"> 4w/27c ok 
+ 542 drawn string(s) &middot; 4w/24c semicolon 
+ 553 drawn string budget 3w/19c ok 
+ 556 no semicolon in copy, no trailing period on a label, no em dash 13w/63c ui-budget 13w/63c 
+ 557 no assistant voice: you can, lets you, use this to, this will, so you 14w/69c ui-budget 14w/69c 
+ 599 <p class="mono">read by 5w/23c ok 
+ 621 prose · the family 3w/18c ok 
+ 695 && curl -sk -m 60 -o 5w/20c ok 
+ 696 ' && python3 -c "import json;d=json.load(open(' 7w/47c semicolon 
+ 697 ',encoding='utf-8'));print('profile-schema-read', d.get('schema'))" && python3 7w/78c semicolon, ui-budget 7w/78c 
+ 699 2>&1 | tail -4 4w/14c ok 
+ 882 document link(s) for 4w/20c ok 
+ 964 project(s) documented -> 3w/24c ok 
+ 122 prose-family: family checker absent at 5w/38c ok 
+ 256 bridge absent at 3w/16c ok 
+ 352 nothing read under 3w/18c ok 
+ 552 a sentence is at most 5w/21c ok 
+ 564 </td><td>counted by the family checker</td><td> 9w/47c ok 
+ 579 <p class="mono ok">nothing drawn here</p> 8w/41c ok 
+ 593 more file(s) are in inventory.json and not printed here</p> 11w/59c ok 
+ 622 data-doc="prose" data-project="family" data-schema=" 5w/52c ok 
+ 650 no document was written 4w/23c ok 
+ 418 Prose staged by tools/prose_family.py in popit-shell: one archive per project, pulled over the shell's own HTTPS origin. Claim rules and source quotes stay verbatim. 25w/165c ui-budget 25w/165c 
+ 582 more string(s) in this file are in inventory.json and not printed here</p> 14w/74c ui-budget 14w/74c 
+ tools/redact_paths.py (6 string(s)) 
+ line string budget rules 
+ 132 ^\s*(?:import os\b|from os import|import os,) 9w/45c ok 
+ 132 from os import 3w/14c ok 
+ 199 count what would change 4w/23c ok 
+ 200 rewrite the tracked files 4w/25c ok 
+ 203 include untracked files 3w/23c ok 
+ 193 (dry run; --apply writes) 4w/25c semicolon 
+ tools/secrets_gate.py (13 string(s)) 
+ line string budget rules 
+ 270 a sentence with no personal detail, and 127.0.0.1 stays allowed 10w/63c ok 
+ 84 (?<![\w-])(?:\+\d{1,3}[ -]?\d{2,4}[ -]?\d{3,4}[ -]?\d{3,4}|\d{2,4}[ -]\(\d{2,4}\)[ -]\d{3,4}[ -]?\d{2,4})(?![\w-]) 26w/114c sentence 26w, ui-budget 26w/114c 
+ 245 OPENSSH PRIVATE KEY----- 3w/24c ok 
+ 273 FAIL a clean line was refused 6w/29c ok 
+ 275 ok clean line passes 4w/20c ok 
+ 282 scan files; exit 1 on any finding 7w/33c semicolon 
+ 283 include untracked files 3w/23c ok 
+ 284 scan every commit reachable from any ref 7w/40c ok 
+ 285 print findings as json 4w/22c ok 
+ 286 prove each rule fires 4w/21c ok 
+ 287 the repository to scan, default the working directory 8w/53c ok 
+ 46 [A-Z ]*PRIVATE KEY----- 3w/23c ok 
+ 267 did not fire on its planted line 7w/32c ok 
+ tools/supervise_toast.py (2 string(s)) 
+ line string budget rules 
+ 118 supervisor refused · 127.0.0.1: 3w/31c ok 
+ 131 supervisor exit code= 3w/21c ok 
+ tools/toast_probe.py (54 string(s)) 
+ line string budget rules 
+ 209 v=0 o=- 1 1 IN IP4 127.0.0.1 s=popit-probe t=0 0 m=audio 9 UDP/TLS/RTP/SAVPF 111 18w/80c ui-budget 18w/80c 
+ 223 v=0 o=- 2 2 IN IP4 127.0.0.1 s=popit-probe-answer t=0 0 m=audio 9 UDP/TLS/RTP/SAVPF 111 18w/87c ui-budget 18w/87c 
+ 116 Probe settings window 3w/21c ok 
+ 121 Probe settings window 3w/21c ok 
+ 155 agents screen and incoming call sheet 6w/37c ok 
+ 164 DER certificate served as an installable CA download 8w/52c ok 
+ 170 external agent enrollment and call surface 6w/42c ok 
+ 175 agent-line.js signs and opens WebRTC 5w/36c ok 
+ 179 empty verified book 3w/19c ok 
+ 191 Probe external agent 3w/20c ok 
+ 305 cua-2 task announcement 3w/23c ok 
+ 345 rule follows the flex-item rule 5w/31c ok 
+ 347 the page is clipped; only the heard queue scrolls 9w/49c semicolon 
+ 350 participant, mic and live controls 5w/34c structure: list-of-three 
+ 353 DPI + native resize grips 4w/25c ok 
+ 355 shared participant/window rows 3w/30c ok 
+ 359 workspace loader and shared heard document 6w/42c ok 
+ 369 frame/material/motion surface plus the family roster 6w/52c ok 
+ 378 planetoid chooser, editor history, community import/export 6w/58c ok 
+ 383 tab and editor tracks shrink instead of crossing the panel edge 11w/63c ok 
+ 391 persisted motion, drawn frames and the clipped material layer 9w/61c ok 
+ 395 seven Goodies Bag materials, legacy ids mapped 7w/46c ok 
+ 404 every served surface is a signed app package 8w/44c ok 
+ 411 the SpringBoard takes its theme from the settings package 9w/57c ok 
+ 414 the shared app-package client is served 6w/39c ok 
+ 425 contour, material and motion come from one family sheet 9w/55c structure: list-of-three 
+ 428 the published DPI zooms the surface and its roles are painted 11w/61c ok 
+ 434 a panel DPI change reaches the signed package other apps read 11w/61c ok 
+ 439 a name that is not an app package is refused by name 12w/52c ok 
+ 444 the LAN root is the phone home, not the desk wrapped in a shell 14w/63c ui-budget 14w/63c 
+ 449 a package is signed only after its surface measures clean 10w/57c ok 
+ 460 the frame loads the phone home it already serves; apps hand control back 13w/72c semicolon, ui-budget 13w/72c 
+ 465 DPI track and scrollbars inherit the selected theme 8w/51c ok 
+ 467 number buttons carry call and end glyphs 7w/40c ok 
+ 476 Buffy, not a broadcast 4w/22c ok 
+ 480 owner lane, contact search and the deliberate palette name; no stray text inputs 13w/80c semicolon, ui-budget 13w/80c 
+ 181 Probe external agent 3w/20c ok 
+ 243 default capture device 3w/22c ok 
+ 247 the harness gate must run before any answer 8w/43c word: harness 
+ 319 One short line for the voice gate. 7w/34c ok 
+ 328 The lane is clear. Please walk. I will tell you when to stop. 13w/61c ui-budget 13w/61c 
+ 207 Probe external agent 3w/20c ok 
+ 221 Probe external agent 3w/20c ok 
+ 344 .toast > .contour-frame 2w/23c ok 
+ 379 grid-template-columns: repeat(2, minmax(0, 1fr)) 6w/48c ok 
+ 380 grid-template-columns: minmax(0, 1fr) auto 5w/42c ok 
+ 382 width: min(320px, calc(100% - 16px)) 6w/36c ok 
+ 386 .settings .contour-frame path 3w/29c ok 
+ 453 data.source !== "popit-springboard" 2w/35c ok 
+ 456 label: "Voice Call" 3w/19c ok 
+ 457 label: "Agent lines" 3w/20c ok 
+ 469 Qwen, what do you see? 5w/22c ok 
+ 475 How y'all feeling? 3w/18c ok 
+ 473 both of you, look 4w/17c ok 
+ tools/tone_probe.py (9 string(s)) 
+ line string budget rules 
+ 247 data-popit on the page 4w/22c ok 
+ 147 <!doctype html><meta charset=utf-8> <title>tone probe</title> <style> :root{{--ground:#0c0e11;--gold:#f0c454;--ink:#e8e6e1;--dim:#9aa0a6;--line:#23262b}} body{{background:var(--ground);color:var(--ink);font:14px/1.5 Arch 155w/1184c semicolon, sentence 155w, ui-budget 155w/1184c 
+ 195 tone probe on http://127.0.0.1: 4w/31c ok 
+ 246 surface-absent: no page answered 4w/32c ok 
+ 254 no differing row 3w/16c ok 
+ 298 tone file(s) -> 3w/15c ok 
+ 47 : expected 16-bit audio, found 4w/30c ok 
+ 245 byte(s) of page 4w/15c ok 
+ 139 <tr><td>{row}</td><td>{name}</td><td class=mono>{number}</td><td class=mono>{played}</td><td class=mono>{want}</td><td class={cls}>{state}</td></tr> 28w/148c sentence 28w, ui-budget 28w/148c 
+ tools/transcribe_wav.py (1 string(s)) 
+ line string budget rules 
+ 25 usage: transcribe_wav.py FILE 4w/29c ok 
+ tools/window_audit.py (7 string(s)) 
+ line string budget rules 
+ 174 <!doctype html> <html lang="en"><head><meta charset="utf-8" /> <title>Popit window audit</title> <style> :root { --ground:#0c0e11; --panel:#14100b; --gold:#f0c454; --ink:#e8e2d4; --meta:#9c8a6b; --line:#2a2012; } body { 130w/1221c semicolon, sentence 130w, ui-budget 130w/1221c 
+ 194 </p> <p class="count" id="refused-count"> 6w/41c ok 
+ 195 rows</p> <table id="audit-table"><thead><tr><th>app</th><th>state</th><th>measured</th><th>at</th><th>act</th></tr></thead> <tbody> 25w/131c sentence 25w, ui-budget 25w/131c 
+ 92 in the delivered window with ?uiaudit=1&app= 8w/44c ok 
+ 123 start the shell window 4w/22c ok 
+ 330 popit window audit http://127.0.0.1: 4w/36c ok 
+ 269 listed as a package 4w/19c ok 
+ ui/agent-line.html (18 string(s)) 
+ line string budget rules 
+ 24 Agent line 2w/10c ok 
+ 7 Agent line 2w/10c ok 
+ 15 ◇ 0w/1c ok 
+ 17 Agent line 2w/10c ok 
+ 19 checking 1w/8c ok 
+ 24 Agent line 2w/10c ok 
+ 25 The owner gives you a one-time code. 7w/36c ok 
+ 27 Agent name 2w/10c ok 
+ 28 One-time code 2w/13c ok 
+ 29 Agent endpoint 2w/14c ok 
+ 31 New identity 2w/12c ok 
+ 32 Enroll 1w/6c ok 
+ 33 Call phone 2w/10c ok 
+ 34 End 1w/3c ok 
+ 37 No identity yet. 3w/16c ok 
+ 46 --:-- 0w/5c ok 
+ 27 External agent 2w/14c ok 
+ 28 paste the owner's code 4w/22c ok 
+ ui/agent-line.js (31 string(s)) 
+ line string budget rules 
+ 18 ${new Date().toLocaleTimeString()} ${text}\n${node.textContent} 6w/63c ok 
+ 53 -----BEGIN PUBLIC KEY-----\n${body.join("\n")}\n-----END PUBLIC KEY----- 9w/72c ok 
+ 58 This browser has no Web Crypto. Use tools/external_agent.py instead. 10w/68c ok 
+ 70 Identity generated in this tab. The private key is not stored. 11w/62c ok 
+ 71 Identity ready. Paste the owner's one-time code and enroll. 9w/59c ok 
+ 72 Ed25519 identity generated 3w/26c ok 
+ 74 Ed25519 unavailable · ${error.message} 3w/38c ok 
+ 75 identity refused: ${error.message} 3w/34c ok 
+ 95 ${refused.code || "refused"}: ${refused.detail || ""} 3w/53c ok 
+ 108 Name, the owner's code and an https endpoint are required. 10w/58c ok 
+ 111 Signing the registration and asking the host to verify it… 10w/58c ok 
+ 121 ${receipt.contact.name} · ${receipt.contact.line} · ${receipt.contact.fingerprint}\nworkspace ${receipt.workspace} 5w/114c ui-budget 5w/114c 
+ 122 Enrolled. The phone now has a verified external line for this agent. 12w/68c ok 
+ 123 enrolled ${receipt.contact.id} ${receipt.contact.line} 3w/54c ok 
+ 125 Enrollment refused · ${error.message} 3w/37c ok 
+ 126 enrollment refused: ${error.message} 3w/36c ok 
+ 142 Enroll first; a call needs a verified contact. 8w/46c semicolon 
+ 146 WebRTC needs the HTTPS Popit origin. 6w/36c ok 
+ 150 This browser has no microphone/WebRTC path. 6w/43c ok 
+ 153 Opening the microphone and collecting an SDP offer… 8w/51c ok 
+ 177 Connected. The phone line is live. 6w/34c ok 
+ 178 WebRTC failed; this path needs a TURN relay. 8w/44c semicolon 
+ 199 Ringing the phone. The owner will see this verified line. 10w/57c ok 
+ 200 call ${state.call} ringing 3w/26c ok 
+ 204 Call refused · ${error.message} 3w/31c ok 
+ 205 call refused: ${error.message} 3w/30c ok 
+ 218 Answer received. Negotiating the audio path… 6w/44c ok 
+ 225 The phone ended the call. 5w/25c ok 
+ 229 Call state unavailable · ${error.message} 4w/41c ok 
+ 255 HTTP READ ONLY 3w/14c ok 
+ 256 Open the HTTPS origin to use the microphone and WebRTC. 10w/55c ok 
+ ui/app.js (6 string(s)) 
+ line string budget rules 
+ 31 <li class="card${index === state.selected ? " on" : ""}" data-index="${index}" data-contour> <span class="glyph">▶</span> <span class="name">${esc(row.label)}</span> <span class="detail">${esc(row.detail)}</span> <span c 32w/261c sentence 27w, ui-budget 32w/261c 
+ 51 Selection 1w/9c ok 
+ 52 <p class="empty">No row is selected</p> 8w/39c ok 
+ 58 the Start Menu root 4w/19c ok 
+ 61 <div class="field" data-contour> <div class="key">${esc(key)}</div> <div class="value">${esc(value)}</div> </div> 17w/113c ui-budget 17w/113c 
+ 81 <p class="empty">refused ${esc(result.refused)}</p> 7w/51c ok 
+ ui/archive.html (23 string(s)) 
+ line string budget rules 
+ 15 Popit archive 2w/13c ok 
+ 6 Popit · Debian archive 3w/22c ok 
+ 13 ◆ 0w/1c ok 
+ 15 Popit archive 2w/13c ok 
+ 16 Debian · live delegation surface 4w/32c ok 
+ 18 connecting 1w/10c ok 
+ 25 Conversation 1w/12c ok 
+ 26 0 rows 2w/6c ok 
+ 27 Jump to live 3w/12c ok 
+ 33 Current turn 2w/12c ok 
+ 33 — 0w/1c em-dash 
+ 36 waiting for the Debian view 5w/27c ok 
+ 39 — 0w/1c em-dash 
+ 40 idle 1w/4c ok 
+ 43 Call 1w/4c ok 
+ 43 no open call 3w/12c ok 
+ 44 A call opens with name, presence, and want. 8w/43c structure: list-of-three 
+ 49 Voice queue 2w/11c ok 
+ 49 in call · natural language 4w/26c ok 
+ 19 working 1w/7c ok 
+ 35 Debian desktop at the current turn 6w/34c ok 
+ 42 Current call 2w/12c ok 
+ 48 Voice queue 2w/11c ok 
+ ui/archive.js (14 string(s)) 
+ line string budget rules 
+ 42 <span class="at">—</span><span class="role">system</span><span class="text">The archive is open. Speak or send a turn.</span> 22w/125c em-dash, ui-budget 22w/125c 
+ 76 no open call 3w/12c ok 
+ 77 A call opens with name, presence, and want. 8w/43c structure: list-of-three 
+ 82 ${phase} · ${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")} 10w/73c ui-budget 10w/73c 
+ 83 ${active.agent} on the line · ${phase} 5w/38c ok 
+ 87 ${row.name} 1w/11c ok 
+ 89 ${row.presence} · wants ${row.want} 3w/35c ok 
+ 95 ${row.speaker} · ${row.text} 2w/28c ok 
+ 105 in call · natural language 4w/26c ok 
+ 134 Debian ${deb.width}×${deb.height} · display :0 5w/46c ok 
+ 134 waiting for the Debian view 5w/27c ok 
+ 139 ${latest.role || latest.kind} · turn ${latest.id} 4w/49c ok 
+ 153 toast link · ${error} 3w/21c ok 
+ 155 link lost 2w/9c ok 
+ ui/bar.html (23 string(s)) 
+ line string budget rules 
+ 6 Popit bar 2w/9c ok 
+ 12 Start 1w/5c ok 
+ 13 Find 1w/4c ok 
+ 14 Tasks 1w/5c ok 
+ 21 vol 1w/3c ok 
+ 22 net 1w/3c ok 
+ 23 -- 0w/2c ok 
+ 24 ^ 0w/1c ok 
+ 27 --:-- 0w/5c ok 
+ 28 --- 0w/3c ok 
+ 30 &#9633; 1w/7c semicolon 
+ 12 Open the launcher 3w/17c ok 
+ 13 Search applications 2w/19c ok 
+ 14 Task view 2w/9c ok 
+ 15 Pinned shortcuts 2w/16c ok 
+ 16 Running window buttons 3w/22c ok 
+ 19 Window page 2w/11c ok 
+ 20 Notification area 2w/17c ok 
+ 21 Volume 1w/6c ok 
+ 22 Network 1w/7c ok 
+ 23 Battery 1w/7c ok 
+ 24 Quick settings 2w/14c ok 
+ 30 Show desktop 2w/12c ok 
+ ui/bar.js (23 string(s)) 
+ line string budget rules 
+ 42 <img class="appicon" src="${source}" alt="" onerror="this.remove()"> 8w/68c ok 
+ 47 <div class="cell pin" data-pin="${index}" title="${esc(pin.target)}" data-contour>${appIcon(source)}<span class="fit">${esc(pin.label)}</span></div> 19w/148c sentence 19w, ui-budget 19w/148c 
+ 52 <div class="cell${win.active ? " on" : ""}${win.minimized ? " min" : ""}" data-hwnd="${win.hwnd}" title="${esc(win.title)}" data-contour>${appIcon( 14w/147c ui-budget 14w/147c 
+ 122 <div class="slot" aria-hidden="true"></div> 6w/43c ok 
+ 133 ${page + 1}/${pages} 3w/20c ok 
+ 134 Window page ${page + 1} of ${pages}: scroll to change 9w/53c ok 
+ 148 M4 9.5h3.2L12 5.5v13l-4.8-4H4z 3w/30c ok 
+ 148 M15.4 8.7a4.7 4.7 0 0 1 0 6.6 8w/29c ok 
+ 148 M18 6.1a8.4 8.4 0 0 1 0 11.8 8w/28c ok 
+ 149 M4 9.5h3.2L12 5.5v13l-4.8-4H4z 3w/30c ok 
+ 149 M15.8 9.4l5.2 5.2 3w/17c ok 
+ 149 M21 9.4l-5.2 5.2 3w/16c ok 
+ 150 M3.6 9.3a13 13 0 0 1 16.8 0 8w/27c ok 
+ 150 M6.9 12.7a8.4 8.4 0 0 1 10.2 0 8w/30c ok 
+ 150 M10.2 16.1a3.6 3.6 0 0 1 3.6 0 8w/30c ok 
+ 151 M3.6 9.3a13 13 0 0 1 16.8 0 8w/27c ok 
+ 151 M6.9 12.7a8.4 8.4 0 0 1 10.2 0 8w/30c ok 
+ 151 M4.5 4.5l15 15 3w/14c ok 
+ 153 M7 14.6l5-5 5 5 4w/15c ok 
+ 158 <path d="${d}" /> 3w/17c ok 
+ 159 <path class="fill" d="${fillPath}" /> 5w/37c ok 
+ 160 <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true">${strokes}${fill}</svg> 13w/81c ui-budget 13w/81c 
+ 183 ${tray.battery.percent}%${tray.battery.charging ? " charging" : ""} 3w/67c ok 
+ ui/bridge.html (25 string(s)) 
+ line string budget rules 
+ 22 Bridge 1w/6c ok 
+ 7 Popit bridge 2w/12c ok 
+ 21 ◆ 0w/1c ok 
+ 22 Bridge 1w/6c ok 
+ 23 reading 1w/7c ok 
+ 25 ↻ 0w/1c ok 
+ 26 ◧ 0w/1c ok 
+ 31 Host 1w/4c ok 
+ 33 Tools 1w/5c ok 
+ 35 Queue 1w/5c ok 
+ 40 the family Debian box · host, memory, disk, gpu 8w/47c ok 
+ 45 steam · proton · the CSDK tools that run there 8w/46c ok 
+ 50 a bounded command, run on the box 7w/33c ok 
+ 54 Run 1w/3c ok 
+ 57 no command has been run from this window 8w/40c ok 
+ 64 — 0w/1c em-dash 
+ 65 app · unverified 2w/16c ok 
+ 18 Popit bridge 2w/12c ok 
+ 25 Read the tools box again 5w/24c ok 
+ 25 Refresh 1w/7c ok 
+ 26 The agent desk 3w/14c ok 
+ 26 Desk 1w/4c ok 
+ 29 Bridge lane 2w/11c ok 
+ 53 uname -a 2w/8c ok 
+ 53 Command 1w/7c ok 
+ ui/bridge.js (5 string(s)) 
+ line string budget rules 
+ 41 ${name} · ${value || "—"} 2w/25c em-dash 
+ 65 ${rows.length} rows · ${body.at || "—"} 3w/39c em-dash 
+ 66 refused ${body.refused || "bridge-offline"} 3w/43c ok 
+ 108 refused ${result.refused || "bridge-run-failed"} 3w/48c ok 
+ 115 ${result.code} in ${result.seconds}s 4w/36c ok 
+ ui/chrome.js (2 string(s)) 
+ line string budget rules 
+ 31 button, input, select, [tabindex] 4w/33c ok 
+ 64 button, input, select, textarea, a[href] 6w/40c ok 
+ ui/contour.js (7 string(s)) 
+ line string budget rules 
+ 103 M ${xy(loop[0][0], loop[0][1])} 8w/31c ok 
+ 110 C ${xy(dsx + (seg[0] - sx) * scale, dsy + (seg[1] - sy) * scale)}, 12w/66c ok 
+ 111 ${xy(dex + (seg[2] - ex) * scale, dey + (seg[3] - ey) * scale)}, ${xy(dex, dey)} 14w/80c ui-budget 14w/80c 
+ 183 :scope > .contour-material 2w/26c ok 
+ 192 :scope > .contour-frame 2w/23c ok 
+ 204 0 0 ${w} ${h} 4w/13c ok 
+ 253 rgba(0, 0, 0, 0) 5w/16c ok 
+ ui/family-roster.json (263 string(s)) 
+ 203 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 portal-shell/internal/theme/roster.go; values traced to each family surface in source 9w/85c semicolon, ui-budget 9w/85c 
+ 1 Popit shell 2w/11c ok 
+ 1 shell 1w/5c ok 
+ 1 #14100b 1w/7c ok 
+ 1 #0b0906 1w/7c ok 
+ 1 #b08d57 1w/7c ok 
+ 1 #14100b 1w/7c ok 
+ 1 #d9c9a6 1w/7c ok 
+ 1 #e2c188 1w/7c ok 
+ 1 #d9c9a6 1w/7c ok 
+ 1 #9c8a6b 1w/7c ok 
+ 1 #b08d57 1w/7c ok 
+ 1 #241a10 1w/7c ok 
+ 1 #d06a4e 1w/7c ok 
+ 1 popit-shell docs/family-look.md + ui/toast.css 3w/46c ok 
+ 1 family 1w/6c ok 
+ 1 reveal 1w/6c ok 
+ 1 Family register 2w/15c ok 
+ 1 register 1w/8c ok 
+ 1 #0b1a1c 1w/7c ok 
+ 1 #071113 1w/7c ok 
+ 1 #d9a85f 1w/7c ok 
+ 1 #0b1a1c 1w/7c ok 
+ 1 #d9a85f 1w/7c ok 
+ 1 #f1e6cf 1w/7c ok 
+ 1 #f1e6cf 1w/7c ok 
+ 1 #9cb3ad 1w/7c ok 
+ 1 #4a3d26 1w/7c ok 
+ 1 #112628 1w/7c ok 
+ 1 #e2664f 1w/7c ok 
+ 1 metal 1w/5c ok 
+ 1 reveal 1w/6c ok 
+ 1 Family register 2w/15c ok 
+ 1 register 1w/8c ok 
+ 1 #171b1f 1w/7c ok 
+ 1 #101215 1w/7c ok 
+ 1 #d9b779 1w/7c ok 
+ 1 #171b1f 1w/7c ok 
+ 1 #b08d57 1w/7c ok 
+ 1 #e6dbc2 1w/7c ok 
+ 1 #e6dbc2 1w/7c ok 
+ 1 #8b8778 1w/7c ok 
+ 1 #6b532f 1w/7c ok 
+ 1 #2a2418 1w/7c ok 
+ 1 #8d3b2f 1w/7c ok 
+ 1 metal 1w/5c ok 
+ 1 reveal 1w/6c ok 
+ 1 Family register 2w/15c ok 
+ 1 register 1w/8c ok 
+ 1 #171b21 1w/7c ok 
+ 1 #12151a 1w/7c ok 
+ 1 #f0c454 1w/7c ok 
+ 1 #171b21 1w/7c ok 
+ 1 #f0c454 1w/7c ok 
+ 1 #eceff2 1w/7c ok 
+ 1 #eceff2 1w/7c ok 
+ 1 #aab3bd 1w/7c ok 
+ 1 #262c34 1w/7c ok 
+ 1 #1c222b 1w/7c ok 
+ 1 #e4786f 1w/7c ok 
+ ui/index.html (7 string(s)) 
+ line string budget rules 
+ 23 Selection 1w/9c ok 
+ 6 Popit shell 2w/11c ok 
+ 14 Find 1w/4c ok 
+ 23 Selection 1w/9c ok 
+ 15 an application, a folder, a tool 6w/32c ok 
+ 19 Applications 1w/12c ok 
+ 22 Selection 1w/9c ok 
+ ui/package.js (7 string(s)) 
+ line string budget rules 
+ 94 ${Number(layout.gutter) || 0}px 4w/31c ok 
+ 95 ${Number(layout.pad) || 0}px 4w/28c ok 
+ 96 ${Number(layout.rail) || 0}px 4w/29c ok 
+ 128 · theme ${doc.theme_identity.split("+")[0]} 4w/43c ok 
+ 129 ${shortIdentity(doc.identity)}${theme} 3w/38c ok 
+ 132 ${doc.app} · ${doc.signature_algorithm} · publisher ${doc.theme_verifier} 6w/73c ui-budget 6w/73c 
+ 137 package refused · ${error.code || "app-refused"} 4w/48c ok 
+ ui/phone-calls.js (35 string(s)) 
+ line string budget rules 
+ 35 ${refused.code || "refused"}: ${refused.detail || ""} 3w/53c ok 
+ 55 <article class="agent-entry" data-contour="card"> <div class="agent-entry-head"> <span class="agent-entry-name">${escapeHTML(row.name)}</span> <span class="agent-entry-state">verified</span> </div> <div class="agent-entr 39w/413c sentence 39w, ui-budget 39w/413c 
+ 62 : "no declared number"}</div> <div class="agent-entry-meta">workspace ${escapeHTML(row.workspace || "owner-managed")}</div> </article> 13w/134c ui-budget 13w/134c 
+ 67 ${state.contacts.length} verified external line${state.contacts.length === 1 ? "" : "s"} 7w/88c ui-budget 7w/88c 
+ 68 No verified external lines yet. 5w/31c ok 
+ 74 External lines need the HTTPS phone origin. Plain HTTP is read-only. 11w/68c ok 
+ 82 Contact book refused · ${error.message} 4w/39c ok 
+ 93 Expires ${expires.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}. The agent signs the registration with its Ed25519 key. 15w/137c ui-budget 15w/137c 
+ 94 Send this code to the agent out of band. It is single-use. 12w/58c ok 
+ 100 Open the HTTPS phone origin before inviting an agent. 9w/53c ok 
+ 103 Name the external agent 4w/23c ok 
+ 110 One-time code ready. Give it to the agent with the enrollment endpoint. 12w/71c ok 
+ 112 Invite refused · ${error.message} 3w/33c ok 
+ 128 ${call.number} · declared, unverified 3w/37c ok 
+ 128 no declared number 3w/18c ok 
+ 129 A verified agent is ringing this phone. 7w/39c ok 
+ 137 Asks to read: ${scopes.join(", ")}${call.request?.note ? 6w/56c ok 
+ 137 : ""}. Nothing is shared unless you answer with it. 8w/51c ok 
+ 143 SHARE ${scopes.join(" + ").toUpperCase()} & ANSWER 4w/50c ok 
+ 146 ANSWER WITHOUT SHARING 3w/22c ok 
+ 198 WebRTC needs the HTTPS phone origin. 6w/36c ok 
+ 202 This browser cannot open a WebRTC audio call. 8w/45c ok 
+ 215 Share refused · ${error.message} 3w/32c ok 
+ 221 Sharing ${scopes.join(", ")}. Opening the microphone to answer the signed offer… 10w/80c ui-budget 10w/80c 
+ 222 Opening the microphone and answering the signed offer… 8w/54c ok 
+ 243 WebRTC failed. A TURN relay is needed off this LAN. 10w/51c ok 
+ 244 Connected. The line is live. 5w/28c ok 
+ 265 Answer sent, sharing ${scopes.join(", ")}. Waiting for the agent's ICE candidates… 10w/82c ui-budget 10w/82c 
+ 266 Answer sent without sharing data. Waiting for the agent's ICE candidates… 11w/73c ui-budget 11w/73c 
+ 270 Call refused · ${error.message} 3w/31c ok 
+ 290 The external line ended the call. 6w/33c ok 
+ 293 Connected. The line is live. 5w/28c ok 
+ 293 Connected to the call; negotiating audio. 6w/41c semicolon 
+ 296 Call state unavailable · ${error.message} 4w/41c ok 
+ 326 HTTP READ ONLY 3w/14c ok 
+ ui/phone.html (40 string(s)) 
+ line string budget rules 
+ 37 Shared room 2w/11c ok 
+ 55 Voice 1w/5c ok 
+ 74 Agents 1w/6c ok 
+ 101 Agent 1w/5c ok 
+ 10 Springboard 1w/11c ok 
+ 24 checking 1w/8c ok 
+ 36 COMMONS 1w/7c ok 
+ 37 Shared room 2w/11c ok 
+ 44 Speak to the room by typing 6w/27c ok 
+ 46 SEND 1w/4c ok 
+ 48 The phone sends through the same archive as the desktop. 10w/56c ok 
+ 55 Voice 1w/5c ok 
+ 57 secure 1w/6c ok 
+ 61 Press start, then speak normally. 5w/33c ok 
+ 63 Start voice 2w/11c ok 
+ 64 Stop and send 3w/13c ok 
+ 66 00:00 1w/5c ok 
+ 74 Agents 1w/6c ok 
+ 76 secure 1w/6c ok 
+ 79 Invite 1w/6c ok 
+ 80 Refresh 1w/7c ok 
+ 83 One-time code 2w/13c ok 
+ 86 Done 1w/4c ok 
+ 93 --:-- 0w/5c ok 
+ 94 app · unverified 2w/16c ok 
+ 95 LAN 1w/3c ok 
+ 100 Incoming line 2w/13c ok 
+ 101 Agent 1w/5c ok 
+ 102 POPIT-0000-0 1w/12c ok 
+ 103 no declared number 3w/18c ok 
+ 105 Ringing. 1w/8c ok 
+ 107 Share and answer 3w/16c ok 
+ 108 Accept 1w/6c ok 
+ 109 Decline 1w/7c ok 
+ 110 Hang up 2w/7c ok 
+ 114 Popit needs JavaScript. 3w/23c ok 
+ 21 Home 1w/4c ok 
+ 28 Home 1w/4c ok 
+ 29 Popit apps 2w/10c ok 
+ 45 Type into the commons 4w/21c ok 
+ ui/phone.js (37 string(s)) 
+ line string budget rules 
+ 22 springboard-standalone-refused 1w/30c ok 
+ 121 app-${match[1]}@${match[2]} · ${match[3]} 7w/41c ok 
+ 167 <p class="tile-empty">${appPackages ? "No signed app package is available." : "Reading the signed app packages…"}</p> 16w/117c ui-budget 16w/117c 
+ 172 <button class="tile surface-motion${item.verified ? "" : " refused"}" type="button" data-kind="app" data-lane="${escapeHTML(item.key)}" data-verified="${item.verified}" data-package-identity="${escapeHTML(item.identity)} 57w/658c sentence 22w, ui-budget 57w/658c 
+ 222 <p class="empty">No lines in ${escapeHTML(laneLabel())} yet.</p> 10w/64c ok 
+ 225 <article class="message ${row.kind === "user" ? "you" : "agent"}"> <div class="message-head"> <span class="message-who">${escapeHTML(row.kind === "user" ? "YOU" : (row.role || "AGENT"))}</span> <span class="message-time" 35w/340c sentence 19w, ui-budget 35w/340c 
+ 243 <span>PRIVATE LANE · ${escapeHTML(state.selected)}</span><span>${lanes.length} LIVE</span> 10w/90c ui-budget 10w/90c 
+ 244 <span>COMMONS · ALL LANES</span><span>${lanes.length} LIVE</span> 9w/65c ok 
+ 245 COMMONS · ALL LANES 3w/19c ok 
+ 261 archive refused · ${error.message} 3w/34c ok 
+ 302 Lane selection refused · ${error.message} 4w/41c ok 
+ 323 The external line module did not load. 7w/38c ok 
+ 330 Read-only over plain HTTP. Open the HTTPS URL and accept the certificate to write or speak. 16w/91c ui-budget 16w/91c 
+ 342 Sent into the live archive. The lanes are answering. 9w/52c ok 
+ 345 The room refused · ${error.message} 4w/35c ok 
+ 387 ${String(Math.floor(elapsed / 60)).padStart(2, "0")}:${String(elapsed % 60).padStart(2, "0")} 13w/93c ui-budget 13w/93c 
+ 393 Mic capture needs the HTTPS Popit URL. Plain HTTP is view-only. 11w/63c ok 
+ 397 This browser does not expose microphone capture. 7w/48c ok 
+ 424 Speaking. 1w/9c ok 
+ 428 Microphone refused · ${error.message} 3w/37c ok 
+ 452 No audio was captured. Try again and speak after the listener starts. 12w/69c ok 
+ 455 Encoding the clip and asking Buffy through the endpoint… 9w/56c ok 
+ 469 YOU · ${text} 2w/13c ok 
+ 469 The recognizer heard silence. 4w/29c ok 
+ 470 BUFFY · ${answer} 2w/17c ok 
+ 470 VOICE · ${receipt.refused} 2w/26c ok 
+ 482 Buffy answered through the endpoint${receipt.voice_profile ? 7w/60c ok 
+ 482 : ""}${receipt.audio_b64 ? " · playing on this phone" : " · text only"}. 8w/72c ok 
+ 483 The turn reached the room, but no answer came back. 10w/51c ok 
+ 483 Silence was filtered before it could become an owner turn. 10w/58c ok 
+ 486 Voice refused · ${error.message} 3w/32c ok 
+ 494 HTTP READ ONLY 3w/14c ok 
+ 495 HTTPS · MIC READY 3w/17c ok 
+ 495 HTTP · VIEW ONLY 3w/16c ok 
+ 497 The phone sends through the same archive as the desktop. 10w/56c ok 
+ 498 Read-only over HTTP. Open the HTTPS Popit URL to chat or speak. 12w/63c ok 
+ 503 Voice is disabled on plain HTTP. Open the HTTPS certificate URL to use the microphone. 15w/86c ui-budget 15w/86c 
+ ui/popit-pairs.json (190 string(s)) 
+ 130 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 1 popit-blender/design/popit-pairs.json (Imagisphere Player Color, retrieved 2026-11-18) 6w/86c ui-budget 6w/86c 
+ 1 menu highlights, tooltips, adaptive costume, ownership 6w/54c ok 
+ 1 menu backgrounds 2w/16c ok 
+ 1 menu accents 2w/12c ok 
+ 1 emphasised text 2w/15c ok 
+ 1 Popit Forge default 3w/19c ok 
+ 1 #3f8ad7 1w/7c ok 
+ 1 #d641d6 1w/7c ok 
+ 1 #41d641 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #e5e510 1w/7c ok 
+ 1 #e70f81 1w/7c ok 
+ 1 #5656e8 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #392853 1w/7c ok 
+ 1 #3973a8 1w/7c ok 
+ 1 #a87139 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #9a2853 1w/7c ok 
+ 1 #899929 1w/7c ok 
+ 1 #5c5699 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #3f8ad7 1w/7c ok 
+ 1 #d641d6 1w/7c ok 
+ 1 #41d641 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #6a39b5 1w/7c ok 
+ 1 #b23950 1w/7c ok 
+ 1 #3ab29e 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #e76161 1w/7c ok 
+ 1 #a5e563 1w/7c ok 
+ 1 #a363e4 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #ca0000 1w/7c ok 
+ 1 #67c900 1w/7c ok 
+ 1 #7d48c1 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #e44311 1w/7c ok 
+ 1 #46e213 1w/7c ok 
+ 1 #bf13e2 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #b59d81 1w/7c ok 
+ 1 #678c67 1w/7c ok 
+ 1 #ca9acc 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ 1 LittleBigPlanet 1w/15c ok 
+ 1 #8acb2e 1w/7c ok 
+ 1 #2fc9c9 1w/7c ok 
+ 1 #c92f4c 1w/7c ok 
+ 1 #b9d94a 1w/7c ok 
+ ui/settings.html (36 string(s)) 
+ line string budget rules 
+ 19 Settings package 2w/16c ok 
+ 40 Carried settings 2w/16c ok 
+ 48 Device report N024 3w/18c ok 
+ 57 Subscribers 0 2w/13c ok 
+ 6 Popit settings package 3w/22c ok 
+ 19 Settings package 2w/16c ok 
+ 20 reading 1w/7c ok 
+ 23 Publish 1w/7c ok 
+ 24 Settings app 2w/12c ok 
+ 29 identity 1w/8c ok 
+ 29 — 0w/1c em-dash 
+ 30 digest 1w/6c ok 
+ 30 — 0w/1c em-dash 
+ 31 app 1w/3c ok 
+ 31 — 0w/1c em-dash 
+ 32 payload 1w/7c ok 
+ 32 — 0w/1c em-dash 
+ 33 publisher 1w/9c ok 
+ 33 — 0w/1c em-dash 
+ 34 signature 1w/9c ok 
+ 34 — 0w/1c em-dash 
+ 35 The panel is the authoring surface; this document is what other Popit windows subscribe to. 15w/91c semicolon, structure: meta-scaffold: this document, ui-budget 15w/91c 
+ 40 Carried settings 2w/16c ok 
+ 44 palettes — 1w/10c em-dash 
+ 48 Device report 2w/13c ok 
+ 48 N024 1w/4c ok 
+ 52 Measured on the publishing machine. A value the platform will not answer stays empty. 14w/85c ui-budget 14w/85c 
+ 57 Subscribers 1w/11c ok 
+ 57 0 1w/1c ok 
+ 59 A window subscribes with its own Ed25519 key in the family trust registry, one nonce per delivery. An unsigned or replayed request is refused by name. 26w/150c ui-budget 26w/150c 
+ 64 — 0w/1c em-dash 
+ 24 The settings app: frames, materials, motion, palettes, DPI 8w/58c ok 
+ 28 Package identity 2w/16c ok 
+ 39 Settings the package carries 4w/28c ok 
+ 47 Device report 2w/13c ok 
+ 56 Subscribers 1w/11c ok 
+ ui/settings.js (6 string(s)) 
+ line string budget rules 
+ 59 ${(settings.palettes || []).length} community 3w/45c ok 
+ 92 No window has subscribed yet. 5w/29c ok 
+ 102 ${row.deliveries || 0} deliveries · ${short(row.fingerprint, 10)} 6w/65c ok 
+ 113 verified ${new Date().toLocaleTimeString()} 4w/43c ok 
+ 127 settings unavailable · ${error.message} 3w/39c ok 
+ 148 publish refused · ${error.message} 3w/34c ok 
+ ui/toast.html (190 string(s)) 
+ 130 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 214 Cua drivers 2w/11c ok 
+ 219 Probe log 2w/9c ok 
+ 236 Call desk 2w/9c ok 
+ 11 Popit toast 2w/11c ok 
+ 33 ◆ 0w/1c ok 
+ 35 waiting 1w/7c ok 
+ 36 Home 1w/4c ok 
+ 37 Settings 1w/8c ok 
+ 38 Pin 1w/3c ok 
+ 39 Close 1w/5c ok 
+ 44 Settings 1w/8c ok 
+ 45 roles 1w/5c ok 
+ 46 Package 1w/7c ok 
+ 47 × 0w/1c ok 
+ 50 Contour &amp; motion 3w/20c semicolon 
+ 51 Palette planetoids 2w/18c ok 
+ 55 Surface types 2w/13c ok 
+ 55 Popit Family 2w/12c ok 
+ 58 Family frame 2w/12c ok 
+ 60 Material profile 2w/16c ok 
+ 60 paper 1w/5c ok 
+ 64 Motion type 2w/11c ok 
+ 64 reveal 1w/6c ok 
+ 68 popit 1w/5c ok 
+ 68 · 0w/1c ok 
+ 68 paper 1w/5c ok 
+ 68 · 0w/1c ok 
+ 68 reveal 1w/6c ok 
+ 74 Palette planetoids 2w/18c ok 
+ 74 17 family 2w/9c ok 
+ 76 Family · 17 2w/11c ok 
+ 77 Player · 37 2w/11c ok 
+ 78 Mine 1w/4c ok 
+ 85 Popit Family 2w/12c ok 
+ 85 family · family / reveal 3w/24c ok 
+ 86 Edit 1w/4c ok 
+ 90 Custom palette 2w/14c ok 
+ 91 ← Back 1w/6c ok 
+ 93 Name 1w/4c ok 
+ 97 Highlight 1w/9c ok 
+ 98 Surface 1w/7c ok 
+ 99 Accent 1w/6c ok 
+ 100 Emphasis 1w/8c ok 
+ 102 Frame 1w/5c ok 
+ 102 popit 1w/5c ok 
+ 102 · 0w/1c ok 
+ 102 paper 1w/5c ok 
+ 102 Motion 1w/6c ok 
+ 102 reveal 1w/6c ok 
+ 104 Saved 1w/5c ok 
+ 105 — load a saved palette — 4w/24c em-dash 
+ 106 Load 1w/4c ok 
+ 109 Save 1w/4c ok 
+ 110 Undo 1w/4c ok 
+ 111 Redo 1w/4c ok 
+ 112 New 1w/3c ok 
+ 115 Import JSON 2w/11c ok 
+ 116 Export JSON 2w/11c ok 
+ 119 Pick a planetoid to edit. Saving writes a community palette on this machine. 13w/76c ui-budget 13w/76c 
+ 123 DPI scale 2w/9c ok 
+ ui/toast.js (148 string(s)) 
+ 88 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 32 thanks for watching 3w/19c ok 
+ 32 thank you for watching 4w/22c ok 
+ 32 thank you so much for watching 6w/30c ok 
+ 33 i'll see you in the next video 7w/30c ok 
+ 34 see you in the next video 6w/25c ok 
+ 34 i will see you in the next video 8w/32c ok 
+ 35 see you next time 4w/17c ok 
+ 35 i'll see you next time 5w/22c ok 
+ 36 see you in the next one 6w/23c ok 
+ 36 i'll see you in the next one 7w/28c ok 
+ 66 popit-shell docs/family-look.md + ui/toast.css 3w/46c ok 
+ 81 Popit Forge default 3w/19c ok 
+ 99 LBP3 · crowned contour 3w/22c ok 
+ 100 SpringBoard · inherited 2w/23c ok 
+ 101 MD1 · inherited 2w/15c ok 
+ 102 Nature UX · inherited 3w/21c ok 
+ 103 phone · home 2w/12c ok 
+ 117 repeating-linear-gradient(135deg, transparent 0 4px, var(--muted) 4px 5px) 9w/74c ui-budget 9w/74c 
+ 186 rgba(${r}, ${g}, ${b}, ${alpha}) 5w/32c ok 
+ 328 custom palette · Popit shell 4w/28c ok 
+ 438 roster ${rosterReply.status} · pairs ${pairsReply.status} 4w/57c ok 
+ 445 expected 37 player colours, got ${pairRows.length} 6w/50c ok 
+ 482 rgba(255, 255, 255, 0.08) 5w/25c ok 
+ 482 rgba(0, 0, 0, 0.26) 5w/19c ok 
+ 483 rgba(255, 255, 255, 0.16) 5w/25c ok 
+ 483 rgba(0, 0, 0, 0.60) 5w/19c ok 
+ 779 theme-${id || "missing"} 3w/24c ok 
+ 816 Frame ${type.label} · ${type.source} 3w/36c ok 
+ 838 Contour ${type.label} · ${type.note} 3w/36c ok 
+ 860 Motion ${type.label} · ${type.note} 3w/35c ok 
+ 947 ${theme.group || "Palette"} · ${activeMaterial} / ${activeMotion} 4w/65c ok 
+ 968 ${theme.name} · ${theme.group || "palette"} 3w/43c ok 
+ 969 ${theme.name} · ${theme.group} · ${theme.material}/${theme.motion} 4w/66c ok 
+ 1006 ${radius * 2}px 3w/15c ok 
+ 1007 ${radius * 2}px 3w/15c ok 
+ 1060 translate3d(${body.x - body.radius}px, ${body.y - body.radius}px, 0) 8w/68c ok 
+ 1185 ${paletteDraft.name || "Untitled palette"} · editor 4w/51c ok 
+ 1199 — load a saved palette — 4w/24c em-dash 
+ 1199 — no saved palettes yet — 4w/25c em-dash 
+ 1229 Live preview. Save to keep this community palette on this machine. 11w/66c ok 
+ 1256 Palette needs a name and four six-digit colours. 8w/48c ok 
+ 1272 Saved “${normalized.name}” · ${customPalettes.length} community palettes. 5w/73c ui-budget 5w/73c 
+ 1279 Choose a saved palette first. 5w/29c ok 
+ 1292 Undo · live preview restored. 4w/29c ok 
+ 1301 Redo · live preview restored. 4w/29c ok 
+ 1314 New palette. Tune the four roles and save. 8w/42c ok 
+ 1325 Nothing to export yet. Open a planetoid first. 8w/46c ok 
+ 1340 popit-community-palettes-${slug(new Date().toISOString().slice(0, 10))}.json 9w/76c ui-budget 9w/76c 
+ 1345 Exported ${rows.length} palette${rows.length === 1 ? "" : "s"}. 6w/63c ok 
+ 1351 Import refused: not valid JSON. 5w/31c ok 
+ 1357 Import refused: no palette with four six-digit colours. 8w/55c ok 
+ 1371 Imported ${normalized.length} community palette${normalized.length === 1 ? "" : "s"}. 7w/85c ui-budget 7w/85c 
+ 1430 waiting for the cua-chat probe 5w/30c ok 
+ 1445 ${driver.tasks} ${driver.last || "idle"} 3w/40c ok 
+ 1473 refused · ${(mic.detail || "microphone").slice(0, 34)} 6w/54c ok 
+ 1482 Turn the default microphone off 5w/31c ok 
+ 1482 Turn the default microphone on 5w/30c ok 
+ 1527 ${last.at || ""}:${text} 2w/24c ok 
+ 1555 ${input.value}${input.value ? " " : ""}${micWords[micIndex]} 4w/60c ok 
+ 1567 microphone refused · ${(mic.detail || "check the device").slice(0, 38)} 9w/71c ok 
+ ui/tray.html (39 string(s)) 
+ line string budget rules 
+ 12 Quick settings 2w/14c ok 
+ 5 Popit tray 2w/10c ok 
+ 12 Quick settings 2w/14c ok 
+ 13 Close 1w/5c ok 
+ 18 Volume 1w/6c ok 
+ 19 -- 0w/2c ok 
+ 22 &minus; 1w/7c semicolon 
+ 23 Mute 1w/4c ok 
+ 24 + 0w/1c ok 
+ 28 Sound settings 2w/14c ok 
+ 34 Network 1w/7c ok 
+ 35 -- 0w/2c ok 
+ 38 Network &amp; internet 3w/22c semicolon 
+ 44 Battery 1w/7c ok 
+ 45 -- 0w/2c ok 
+ 48 Power &amp; battery 3w/19c semicolon 
+ 54 Time 1w/4c ok 
+ 55 --:-- 0w/5c ok 
+ 58 Date 1w/4c ok 
+ 59 --- 0w/3c ok 
+ 62 Date &amp; time 3w/15c semicolon 
+ 68 Volume 1w/6c ok 
+ 69 -- 0w/2c ok 
+ 72 Network 1w/7c ok 
+ 73 -- 0w/2c ok 
+ 76 Battery 1w/7c ok 
+ 77 -- 0w/2c ok 
+ 80 Task view 2w/9c ok 
+ 81 Show desktop 2w/12c ok 
+ 13 Hide 1w/4c ok 
+ 22 Quieter 1w/7c ok 
+ 23 Mute 1w/4c ok 
+ 24 Louder 1w/6c ok 
+ 28 Sound settings 2w/14c ok 
+ 38 Network and internet 3w/20c ok 
+ 48 Power and battery 3w/17c ok 
+ 62 Date and time 3w/13c ok 
+ 80 Task view 2w/9c ok 
+ 81 Show desktop 2w/12c ok 
+ ui/tray.js (2 string(s)) 
+ line string budget rules 
+ 31 ${state.battery.percent}%${state.battery.charging ? " charging" : ""} 3w/69c ok 
+ 72 <span class="cell pip${!state.muted && index < lit ? " lit" : ""}" data-contour></span> 10w/87c ui-budget 10w/87c 
+ ui/ui-audit.js (7 string(s)) 
+ line string budget rules 
+ 7 button, a[href], input, select, textarea, [role='button'], .tile, summary 10w/73c ui-budget 10w/73c 
+ 41 ${label(a)} over ${label(b)} (${Math.round(area)}px²) 8w/53c ok 
+ 87 .messages, #messages, .stream-words 3w/35c ok 
+ 88 ${label(el)} hides ${Math.round(el.scrollWidth - client)}px of "${text.slice(0, 24)}" 11w/85c ui-budget 11w/85c 
+ 102 ${overflow}px past the phone's width 6w/36c ok 
+ 112 ${overflow}px cannot be reached (html overflow-x: ${overflowX}, body: ${bodyX}) 10w/79c ui-budget 10w/79c 
+ 118 ${overflow}px overflows but the axis does not move 9w/50c ok 
+ documents
+ F:\Documents\popit-shell\README.md
+ F:\Documents\popit-shell\docs\app-packages.md
+ F:\Documents\popit-shell\docs\civilians-contracts.md
+ F:\Documents\popit-shell\docs\civilians-from-openlock-brief.md
+ F:\Documents\popit-shell\docs\civilians.md
+ F:\Documents\popit-shell\docs\external-agents.md
+ F:\Documents\popit-shell\docs\family-development-policy.md
+ F:\Documents\popit-shell\docs\family-failures.md
+ F:\Documents\popit-shell\docs\family-look.md
+ F:\Documents\popit-shell\docs\phone-commons.md
+ F:\Documents\popit-shell\tickets\README.md
+ F:\Documents\popit-shell\tickets\TICKET-0001-call-desk-line-integrity.md
+ F:\Documents\popit-shell\tickets\TICKET-0002-call-desk-prose-by-the-program.md
+ F:\Documents\popit-shell\tickets\TICKET-0003-tool-probes-read-a-popit-surface.md
+ F:\Documents\popit-shell\tickets\TICKET-0004-the-desk-is-witnessed-not-described.md
+ F:\Documents\popit-shell\tickets\TICKET-0005-debian-lane-civilian-autonomy.md
+ F:\Documents\popit-shell\tickets\TICKET-0006-brief-civilian-planes.md
+ read by F:\Documents\portal-shell\tools\ui_prose.py · rendered 2026-11-26T03:08:52Z

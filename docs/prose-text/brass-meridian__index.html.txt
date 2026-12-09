@@ -1,0 +1,625 @@
+prose · brass-meridian
+ ◇ prose · brass-meridian
+ family index F:\Documents\brass-meridian passed 936 drawn string(s) · 884 hit(s) · 85 file(s) 
+ extractors
+ extractor files 
+ css 1 
+ html 2 
+ js 24 
+ md 18 
+ py 2 
+ yaml 1 
+ the family rules, and what this project draws against each
+ rule holds hits here 
+ sentence budget a sentence is at most 18 words 
+ drawn string budget at most 12 words and 72 characters 
+ word bans actually, basically, bespoke, best-in-class, carefully, comprehensive, crucial, curated, cutting-edge, delve, dive, easily, effortless, elevate, embark, empower, extremely, foster, game-changer, harness, highly, holistic, innovative, intentionally, intricate, landscape, leverage, literally, meticulous, myriad, navigate, optimize, paradigm, pivotal, plethora, powerful, profound, purposefully, quickly, really, realm, remarkable, revolutionary, robust, seamless, simply, state-of-the-art, streamline, synergize, synergy, tapestry, testament, thoughtfully, transformative, truly, underscore, underscores, unleash, unlock, unparalleled, utilize, very, vibrant, world-class 6 
+ phrase bans a testament to; a variety of; a wide range of; and more; and much more; at its core; at the end of the day; dive into; embark on; everything you need; if you want to; if you're looking; in order to; in the landscape; in the realm of; in today's; is not just; isn't just; it is important to note; it is worth noting; it's important to note; it's worth noting; little more than; more than just; needless to say; not just; not only; not only that; note that; please note; so that you can; so you can; the fact that; the key is; this is where; we have got; we've got; when it comes to; whether you; without having to; you will find; you'll find 2 
+ punctuation no semicolon in copy, no trailing period on a label, no em dash 403 
+ voice no assistant voice: you can, lets you, use this to, this will, so you 
+ punctuation counted by the family checker 403 
+ structure counted by the family checker 157 
+ em-dash counted by the family checker 116 
+ ui-budget counted by the family checker 83 
+ sentences counted by the family checker 68 
+ doc-sentence counted by the family checker 24 
+ sentence-budget counted by the family checker 24 
+ word counted by the family checker 6 
+ phrase counted by the family checker 2 
+ comment-restates counted by the family checker 1 
+ every string, by file
+ index.html (4 string(s)) 
+ line string budget rules 
+ 9 Brass Meridian 2w/14c ok 
+ 17 Brass Meridian 2w/14c ok 
+ 18 Waking the line. 3w/16c ok 
+ 13 The Brass Meridian battlefield 4w/30c ok 
+ src/copy.ts (102 string(s)) 
+ 42 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 15 Lightning hops between three targets. Hits air. 7w/47c ok 
+ 16 Good against packs. 3w/19c ok 
+ 21 Shells splash and slow. Ground only. 6w/36c ok 
+ 22 Good against crowds. 3w/20c ok 
+ 27 Long single shot. Ignores armor. Hits air. 7w/42c ok 
+ 28 Good against armor. 3w/19c ok 
+ 33 Wide slow field. Deals no damage. 6w/33c ok 
+ 34 Good beside damage. 3w/19c ok 
+ 45 Ingots per minute 3w/17c ok 
+ 46 Burns brass scrap. 3w/18c ok 
+ 46 Brass per minute 3w/16c ok 
+ 47 Hardens tower coils. 3w/20c ok 
+ 48 Stores core spares. 3w/19c ok 
+ 57 Slow line filler. 3w/17c ok 
+ 58 Fast and fragile. 3w/17c ok 
+ 59 Armored. Rail Spike cuts it. 5w/28c ok 
+ 60 Flies. Mortar cannot hit. 4w/25c ok 
+ 61 Boss. Breaks six core. 4w/22c ok 
+ 71 Hounds and armor in the ash. 6w/28c ok 
+ 71 Ash Grit: +6% tower damage a stack. 7w/35c ok 
+ 72 Air and hulls over wet ground. 6w/30c ok 
+ 72 Brine Coil: +8% bounty a stack. 6w/31c ok 
+ 73 A far boss holds the line. 6w/26c ok 
+ 73 Glass Tithe: +1 core capacity a stack. 7w/38c ok 
+ 82 Water is low. 3w/13c ok 
+ 83 Vegetation is low. 3w/18c ok 
+ 84 Predators outnumber prey. 3w/25c ok 
+ 85 Reed harvest opened light. 4w/26c ok 
+ 86 Sluice raised the water. 4w/24c ok 
+ 87 Cover planting held the soil. 5w/29c ok 
+ 91 Water up, soil down. 4w/20c ok 
+ 92 Vegetation up, water down. 4w/26c ok 
+ 93 Brass now, cover later. 4w/23c ok 
+ 98 No event yet. 3w/13c ok 
+ 99 Line cast four shells. 4w/22c ok 
+ 100 No ingots in stock. 4w/19c ok 
+ 101 Output buffer is full. 4w/22c ok 
+ 102 Rule repaired the core. 4w/23c ok 
+ 103 Convoy delivered shells. 3w/24c ok 
+ 104 Offline catch-up finished. 3w/26c ok 
+ 105 Convoy left the line. 4w/21c ok 
+ 106 Rule permission changed. 3w/24c ok 
+ 110 The home gate. 3w/14c ok 
+ 111 Marsh and wet flank. 4w/20c ok 
+ 112 The far foundry. 3w/16c ok 
+ 113 Canopy and reed beds. 4w/21c ok 
+ 114 Ice shelf and long light. 5w/25c ok 
+ 115 Night quarry and deep shade. 5w/28c ok 
+ 119 New growth. Herds return. 4w/25c ok 
+ 120 Dry heat. Fast hounds. 4w/22c ok 
+ 121 Ash wind. Hard shells. 4w/22c ok 
+ 122 Cold rain. Slow swarms. 4w/23c ok 
+ 128 Waking the line. 3w/16c ok 
+ 129 Could not start. Reload. 4w/24c ok 
+ 130 The Switchyard is the last gate. Keep it standing. 9w/50c ok 
+ 132 Build on any open plot. 5w/23c ok 
+ 133 Towers reshape the enemy route. 5w/31c ok 
+ 134 The city feeds the line. 5w/24c ok 
+ 136 One hand. Saves on this device. 6w/31c ok 
+ 137 Begin the watch 3w/15c ok 
+ src/main.ts (3 string(s)) 
+ line string budget rules 
+ 324 ${COPY.wave} ${previous.wave} held. 3w/35c ok 
+ 372 <div class="boot-mark" aria-hidden="true"></div><p class="boot-title">${COPY.brand}</p><p class="boot-line">${COPY.bootFail}</p> 16w/128c ui-budget 16w/128c 
+ 387 ${COPY.lineLog}: +${Math.round(offlineGain)} shells. 4w/52c ok 
+ src/map.ts (17 string(s)) 
+ line string budget rules 
+ 78 That is not a survey file. 6w/26c ok 
+ 82 Unknown survey schema. 3w/22c ok 
+ 85 That generator version is not supported. 6w/40c ok 
+ 90 Name must be one to forty characters. 7w/37c ok 
+ 93 Author must be one to forty characters. 7w/39c ok 
+ 96 Only MIT survey files are accepted. 6w/35c ok 
+ 99 Seed must be a whole number. 6w/28c ok 
+ 102 Rubble must be a list of plots. 7w/31c ok 
+ 105 Use ${MAP_MIN_CELLS} to ${MAP_BUDGET} rubble plots. 9w/51c ok 
+ 111 Each rubble plot needs two whole numbers. 7w/41c ok 
+ 115 Each rubble plot needs two whole numbers. 7w/41c ok 
+ 118 Rubble sits outside the field. 5w/30c ok 
+ 121 The gate and core stay clear. 6w/29c ok 
+ 125 Two rubble plots share a cell. 6w/30c ok 
+ 131 Rubble seals the route to the core. 7w/35c ok 
+ 142 ${name} by ${author}: ${cells.length} plots. 5w/44c ok 
+ 162 That survey file is not valid JSON. 7w/35c ok 
+ src/sim.ts (10 string(s)) 
+ line string budget rules 
+ 304 WASM fetch failed: ${response.status} ${url} 5w/44c ok 
+ 527 snapshot length drifted 3w/23c ok 
+ 697 That plot is taken. 4w/19c ok 
+ 699 Rubble blocks that plot. 4w/24c ok 
+ 701 The gate and core are fixed. 6w/28c ok 
+ 703 That would seal the route. 5w/26c ok 
+ 705 That detour is too long. 5w/24c ok 
+ 707 Not enough brass. 3w/17c ok 
+ 709 Tower limit reached. 3w/20c ok 
+ 711 That plot is not buildable. 5w/27c ok 
+ src/ui.ts (47 string(s)) 
+ line string budget rules 
+ 103 HUD element missing: ${selector} 4w/32c ok 
+ 108 <header class="topbar"> <div class="brand"> <span class="brand-mark" aria-hidden="true"></span> <div> <b>${COPY.brand}</b> <small>${COPY.mode}</small> </div> </div> <div class="stats"> <span class="stat brass"><i aria-hi 375w/2921c sentence 375w, structure: emoji, ui-budget 375w/2921c 
+ 190 <button type="button" class="primary" data-act="continue">${COPY.continue}</button> <button type="button" class="ghost" data-act="newrun">${COPY.newRun}</button> 18w/161c ui-budget 18w/161c 
+ 192 <button type="button" class="primary" data-act="begin">${COPY.begin}</button> 9w/77c ui-budget 9w/77c 
+ 193 <div class="curtain-card start"> <span class="brand-mark large" aria-hidden="true"></span> <span class="eyebrow">${COPY.mode}</span> <h1>${COPY.brand}</h1> <p class="lead">${COPY.startLead}</p> <ol class="start-list">${C 29w/245c sentence 29w, ui-budget 29w/245c 
+ 199 ).join("")}</ol> <div class="curtain-actions">${actions}</div> <p class="foot">${COPY.startFoot}</p> </div> 13w/107c ui-budget 13w/107c 
+ 207 <div class="curtain-card"> <span class="brand-mark large" aria-hidden="true"></span> <span class="eyebrow">${COPY.wave} ${wave} · ${COPY.score} ${money(score)}</span> <h1>${COPY.defeatTitle}</h1> <p class="lead">${COPY.d 50w/445c sentence 50w, ui-budget 50w/445c 
+ 381 ${COPY.placement}: ${name} · ${money(cost)} 4w/43c ok 
+ 412 ${Math.max(0, Math.min(100, (snap.core / Math.max(1, snap.coreMax)) * 100))}% 9w/77c ui-budget 9w/77c 
+ 417 ${snap.currentChunk?.qx ?? 0},${snap.currentChunk?.qz ?? 0} 6w/59c ok 
+ 422 DAY ${clock.day} ${String(clock.hour).padStart(2, "0")}:${String(clock.minute).padStart(2, "0")} · ${season.name} 13w/113c ui-budget 13w/113c 
+ 436 +${Math.ceil(Math.max(0, snap.countdown) * 2)} 5w/46c ok 
+ 437 ${snap.enemiesAlive + snap.spawnLeft} left 3w/42c ok 
+ 443 ${Math.max(4, Math.min(100, ((total - snap.spawnLeft) / total) * 100))}% 8w/72c ok 
+ 506 <div class="cards">${TOWERS.map((tower, kind) => { const cost = Math.round(this.model.towerCost(kind)); const disabled = snap.brass < cost ? "disabled" : ""; return 17w/164c semicolon, ui-budget 17w/164c 
+ 531 ${COPY.upgrade} · ${money(upBrass)}${upIngots > 0 ? 5w/51c ok 
+ 533 <div class="tower-head"> <div><span class="tag">${copy.tag}</span><h3>${copy.name}</h3><p>${copy.role}</p></div> <div class="level">${"◆".repeat(tower.level + 1)}${"◇".repeat(2 - tower.level)}</div> </div> <div class="st 65w/479c sentence 65w, ui-budget 65w/479c 
+ 542 : "—"}</b></div> </div> <div class="row-actions"> <button type="button" class="primary" data-act="upgrade" ${maxed ? 'data-maxed="1"' : 16w/135c em-dash, ui-budget 16w/135c 
+ 545 } ${disabled}>${upgradeLabel}</button> <button type="button" class="ghost" data-act="sell">${COPY.sell} +${money(sell)}</button> </div> <p class="foot">${COPY.tapPlot}</p> 20w/171c sentence 20w, ui-budget 20w/171c 
+ 552 <div class="city-list">${CITY.map((building, kind) => { const level = snap.city[kind]; const max = level >= snap.cityMax; const brass = this.model.cityCost(kind, level, 0); const ingots = this.model.cityCost(kind, level, 30w/252c semicolon, sentence 30w, ui-budget 30w/252c 
+ 559 : kind === 1 ? 2w/14c ok 
+ 561 : kind === 2 ? 2w/14c ok 
+ 564 ; const disabled = max || snap.brass < brass || snap.ingots < ingots ? "disabled" : ""; return 9w/94c semicolon, ui-budget 9w/94c 
+ 568 <i class="${i < level ? "full" : ""}"></i> 6w/42c ok 
+ 570 ${level > 0 ? 2w/13c ok 
+ 573 ${level === 0 ? COPY.build : COPY.upgrade} · ${money(brass)}${ingots > 0 ? 8w/74c ui-budget 8w/74c 
+ 591 <section class="subblock"> <div class="subhead"><span class="micro">${COPY.line}</span><span class="tag ${state === 3 ? "danger" : state === 1 ? "good" : ""}">${stateText}</span></div> <div class="line-grid"> <div><span> 141w/1157c sentence 25w, sentence 69w, ui-budget 141w/1157c 
+ 617 <div class="eco-row"><span>${name}</span><i class="meter"><em style="width:${Math.min(100, (value / max) * 100)}%"></em></i><b>${Math.round(value)}</b></div> 24w/157c sentence 24w, ui-budget 24w/157c 
+ 618 <section class="subblock"> <div class="subhead"><span class="micro">${COPY.marsh}</span><span class="tag">${COPY.marshHabitat}</span></div> <div class="eco-grid"> <div>${row("Soil", soil, 100)}${row("Water", water, 100)} 92w/674c semicolon, sentence 86w, ui-budget 92w/674c 
+ 628 ; }).join("")} </div> </section> 3w/32c semicolon 
+ 655 <line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="track-line"/> <text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 6}" class="track-cost">${cost}</text> 25w/156c sentence 25w, ui-budget 25w/156c 
+ 662 <circle cx="${x}" cy="${y}" r="11" class="track-node ${cls}"/> <text x="${x}" y="${y + 24}" class="track-name">${district.name}</text> 20w/134c sentence 20w, ui-budget 20w/134c 
+ 673 ${COPY.travel} · ${money(cost)} 3w/31c ok 
+ 674 <article class="city-row${here ? " here" : ""}${raid ? " raid" : ""}"> <div class="city-main"> <div class="city-title"><h3>${district.name}</h3><span class="tag${raid ? " danger" : ""}">${tag}</span></div> <p>${district. 68w/564c em-dash, sentence 27w, ui-budget 68w/564c 
+ 687 <span class="season-chip${id === snap.world.season ? " on" : ""}">${item.name}</span> 8w/85c ui-budget 8w/85c 
+ 695 <rect x="${chunk.qx * 32 + 1}" y="${chunk.qz * 32 + 1}" width="30" height="30" class="chunk-cell lod${chunk.lod}${here ? " here" : ""}${chunk.active ? " active" : ""}"><title>LOD ${chunk.lod} · chunk ${chunk.qx},${chunk. 29w/238c ui-budget 29w/238c 
+ 699 <section class="world-strip"> <div><span>${COPY.worldFace}</span><b>${face + 1} · ${DISTRICTS[face].name}</b></div> <div><span>${COPY.worldSeat}</span><b>${Math.round(snap.world.x)}, ${Math.round(snap.world.z)}</b></div> 281w/2157c sentence 266w, ui-budget 281w/2157c 
+ 740 <section class="subblock"> <div class="subhead"><span class="micro">${COPY.contracts}</span><span class="tag good">${COPY.contractActive}</span></div> <p><b>${contract.name}</b> ${COPY.contractLeg} ${leg + 1} / 3</p> <p 34w/283c sentence 34w, ui-budget 34w/283c 
+ 752 <article class="city-row"> <div class="city-main"> <div class="city-title"><h3>${contract.name}</h3><span class="tag ${done ? "good" : ""}">${done ? COPY.contractDone : COPY.contractNew}</span></div> <p>${contract.role}< 71w/622c sentence 49w, ui-budget 71w/622c 
+ 762 <section class="subblock"> <div class="subhead"><span class="micro">${COPY.contracts}</span><span class="tag">${COPY.contractRelic} 3</span></div> <p class="micro">${COPY.contractBusy} ${COPY.boonStack}</p> <div class="c 30w/255c sentence 30w, ui-budget 30w/255c 
+ 773 ${meta.name} ${COPY.surveyBy} ${meta.author}. 3w/45c ok 
+ 774 <section class="subblock"> <div class="subhead"><span class="micro">${COPY.survey}</span><span class="tag ${custom ? "good" : ""}">${custom ? COPY.surveyCustom : COPY.surveyNone}</span></div> <p class="micro">${lead} ${C 86w/785c sentence 64w, ui-budget 86w/785c 
+ 791 <li><span class="enemy-dot" data-kind="${kind}"></span><b>${enemy.name}</b> × ${count}<small>${enemy.note}</small></li> 15w/119c ui-budget 15w/119c 
+ 795 <div class="intel-grid"> <section> <span class="eyebrow">${COPY.incoming}</span> <ul class="enemy-list">${rows || 13w/113c ui-budget 13w/113c 
+ 799 }</ul> </section> <section class="report"> <div><span>${COPY.wave}</span><b>${snap.wave}</b></div> <div><span>${COPY.kills}</span><b>${snap.kills}</b></div> <div><span>${COPY.score}</span><b>${money(snap.score)}</b></div 62w/470c sentence 60w, ui-budget 62w/470c 
+ 813 } ${full ? "disabled" : ""}> ${full ? COPY.repairFull : 4w/55c ok 
+ 814 } </button> <button type="button" class="ghost" data-act="save">${COPY.save}</button> <button type="button" class="ghost" data-act="sound">${COPY.sound}: ${this.root.querySelector<HTMLElement>('[data-k="sound"]')?.datase 38w/350c sentence 24w, ui-budget 38w/350c 
+ src/view.ts (1 string(s)) 
+ line string budget rules 
+ 319 ${snap.world.face}:${snap.chunkEpoch}:${snap.chunks .map((c) => 5w/63c ok 
+ tests/sim.test.ts (39 string(s)) 
+ line string budget rules 
+ 16 reads the documented header and a straight route 8w/48c ok 
+ 31 keeps the grid dimensions the renderer draws 7w/44c ok 
+ 36 bounds a six-face cube world and streams its neighbours 9w/55c ok 
+ 58 moves six face seats and keeps the stream state in saves 11w/56c ok 
+ 73 builds a deterministic 32-tile chunk tree with a live LOD ladder 11w/64c ok 
+ 91 keeps chunk identity and epoch through a format 9 save 10w/54c ok 
+ 106 loads a version 8 save and rebuilds its chunks 9w/46c ok 
+ 116 loads a version 7 save onto the centred world 9w/45c ok 
+ 130 raises a tower, blocks the cell, and lengthens the route 10w/56c ok 
+ 141 refuses a wall that would seal the core 8w/39c ok 
+ 151 refuses a taken plot without charging 6w/37c ok 
+ 159 upgrades and sells with a measured refund 7w/41c ok 
+ 171 keeps a build on each district 6w/30c ok 
+ 184 charges track brass and refuses a far hop 8w/41c ok 
+ 197 waves and city 3w/14c ok 
+ 198 previews the first wave before it is called 8w/43c ok 
+ 204 spawns the wave and reports live enemies 7w/40c ok 
+ 215 turns a foundry into ingots over time 7w/37c ok 
+ 223 repairs only when the core is hurt 7w/34c ok 
+ 228 reports a raid district inside the frontier 7w/43c ok 
+ 236 derives stable named sub-seeds 4w/30c ok 
+ 245 advances one real second to eight world seconds 8w/47c ok 
+ 260 keeps the exact 64-bit family seed 6w/34c ok 
+ 273 round-trips a live wave through a new wasm instance 9w/51c ok 
+ 293 rejects a corrupt image 4w/23c ok 
+ 298 round-trips six districts and the raid edge 7w/43c ok 
+ 317 loads a version 2 save on the Switchyard 8w/40c ok 
+ 326 loads a version 4 save with the frontier cut 9w/44c ok 
+ 337 loads a version 3 save with both frontier districts 9w/51c ok 
+ 351 charges the fee and blocks a second contract 8w/44c ok 
+ 362 refuses a contract during a live wave 7w/37c ok 
+ 368 reports the permanent boon and discovery slots 7w/46c ok 
+ 376 marsh and line 3w/14c ok 
+ 377 moves habitat and pays for reeds 6w/32c ok 
+ 389 runs the line, sends a convoy, and caps offline gain 10w/52c ok 
+ 402 caps offline production at the stock on hand 8w/44c ok 
+ 409 community survey maps 3w/21c ok 
+ 426 validates, imports, and restores a survey 6w/41c structure: list-of-three 
+ 442 refuses a sealed or malformed survey 6w/36c ok 
+ tools/build-wasm.mjs (1 string(s)) 
+ line string budget rules 
+ 34 WASM-BUILD ${record.bytes} bytes sha256 ${sha256} 5w/49c ok 
+ tools/delivery-scan.mjs (1 string(s)) 
+ line string budget rules 
+ 54 ... ${hits.length - 20} more 3w/28c ok 
+ tools/gate.mjs (54 string(s)) 
+ line string budget rules 
+ 40 package is MIT 3w/14c ok 
+ 42 changelog names this version 4w/28c ok 
+ 42 looking for ${version} 3w/22c ok 
+ 65 ledger schema and evidence 4w/26c ok 
+ 66 ledger has rows 3w/15c ok 
+ 77 reconciliation covers every answer 4w/34c ok 
+ 89 ${file} has no front matter 5w/27c ok 
+ 96 ${file} id ${fields.id ?? "?"} 3w/30c ok 
+ 97 ${file} status ${fields.status} 3w/31c ok 
+ 99 ${file} done evidence ${fields.evidence ?? "missing"} 5w/53c ok 
+ 102 ticket front matter 3w/19c ok 
+ 104 ticket front matter 3w/19c ok 
+ 112 progress is labelled 6.0 4w/24c ok 
+ 113 status percentage is current 4w/28c ok 
+ 113 6.0 inventory ${percent}% 3w/25c ok 
+ 114 status rejects the legacy label 5w/31c ok 
+ 129 scope label is 6.0 4w/18c ok 
+ 130 scope has measured counts 4w/25c ok 
+ 131 scope evidence exists 3w/21c ok 
+ 132 scope names a gap and a next step 8w/33c ok 
+ 133 scope percentage is single digit 5w/32c ok 
+ 134 progress mirrors scope 3w/22c ok 
+ 135 scope drops the old figure 5w/26c ok 
+ 144 wasm snapshot length 3w/20c ok 
+ 145 wasm ABI version 3w/16c ok 
+ 146 64-bit seed ABI 3w/15c ok 
+ 147 save format 9 is declared 5w/25c ok 
+ 148 world ABI is exported 4w/21c ok 
+ 149 chunk ABI is exported 4w/21c ok 
+ 151 TS stride mirrors the core 5w/26c ok 
+ 151 TOWER_STRIDE = 16 3w/17c ok 
+ 151 ENEMY_STRIDE = 12 3w/17c ok 
+ 152 TS path base mirrors the core 6w/29c ok 
+ 152 PROJ_STRIDE = 10 3w/16c ok 
+ 152 FX_STRIDE = 8 3w/13c ok 
+ 161 wasm receipt matches artifact 4w/29c ok 
+ 162 typescript tests passed 3w/23c ok 
+ 163 rust tests passed 3w/17c ok 
+ 164 headless probe passed 3w/21c ok 
+ 165 production build passed 3w/23c ok 
+ 175 refusal ids are documented 4w/26c ok 
+ 196 no committed secrets 3w/20c ok 
+ 197 no root .env 3w/12c ok 
+ 198 .env is ignored 3w/15c ok 
+ 208 CI runs tests, probe, scope, scan, gate 7w/39c ok 
+ 208 npm run test:rust 3w/17c ok 
+ 208 npm run probe 3w/13c ok 
+ 208 npm run scope 3w/13c ok 
+ 208 npm run scan 3w/12c ok 
+ 208 npm run gate 3w/12c ok 
+ 209 PWA shell exists 3w/16c ok 
+ 216 ${item.ok ? "PASS" : "FAIL"} ${item.name}${item.detail ? 5w/56c ok 
+ 217 GATE-${ok ? "PASS" : "FAIL"} ${passed}/${checks.length} 6w/55c ok 
+ 218 GATE-JSON ${JSON.stringify({ ok, passed, total: checks.length, percent, checks })} 8w/82c ui-budget 8w/82c 
+ tools/ledger.mjs (12 string(s)) 
+ line string budget rules 
+ 40 ${file.type}/${file.name}:${index + 1} is not JSON 7w/50c ok 
+ 44 ${file.type}/${file.name}:${index + 1} seq ${row.seq} expected ${expected} 8w/74c ui-budget 8w/74c 
+ 47 ${file.type}/${file.name}:${index + 1} missing ${key} 6w/53c ok 
+ 49 ${file.type}/${file.name}:${index + 1} bad date 6w/47c ok 
+ 50 ${file.type}/${file.name}:${index + 1} evidence missing: ${row.ev} 7w/66c ok 
+ 51 ${file.type}/${file.name}:${index + 1} ok is not boolean 8w/56c ok 
+ 59 LEDGER-FAIL unknown type ${type} 4w/32c ok 
+ 63 LEDGER-FAIL evidence does not exist: ${evidence} 6w/48c ok 
+ 78 LEDGER-ADD ${type} seq ${row.seq} 4w/33c ok 
+ 88 LEDGER-${result.problems.length ? "FAIL" : "PASS"} rows=${result.rows} files=${result.files} 8w/92c ui-budget 8w/92c 
+ 93 usage: ledger.mjs add <type> <ticket> <claim> <evidence> <true|false> 9w/69c ok 
+ 98 usage: ledger.mjs verify | add ... 4w/34c ok 
+ tools/probe.mjs (116 string(s)) 
+ 56 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 82 straight route is 16 steps 5w/26c ok 
+ 83 straight path has 17 nodes 5w/26c ok 
+ 84 chunk tree has sixteen 32-tile chunks 6w/37c ok 
+ 85 current chunk is the seat chunk 6w/31c ok 
+ 86 LOD ladder selects 0, 1, 2 by ring 8w/34c ok 
+ 86 ${firstEx.sim_chunk_lod(0, 0, 2)} 6w/33c ok 
+ 87 chunk ids are seed-derived and stable 6w/37c ok 
+ 87 ${firstEx.sim_chunk_id_lo(0, 2, 2)} 7w/35c ok 
+ 88 chunk ids differ across seeds 5w/29c ok 
+ 89 all resident chunks carry a skirt 6w/33c ok 
+ 90 resident detail set is non-empty 5w/32c ok 
+ 96 placement detours the route 4w/27c ok 
+ 97 occupied plot refuses 3w/21c ok 
+ 106 a wall refuses at least one cell 7w/32c ok 
+ 107 a route survives every accepted wall 6w/36c ok 
+ 110 home tower placed 3w/17c ok 
+ 111 switch to the flank 4w/19c ok 
+ 113 flank is active 3w/15c ok 
+ 114 flank starts empty 3w/18c ok 
+ 115 home keeps its tower 4w/20c ok 
+ 116 flank route is legal 4w/20c ok 
+ 117 track to the flank costs 14 6w/27c ok 
+ 118 track to the foundry costs 22 6w/29c ok 
+ 119 no far track 3w/12c ok 
+ 120 raid district is known 4w/22c ok 
+ 121 switch back home 3w/16c ok 
+ 122 far travel refuses 3w/18c ok 
+ 125 hop to the flank 4w/16c ok 
+ 126 hop to the foundry 4w/18c ok 
+ 128 foundry is active 3w/17c ok 
+ 129 foundry tower placed 3w/20c ok 
+ 130 foundry keeps its tower 4w/23c ok 
+ 133 wave preview is eight drudges 5w/29c ok 
+ 137 wave spawns enemies 3w/19c ok 
+ 138 wave goes live 3w/14c ok 
+ 139 a live wave pins the map 6w/24c ok 
+ 145 foundry makes ingots 3w/20c ok 
+ 149 contract fee is 30 4w/18c ok 
+ 150 contract pay is 55 4w/18c ok 
+ 152 contract is live 3w/16c ok 
+ 153 contract paid the fee 4w/21c ok 
+ 154 second contract refuses 3w/23c ok 
+ 155 contract leg is zero 4w/20c ok 
+ 160 marsh starts balanced 3w/21c ok 
+ 162 sluice raises water 3w/19c ok 
+ 163 sluice becomes the cause 4w/24c ok 
+ 165 reed harvest pays 3w/17c ok 
+ 166 reed harvest credits brass 4w/26c ok 
+ 170 line starts off 3w/15c ok 
+ 176 line buffered shells 3w/20c ok 
+ 179 convoy delivers shells 3w/22c ok 
+ 181 offline gain is capped 4w/22c ok 
+ 195 survey is ready 3w/15c ok 
+ 196 survey keeps six cells 4w/22c ok 
+ 197 survey cell turns to rubble 5w/27c ok 
+ 202 survey save loads 3w/17c ok 
+ 203 survey survives a save 4w/22c ok 
+ 206 sealed survey refuses 3w/21c ok 
+ 207 survey refuses a built district 5w/31c ok 
+ 217 wave 1 health is one 5w/20c ok 
+ tools/prose.mjs (5 string(s)) 
+ line string budget rules 
+ 41 /g, "code") .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1") .replace(/https?:\/\/\S+/g, "link") .split(/(?<=[.!?])\s+/) .map((s) => s.trim()) .filter((s) => words(s) > 0); } function withoutFrontMatter(text) { const lines = tex 56w/476c semicolon, sentence 39w, ui-budget 56w/476c 
+ 59 /g, "") .split(/\n\s*\n/); for (const raw of blocks) { const block = raw.trim(); if (!block) continue; if (/^(#|\||[-*+]\s|>\s|\d+\.\s|<|\[!|<!--)/.test(block)) continue; const list = sentences(block); if (list.length > 37w/287c semicolon, sentence 37w, ui-budget 37w/287c 
+ 67 , text: block.slice(0, 80) }); } for (const sentence of list) { const count = words(sentence); if (count > MAX_SENTENCE_WORDS) { issues.push({ kind: "sentence", detail: 22w/168c semicolon, sentence 22w, ui-budget 22w/168c 
+ 72 , text: sentence.slice(0, 100) }); } } } const proseOnly = text.replace(/ 7w/73c semicolon, ui-budget 7w/73c 
+ 90 ${count} words / ${value.length} chars 4w/38c ok 
+ tools/questions-6.mjs (277 string(s)) 
+ 217 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 12 Q-${String(rows.length + 1).padStart(3, "0")} 7w/45c ok 
+ 16 What counts as 6.0? 4w/19c ok 
+ 16 A content-complete beta. 3w/24c ok 
+ 17 How large is the tower roster? 6w/30c ok 
+ 17 Twelve towers with three branches each. 6w/39c ok 
+ 18 How large is the enemy roster? 6w/30c ok 
+ 18 Twelve roles and six boss modifiers. 6w/36c ok 
+ 19 What is the world content? 5w/26c ok 
+ 19 A generated world with authored hubs. 6w/37c ok 
+ 19 openlock design §3 3w/18c ok 
+ 20 What is the wave model? 5w/23c ok 
+ 20 Unlimited seeded waves with downtime. 5w/37c ok 
+ 21 Which seed is exact? 4w/20c ok 
+ 21 shploingus LEDGER line 7067 4w/27c ok 
+ 21 Evidence applied: format 6 stores the full 64-bit seed. 9w/55c ok 
+ 22 Which renderer stays? 3w/21c ok 
+ 22 three.js with the family octree mesher. 6w/39c ok 
+ 23 What does the octree own? 5w/25c ok 
+ 23 Terrain, collision and rendering. 4w/33c structure: list-of-three 
+ 24 Is the view distance capped? 5w/28c ok 
+ 24 No; use LOD, fog and terrain occlusion. 7w/39c semicolon, structure: list-of-three 
+ 25 Is region zoom deferred? 4w/24c ok 
+ 25 No; it is a 6.0 gate. 6w/21c semicolon 
+ 26 Which save format ships? 4w/24c ok 
+ 26 Format 6 with seed, world and slots. 7w/36c structure: list-of-three 
+ 27 How do 0.4 saves load? 5w/22c ok 
+ 27 One-way import into format 6. 5w/29c ok 
+ 28 Does T-0009 close in 6.0? 5w/25c ok 
+ 28 Yes; seeded tracks and extraction loadouts. 6w/43c semicolon 
+ 29 What does T-0012 measure? 4w/25c ok 
+ 29 Draw calls and triangles at spawn. 6w/34c ok 
+ 30 What is the frame target? 5w/25c ok 
+ 30 60 fps on the owner's phone. 6w/28c ok 
+ 31 Is community networking in 6.0? 5w/31c ok 
+ 31 No; deferred for security. 4w/26c semicolon 
+ 32 How much buildcraft ships? 4w/26c ok 
+ 32 All five buildcraft items. 4w/26c ok 
+ 33 How much local meta ships? 5w/26c ok 
+ 33 All local meta progression. 4w/27c ok 
+ 34 What music ships? 3w/17c ok 
+ 34 An original score. 3w/18c ok 
+ 35 What localization ships? 3w/24c ok 
+ 35 The pipeline and a second language. 6w/35c ok 
+ 38 What is the scope source? 5w/25c ok 
+ 38 state/scope.json is canonical. 3w/30c ok 
+ 39 Where do the answers live? 5w/26c ok 
+ 39 docs/QUESTIONS-6.0.md and a JSONL record. 5w/41c ok 
+ 40 What is the release path? 5w/25c ok 
+ 40 0.5 through 0.9, then 6.0. 5w/26c ok 
+ 41 What is the voxel role? 5w/23c ok 
+ 41 Simulation behind the three.js diorama. 5w/39c ok 
+ 42 What carving profile is used? 5w/29c ok 
+ 42 profile32 with 32-cubed carving. 4w/32c ok 
+ 43 What is the world scale? 5w/24c ok 
+ 43 One eighth of real scale, time included. 7w/40c ok 
+ 44 Is performance bounded? 3w/23c ok 
+ 44 No; read the family LOD docs. 6w/29c semicolon 
+ 45 What is the core tick? 5w/22c ok 
+ 46 How are seeds structured? 4w/25c ok 
+ 46 One master seed with named sub-seeds. 6w/37c ok 
+ tools/reconcile-6.mjs (170 string(s)) 
+ 110 more string(s) in this file are in inventory.json and not printed here
+ line string budget rules 
+ 16 6.0 is a beta label; no reference fixes the term. 10w/49c semicolon 
+ 17 openlock design §8.1 3w/20c ok 
+ 17 The reference names twelve tower roles; the tree has four towers. 11w/65c semicolon 
+ 18 openlock design §8.2 3w/20c ok 
+ 18 The reference names twelve roles and six modifiers; the tree has five and one. 14w/78c semicolon, ui-budget 14w/78c 
+ 19 openlock design §3 3w/18c ok 
+ 19 The reference requires authored hubs inside a generated world. 9w/62c ok 
+ 20 openlock design §10 3w/19c ok 
+ 20 The reference requires seeded pressure with recovery windows. 8w/61c ok 
+ 21 shploingus LEDGER line 7067 4w/27c ok 
+ 21 The exact seed is 64-bit; the tree had a u32 ABI. Applied a format 6 u64 seed. 17w/78c semicolon, ui-budget 17w/78c 
+ 22 The family mesher is the reference renderer; the tree has no octree path yet. 14w/77c semicolon, ui-budget 14w/77c 
+ 23 The octree owns terrain, collision and rendering in the reference. 10w/66c structure: list-of-three 
+ 24 The ladder has no artificial view cap; the tree is one orthographic view. 13w/73c semicolon, ui-budget 13w/73c 
+ 25 The ticket defers region zoom; the owner made it a 6.0 gate. 12w/60c semicolon 
+ 26 Format 6 now writes the 64-bit seed block; the journal and slots remain open. 14w/77c semicolon, ui-budget 14w/77c 
+ 27 A one-way import is the reference migration rule. 8w/49c ok 
+ 28 Both seeded tracks and loadouts are still unchecked. 8w/52c ok 
+ 29 The measured spawn budget is still unchecked. 7w/45c ok 
+ 30 owner answer, batch 1 4w/21c ok 
+ 30 The owner saw the game on a phone; no 60 fps receipt exists. 13w/60c semicolon, ui-budget 13w/60c 
+ 31 The project refuses a server without an owner decision. 9w/55c ok 
+ 32 All five buildcraft items are open. 6w/35c ok 
+ 33 All local meta items are open. 6w/30c ok 
+ 34 The original score is open. 5w/27c ok 
+ 35 The localization pipeline and second language are open. 8w/55c ok 
+ 36 scope.json is the one declared inventory. 6w/41c ok 
+ 37 Both the Markdown and JSONL records exist. 7w/42c ok 
+ 38 0.5 to 0.9 then 6.0 is an owner release path. 10w/45c ok 
+ 39 The voxel simulation sits behind the three.js diorama in the family design. 12w/75c ui-budget 12w/75c 
+ 40 profile32 uses a 32-cubed fill side. 6w/36c ok 
+ 41 db-mc ATMOSPHERE-LAWS.md S1 3w/27c ok 
+ 41 The world is planetary at 1/8 scale. 7w/36c ok 
+ 42 The reference treats view cost as a ladder, not a hard cap. 12w/59c ok 
+ 43 The core splits time into 33 ms ticks. 8w/38c ok 
+ 44 The tree had one u32 seed; the answer needs a master seed and named sub-seeds. Applied the u64 path. 19w/100c semicolon, ui-budget 19w/100c 
+ 45 openlock design §3.2 3w/20c ok 
+ 45 Seeded templates with authored beats are the reference rule. 9w/60c ok 
+ 46 openlock design §10 3w/19c ok 
+ 46 The five-phase rhythm is the reference downtime model. 8w/54c ok 
+ 47 openlock design A5 3w/18c ok 
+ 47 The world must persist damage, economy and ecology. 8w/51c structure: list-of-three 
+ 48 Twelve authored hubs are the content target; three exist. 9w/57c semicolon 
+ 49 openlock design §3.3 3w/20c ok 
+ 49 Planetary scale needs the multi-scale camera and UI. 8w/52c ok 
+ 50 openlock design §3.3 3w/20c ok 
+ 50 The reference names five camera stops. 6w/38c ok 
+ 51 Zoom is a voxel LOD change, not a new scene. 10w/44c ok 
+ 52 Cubic chunks and streaming are the family pattern. 8w/50c ok 
+ 53 Carve and build persist at the shaper level. 8w/44c ok 
+ 54 owner answer, batch 1 4w/21c ok 
+ 54 The owner saw the game on a phone; the receipt is still missing. 13w/64c semicolon, ui-budget 13w/64c 
+ 55 The repository is public MIT and the gate refuses secrets. 10w/58c ok 
+ 56 openlock design §3 3w/18c ok 
+ 56 One planet is the owner choice; the reference allows a graph. 11w/61c semicolon 
+ 57 db-mc ATMOSPHERE-LAWS.md S1 3w/27c ok 
+ 57 40,075 km is real; the 1/8 engine bound is 5,009 km. Applied the unit split. 17w/76c semicolon, ui-budget 17w/76c 
+ 58 The clock is 1:1 today; the answer asks for 1 real second to 8 world seconds. 16w/77c semicolon, ui-budget 16w/77c 
+ 59 openlock design §3.3 3w/20c ok 
+ 59 The five stops are the reference hierarchy. 7w/43c ok 
+ tools/redact_paths.py (6 string(s)) 
+ line string budget rules 
+ 132 ^\s*(?:import os\b|from os import|import os,) 9w/45c ok 
+ 132 from os import 3w/14c ok 
+ 199 count what would change 4w/23c ok 
+ 200 rewrite the tracked files 4w/25c ok 
+ 203 include untracked files 3w/23c ok 
+ 193 (dry run; --apply writes) 4w/25c semicolon 
+ tools/release-notes.mjs (2 string(s)) 
+ line string budget rules 
+ 10 RELEASE-FAIL no changelog section for ${version} 6w/48c ok 
+ 17 Built from ${process.env.GITHUB_SHA ?? "the local tree"}. 7w/57c ok 
+ tools/run-build.mjs (1 string(s)) 
+ line string budget rules 
+ 22 BUILD-RECEIPT ${ok ? "PASS" : "FAIL"} 4w/37c ok 
+ tools/run-rust-tests.mjs (1 string(s)) 
+ line string budget rules 
+ 22 RUST-RECEIPT ${ok ? "PASS" : "FAIL"} code=${result.status} 6w/58c ok 
+ tools/run-tests.mjs (1 string(s)) 
+ line string budget rules 
+ 20 TEST-RECEIPT ${ok ? "PASS" : "FAIL"} code=${result.status} 6w/58c ok 
+ tools/scope.mjs (30 string(s)) 
+ line string budget rules 
+ 13 label is ${scope.label ?? "missing"} 4w/36c ok 
+ 15 scope has no areas 4w/18c ok 
+ 23 ${area.id ?? "?"} has a bad id 5w/30c ok 
+ 24 ${area.id} is duplicated 3w/24c ok 
+ 26 ${area.id} has no name 4w/22c ok 
+ 27 ${area.id} counts are not integers 5w/34c ok 
+ 28 ${area.id} counts are out of range 6w/34c ok 
+ 29 ${area.id} has no evidence path 5w/31c ok 
+ 31 ${area.id} evidence missing: ${path} 4w/36c ok 
+ 33 ${area.id} has no missing list 5w/30c ok 
+ 35 ${area.id} has a gap but no missing item 8w/40c ok 
+ 38 ${area.id} lists more missing than the gap 7w/42c ok 
+ 40 ${area.id} has no next step 5w/27c ok 
+ 55 scope has no need count 5w/23c ok 
+ 57 percentage ${percent} is not single digit 6w/41c ok 
+ 72 No accounts, server, or multiplayer. 5w/36c structure: list-of-three 
+ 73 The cube-sphere faces are built without voxel LOD or carving. 10w/61c ok 
+ 74 Region zoom is a 6.0 gate and is not built. 10w/43c ok 
+ 75 The vertical slice is single digit against the full family corpus. 11w/66c ok 
+ 76 The percentage counts measured capabilities, not hours. 7w/55c ok 
+ 81 <!-- generated by tools/scope.mjs from state/scope.json --> 5w/59c ok 
+ 84 Measured inventory: ${totalHave} of ${totalNeed} capabilities, or ${percent}%. 8w/78c ui-budget 8w/78c 
+ 88 | Area | Have | Need | Done | Evidence | 5w/40c ok 
+ 89 | --- | ---: | ---: | ---: | --- | 0w/34c ok 
+ 90 | ${area.id} ${area.name} | ${area.have} | ${area.need} | ${area.percent}% | ${area.evidence.join(", ")} | 6w/106c ui-budget 6w/106c 
+ 92 ## Open work 2w/12c ok 
+ 96 ### ${area.id} ${area.name} 2w/27c ok 
+ 98 Missing: ${area.missing.join(", ")}. 2w/36c ok 
+ 107 SCOPE-FAIL ${problems.join(" | ")} 2w/34c ok 
+ 110 SCOPE-PASS label=${scope.label} areas=${summary.length} have=${totalHave} need=${totalNeed} percent=${percent}% 11w/111c ui-budget 11w/111c 
+ tools/secrets_gate.py (13 string(s)) 
+ line string budget rules 
+ 270 a sentence with no personal detail, and 127.0.0.1 stays allowed 10w/63c ok 
+ 84 (?<![\w-])(?:\+\d{1,3}[ -]?\d{2,4}[ -]?\d{3,4}[ -]?\d{3,4}|\d{2,4}[ -]\(\d{2,4}\)[ -]\d{3,4}[ -]?\d{2,4})(?![\w-]) 26w/114c sentence 26w, ui-budget 26w/114c 
+ 245 OPENSSH PRIVATE KEY----- 3w/24c ok 
+ 273 FAIL a clean line was refused 6w/29c ok 
+ 275 ok clean line passes 4w/20c ok 
+ 282 scan files; exit 1 on any finding 7w/33c semicolon 
+ 283 include untracked files 3w/23c ok 
+ 284 scan every commit reachable from any ref 7w/40c ok 
+ 285 print findings as json 4w/22c ok 
+ 286 prove each rule fires 4w/21c ok 
+ 287 the repository to scan, default the working directory 8w/53c ok 
+ 46 [A-Z ]*PRIVATE KEY----- 3w/23c ok 
+ 267 did not fire on its planted line 7w/32c ok 
+ tools/status.mjs (16 string(s)) 
+ line string budget rules 
+ 37 <!-- generated by tools/status.mjs --> 3w/38c ok 
+ 40 6.0 inventory ${totals.percent}% — ${stamp}. 4w/44c em-dash 
+ 42 This counts measured 6.0 capabilities, not hours. The label is 6.0. 11w/67c ok 
+ 44 | Area | Have | Need | Done | Evidence | 5w/40c ok 
+ 45 | --- | ---: | ---: | ---: | --- | 0w/34c ok 
+ 47 | ${area.id} ${area.name} | ${area.have} | ${area.need} | ${area.percent}% | ${area.evidence.join(", ")} | 6w/106c ui-budget 6w/106c 
+ 52 | Receipt | State | At | 3w/24c ok 
+ 53 | --- | --- | --- | 0w/19c ok 
+ 54 | ${item.name} | ${item.ok ? "pass" : "missing or fail"} | ${item.at || "—"} | 7w/78c em-dash, ui-budget 7w/78c 
+ 58 | Type | Rows | 2w/15c ok 
+ 59 | --- | ---: | 0w/14c ok 
+ 60 | ${item.type} | ${item.rows} | 2w/31c ok 
+ 64 - ${item.id} — ${item.title} — ${item.next} 3w/43c em-dash 
+ 65 - ${progress.todo.length - 10} more open areas are in docs/SCOPE.md. 8w/68c ok 
+ 71 Edit `state/scope.json`, then run `npm run scope`. 7w/50c ok 
+ 74 6.0 INVENTORY ${totals.percent}% 3w/32c ok 
+ documents
+ F:\Documents\brass-meridian\AGENTS.md
+ F:\Documents\brass-meridian\CHANGELOG.md
+ F:\Documents\brass-meridian\CONTRIBUTING.md
+ F:\Documents\brass-meridian\README.md
+ F:\Documents\brass-meridian\STATUS.md
+ F:\Documents\brass-meridian\docs\agents-axis.md
+ F:\Documents\brass-meridian\docs\ARCHITECTURE.md
+ F:\Documents\brass-meridian\docs\DESIGN.md
+ F:\Documents\brass-meridian\docs\FORKS-6.0.md
+ F:\Documents\brass-meridian\docs\LEDGERS.md
+ F:\Documents\brass-meridian\docs\MISSION.md
+ F:\Documents\brass-meridian\docs\PROSE.md
+ F:\Documents\brass-meridian\docs\QUESTIONS-6.0.md
+ F:\Documents\brass-meridian\docs\RECONCILIATION.md
+ F:\Documents\brass-meridian\docs\REFUSALS.md
+ F:\Documents\brass-meridian\docs\ROADMAP.md
+ F:\Documents\brass-meridian\docs\SCOPE.md
+ F:\Documents\brass-meridian\docs\history\AGENTS.full.md
+ F:\Documents\brass-meridian\docs\history\AGENTS.previous.md
+ F:\Documents\brass-meridian\tickets\T-0001-defense-loop.md
+ F:\Documents\brass-meridian\tickets\T-0002-wasm-bridge.md
+ F:\Documents\brass-meridian\tickets\T-0003-city-works.md
+ F:\Documents\brass-meridian\tickets\T-0004-touch-shell.md
+ F:\Documents\brass-meridian\tickets\T-0005-save-resume.md
+ F:\Documents\brass-meridian\tickets\T-0006-proof-gate.md
+ F:\Documents\brass-meridian\tickets\T-0007-public-ci.md
+ F:\Documents\brass-meridian\tickets\T-0008-frontier-graph.md
+ F:\Documents\brass-meridian\tickets\T-0009-expeditions.md
+ F:\Documents\brass-meridian\tickets\T-0010-ecology.md
+ F:\Documents\brass-meridian\tickets\T-0011-automation.md
+ F:\Documents\brass-meridian\tickets\T-0012-community-maps.md
+ F:\Documents\brass-meridian\tickets\T-0013-endless-pressure.md
+ F:\Documents\brass-meridian\tickets\T-0014-frontier-tracks.md
+ F:\Documents\brass-meridian\tickets\T-0015-scope-rebaseline.md
+ F:\Documents\brass-meridian\tickets\T-0016-planet-spine.md
+ F:\Documents\brass-meridian\tickets\T-0017-production-cells.md
+ F:\Documents\brass-meridian\tickets\T-0018-delivery.md
+ read by F:\Documents\portal-shell\tools\ui_prose.py · rendered 2026-11-26T03:08:52Z

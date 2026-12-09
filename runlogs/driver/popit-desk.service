@@ -1,0 +1,19 @@
+[Unit]
+Description=Popit dialin desk (toast.py) on the Debian host
+After=network.target
+
+[Service]
+Type=simple
+User=alacrity
+Group=alacrity
+WorkingDirectory=/srv/popit-shell
+Environment=HOME=/home/alacrity
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/alacrity/.Xauthority
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/srv/popit-shell/.venv/bin/python /srv/popit-shell/toast.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

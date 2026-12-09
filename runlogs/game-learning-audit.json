@@ -1,0 +1,221 @@
+{
+  "at": "2026-12-01T10:53:52+00:00",
+  "blocking": [
+    "store-status-stale"
+  ],
+  "cleanliness": {
+    "findings": [],
+    "refusal": null,
+    "state": "clean"
+  },
+  "driver": {
+    "axis": {
+      "detail": "Axis driver/ticket/receipt server; game-admit is declared by the admitted driver and no game receipt is recorded here; game_episodes token absent",
+      "game_action_found": false,
+      "label": "axis",
+      "owner": "secure-shell",
+      "pin": "6191703720de610d105c923f1613ec58464a6273",
+      "state": "present"
+    },
+    "mongo": {
+      "detail": "impl/packages/mongo_store.py admits packages; impl/game/admission.py admits game documents under a game-admit receipt; game_episodes token found; game-admit action found",
+      "game_admission_found": true,
+      "game_collection_found": true,
+      "label": "mongo-store",
+      "owner": "secure_shell_v2",
+      "pin": "e401698344b417877bb6b905fce5104d5175d747",
+      "state": "present"
+    },
+    "state": "disconnected"
+  },
+  "episode": {
+    "errors": [],
+    "invalid": 0,
+    "path": null,
+    "refusal": "episode-export-absent",
+    "rows": 0,
+    "rows_detail": [],
+    "state": "absent",
+    "valid": 0
+  },
+  "freshness": {
+    "age_hours": 55.7,
+    "source": "docs/game-learning-integration.jsonl",
+    "state": "current"
+  },
+  "hygiene": {
+    "absolute_paths": 0,
+    "credentials": 0,
+    "state": "clean"
+  },
+  "inventory": {
+    "ids": 17,
+    "layers": [
+      "Axis authority",
+      "CUA execution",
+      "Laya typed decision",
+      "Mongo measurement store",
+      "Von or classifier",
+      "documentation audit",
+      "game body",
+      "learning update",
+      "observation",
+      "postcondition readback",
+      "probe convention",
+      "resident identity"
+    ],
+    "missing_layers": [],
+    "row_errors": [],
+    "rows": 17,
+    "schema": {
+      "error": null,
+      "id": "civilian.game-episode/1",
+      "state": "present"
+    },
+    "state": "present",
+    "unique_ids": 17
+  },
+  "metrics": [
+    {
+      "metric": "task_success",
+      "reason": "episode-export-absent",
+      "sample": 0,
+      "state": "unmeasured",
+      "value": null
+    },
+    {
+      "metric": "decision_calibration",
+      "reason": "no-paired-confidence",
+      "sample": 0,
+      "state": "unmeasured",
+      "value": null
+    },
+    {
+      "metric": "learning_gain",
+      "reason": "fewer-than-30-paired-episodes",
+      "sample": 0,
+      "state": "unmeasured",
+      "value": null
+    },
+    {
+      "definition": "valid episode rows over rows supplied",
+      "metric": "data_quality",
+      "sample": 0,
+      "state": "unmeasured",
+      "value": null
+    },
+    {
+      "metric": "action_cost",
+      "reason": "schema-has-no-cua-call-or-refusal-row",
+      "sample": 0,
+      "state": "not-computable",
+      "value": null
+    },
+    {
+      "metric": "safety_refusal",
+      "reason": "schema-has-no-cua-call-or-refusal-row",
+      "sample": 0,
+      "state": "not-computable",
+      "value": null
+    },
+    {
+      "metric": "continuity",
+      "reason": "schema-has-no-cua-call-or-refusal-row",
+      "sample": 0,
+      "state": "not-computable",
+      "value": null
+    }
+  ],
+  "refusals": [
+    "deadlock-body-caller-absent",
+    "deadlock-cua-caller-absent",
+    "episode-export-absent",
+    "heredoc-enforcement-absent",
+    "store-status-stale",
+    "von-cua-link-absent",
+    "von-server-not-classifier"
+  ],
+  "schema": "civilian-restore.game-learning-audit/1",
+  "source": [
+    {
+      "deadlock_body_found": true,
+      "deadlock_cua_found": false,
+      "detail": "Minecraft CUA loop; no Git revision in the checkout; Deadlock body present; loop caller absent",
+      "label": "laya-cua-agent",
+      "owner": "laya-cua-agent",
+      "pin": null,
+      "state": "present"
+    },
+    {
+      "detail": "clean-room/src/laya.rs carries the typed question, ballot and measurement seam",
+      "label": "laya-typed",
+      "owner": "shploingus-clean",
+      "pin": "4681e1808eeaaab16359779df3724999807c9f2f",
+      "state": "present",
+      "von_link_found": false
+    },
+    {
+      "detail": "clean-room/src/von.rs carries the calibrated structural classifier",
+      "label": "von-classifier",
+      "owner": "shploingus-clean",
+      "pin": "4681e1808eeaaab16359779df3724999807c9f2f",
+      "state": "present"
+    },
+    {
+      "detail": "server.jar and a world; this is a Minecraft server, not the Von classifier",
+      "label": "von-directory",
+      "owner": "von-directory",
+      "pin": null,
+      "state": "present"
+    },
+    {
+      "detail": "model/asset probe convention; no CUA game-loop caller; heredoc audit present",
+      "heredoc_audit": true,
+      "label": "deadlock-model-forge",
+      "owner": "deadlock-model-forge",
+      "pin": "3675b791c865d6685cadd35aab8ed993915dd018",
+      "state": "present"
+    },
+    {
+      "detail": "stripped CSDK13 client; no CUA driver caller",
+      "label": "mc3-client13",
+      "owner": "mc3-client13",
+      "pin": "4c01b774594b5abb7835082e4874f4e2fa88bb89",
+      "state": "present"
+    },
+    {
+      "detail": "impl/packages/mongo_store.py admits packages; impl/game/admission.py admits game documents under a game-admit receipt; game_episodes token found; game-admit action found",
+      "game_admission_found": true,
+      "game_collection_found": true,
+      "label": "mongo-store",
+      "owner": "secure_shell_v2",
+      "pin": "e401698344b417877bb6b905fce5104d5175d747",
+      "state": "present"
+    },
+    {
+      "detail": "Axis driver/ticket/receipt server; game-admit is declared by the admitted driver and no game receipt is recorded here; game_episodes token absent",
+      "game_action_found": false,
+      "label": "axis",
+      "owner": "secure-shell",
+      "pin": "6191703720de610d105c923f1613ec58464a6273",
+      "state": "present"
+    }
+  ],
+  "state": "refused",
+  "store": {
+    "age_seconds": 89614.2,
+    "at": "2026-11-30T10:00:18+00:00",
+    "axis_receipt": "sha256:2d3805d4b3d7c650901f498d2d7e334b36771b43bf9f46979fb89ee37a11f77f",
+    "counts": {
+      "game_episodes": 0,
+      "game_lessons": 0,
+      "game_measurements": 0
+    },
+    "processed": 0,
+    "refusal": "store-status-stale",
+    "refused": 0,
+    "self_attested": true,
+    "state": "refused",
+    "store": "heartbeat:2026-11-30T10:00:18+00:00"
+  }
+}

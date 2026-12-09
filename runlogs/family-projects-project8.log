@@ -1,0 +1,10 @@
+scan <legacy-home>/Documents/Documents/deadlockpreview/Project8Staging
+project <legacy-home>/Documents/Documents/deadlockpreview/Project8Staging
+scan <legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10
+project <legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10
+read <legacy-home>/Documents/Documents/deadlockpreview/Project8Staging
+read <legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10
+projects 2 roots 2
+  Project8_Staging                 <legacy-home>/Documents/Documents/deadlockpreview/Project8Staging
+  Reduced_CSDK_10_Staging          <legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10
+EXIT=0

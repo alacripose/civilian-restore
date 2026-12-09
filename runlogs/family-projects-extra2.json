@@ -1,0 +1,988 @@
+{
+  "archive_counts": {
+    "empty": 2,
+    "family-archive": 33,
+    "third-party-reference": 625,
+    "total": 1035,
+    "unknown-project": 13,
+    "unreadable": 362
+  },
+  "archives": [
+    {
+      "bytes": 454140693,
+      "contains": "citadel_compiler",
+      "lineage": "archive class: deadlock",
+      "path": "<drive-D>/Users/alacrity/Documents/citadel_compiler.zip",
+      "project": "citadel_compiler",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 454140693,
+      "contains": "citadel_compiler",
+      "lineage": "archive class: deadlock",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/citadel_compiler.zip",
+      "project": "citadel_compiler",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2347493,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/citadel_lua.zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1019266484,
+      "contains": "dota-0423lite_ship",
+      "lineage": "archive class: ala",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/dota-0423lite_ship.zip",
+      "project": "dota-0423lite_ship",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/open_deadlock_core10.zip",
+      "project": "Reduced CSDK 10",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2849443822,
+      "contains": "game, content, crashy_projected_particles.txt",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/Documents/Reduced_CSDK_12.zip",
+      "project": "game",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/open_deadlock_core.zip",
+      "project": "Reduced CSDK 10",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/open_deadlock_core11.zip",
+      "project": "Reduced CSDK 10",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2879447997,
+      "contains": "Reduced_CSDK_12",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<drive-D>/Users/alacrity/Documents/Reduced_CSDK_12.zip",
+      "project": "Reduced_CSDK_12",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 304172222,
+      "contains": "citadel_compiler_new",
+      "lineage": "archive class: deadlock",
+      "path": "<drive-D>/Users/alacrity/Downloads/citadel_compiler.zip",
+      "project": "citadel_compiler_new",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2347493,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-D>/Users/alacrity/Downloads/citadel_lua.zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 172685592,
+      "contains": "Community SDK 11",
+      "lineage": "archive class: ala, deadlock",
+      "path": "<drive-D>/Users/alacrity/Downloads/Community SDK 11.zip",
+      "project": "Community SDK 11",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 17697,
+      "contains": "Deadlock Compiler Assistant Tool",
+      "lineage": "archive class: deadlock",
+      "path": "<drive-D>/Users/alacrity/Downloads/Deadlock Compiler Assistant Tool.zip",
+      "project": "Deadlock Compiler Assistant Tool",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2604121731,
+      "contains": "Reduced_CSDK_12",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<drive-D>/Users/alacrity/Downloads/Reduced_CSDK_12.zip",
+      "project": "Reduced_CSDK_12",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<drive-F>/Documents/_evidence-archive/planet-shploingus/files/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1923053,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua (1).zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2275334,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua (2).zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1895879,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua.zip",
+      "project": "addons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1019266484,
+      "contains": "dota-0423lite_ship",
+      "lineage": "archive class: ala",
+      "path": "<drive-F>/Downloaded Files/dota-0423lite_ship.zip",
+      "project": "dota-0423lite_ship",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 25092,
+      "contains": "portal_rust",
+      "lineage": "archive class: portal",
+      "path": "<drive-F>/Downloaded Files/portal_rust.zip",
+      "project": "portal_rust",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<drive-F>/planet-shploingus/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 127176904,
+      "contains": "node_modules, .gitignore, exceptions.txt, index.html",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/alacripose-landing.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 273904185,
+      "contains": "client, .git, .hermes, node_modules",
+      "lineage": "archive class: ala, laya",
+      "path": "<home>/AWA3D.zip",
+      "project": "client",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 46826823,
+      "contains": ".agents, agent_uploads, community-benchmarks, .git",
+      "lineage": "archive class: ala, bspt",
+      "path": "<home>/Bonsai-demo.zip",
+      "project": ".agents",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 82915,
+      "contains": "app, .ruff_cache, certs, docs",
+      "lineage": "archive class",
+      "path": "<home>/business-mind.zip",
+      "project": "app",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 7773512,
+      "contains": "seasons, cua_mc_bot, tests, .runtime",
+      "lineage": "archive class",
+      "path": "<home>/cua-mc-bot.zip",
+      "project": "seasons",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/Documents/openlock/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 220013,
+      "contains": "vectors, reference_frames, source, OPENLOCK-CONFLUENT-DREAMS-INTERLINE-REV06.md",
+      "lineage": "archive class: family, openlock, popit",
+      "path": "<home>/Documents/popit_base/references/OPENLOCK-REV06-SOURCE-AND-VECTORS.zip",
+      "project": "vectors",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/Documents/portal_shell/ala-system.zip",
+      "project": "node_modules",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 225627,
+      "contains": "AWSO_BSPT-main, AGENTS.md",
+      "lineage": "archive class: ala, awso, bspt",
+      "path": "<home>/Downloads/AWSO_BSPT-main.zip",
+      "project": "AWSO_BSPT-main",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 45528,
+      "contains": "civilian-restore, AGENTS.md",
+      "lineage": "archive class: civilian, family",
+      "path": "<home>/Downloads/civilian-restore-starter.zip",
+      "project": "civilian-restore",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 482160107,
+      "contains": "AWA3D.zip, Bonsai-demo.zip, ala-system.zip, alacripose-landing.zip",
+      "lineage": "archive class: ala",
+      "path": "<home>/reference.zip",
+      "project": "AWA3D.zip",
+      "state": "family-archive"
+    }
+  ],
+  "at": "2026-11-29T01:53:29+00:00",
+  "count": 16,
+  "projects": [
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:23+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "agent_god_build",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/agent_god_build",
+      "signing": {
+        "files_read": 6,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:24+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "civ_target",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/civ_target",
+      "signing": {
+        "files_read": 2,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:24+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "Reduced_CSDK_10_F",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 728,
+        "examples": [
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_default_baked/env_light_probe_volume_47.exr",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_default_baked/env_light_probe_volume_47.vtex",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_default_light_baked/env_light_probe_volume_47.exr",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_default_light_baked/env_light_probe_volume_47.vtex",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_headlight_baked/env_light_probe_volume_16.exr",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_headlight_baked/env_light_probe_volume_16.vtex",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_lighting_basic_field_baked/env_light_probe_volume_1065.exr",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_lighting_basic_field_baked/env_light_probe_volume_1065.vtex"
+        ]
+      },
+      "root": "<drive-F>/Downloaded Files/Reduced CSDK 10",
+      "signing": {
+        "files_read": 3,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:24+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "goose-work",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 179
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/goose-work",
+      "signing": {
+        "files_read": 1,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:24+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "mods",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/mods",
+      "signing": {
+        "files_read": 0,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "glsl": 2,
+          "java": 1164,
+          "sh": 1
+        },
+        "top": [
+          [
+            "java",
+            1164
+          ],
+          [
+            "glsl",
+            2
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 1167
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:25+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "shploingus-mod-sources",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/shploingus-mod-sources",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 4
+        },
+        "top": [
+          [
+            "js",
+            4
+          ]
+        ],
+        "total": 4
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:25+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "Reduced_CSDK_13",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 4,
+        "examples": [
+          "content/citadel_addons/deadlock_classic_test/panorama/layout/classic_probe.xml",
+          "content/citadel_addons/deadlock_classic_test/panorama/scripts/classic_probe.js",
+          "content/citadel_addons/deadlock_classic_test/panorama/styles/classic_probe.css",
+          "content/citadel_addons/deadlock_classic_test/scripts/classic_probe.vdata"
+        ]
+      },
+      "root": "<home>/Downloads/Reduced_CSDK_13",
+      "signing": {
+        "files_read": 10,
+        "formats": {
+          "blake3": 4,
+          "sha256": 4
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:25+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "citadel_compiler",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Documents/citadel_compiler",
+      "signing": {
+        "files_read": 0,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:25+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "open_deadlock_core_10_D",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Documents/open_deadlock_core",
+      "signing": {
+        "files_read": 0,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:26+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "open_deadlock_core_11_D",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Documents/open_deadlock_core11",
+      "signing": {
+        "files_read": 1,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:26+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "Reduced_CSDK_10_D",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Documents/Reduced CSDK 10",
+      "signing": {
+        "files_read": 1,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:27+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "Reduced_CSDK_12_D",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Documents/Reduced_CSDK_12",
+      "signing": {
+        "files_read": 53,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "lua": 1
+        },
+        "top": [
+          [
+            "lua",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:27+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "citadel_lua",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Downloads/citadel_lua",
+      "signing": {
+        "files_read": 0,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:27+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "Community_SDK_11",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Downloads/Community SDK 11",
+      "signing": {
+        "files_read": 2,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 1
+        },
+        "top": [
+          [
+            "py",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:27+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "Deadlock_Compiler_Assistant",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<legacy-home>/Downloads/Deadlock Compiler Assistant Tool",
+      "signing": {
+        "files_read": 2,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:53:29+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": [
+        "family-owned CSDK checkout; not the official CSDK checkout; separate from Primelock"
+      ],
+      "name": "Reduced_CSDK_12_Downloads",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 694,
+        "examples": [
+          "content/citadel/maps/dl_hideout/lightmaps/env_light_probe_volume_611211772_octree.dat",
+          "content/citadel/maps/dl_hideout/lightmaps/env_light_probe_volume_611211773_octree.dat",
+          "content/citadel/maps/dl_hideout/lightmaps/env_light_probe_volume_611211774_octree.dat",
+          "content/citadel/maps/dl_hideout/lightmaps/env_light_probe_volume_611211775_octree.dat",
+          "content/citadel/maps/dl_hideout/lightmaps/env_light_probe_volume_611211776_octree.dat",
+          "content/citadel/maps/dl_hideout/lightmaps/env_light_probe_volume_611211777_octree.dat",
+          "content/citadel/maps/dl_hideout/lightmaps/env_light_probe_volume_611211779_octree.dat",
+          "content/citadel/maps/dl_hideout/lightmaps/env_light_probe_volume_611211780_octree.dat"
+        ]
+      },
+      "root": "<legacy-home>/Downloads/Reduced_CSDK_12",
+      "signing": {
+        "files_read": 3,
+        "formats": {}
+      }
+    }
+  ],
+  "roots": [
+    "<drive-F>/agent_god_build",
+    "<drive-F>/goose-work",
+    "<drive-F>/shploingus-mod-sources",
+    "<drive-F>/civ_target",
+    "<drive-F>/mods",
+    "<home>/Downloads/Reduced_CSDK_13",
+    "<drive-F>/Downloaded Files/Reduced CSDK 10",
+    "<legacy-home>/Documents/Reduced CSDK 10",
+    "<legacy-home>/Documents/open_deadlock_core",
+    "<legacy-home>/Documents/open_deadlock_core11",
+    "<legacy-home>/Documents/Reduced_CSDK_12",
+    "<legacy-home>/Downloads/Reduced_CSDK_12",
+    "<legacy-home>/Downloads/Community SDK 11",
+    "<legacy-home>/Downloads/Deadlock Compiler Assistant Tool",
+    "<legacy-home>/Documents/citadel_compiler",
+    "<legacy-home>/Downloads/citadel_lua"
+  ],
+  "schema": "civilian-restore.family-project-audit/1"
+}

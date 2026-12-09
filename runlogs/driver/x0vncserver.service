@@ -1,0 +1,22 @@
+[Unit]
+Description=TigerVNC scraping server for the live :0 desktop (loopback; reach it through the SSH tunnel)
+After=display-manager.service network.target
+
+[Service]
+Type=simple
+User=root
+Environment=HOME=/var/lib/x0vnc
+Environment=XAUTHORITY=/home/alacrity/.Xauthority
+Environment=DISPLAY=:0
+ExecStartPre=/bin/mkdir -p /var/lib/x0vnc
+# RealVNC Viewer 7 refuses VeNCrypt/TLS against a non-RealVNC server ("Either upgrade RealVNC Server
+# or select a weaker level of encryption"), so the live desktop is served with VncAuth on loopback
+# only and the signed transport is the SSH host key of the tunnel. A TigerVNC client can instead run
+# this same unit with: -SecurityTypes X509Vnc,TLSVnc,RA2_256 -X509Key /root/.vnc/tls/server-key.pem
+# -X509Cert /root/.vnc/tls/server-cert.pem -localhost no
+ExecStart=/usr/bin/x0vncserver -display :0 -PasswordFile /root/.vnc/view.pass -SecurityTypes VncAuth -rfbport 5900 -desktop cua-driver:0 -localhost yes -fg
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

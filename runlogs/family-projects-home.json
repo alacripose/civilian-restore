@@ -1,0 +1,1010 @@
+{
+  "at": "2026-11-29T01:17:42+00:00",
+  "count": 15,
+  "projects": [
+    {
+      "code": {
+        "by_language": {
+          "go": 28,
+          "ps1": 4,
+          "py": 10,
+          "rs": 42,
+          "sh": 14
+        },
+        "top": [
+          [
+            "rs",
+            42
+          ],
+          [
+            "go",
+            28
+          ],
+          [
+            "sh",
+            14
+          ],
+          [
+            "py",
+            10
+          ],
+          [
+            "ps1",
+            4
+          ]
+        ],
+        "total": 98
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 14413,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:39+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "agent_god_files",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "scratch-debian-probe.sh",
+          "scratch-probe-served.sh",
+          "scratch-voice-probe.sh"
+        ]
+      },
+      "root": "<home>/Documents/agent_god_files",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 2,
+          "sha256": 7
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "java": 194,
+          "js": 1,
+          "mjs": 18,
+          "py": 12,
+          "sh": 8
+        },
+        "top": [
+          [
+            "java",
+            194
+          ],
+          [
+            "mjs",
+            18
+          ],
+          [
+            "py",
+            12
+          ],
+          [
+            "sh",
+            8
+          ],
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 233
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 7256,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:39+00:00",
+      "git": {
+        "branch": "ingest/shploingus-corpus-and-aspiration",
+        "dirty": true,
+        "head": "897dcda05aa68b322422ac6d013bdf666de39658",
+        "remote": "https://github.com/alacripose/ala_civ_bots_prototype.git"
+      },
+      "name": "ala_civ_bots_prototype",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "build.gradle"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 7,
+        "examples": [
+          "run/probe-chat.log",
+          "run/world/ensouled/motor/ScoutProbe.client.jsonl",
+          "tools/agent-client/probe.js",
+          "tools/residents/probe-axis.mjs",
+          "tools/residents/probe-chat.mjs",
+          "tools/residents/probe-ticket.mjs",
+          "tools/residents/probe-training.mjs"
+        ]
+      },
+      "remote": "https://github.com/alacripose/ala_civ_bots_prototype.git",
+      "root": "<home>/Documents/ala_civ_bots_prototype",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "ed25519": 2,
+          "sha-256": 5,
+          "sha256": 3
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "cpp": 1,
+          "go": 15,
+          "rs": 78
+        },
+        "top": [
+          [
+            "rs",
+            78
+          ],
+          [
+            "go",
+            15
+          ],
+          [
+            "cpp",
+            1
+          ]
+        ],
+        "total": 94
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 4695,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:40+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "ee136cd6a05694eccc055058e7bebae92d04257c",
+        "remote": null
+      },
+      "name": "ala_package_designer",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "crates/foundry-laya/examples/probe_laya.rs"
+        ]
+      },
+      "root": "<home>/Documents/ala_package_designer",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 1,
+          "sha256": 11
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "c": 26,
+          "h": 108,
+          "js": 1,
+          "lua": 5,
+          "py": 96,
+          "ts": 2
+        },
+        "top": [
+          [
+            "h",
+            108
+          ],
+          [
+            "py",
+            96
+          ],
+          [
+            "c",
+            26
+          ],
+          [
+            "lua",
+            5
+          ],
+          [
+            "ts",
+            2
+          ],
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 239
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 24842,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:40+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "17b3099b7e082155b0805bfff48061a3656e898b",
+        "remote": null
+      },
+      "name": "db-mc-indev",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 179
+      },
+      "probes": {
+        "count": 4,
+        "examples": [
+          "mc3/addon/cfg/mc3_probe.cfg",
+          "mc3/addon/cfg/mc3_probe_exec.cfg",
+          "ncprobe.obj",
+          "tools/deadlock_launch_probe.py"
+        ]
+      },
+      "root": "<home>/Documents/db-mc-indev",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 2,
+          "ed25519": 2,
+          "sha-256": 8,
+          "sha256": 15
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 9,
+          "mjs": 1,
+          "ps1": 1,
+          "py": 260,
+          "rs": 1,
+          "sh": 1
+        },
+        "top": [
+          [
+            "py",
+            260
+          ],
+          [
+            "js",
+            9
+          ],
+          [
+            "mjs",
+            1
+          ],
+          [
+            "ps1",
+            1
+          ],
+          [
+            "rs",
+            1
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 273
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 16764,
+        "agents_has_family_audit": false,
+        "agents_has_harness": true,
+        "docs": [
+          "AGENTS-INDEX.md",
+          "AGENTS-LOG.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:40+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "3675b791c865d6685cadd35aab8ed993915dd018",
+        "remote": "https://github.com/alacripose/hero-retarget-workbench.git"
+      },
+      "name": "deadlock-model-forge",
+      "packages": {
+        "dist_files": 111,
+        "manifests": [],
+        "receipts": 807
+      },
+      "probes": {
+        "count": 53,
+        "examples": [
+          "data/probes/2026-11-25-update-old-vpk-probe.py",
+          "popit_apps/scout_port/probe.py",
+          "tests/test_probe_lane.py",
+          "tickets/TICKET-0030-live-tail-roster-probe-lane.md",
+          "tools/blender_bone_map_gui_probe.py",
+          "tools/blender_bone_rules_pose_probe.py",
+          "tools/blender_clip_export_probe.py",
+          "tools/blender_cloth_probe.py"
+        ]
+      },
+      "remote": "https://github.com/alacripose/hero-retarget-workbench.git",
+      "root": "<home>/Documents/deadlock-model-forge",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 22,
+          "ed25519": 1,
+          "sha-256": 9,
+          "sha256": 12
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "mjs": 48,
+          "py": 4,
+          "rs": 3
+        },
+        "top": [
+          [
+            "mjs",
+            48
+          ],
+          [
+            "py",
+            4
+          ],
+          [
+            "rs",
+            3
+          ]
+        ],
+        "total": 55
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 10731,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:40+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "462ad767d12c020cf4101980ca549dd6adb1c340",
+        "remote": null
+      },
+      "name": "dl-enclave",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<home>/Documents/dl-enclave",
+      "signing": {
+        "files_read": 108,
+        "formats": {
+          "cosign": 2,
+          "ed25519": 5,
+          "gpg": 2,
+          "sha-256": 4,
+          "sha256": 51,
+          "signify": 2
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:41+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": false,
+        "head": null,
+        "remote": null
+      },
+      "name": "one-lane",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<home>/Documents/one-lane",
+      "signing": {
+        "files_read": 0,
+        "formats": {}
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "cs": 29,
+          "js": 29,
+          "ps1": 8,
+          "py": 39
+        },
+        "top": [
+          [
+            "py",
+            39
+          ],
+          [
+            "cs",
+            29
+          ],
+          [
+            "js",
+            29
+          ],
+          [
+            "ps1",
+            8
+          ]
+        ],
+        "total": 105
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 11310,
+        "agents_has_family_audit": false,
+        "agents_has_harness": true,
+        "docs": [
+          "AGENTS-INDEX.md",
+          "AGENTS-LOG.md"
+        ],
+        "family_docs": [
+          "family-baseline.json",
+          "family-look.json"
+        ]
+      },
+      "discovered_at": "2026-11-29T01:17:41+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "8c818aebfc8d7a80ca3c692cca7b8521cf368114",
+        "remote": "https://github.com/alacripose/dl-openshell.git"
+      },
+      "name": "openlock",
+      "packages": {
+        "dist_files": 7,
+        "manifests": [],
+        "receipts": 6
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "tools/browser/popit-probe.html",
+          "tools/browser/popit-probe.js",
+          "tools/browser_probe.js"
+        ]
+      },
+      "remote": "https://github.com/alacripose/dl-openshell.git",
+      "root": "<home>/Documents/openlock",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 11,
+          "sha-256": 8,
+          "sha256": 25
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 9,
+          "ps1": 4,
+          "py": 65,
+          "sh": 27
+        },
+        "top": [
+          [
+            "py",
+            65
+          ],
+          [
+            "sh",
+            27
+          ],
+          [
+            "js",
+            9
+          ],
+          [
+            "ps1",
+            4
+          ]
+        ],
+        "total": 105
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 50126,
+        "agents_has_family_audit": false,
+        "agents_has_harness": true,
+        "docs": [
+          "AGENTS-LOG.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:41+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "openlock_modern",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 6,
+        "examples": [
+          "deploy/m0/host-desktop-probe.sh",
+          "deploy/m0/host-n1-probe.sh",
+          "deploy/m0/host-n1-probe2.sh",
+          "tools/console_probe.py",
+          "tools/crash_probe.py",
+          "tools/hud_probe.js"
+        ]
+      },
+      "root": "<home>/Documents/openlock_modern",
+      "signing": {
+        "files_read": 103,
+        "formats": {
+          "blake3": 1,
+          "ed25519": 2,
+          "sha-256": 4,
+          "sha256": 48
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "go": 71,
+          "py": 2,
+          "sh": 1
+        },
+        "top": [
+          [
+            "go",
+            71
+          ],
+          [
+            "py",
+            2
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 74
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:41+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "portal_shell",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "go.mod"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "internal/verify/probe.go"
+        ]
+      },
+      "root": "<home>/Documents/portal_shell",
+      "signing": {
+        "files_read": 80,
+        "formats": {
+          "blake3": 5,
+          "sha-256": 2,
+          "sha256": 1
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 11,
+          "mjs": 57,
+          "py": 4,
+          "rs": 1,
+          "sh": 1
+        },
+        "top": [
+          [
+            "mjs",
+            57
+          ],
+          [
+            "js",
+            11
+          ],
+          [
+            "py",
+            4
+          ],
+          [
+            "rs",
+            1
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 74
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 20602,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [
+          "docs/DECISIONS.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:41+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "6191703720de610d105c923f1613ec58464a6273",
+        "remote": "https://github.com/alacripose/secure-shell.git"
+      },
+      "name": "secure-shell",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "recipes/ingest-probe.decl"
+        ]
+      },
+      "remote": "https://github.com/alacripose/secure-shell.git",
+      "root": "<home>/Documents/secure-shell",
+      "signing": {
+        "files_read": 107,
+        "formats": {
+          "ed25519": 5,
+          "sha-256": 5,
+          "sha256": 60
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 28
+        },
+        "top": [
+          [
+            "py",
+            28
+          ]
+        ],
+        "total": 28
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27201,
+        "agents_has_family_audit": false,
+        "agents_has_harness": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:41+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "e401698344b417877bb6b905fce5104d5175d747",
+        "remote": "https://github.com/alacripose/secure-shell-restore.git"
+      },
+      "name": "secure_shell_v2",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/alacripose/secure-shell-restore.git",
+      "root": "<home>/Documents/secure_shell_v2",
+      "signing": {
+        "files_read": 91,
+        "formats": {
+          "blake3": 37,
+          "ed25519": 13,
+          "sha-256": 4,
+          "sha256": 15
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "cpp": 1,
+          "py": 4,
+          "rs": 430,
+          "sh": 12
+        },
+        "top": [
+          [
+            "rs",
+            430
+          ],
+          [
+            "sh",
+            12
+          ],
+          [
+            "py",
+            4
+          ],
+          [
+            "cpp",
+            1
+          ]
+        ],
+        "total": 447
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 5256,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [
+          "docs/STATUS.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:42+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "4681e1808eeaaab16359779df3724999807c9f2f",
+        "remote": "https://github.com/alacripose/shploingus-clean.git"
+      },
+      "name": "shploingus-clean",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "crates/voxel-client/examples/atmosphere-probe.rs",
+          "crates/voxel-shapers/examples/biome-sheet-probe.rs",
+          "crates/voxel-shapers/examples/worldgen-probe.rs"
+        ]
+      },
+      "remote": "https://github.com/alacripose/shploingus-clean.git",
+      "root": "<home>/Documents/shploingus-clean",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 5,
+          "sha256": 20
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 28,
+          "ps1": 2,
+          "py": 15
+        },
+        "top": [
+          [
+            "js",
+            28
+          ],
+          [
+            "py",
+            15
+          ],
+          [
+            "ps1",
+            2
+          ]
+        ],
+        "total": 45
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 7205,
+        "agents_has_family_audit": false,
+        "agents_has_harness": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:42+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "ca311a4fb0f522f70f20ec2f73f64a304193a124",
+        "remote": "https://github.com/alacripose/soul-lens.git"
+      },
+      "name": "soul-lens",
+      "packages": {
+        "dist_files": 2,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 5,
+        "examples": [
+          "data/cache/probe-6800.json",
+          "data/cache/probe-6864.json",
+          "data/cache/probe-9999.json",
+          "data/cache/probe-default.json",
+          "data/shots/probe1.jpg"
+        ]
+      },
+      "remote": "https://github.com/alacripose/soul-lens.git",
+      "root": "<home>/Documents/soul-lens",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 1,
+          "sha256": 2
+        }
+      }
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 5,
+          "rs": 86
+        },
+        "top": [
+          [
+            "rs",
+            86
+          ],
+          [
+            "py",
+            5
+          ]
+        ],
+        "total": 91
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 26054,
+        "agents_has_family_audit": false,
+        "agents_has_harness": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-11-29T01:17:42+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "d3151222e3c2c0a33d4ac625f6ebfbc73d6c421e",
+        "remote": "https://github.com/alacripose/swf-cell-runtime.git"
+      },
+      "name": "testport1",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 2,
+        "examples": [
+          "generated/probe-import/probe.frame",
+          "generated/probe-import/probe.pkg"
+        ]
+      },
+      "remote": "https://github.com/alacripose/swf-cell-runtime.git",
+      "root": "<home>/Documents/testport1",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 2,
+          "sha256": 12
+        }
+      }
+    }
+  ],
+  "roots": [
+    "<home>/Documents"
+  ],
+  "schema": "civilian-restore.family-project-audit/1"
+}

@@ -1,0 +1,917 @@
+
+> # 2026-11-20 — the copy gate reads the wrappers, and the installed pages were swept (0.22.9)
+> - The first green was still blind.
+> - Every refusal was rewritten, not waived.
+> - The permanent alarm is gone.
+> - The launched copy was the check.
+> - Two shell collisions were recorded.
+> - Evidence.
+> - Published asset.
+> - Not checked.
+
+> # 2026-11-20 — every visible string is under the two-second rule
+> - The rule has one source.
+> - The gate reads the strings a user reads, not the source.
+> - Every hit was rewritten, not waived.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-17 — a dead compile card clears on reload, and Compile asks first (0.22.6)
+> - The 25% card was saved scene state, not a live thread.
+> - A reload clears a card whose worker is gone.
+> - A live compile can actually be stopped.
+> - The Release Compile button asks first.
+> - Measured.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-17 — a lost custom-rig pointer resolves from the hierarchy copy (0.22.5)
+> - The operator required the scene pointer to be non-empty.
+> - Resolution order.
+> - Measured.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-17 — accuracy is continuous and follows the selected halo (0.22.4)
+> - The card and legend already use the selected item, not the active pose bone.
+> - The metric was clamped to a flat 0.
+> - Accuracy is now continuous.
+> - Measured.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-17 — accuracy follows the hierarchy copy's object scale (0.22.3)
+> - The bug was mixed units.
+> - The normalization is now in the drawn frame.
+> - Measured.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-17 — the bone tooltip shows live coordinates and accuracy (0.22.2)
+> - The label is off the bone.
+> - The card shows both sides.
+> - Accuracy is the displayed percentage.
+> - An unmapped target says so.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-17 — the Chain overlay is one show/hide button (0.22.1)
+> - The Chain overlay section is one toggle.
+> - The nudge buttons and their preview offsets are retired.
+> - The legend names the overlay, not the removed controls.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-17 — the custom rest rig can be posed on the hero's parent tree (0.22.0)
+> - `dmf.hero_hierarchy_rig` copies the custom armature, not the hero.
+> - The custom mesh is rebound to the copy.
+> - The overlay gets the hero-shaped chain for free.
+> - UI.
+> - Evidence.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — the chain overlay highlights the panel pick, not the bone being posed (0.21.1)
+> - The overlay is still only a drawing.
+> - The panel pick wins.
+> - The Pick no longer crashes in Pose Mode.
+> - Evidence.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — the chain overlay is a drawing, not a mode (0.21.0)
+> - `dmf.nudge_mode` is gone.
+> - The overlay is one independent toggle.
+> - Rest edits are native.
+> - The overlay follows the picked bone in either mode.
+> - The split and its timer are removed.
+> - UI.
+> - Evidence.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — nudge mode is Pose Mode with the overlay, and finishing keeps the model (0.20.0)
+> - The disappearing model was local view, not the preview.
+> - Nudge mode is Pose Mode with the overlay.
+> - The split no longer pretends to show a rest copy.
+> - Evidence.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — nudge overlay compares the selected chain, warm custom to cool hero (0.19.9)
+> - The overlay compares the selected chain to its mapped hero targets.
+> - The legend names the two colour sets.
+> - UI.
+> - Evidence.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — nudges survive a collapsed bone, with a split rest/animation radial map (0.19.8)
+> - The traceback was a singular pose matrix, not a bad bone map.
+> - Nudge mode is keyboard-first and non-destructive.
+> - Relative steps follow the bone, not the model scale.
+> - Nudge mode opens the rest/animation split itself.
+> - The split waits for Blender's layout.
+> - Both panes are orthographic with the navigation gizmo.
+> - The overlay is a separate viewport surface.
+> - UI.
+> - Evidence.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — the hand preview is on the Skeleton page, not behind a closed panel (0.19.7)
+> - The nudge and preview controls are on the always-open Skeleton page.
+> - The same operators are not duplicated.
+> - Visual evidence.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — hand preview without keys, and hand heads that stay put (0.19.6)
+> - The hand preview is a live retarget, not a bake.
+> - Nudge writes offsets, not keys.
+> - The hand bake no longer copies the hero hand's world translation.
+> - The root and solver proxies keep their authored transforms.
+> - Checks.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — keep the custom skinning, or bake the hero onto it (0.19.5)
+> - Use mapped names renames, never solves.
+> - The rename refuses ambiguity.
+> - Bake hero to custom is the dirty animation fallback.
+> - The output is a bundle, not a hidden overwrite.
+> - Checks.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — a weight may only reach its own mapped bone family (0.19.4)
+> - 0.19.3 still let a root anchor reach a finger.
+> - The region is now the mapped bone family.
+> - There is no whole-rig fallback.
+> - The strict method is explicit and is the default.
+> - Rest pose and thickness do not choose the region.
+> - Checks.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — a surface sample cannot cross from a hand onto a thigh
+> - The hybrid solver's surface sample was region-blind.
+> - The vertex's own painted group is the anchor.
+> - The refusal is measured, not assumed.
+> - Checks.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — Import Model reads the render list, and a missing rig is not an error
+> - The Source page imports a model, not only a hero shape.
+> - No armature is a supported result.
+> - The picker cannot write a model path into a hero enum.
+> - Warden's only body group was not its body.
+> - A real static prop imports with no armature.
+> - Checks.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — 0.19.1 rebuilds the old LODs and remakes their materials for the target build
+> - The old package's material path is not the target model's path.
+> - Old compiled materials are decoded, normalized and compiled for the selected CSDK.
+> - A material root that is already the target folder keeps its prefix.
+> - A migrated stage cannot compile with live LOD slots.
+> - The end-to-end re-run uses the addon's own LOD path.
+> - The compiled addon resolves the target materials.
+> - Artifact.
+> - Checks.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — an old body keeps the live LOD slots, and Build LODs fills them
+> - The live slot count is measured from the selected model, not typed in.
+> - Build LODs is the LOD source for a staged old body.
+> - Two measured defects blocked the live-LOD path.
+> - Measured on the real Tokamak package
+> - A unique old model still gets its old build from the package's other files.
+> - The port target is chosen, not read from the old package.
+> - Checks.
+> - The real Tokamak→Bebop port compiles into a VPK
+> - Version and zip.
+> - The two-LOD stage compiles in the disposable CSDK
+> - Not checked.
+
+> # 2026-11-17 — an old mod or its project can be read as a Source-page file
+> - The package fills the Source fields without becoming an update.
+> - Compiled materials stay in the package.
+> - A project remembers the package it came from.
+> - Release reads the selected vmdl.
+> - Measured on the real Tokamak package.
+> - Checks.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — old materials are staged in the selected CSDK for editing, not converted
+> - The Tokamak failure was a Windows path limit, not a missing source.
+> - Copies use an extended path on Windows.
+> - The update stages content before it compiles.
+> - Old material files are copied as shipped.
+> - Measured with the selected package.
+> - Checks.
+> - Version and zip.
+> - Not checked.
+
+> # 2026-11-17 — a running background job tags its surface for redraw
+> - The probe was calling `_tick()` by hand.
+> - The timer now tags the surfaces that draw the card.
+> - A completed scan keeps its named steps.
+> - Checks.
+> - Version and zip.
+
+> # 2026-11-17 — a name-width drag redraws the list, not every row's text
+> - The hidden rows were already hidden.
+> - The filter is lazy now.
+> - A width change reuses the last filter result.
+> - Measured on 6,000 rows, 20 real GUI redraws.
+> - Checks.
+> - Zip.
+> - Not checked.
+
+> # 2026-11-17 — slow Mods scans report every stage, and matching reads every valid install
+> - A scan now has named stage bars.
+> - The root walk streams instead of pre-collecting.
+> - Matching reads every valid install, not one CSDK or one machine path.
+> - Discovery no longer names Reduced_CSDK or CSwin64 folders.
+> - Measured.
+> - Zip.
+> - Not checked.
+
+> # 2026-11-16 — Parts is a collection table, and the tail scan yields
+> - Parts collection is now a list, not a dropdown.
+> - The tail scan now yields between candidates.
+> - Guardrails.
+> - Evidence.
+> - Zip.
+
+> # 2026-11-16 — a failed tail scan settles before the next job
+> - The guard is released before a failure can strand it.
+> - First ticks use the same settlement.
+> - Evidence.
+> - Zip.
+
+> # 2026-11-16 — one Release page, one picker entry
+> - The duplicate was in the enum, not the panels.
+> - Evidence.
+> - Zip.
+
+> # 2026-11-16 — every list is a category table with its own width
+> - One shared row grammar, no shared width.
+> - Category headers are part of the table.
+> - Fixed list truncation is gone.
+> - The Source page no longer writes during draw.
+> - Measured.
+> - Not checked:
+
+> # 2026-11-16 — Mods is a typed collection, and a package becomes a Blender project
+> - The scan is typed.
+> - The page is a collection, not one flat package list.
+> - A project is a real `.blend`.
+> - Measured.
+> - Not checked by me:
+
+> # 2026-11-16 — a mods root is a collection, and only released tools predict a toolchain
+> - A root is a collection.
+> - The two `mods` roots stay separate.
+> - Last updated and toolchain are record fields.
+> - A full game is never a toolchain.
+> - Measured.
+> - Zip.
+> - Not checked:
+
+> # 2026-11-16 — filter chips keep their labels inside at every width
+> - One chip helper.
+> - Every page that had the bug uses it.
+> - Measured.
+> - Zip.
+> - Not checked:
+
+> # 2026-11-16 — the boundary got harder, the release end lives in the addon, and Seven ships
+> - The boundary now scans the probes too, and 12 was the size of its blind spot.
+> - The release end is the addon's.
+> - One body rule, used by the import's own repair.
+> - Older builds are detected, not guessed.
+> - A tail bone chain in the source rig's space is not a tail.
+> - The tail is real geometry.
+> - The addon slot is `game/citadel/addons/pak97_dir.vpk`, and installing anywhere else is invisible.
+> - The Seven tail is stopped, by the owner's decision.
+> - A rolling `.prev` backup lost the accepted pak.
+> - Tail-only is a mode, and it is exactly the no-clip shape.
+> - The UI pass has its own refusals, and they read the source.
+> - Heroes are a filtered list, not a native dropdown of every model.
+> - The family writing rules are checked, not remembered.
+> - A pak number cannot go past the game's own pak count unless its folder is a search path.
+> - The red CI was Windows path spelling, not the test.
+> - The release page is generic, and the pak number is not written into the code.
+> - Seven shipped.
+> - Not checked by me:
+
+> # 2026-11-16 — how the owner is addressed
+
+> # 2026-11-13 — scope: the family working set, and non-authoritative system notices
+
+> # 2026-11-16 — the only working Haze build is the no-skeleton reference, and two refusals were deleted after v10
+> - The record is corrected.
+> - What was loosened between v10 and v35, named from the gate's own history.
+> - The crash is not the segfault from the shell.
+> - Slot state.
+
+> # 2026-11-16 — the addon boundary: three refusals, no exemptions
+> - The refusals live in `tools/addon_boundary.py` and the project gate runs them.
+> - What it currently refuses, 12 lines, and that red is the debt.
+> - Reading Seven as `chrono` was this exact failure.
+
+> # 2026-11-16 — the body is a RenderMeshFile the model's own Skeleton and BodyGroup name
+> - The wrong pick, measured.
+> - The correct source, and it is not the `.vnmskel`.
+> - The pick now.
+> - Every S2V mesh carries the whole joint table
+> - One copy of the rule, and the import repair uses it.
+> - Seven's port, measured through the addon
+> - The tail the addon chose.
+
+> # 2026-11-16 — read the game's compiled model, wire the refusals into the addon, stop rebuilding probes
+> - Why pak93 never had this.
+> - The measurement that settles it.
+> - No handrolled decompiler reads.
+> - The refusals are the addon's, not a CLI's.
+> - Refusals added this pass, each from a shipped failure.
+> - Surgical process, written down because it was violated repeatedly.
+> - Live files, not stale ones.
+
+> # 2026-11-16 — the model's own bone list is where the head, arms and tail were bound wrong
+> - The cross-comparison, measured.
+> - What the Shiv pak actually is, read out of the pak the owner runs.
+> - The Haze shape now ships as the Shiv shape.
+> - The defect that was still shipping, and it is the model not the skeleton.
+> - Two new refusals, both from a shipped failure.
+> - The two `clips` directories are fixed.
+> - State.
+> - Looked at in game (v17, 2026-11-16).
+
+> # 2026-11-16 — the skeleton's `jointList` is the slot order, and the game's own list is the prefix
+> - The measured cause.
+> - Why nothing fired.
+> - New refusal, `skeleton-shifts-game-joint`.
+> - Two rules were wrong and were relaxed with measurements, not for convenience.
+> - The build now.
+> - Loud failure in the repo.
+> - The collapse, and the refusal that was missing.
+> - v9.
+> - Not checked:
+
+> # 2026-11-15 — the tail port ships only what the gate admits
+> - `tools/tail_release_gate.py` is mandatory before a pak exists.
+> - Every refusal was first a shipped failure, in game.
+> - The four measured causes.
+> - Pin, not preference.
+> - Not checked:
+
+> # 2026-11-15 — aim is a matrix: its cells ship as the game's own bytes
+> - What that means here.
+> - Two changes, both strict.
+> - The trade, stated plainly.
+> - Shipped.
+> - Not checked by me.
+
+> # 2026-11-15 — pinned: the tail is appended to the game's own channels, not re-authored
+> - What the pinned build is.
+> - Why every earlier merge carried a lift.
+> - Pipeline.
+> - The look-up rotate is not the clip data, measured.
+> - Open, and the next experiment.
+> - Gate.
+
+> # 2026-11-15 — the pelvis re-parent is withdrawn: the reader is not the game
+> - What was tried.
+> - Why it was wrong, and it was already in this file.
+> - The lesson, recorded as a trap.
+> - State now.
+> - Kept because it is correct on its own terms.
+> - Not checked:
+
+> # 2026-11-14 — 0.8.9: the page panel returns on the editor-type path
+
+> # 2026-11-14 — 0.8.5: the pages live in the Workbench's expandable sidebar
+
+> # 2026-11-14 — 0.8.4: the editor registers first, the strip cannot take it down
+
+> # 2026-11-14 — 0.8.3: navigation-bar and reinstall collisions
+> - The nav bar cannot host add-on drawing for a custom space.
+> - Reinstall crash fixed.
+> - Windows lock recorded.
+
+> # 2026-11-14 — 0.8.1: the page strip is its own column in the Workbench view
+
+> # 2026-11-14 — 0.8.0: the page rail, the mods pipeline, tool setup, and components as body groups
+> - The page strip is an icon rail, not a text grid.
+> - Mods page.
+> - Setup installs and manages tools.
+> - Components are RenderMeshFile entries with body groups.
+
+> # 2026-11-14 — 0.6.0: the hero's other meshes, its chains, and pages
+> - A hero is several meshes, and the import now says so.
+> - Candidates come from the folder, not from a vmdl.
+> - Chains are read from the imported skeleton.
+> - Panels have pages, in the Properties editor.
+
+> # 2026-11-14 — 0.7.0: chain to cloth, and the Workbench as its own editor
+> - The stock build still cannot.
+> - The addon now picks its surface at registration.
+> - One page set, two homes.
+> - A chain is now Blender data, not a list.
+
+> # 2026-11-12 — manual workbench, Axis proof and BLAKE3
+
+> # 2026-11-12 — all live heroes (owner correction)
+
+> # 2026-11-12 — collection export and the Mayu body/head split
+
+> # 2026-11-12 — VPK material convention
+
+> # 2026-11-13 — old addon migration is the deliberate vmdl-write exception
+
+> # 2026-11-13 — mayu_updated retail launch witness
+
+> # 2026-11-13 — stage and compile install into the CSDK addon
+> - Install root
+
+> # 2026-11-13 — 0.2.9: background staging, one addon-folder source, panel layout
+> - Threading.
+> - One addon folder.
+> - Panel state is derived, not remembered.
+> - Layout.
+> - Skills.
+
+> # 2026-11-13 — 0.4.0: rule-based mapping, live ref pose, clip import
+> - Rules are suggestions, not guesses.
+> - The ref pose is a pose, never a rest edit.
+> - Clips are imported from the DMX half only.
+> - Clip export is not built.
+> - A port no longer inherits the last port's names.
+
+> # 2026-11-13 — 0.5.0: the clips are written back, not just imported
+
+> # 2026-11-13 — 0.5.1: Scan shows what the rules answer
+
+> # 2026-11-13 — 0.5.2: the rule fill no longer holds the main thread
+
+> # 2026-11-13 — 0.5.3: every list header searches and sorts its own view
+
+> # 2026-11-13 — 0.5.4: rule edits reach the map, and numbered chains learn
+
+> # 2026-11-14 — 0.7.1: importing a hero builds its cloth
+> - The gap was the import, not the files.
+> - Blender has one cloth per object.
+> - Body-only chains are not simulated.
+> - Two probes had been hiding the state.
+
+> # 2026-11-14 — 0.7.2: the installed zip opens its editor
+> - The artifact was not stale.
+> - The reachability was the bug.
+> - A declined editor is no longer silent.
+> - New evidence path.
+
+> # 2026-11-14 — 0.10.0: tail tiles from any hero, and the import blind spots
+> - The body is chosen by name, not file size.
+> - A hero import brings heads and other real parts.
+> - PulseSrcOps' corrective-driver bug is contained.
+> - Tail discovery reads clips, not just the two rigs.
+> - The Tails page is a tile selector.
+
+> # 2026-11-14 — 0.11.0: every live hero's tail, and a probe lane that can fail
+> - The live roster is the source of the tail scan.
+> - Token-aware names, not substring matching.
+> - The scan does not run S2V on the main thread.
+> - The gate has a probe lane.
+> - Probe fixes found by the lane.
+> - One teardown exception is not a failed probe.
+> - UI pass:
+> - Evidence:
+
+> # 2026-11-14 — 0.12.0: clips belong to one hero, and the model list is complete
+> - Clips are scoped to the body.
+> - Tail writes name their source.
+> - The live scanner lists character models, not just hero table entries.
+> - Body repair understands `model` and `hull`.
+> - The Drifter size/rotation bug was a leftover pose.
+> - Evidence:
+
+> # 2026-11-14 — 0.12.1: Components read the model's render list
+
+> # 2026-11-14 — 0.13.0: any tail source, with its clips, on a hero without a tail
+> - Binary DMX names were invisible.
+> - The tail pass now adds a tail instead of pairing a missing channel.
+> - The Tails page has one primary action.
+> - PulseSrcOps 5.4 append was folding clips together.
+> - CSDK13/vnmclip docs corrected (superseded by 0.13.1).
+> - Evidence:
+> - Not checked:
+
+> # 2026-11-14 — 0.13.1: the preview needs the compiled skeleton; root_motion is authored and stays
+> - The 3:34 preview had no skeleton to resolve the tail tracks.
+> - The 90 degree root is authored and must stay.
+> - The skeleton export must include the skinned body mesh.
+> - Evidence:
+> - Gate:
+> - Not checked:
+
+> # 2026-11-14 — 0.13.2: gameplay clips are authored on the 147-bone animation skeleton
+> - The body armature was the wrong authoring surface.
+> - The publish path now reauthors every gameplay row on that 147-bone rig
+> - Evidence:
+> - Empty target clips are skipped, not fatal.
+> - Installed VPK:
+> - Checks:
+
+> # 2026-11-14 — owner correction: the loaded game is the animation test surface
+
+> # 2026-11-14 — the 06:47 screenshot build is the working base (owner correction)
+
+> # 2026-11-14 — the head/arm rotation: quaternion sign flips in the body bake
+> - Cause.
+> - Fix.
+> - Evidence after the full 138-clip pass
+> - Installed VPK:
+> - Checks:
+
+> # 2026-11-14 — two bake attempts failed in game; 06:47 is reinstalled
+> - Checks:
+
+> # 2026-11-14 — the Viper old-mod slide port: modify the live clip, do not re-synthesise it
+> - The right package is `<home>/Downloads/oldvyper.vpk`
+> - What the old slide actually changes.
+> - The port therefore modifies the live stock clips, and ships no model.
+> - Round trip measured, not assumed:
+> - Do not synthesise the pose from the glTF rig.
+> - Mount naming (owner correction).
+> - The 0.13.1 / 0.13.2 root_motion entries above are not the accepted Shiv work.
+> - Compile evidence:
+> - Accepted in game (owner): *"it worked"*.
+
+> # 2026-11-14 — Shiv arms/head: the bake is faithful, its track set is not
+> - Shiv does have live files, and the addon already extracts them.
+> - Four things measured and eliminated as the cause.
+> - What does change is the set of bones the clip drives.
+> - The arms/head suspect is the root division reaching the IK solvers.
+> - The fix path that follows is the Viper recipe, not another bake.
+> - Installed for the owner's look:
+> - Not witnessed in game yet.
+> - The merge path has none of it.
+> - The 6:47 body bake is therefore not a safe base for movement clips
+> - Not checked:
+> - 31 of those are clips the 6:47 base actually ships
+> - Not checked:
+
+> # 2026-11-14 — the good build is pak97 v1; the lift is in the clips that were never recompiled
+> - 0.13.1 and 0.13.2 are not evidence of the accepted state.
+> - Why the first bulk rebuild went horizontal.
+> - What the merge actually changes, measured.
+> - Pinned build.
+> - Gate.
+> - The lift is not in `item_run_center`.
+> - 137 of 138 base documents compiled
+> - Tail merge: 154 of 155 staged bodies merged
+> - The 28-clip "no action" tail in the first live pass was a tool bug, fixed.
+> - The compile tool's pass condition was wrong, fixed.
+> - Body fidelity measured on a movement clip, not assumed.
+> - Control for the compiled-space pelvis delta.
+
+> # 2026-11-14 — the bodies must be decompiled one clip at a time
+> - Measured on `aim_weapon_crouch`:
+> - The rule:
+> - The build:
+> - Tail source:
+> - Fidelity, shipped pak vs `pak01` decompiled the same way:
+> - Gate:
+> - Collision recorded:
+> - Not checked:
+> - Pre-existing, not this rebuild:
+> - Superseded: the bone-mask warnings are fixed, not open.
+
+> # 2026-11-14 — the whole set is measured, not sampled
+> - Two measurement traps, both hit and recorded.
+> - Gate:
+
+> # 2026-11-15 — the tail is lost by shipping a skeleton, not by a bad rest
+
+> # 2026-11-15 — the look-up tilt is one rest, and "add the skeleton back" is the pin
+> - "This exact vpk with the vnmskeleton" is already the pin.
+> - The tilt is a single rest.
+> - Release.
+> - Traps.
+
+> # 2026-11-15 — the release is one command, and the compiler embeds the addon name
+> - Reproducible now.
+> - The compiler embeds the staging folder name.
+> - The clip data is exonerated again, numerically.
+> - Trap.
+
+> # 2026-11-15 — the aim pitch is not in root_motion
+
+> # 2026-11-15 — the tail existed and was drawn; it never moved
+
+> # 2026-11-15 — the 68 tail-less clips were our own skip, not the game's data
+
+> # 2026-11-15 — the tail needs 168-track clips, and every 168-track authoring path
+
+> # 2026-11-15 — a tail ported onto a tailless hero through the addon, from scratch
+> - Result.
+> - Compiled and packed.
+> - What this says about Shiv.
+
+> # 2026-11-15 — the tail tooling is no longer pinned to Shiv and Werewolf
+
+> # 2026-11-15 — a port ships a set: every clip rebuilt against the shipped skeleton
+> - The mechanism, measured.
+> - The general pipeline, per hero.
+> - Nothing in those tools names a hero any more.
+> - `tools/tail_release_pack.py` is the pack step.
+> - Traps, all hit today.
+
+> # 2026-11-15 — a shipped skeleton crashes Haze, measured four ways
+
+> # 2026-11-15 — the merged clips declared the tail twice, and the gate was crashing instead of refusing
+
+> # 2026-11-15 — the gate admitted a folded body, and the refusals were the shortage
+
+> # 2026-11-15 — refusal: an effort caveat is not a reason work stops
+> - The precedent.
+> - `tools/effort_refusals.py`.
+> - In the gate.
+> - Why it is a refusal and not a note.
+> - Verified.
+
+> # 2026-11-15 — the authoring pass is measured too, and it fails the rest check
+> - What it produced.
+> - What the gate said.
+> - Why this is the real fault line, now visible.
+> - The fix this points at (not yet applied).
+> - The `action missing` errors are separate and unexplained
+
+> # 2026-11-15 — "why is tengu 28 tracks", and the hand-picked inputs that followed
+
+> # 2026-11-15 — the pak that shipped wrong, and the three checks it walked past
+
+> # 2026-11-15 — the tail pipeline is signed with the family proof, and four gates it did not have
+> - They were not, and now they are.
+> - The "significantly worse" build
+> - Four gates, each proven by refusing a real shipped file:
+> - Result of the corrected build.
+> - For the aim matrixes.
+
+> # 2026-11-15 — the skeleton ships; what must match is its slots and frames
+> - Corrected, and it was my error in this file.
+> - What actually has to hold
+> - Two shapes are now refusals, proven on the shipped bytes.
+> - New tools from this pass.
+> - State.
+> - Not checked.
+
+> # 2026-11-15 — two defects, both measured, and the reference is back in the game
+> - Scope, as stated and not inferred.
+> - A refutation that matters.
+> - What the two defects therefore point at.
+> - Restored.
+> - The mask is stricter than assumed.
+> - Not checked.
+
+> # 2026-11-15 — parity with the Shiv pak is measured, and it is not acceptance
+> - The verifier exists.
+> - What the reference is.
+> - `haze_tail_v3.vpk` reaches it
+> - A check of mine that was wrong, fixed before it was trusted.
+> - Parity is necessary and not sufficient, measured the same hour.
+> - What parity cannot see, and the measurement that does.
+> - Collision recorded.
+> - Not checked.
+
+> # 2026-11-15 — how this file is read now: an audit, an index, and an additive resynthesis
+> - Where the mechanisms came from, read not remembered.
+> - `tools/agents_audit.py` is the mechanism.
+> - `AGENTS-INDEX.md` is the answer to "flooded".
+> - What the first audit measured, before the fix:
+> - What the resynthesis did, and what it refused.
+> - Not done.
+
+> # 2026-11-15 — addressing `ala`: no gendered pronoun, and why this keeps happening
+> - The rule.
+> - Why it happened, without a story about intent.
+> - The mechanism, so it is not a promise.
+> - The general form, because the owner asked why it recurs.
+
+> # 2026-11-15 — the pak ships its vnmskeleton, and that is not a choice
+> - The rule.
+> - What I broke, and how.
+> - "It can't be built" was about the wrong thing.
+> - The distinction, stated once.
+
+> # 2026-11-15 — `pak93_dir.vpk` is the pinned Shiv build, and a gate is not widened to fit a slot
+> - The reference.
+> - What I broke.
+> - Why it happened.
+> - The lesson, recorded as a rule.
+
+> # 2026-11-16 — every page names its build, the folder picker is real, and sections fold
+> - Build markers are live reads.
+> - The compiler is chosen apart from the client.
+> - The VPK folder control is a searchable list, not a dropdown.
+> - Filters are chips.
+> - Sections fold.
+> - The visual probe is real.
+
+> # 2026-11-16 — the markers follow the selected clients, not the detected install
+
+> # 2026-11-20 — selection drives the action, and no control repeats another
+> - Choosing the selection is the action.
+> - A missing selection is a named refusal.
+> - Every button says what happens.
+> - No two controls decide the same thing.
+> - Diagnostics are prose too.
+
+> # 2026-11-22 — the heredoc and the temporary probe, the third time
+
+> # 2026-11-22 — failure: the workspace toolchain was ignored while chasing a compiler
+> - What happened.
+> - Why it matters.
+> - Fix.
+
+> # 2026-11-22 — the heredoc that was planned, and the probe that replaced it
+
+> # 2026-11-24 — 2026-11-23 — the Scout port reads both graph schemas, and every tool now carries a Popit surface
+
+> # The requirement this obeys
+
+> # What the probe attempted
+
+> # What is measured, and what is refused
+
+> # Why the probe is a page and not a print
+
+> # Not checked
+
+> # 2026-11-24 — 2026-11-23 — the Scout port measured: staged verbatim, 0/24 on both sides, and the Dota compiler builds the graph
+
+> # Staged, verbatim
+
+> # The join the bake needs, measured on both sides
+
+> # The compile chain, end to end
+
+> # Not checked
+
+> # 2026-11-24 — 2026-11-23 — the bake lands: a Scout variation in the live aim graph, compiled 143 graphs
+
+> # What the live build's graphs are
+
+> # Why a file beside the base compiles nothing
+
+> # The other graph, from the Dota branch proper
+
+> # The line that is not crossed
+
+> # Evidence
+
+> # Not checked
+
+> # 2026-11-24 — the Scout clips exist, compile, and mount
+> - The clips are real, and there are 36 of them.
+> - Joints are bound by name.
+> - The compiler's silence was the trap.
+> - The pack mounts.
+> - Tools mode launches, and nothing was seen move.
+> - One link stays named, not claimed.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-24 — the port is Scout's, and it has a Popit-shell application
+> - The frank binding is withdrawn as the plan.
+> - A Popit-shell application now exists for the port.
+> - It is registered in the shell.
+> - The probe reads the surface, not a print.
+> - What the page refuses is the reading.
+> - Still open, named.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-24 — the skeleton and the first clips are Scout's own
+> - The block was one missing file.
+> - The composition was checked before it was trusted.
+> - Skeleton, measured.
+> - Clips, measured.
+> - A trap worth keeping.
+> - The application reads the new state.
+> - Still refused, by name.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-24 — Scout's animgraph is authored, compiled and verified
+> - The schema was dumped before a line was written.
+> - Five traps, each one an access violation with no message.
+> - The graph as built.
+> - Proved from the compiled artifact, not the source.
+> - Toolchain, measured.
+> - The app tells the truth.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-24 — Scout's mesh exists; the refusal said otherwise
+> - What is on disk, measured under `F:/Documents`.
+> - What is genuinely absent.
+> - The app reads the mesh files instead of one SMD.
+> - Probe grew a check, not a claim.
+> - Test.
+> - Evidence.
+> - Not checked.
+
+> # 2026-11-24 — Scout's mesh converted and parsed back
+> - Format taken from real files, not guessed.
+> - `forge/meshbuild.py` is the converter.
+> - Written and parsed back.
+> - The model compiles.
+> - The path root was the warning.
+> - One deliberate deviation.
+> - Materials.
+> - The app reads the produced files.
+> - Not done.
+
+> # 2026-11-24 — Scout's four clips verified from compiled documents
+> - Shape established from a shipped document.
+> - Sources are the port's own sequences.
+> - Parsed from the compiled documents.
+> - The added position tracks are holds, not animation.
+> - The graph reaches all four.
+> - End-to-end compile is zero-failure.
+> - The app reads the parses, not the bake.
+> - Evidence.
+> - Not done.
+
+> # 2026-11-24 — Scout's clips measured for motion, translation carried
+> - Measured, not assumed.
+> - `Scout_Attack`
+> - `Scout_Reload`
+> - The aim clips are single-pose, not truncated.
+> - The defect was translation.
+> - `vnmclip_c` is a reference, not the samples.
+> - Rebuilt and recompiled.
+> - Checks.
+> - Recorded.
+> - Not done.
+
+> # 2026-11-24 — the source numbers, read from the model's own sequence descriptors
+> - Why re-derive.
+> - The layout.
+> - The numbers.
+> - Beside the measurement.
+> - The block that did not decode.
+> - Provenance.
+> - Re-verified.
+> - Not done.
+
+> # 2026-11-24 — the port is installed in the live addon folder, and verified from there
+> - What was missing.
+> - The install.
+> - Why the DMX ship too.
+> - Read back where the game would.
+> - The app reports it.
+> - Kept, not deleted.
+> - Still refused.
+> - Checks.
+
+> # 2026-11-24 — hero_scout registered, compiled, and resolved in the installed addon
+> - The entry.
+> - The compile exists on this machine.
+> - Read back from the compiled bytes, not the source.
+> - Resolved against the installed copy.
+> - The graph is the verified one.
+> - The app and probes read it.
+> - Checks.
+> - Kept.
+
+> # 2026-11-24 — 2026-11-24 — Scout UI assets, and the graph field's observed contract
+> - The entry.
+> - The images are built, not borrowed.
+> - The install.
+> - The graph question.
+> - Checks.
+> - Not observed.
+
+> # 2026-11-25 — 2026-11-25 — release 0.22.10 carries the roster fix, and CI builds the zip
+
+> # 2026-11-26 — the harness folder boundary is non-authoritative, and the split had already dropped the rule
+> - The collision.
+> - It was recorded on 2026-11-22 and lost.
+> - The rule now, and where it lives.
+> - Probe:
+
+> # 2026-11-26 — a deletion ran with no manifest, and the fix is ordering
+> - Owner ruling, same day, verbatim:
+> - The fix is ordering, not diligence.
+> - Refusals by name:
+> - The 3.7 GB is not reconstructable
+> - Probe:

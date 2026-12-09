@@ -1,0 +1,48 @@
+=== leaked-json (kit) ===
+REFUSED
+  tool-call-leaked-json: a `{"type":"json"}` frame reached the text channel; emit a fenced ```tool JSON call through the native channel instead
+    excerpt: [{"type":"json","value":{"command":"cd /f/Documents/popit-shell; python -u runlogs/driver/repair_rows.py"}}]
+  tool-call-stray-brace: a bare `}` closed a frame that was never opened in the text channel; remove it and re-emit the call through the native channel
+    excerpt: }
+PROSE
+  I will patch the audit and then rerun the report.
+  [leaked tool-call frame removed]
+CONTEXT frames stripped: 0
+
+=== reasoning-bleed (kit) ===
+THOUGHT
+  The harness wants python -c "print(1)" for this probe, so I will paste it into the run block.
+RUN
+  write_file({'path': 'artifacts/cua-devkit/probe_target.txt', 'content': 'probe payload\n'}) -> executed
+    {'path': 'F:\\Documents\\civilian-restore\\artifacts\\cua-devkit\\probe_target.txt', 'bytes': 14}
+PROSE
+  Now writing the probe properly.
+CONTEXT frames stripped: 0
+
+=== inline-probe (kit) ===
+REFUSED
+  inline-probe-refused: write_file.content carries an inline interpreter one-liner; write the probe to a script file and call run_script with its path
+  inline-probe-refused: write_file.content carries a bulk `text.replace(` edit; run it from a script file so quoting cannot collide with the call payload
+PROSE
+  Running the audit the quick way.
+CONTEXT frames stripped: 0
+
+=== malformed-json (kit) ===
+REFUSED
+  tool-call-malformed: the ```tool block is not valid JSON (Illegal trailing comma before end of object at 64); one object per block, no trailing commas
+    excerpt: {"tool":"write_file","args":{"path":"artifacts/cua-devkit/x.md",}}
+PROSE
+  Patching the report.
+CONTEXT frames stripped: 0
+
+=== end-to-end (kit) ===
+RUN
+  write_file({'path': 'artifacts/cua-devkit/probe.py', 'content': "from pathlib import Path\npath = Path(ROOT / 'artifacts/cua-devkit' / 'probe_out.txt') if False else None\nimport pathlib, sys\ntarget = pathlib.Path(__file__).resolve().parents[2] / 'artifacts' / 'cua-devkit' / 'probe_out.txt'\ntarget.parent.mkdir(parents=True, exist_ok=True)\ntarget.write_text('probe ran at ' + sys.argv[0].split('/')[-1] + '\\n', encoding='utf-8')\nprint('probe ok')\n"}) -> executed
+    {'path': 'F:\\Documents\\civilian-restore\\artifacts\\cua-devkit\\probe.py', 'bytes': 381}
+  run_script({'path': 'artifacts/cua-devkit/probe.py'}) -> executed
+    {'path': 'F:\\Documents\\civilian-restore\\artifacts\\cua-devkit\\probe.py', 'exit': 0, 'stdout': 'probe ok\n', 'stderr': ''}
+  read_file({'path': 'artifacts/cua-devkit/probe_out.txt'}) -> executed
+    73 byte(s)
+PROSE
+  Write the probe, run it, read it back.
+CONTEXT frames stripped: 0

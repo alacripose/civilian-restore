@@ -1,0 +1,13 @@
+{
+  "schema": "deadlock-classic.trust/1",
+  "signers": {
+    "popit-publisher": {
+      "fingerprint": "blake3:ab7be966f08071d343deb6bbcc45b403c83d156e28691ea0d4975a3cffe792b6",
+      "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAtAoeNTJFXBbc+5W8NKSa2zxYDs7JpAi5g1mxDMcERGM=\n-----END PUBLIC KEY-----\n"
+    },
+    "restore-stream": {
+      "fingerprint": "blake3:280cecda3ff103d4bac16d0720cea5273197239bb76d7c10e4eea3b4b7f1df94",
+      "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAtgBFupeHUzIEcSxg+dcpc7gkxxHwZsC7ErScnBSI6k0=\n-----END PUBLIC KEY-----\n"
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+ "digest": "blake3:2777e6d15364c7dbaba917156e14c898505c3e22db38d1fe8db2d7a998d16111",
+ "projects": 28,
+ "with_hits": 16,
+ "top": [
+  [
+   "shploingus-clean",
+   {
+    "ticket": 16,
+    "grant": 431,
+    "admission": 1048,
+    "receipt": 566,
+    "nonce": 20,
+    "attest": 29,
+    "axis": 2092
+   }
+  ],
+  [
+   "db-mc-indev",
+   {
+    "admission": 3,
+    "receipt": 1053,
+    "attest": 6,
+    "axis": 81
+   }
+  ],
+  [
+   "secure-shell",
+   {
+    "ticket": 10,
+    "grant": 45,
+    "admission": 77,
+    "receipt": 105,
+    "nonce": 9,
+    "attest": 93,
+    "axis": 603
+   }
+  ],
+  [
+   "openlock_modern",
+   {
+    "grant": 53,
+    "admission": 97,
+    "receipt": 452,
+    "attest": 40,
+    "axis": 98
+   }
+  ],
+  [
+   "deadlock-model-forge",
+   {
+    "admission": 86,
+    "receipt": 315,
+    "nonce": 1,
+    "attest": 3,
+    "axis": 228
+   }
+  ],
+  [
+   "agent_god_files",
+   {
+    "grant": 86,
+    "admission": 105,
+    "receipt": 51,
+    "attest": 3,
+    "axis": 250
+   }
+  ],
+  [
+   "ala_package_designer",
+   {
+    "grant": 164,
+    "admission": 113,
+    "receipt": 157,
+    "nonce": 8,
+    "axis": 35
+   }
+  ],
+  [
+   "ala_civ_bots_prototype",
+   {
+    "ticket": 61,
+    "grant": 6,
+    "admission": 35,
+    "receipt": 52,
+    "attest": 75,
+    "axis": 159
+   }
+  ],
+  [
+   "secure_shell_v2",
+   {
+    "ticket": 3,
+    "grant": 4,
+    "admission": 93,
+    "receipt": 156,
+    "nonce": 3,
+    "attest": 8,
+    "axis": 101
+   }
+  ],
+  [
+   "openlock",
+   {
+    "ticket": 3,
+    "grant": 11,
+    "admission": 2,
+    "receipt": 22,
+    "nonce": 31,
+    "attest": 7,
+    "axis": 94
+   }
+  ]
+ ]
+}

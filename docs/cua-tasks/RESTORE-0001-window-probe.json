@@ -1,0 +1,56 @@
+{
+  "schema": "cua.task-manifest/1",
+  "generated_by": "civilian-restore RESTORE-0001",
+  "generated_at": "2026-11-28T00:00:00Z",
+  "worker": "cua-1",
+  "owner": "civilian-restore",
+  "precondition": {
+    "surface": "https://<host>:5210/phone.html?embedded=1",
+    "state": "absent",
+    "observed": "no listener on 5207 or 5210 at the time of writing; both loopback reads returned no response",
+    "why_it_matters": "a Popit window read from bare http is refused window-not-secure, so the desk must be up on its TLS origin before this task can run"
+  },
+  "policy": {
+    "automation_policy": "human_submits",
+    "granted": ["read_public", "navigate", "draft", "upload_artifact"],
+    "refused": ["submit_form", "send_message"],
+    "hard_deny": ["create_account", "enter_credentials", "move_money", "accept_terms", "sign_contract"]
+  },
+  "tasks": [
+    {
+      "id": "restore-0001-probe-1",
+      "title": "Author the dictionary probe for one Popit surface",
+      "channel": "popit-shell",
+      "deliverable": "data/probes/2026-11-28-window-dictionary-probe.py",
+      "steps": [
+        "read https://<host>:5210/api/toast/session and record the index state",
+        "read https://<host>:5210/api/toast/apps and record each tile's verified, proof and identity fields",
+        "call window.popitProbe.home() inside the delivered frame and record the tile rows it returns",
+        "write a probe that re-reads those surfaces and reports passed, failed and blocked counts"
+      ],
+      "assertions": [
+        "the probe reads the delivered TLS origin and refuses a bare http origin by name",
+        "the probe never loads the home as a page of its own and never opens a browser",
+        "a tile is counted passed only when row.verified is true and row.launch_proof.ok is true"
+      ],
+      "stop_when": [
+        "the deliverable exists and its own run prints a passed, failed and blocked count",
+        "a login wall, CAPTCHA or payment screen appears",
+        "the same action fails twice",
+        "more than 25 minutes have elapsed"
+      ],
+      "evidence_dir": "runlogs/probes/2026-11-28",
+      "artifact_types": ["*.py", "*.md", "*.json", "*.png"]
+    }
+  ],
+  "refusals_this_task_answers": [
+    "window-not-secure",
+    "springboard-standalone-refused",
+    "test-surface-unwitnessed"
+  ],
+  "ledger": {
+    "required": true,
+    "rule": "a probe result with no ledger row did not happen",
+    "row": "code, subject, why, at, digest"
+  }
+}

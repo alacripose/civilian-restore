@@ -1,0 +1,37 @@
+== stop any half-started instance
+== launch as alacrity with its own HOME
+== windows
+29360138 | lxqt-panel | WINDOW=29360138 X=0 Y=0 WIDTH=1 HEIGHT=1 SCREEN=0 
+39845888 | Chromium clipboard | WINDOW=39845888 X=-100 Y=-100 WIDTH=10 HEIGHT=10 SCREEN=0 
+41943041 | freebuff | WINDOW=41943041 X=10 Y=10 WIDTH=10 HEIGHT=10 SCREEN=0 
+41943043 | freebuff | WINDOW=41943043 X=0 Y=0 WIDTH=200 HEIGHT=200 SCREEN=0 
+39845891 | Freebuff Desktop | WINDOW=39845891 X=0 Y=0 WIDTH=1024 HEIGHT=736 SCREEN=0 
+== electron processes
+3133639 bash -c export HOME=/home/alacrity XDG_CONFIG_HOME=/home/alacrity/.config XDG_CACHE_HOME=/home/alacrity/.cache XDG_DATA_HOME=/home/alacrity/.local/share DISPLAY=:0 XAUTHORITY=/home/alacrity/.Xauthority; cd /home/alacrity && nohup ./apps/Freebuff.AppImage --appimage-extract-and-run --no-sandbox > /home/alacrity/shots/freebuff2.log 2>&1 &
+3133678 /tmp/appimage_extracted_68fd2df549fc0b1b0790adcb7f0dc327/freebuff --no-sandbox
+3133680 /tmp/appimage_extracted_68fd2df549fc0b1b0790adcb7f0dc327/freebuff --type=zygote --no-zygote-sandbox --no-sandbox
+3133681 /tmp/appimage_extracted_68fd2df549fc0b1b0790adcb7f0dc327/freebuff --type=zygote --no-sandbox
+3133708 /tmp/appimage_extracted_68fd2df549fc0b1b0790adcb7f0dc327/freebuff --type=gpu-process --no-sandbox --enable-crash-reporter=c9201384-1a76-4fb6-93e2-2eaa74c902cb,no_channel --user-data-dir=/home/alacrity/.config/Freebuff --gpu-preferences=UAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAABAAAAAAAAAAEAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA --shared-files --field-trial-handle=3,i,12846863263806401104,10428203495099336514,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+== log
+[orchestrator] [orchestrator-phase] terminals
+[orchestrator] [orchestrator-phase] listen
+[orchestrator] [orchestrator-phase] projects_boot_start
+[orchestrator] [orchestrator-ready] {"launchId":"[redacted]","pid":3133753,"port":40959}
+[orchestrator] freebuff-desktop orchestrator listening on http://127.0.0.1:40959
+[orchestrator] [orchestrator-phase] projects_boot_end
+[3133678:1130/064247.580726:ERROR:bus.cc(407)] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3133678:1130/064247.582443:ERROR:bus.cc(407)] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[updater] Checking for update
+[3133678:1130/064247.647519:ERROR:object_proxy.cc(576)] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3133678:1130/064247.647596:ERROR:bus.cc(407)] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3133678:1130/064247.658978:ERROR:object_proxy.cc(576)] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3133678:1130/064247.659104:ERROR:bus.cc(407)] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3133678:1130/064247.659376:ERROR:object_proxy.cc(576)] Failed to call method: org.freedesktop.login1.Manager.Inhibit: object_path= /org/freedesktop/login1: org.freedesktop.DBus.Error.AccessDenied: Permission denied
+[3133678:1130/064247.662091:ERROR:object_proxy.cc(576)] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3133678:1130/064247.662194:ERROR:bus.cc(407)] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3133678:1130/064247.665007:ERROR:object_proxy.cc(576)] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3133678:1130/064247.665141:ERROR:bus.cc(407)] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3133678:1130/064247.672058:ERROR:object_proxy.cc(576)] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[updater] Update for version 0.0.206 is not available (latest version: 0.0.206, downgrade is disallowed).
+== capture
+-rw-r--r-- 1 alacrity alacrity 26565 Nov 30 06:43 /home/alacrity/shots/physical-root2.png

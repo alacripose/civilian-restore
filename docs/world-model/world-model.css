@@ -1,0 +1,41 @@
+/* The world-model page: tables of the sweep's own totals. The contour and controls come from the family
+   control sheet; this file only gives a table a readable shape. */
+main.steps {
+  max-width: 1180px;
+}
+
+.scroll {
+  overflow-x: auto;
+  margin: 0 0 18px;
+  padding: 2px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+thead th {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+tbody td {
+  padding: 7px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  vertical-align: top;
+  word-break: break-word;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+tbody td:first-child {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+}

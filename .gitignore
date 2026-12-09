@@ -1,0 +1,5 @@
+.civilian-check.json
+.freebuff/
+.cloud-attachments/
+__pycache__/
+*.pyc

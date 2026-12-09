@@ -1,0 +1,35 @@
+[
+  {
+    "call_id": "desk-status-0003",
+    "tool": "service.status",
+    "task": {"name": "popit-desk"},
+    "why": "the desk is a service on the host; its state comes from the host's own driver"
+  },
+  {
+    "call_id": "desk-http-0001",
+    "tool": "shell.exec",
+    "task": {
+      "command": "curl -sS -m 8 -o /dev/null -w '%{http_code}' http://127.0.0.1:5207/api/toast",
+      "timeout_ms": 20000
+    },
+    "why": "the desk's loopback API answers on the host"
+  },
+  {
+    "call_id": "desk-apps-0001",
+    "tool": "shell.exec",
+    "task": {
+      "command": "curl -sS -m 8 http://127.0.0.1:5207/api/toast/apps",
+      "timeout_ms": 20000
+    },
+    "why": "the desk's app table carries dialin"
+  },
+  {
+    "call_id": "desk-tree-0001",
+    "tool": "shell.exec",
+    "task": {
+      "command": "ls -d /srv/popit-shell/.venv/bin/python /srv/popit-shell/toast.py /etc/systemd/system/popit-desk.service",
+      "timeout_ms": 20000
+    },
+    "why": "the installed tree and unit the desk runs from"
+  }
+]
