@@ -1,0 +1,487 @@
+{
+  "schema": "civilian-restore.fixture-check/1",
+  "at": "2026-12-11T12:48:33+00:00",
+  "header_digest": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+  "registered_block_bytes": 15817,
+  "registered_block_digest": "blake3:363f7a4ee409d1b8a704c429a5b3a0b09a3ec8b454d5b729ca6cc2b0dadf0ac5",
+  "rows": 59,
+  "counts": {
+    "current": 59
+  },
+  "stale": [],
+  "missing": [],
+  "refused": [],
+  "desktop": [
+    {
+      "project": "agent_god_build",
+      "root": "<drive-F>/agent_god_build",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:f61f1c47f71af7445715680ba60b54b53ad944e6f89183e39ee2974cf9630756",
+      "path": "F:/agent_god_build/AGENTS.md"
+    },
+    {
+      "project": "civ_target",
+      "root": "<drive-F>/civ_target",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:f36f09baf559ec310f032e57ee845712afb87778ab49ba5eebf4b04e48ce8f38",
+      "path": "F:/civ_target/AGENTS.md"
+    },
+    {
+      "project": "ala-system",
+      "root": "<drive-F>/Documents/ala-system",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:4a00ce995a46c913addd95a5344a1e812cee132e58568f50f1411255868a6795",
+      "path": "F:/Documents/ala-system/AGENTS.md"
+    },
+    {
+      "project": "alacripose-landing",
+      "root": "<drive-F>/Documents/alacripose-landing",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:a63bb10b1ffce99de82fcb4bfafeba97b162ca2b0e0403133ca16c283cc4d59c",
+      "path": "F:/Documents/alacripose-landing/AGENTS.md"
+    },
+    {
+      "project": "AWA3D",
+      "root": "<drive-F>/Documents/AWA3D",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:01266070d1212de1f8a0be6a93c653aeb8aa6b9608e28f9f52a1416de4d4be2d",
+      "path": "F:/Documents/AWA3D/AGENTS.md"
+    },
+    {
+      "project": "brass-meridian",
+      "root": "<drive-F>/Documents/brass-meridian",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:00900e00c6adadc742790143af7d9befc07e8d454191bd28dfb6be65ec518596",
+      "path": "F:/Documents/brass-meridian/AGENTS.md"
+    },
+    {
+      "project": "bspt",
+      "root": "<drive-F>/Documents/bspt",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:3e25ff4be1de1766526e5d14a273b9db8f55e9aff50b3c2d502591eeac1da0f7",
+      "path": "F:/Documents/bspt/AGENTS.md"
+    },
+    {
+      "project": "civilian-restore",
+      "root": "<drive-F>/Documents/civilian-restore",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:4372804728f6caabd649787c11a10a4a310ef99b2f511a5f04f3129c0b21b739",
+      "path": "F:/Documents/civilian-restore/AGENTS.md"
+    },
+    {
+      "project": "deadlock-classic",
+      "root": "<drive-F>/Documents/deadlock-classic",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:3c5047978b7cae2af92b7d1cc47af79ee40a628979fa5e34296d386400f1ad3d",
+      "path": "F:/Documents/deadlock-classic/AGENTS.md"
+    },
+    {
+      "project": "deadlock-model-forge-bridge",
+      "root": "<drive-F>/Documents/deadlock-model-forge-bridge",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:476957aa0c08ca785b863ab2e41d56de336305e040f090f9d71249e4ec464e1b",
+      "path": "F:/Documents/deadlock-model-forge-bridge/AGENTS.md"
+    },
+    {
+      "project": "income-engine",
+      "root": "<drive-F>/Documents/income-engine",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:e3c44e846a1a450e3f08f5b5f5f1dbcd0e8e7d8e77ed4780b34dc74cf815c7ab",
+      "path": "F:/Documents/income-engine/AGENTS.md"
+    },
+    {
+      "project": "laya-cua-agent",
+      "root": "<drive-F>/Documents/laya-cua-agent",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:e9d594ee36b2062b80395603736c7e572ae7365ef4fe09ab69f81cf63fc4e844",
+      "path": "F:/Documents/laya-cua-agent/AGENTS.md"
+    },
+    {
+      "project": "mako-ios6",
+      "root": "<drive-F>/Documents/mako-ios6",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:2ca9a3557df30f1f1d51ac2ae9390ad450d55cea82749f73b33322a5c94b62da",
+      "path": "F:/Documents/mako-ios6/AGENTS.md"
+    },
+    {
+      "project": "mc3-client13",
+      "root": "<drive-F>/Documents/mc3-client13",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:6c2fa15ff5d5ced614ef3642d03a33e9f93f7ef310fb7eea2775b3fd1c8ace32",
+      "path": "F:/Documents/mc3-client13/AGENTS.md"
+    },
+    {
+      "project": "minidoc",
+      "root": "<drive-F>/Documents/minidoc",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:f5de9c4ec998475c82d1d02f09e72a5bd0af842c3a8460c794caf5b04bf0b1b3",
+      "path": "F:/Documents/minidoc/AGENTS.md"
+    },
+    {
+      "project": "popit-blender",
+      "root": "<drive-F>/Documents/popit-blender",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:6b87ddf9235b2ecac08db7073e43a018a6d590253e7f17844f65f0989e86561f",
+      "path": "F:/Documents/popit-blender/AGENTS.md"
+    },
+    {
+      "project": "popit-shell",
+      "root": "<drive-F>/Documents/popit-shell",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:b041535a88b719037574ab8424f8f34481256121ed48aec3d52fc8ebfd851ec2",
+      "path": "F:/Documents/popit-shell/AGENTS.md"
+    },
+    {
+      "project": "portal-shell",
+      "root": "<drive-F>/Documents/portal-shell",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:84d32ad3d18d0a3877ef439bf5f60e7aa5d8d3a83eb0c27c1fb399b65e6d74b1",
+      "path": "F:/Documents/portal-shell/AGENTS.md"
+    },
+    {
+      "project": "stripe",
+      "root": "<drive-F>/Documents/stripe",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:405d4f5c8d172a7e1acb553f57ce2471e1bf17e2e85d578571e139982b5192d0",
+      "path": "F:/Documents/stripe/AGENTS.md"
+    },
+    {
+      "project": "wayfinder-hand",
+      "root": "<drive-F>/Documents/wayfinder-hand",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:e2322ba6908512af478e9cf234b64962f53cf646028e24bbd92637784d682603",
+      "path": "F:/Documents/wayfinder-hand/AGENTS.md"
+    },
+    {
+      "project": "Reduced_CSDK_10_F",
+      "root": "<drive-F>/Downloaded Files/Reduced CSDK 10",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:e991237d91b8a24be48cdcee25cf1b2755c63a83c044fa8f4b757210d99ce416",
+      "path": "F:/Downloaded Files/Reduced CSDK 10/AGENTS.md"
+    },
+    {
+      "project": "goose-work",
+      "root": "<drive-F>/goose-work",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:80dbbae7258f1e0e68077c1ecb82729e42547f6c0d4fffbd17f737c5ac1859f3",
+      "path": "F:/goose-work/AGENTS.md"
+    },
+    {
+      "project": "gpui-probe",
+      "root": "<drive-F>/gpui-probe",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:9f81aadd2dfd5d955c57069b328aa02a137e11e6029ab7f60ad386062ff90e19",
+      "path": "F:/gpui-probe/AGENTS.md"
+    },
+    {
+      "project": "mods",
+      "root": "<drive-F>/mods",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:07f507d81e5e746de866cc03177a607358df70760a9752c5825a0662e781a225",
+      "path": "F:/mods/AGENTS.md"
+    },
+    {
+      "project": "planet-shploingus",
+      "root": "<drive-F>/planet-shploingus",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:d7e34443ec9abce5bd3110b517db0960007f1bad4f83d7b7bd386e579e3ecc85",
+      "path": "F:/planet-shploingus/AGENTS.md"
+    },
+    {
+      "project": "shploingus",
+      "root": "<drive-F>/shploingus",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:c9156ce0c81b56c7bccd5bc583014c1048362dc68b62ebceb2c2389e2b0ea09f",
+      "path": "F:/shploingus/AGENTS.md"
+    },
+    {
+      "project": "shploingus-game",
+      "root": "<drive-F>/shploingus-game",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:a02636cb84af9aa4c3d77549c042dacf8da4a4760a319c70ce22bc21abd13626",
+      "path": "F:/shploingus-game/AGENTS.md"
+    },
+    {
+      "project": "shploingus-mod-sources",
+      "root": "<drive-F>/shploingus-mod-sources",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:33c4c3aeea64a8493bcb3b1c95e4f93d1f083ab083f1539e85b8ceb2760aeb94",
+      "path": "F:/shploingus-mod-sources/AGENTS.md"
+    },
+    {
+      "project": "agent_god_files",
+      "root": "<home>/Documents/agent_god_files",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:9f18cb33fc6625b25caddcd7182bcc4a3b0dd00eb49b699f0f21a6e9ec92e358",
+      "path": "C:/Users/ala/Documents/agent_god_files/AGENTS.md"
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "root": "<home>/Documents/ala_civ_bots_prototype",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:15f6c785830feb7bbe6fa887fe6fd8cd57b28a2cd7d2417c5dbccc4a15b1b942",
+      "path": "C:/Users/ala/Documents/ala_civ_bots_prototype/AGENTS.md"
+    },
+    {
+      "project": "ala_package_designer",
+      "root": "<home>/Documents/ala_package_designer",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:8052fd6123934c4cb0ce1b6104b5a3360883f17722de16319f5eb7c40fb57cd5",
+      "path": "C:/Users/ala/Documents/ala_package_designer/AGENTS.md"
+    },
+    {
+      "project": "db-mc-indev",
+      "root": "<home>/Documents/db-mc-indev",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:799f1eabe5e2b4a5386fa372e6bf213c9599b58bc3705d261aa872c557f6b3fe",
+      "path": "C:/Users/ala/Documents/db-mc-indev/AGENTS.md"
+    },
+    {
+      "project": "deadlock-model-forge",
+      "root": "<home>/Documents/deadlock-model-forge",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:f88a800b3abb429956fff3b2491bf60f3da3bd7d7bb6f5ba264a75bed5c5d171",
+      "path": "C:/Users/ala/Documents/deadlock-model-forge/AGENTS.md"
+    },
+    {
+      "project": "dl-enclave",
+      "root": "<home>/Documents/dl-enclave",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:6c3c2f1a3c6883f8408c566963addd8c7b1e95ca12bfb9bc3a81d90c1e117022",
+      "path": "C:/Users/ala/Documents/dl-enclave/AGENTS.md"
+    },
+    {
+      "project": "one-lane",
+      "root": "<home>/Documents/one-lane",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:5fbac7f1c39491feba27855416b1a16d559e8043304bc9d0e8e1f8561a313881",
+      "path": "C:/Users/ala/Documents/one-lane/AGENTS.md"
+    },
+    {
+      "project": "openlock",
+      "root": "<home>/Documents/openlock",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:c750f88552edf000c9b36633b2f7cf636b1937c7b3e0defde1a4b7284cd0d680",
+      "path": "C:/Users/ala/Documents/openlock/AGENTS.md"
+    },
+    {
+      "project": "openlock_modern",
+      "root": "<home>/Documents/openlock_modern",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:16007b7f736c8d1ad8b00eeaf0676f144e5efbbc7f9570d8bf9e0905b02add3b",
+      "path": "C:/Users/ala/Documents/openlock_modern/AGENTS.md"
+    },
+    {
+      "project": "portal_shell",
+      "root": "<home>/Documents/portal_shell",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:5a17dd4267f5ec1f0b42e1f8945248f88dcec3f936bd2d57602d6f3b0954275f",
+      "path": "C:/Users/ala/Documents/portal_shell/AGENTS.md"
+    },
+    {
+      "project": "secure-shell",
+      "root": "<home>/Documents/secure-shell",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:7985e50f9c35b5eda64d6e4c2dbd4c87f58ea8f0e51b92cddbb172c4e73a6e02",
+      "path": "C:/Users/ala/Documents/secure-shell/AGENTS.md"
+    },
+    {
+      "project": "secure_shell_v2",
+      "root": "<home>/Documents/secure_shell_v2",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:d112c32ca655a2480a85d93308fca11a75bf0ebb31f04de18fe1bc04bea852d2",
+      "path": "C:/Users/ala/Documents/secure_shell_v2/AGENTS.md"
+    },
+    {
+      "project": "shploingus-clean",
+      "root": "<home>/Documents/shploingus-clean",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:24675907fc7a1c20d6576d635e86d006e37fc4a0c98cb46552490f52d947a54c",
+      "path": "C:/Users/ala/Documents/shploingus-clean/AGENTS.md"
+    },
+    {
+      "project": "soul-lens",
+      "root": "<home>/Documents/soul-lens",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:c561881e4f28708143b62465e5ddbf1f7c6c76c01b816400537a9b1b3539e8bd",
+      "path": "C:/Users/ala/Documents/soul-lens/AGENTS.md"
+    },
+    {
+      "project": "testport1",
+      "root": "<home>/Documents/testport1",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:5e0435679090038fdaf07981814753267b59ab8f27e43862e1a5b39a77d36f3d",
+      "path": "C:/Users/ala/Documents/testport1/AGENTS.md"
+    },
+    {
+      "project": "AWSO_BSPT-main",
+      "root": "<home>/Downloads/AWSO_BSPT-main",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:a9a5f5177e475d24c87b641e1d2f94244aa25b5b055cea7d6e27a48bd36aea3a",
+      "path": "C:/Users/ala/Downloads/AWSO_BSPT-main/AGENTS.md"
+    },
+    {
+      "project": "Reduced_CSDK_13",
+      "root": "<home>/Downloads/Reduced_CSDK_13",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:e5f32f3b9c8cc490cd5c23b3b843c2260ee519a03c6320342a339ce40bcc4c5e",
+      "path": "C:/Users/ala/Downloads/Reduced_CSDK_13/AGENTS.md"
+    },
+    {
+      "project": "citadel_compiler",
+      "root": "<legacy-home>/Documents/citadel_compiler",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:3196b0a8a21cb2accf88cac69196ead6ce9a69852acd13e9528e39268560895b",
+      "path": "D:/Users/alacrity/Documents/citadel_compiler/AGENTS.md"
+    },
+    {
+      "project": "Project8_Staging",
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:3eee70cf618aa704dc3d7a92de423b5275bea314fa2f6aef8971dd7d550c5c5c",
+      "path": "D:/Users/alacrity/Documents/Documents/deadlockpreview/Project8Staging/AGENTS.md"
+    },
+    {
+      "project": "Reduced_CSDK_10_Staging",
+      "root": "<legacy-home>/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:bcce05e6ee4d21774ac374aae96d2668cca6006bffb03eba13354c29458e3232",
+      "path": "D:/Users/alacrity/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10/AGENTS.md"
+    },
+    {
+      "project": "open_deadlock_core_10_D",
+      "root": "<legacy-home>/Documents/open_deadlock_core",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:17fe07059548893f3d81b570b47a033ac92d87449839497788475949275acc5e",
+      "path": "D:/Users/alacrity/Documents/open_deadlock_core/AGENTS.md"
+    },
+    {
+      "project": "open_deadlock_core_11_D",
+      "root": "<legacy-home>/Documents/open_deadlock_core11",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:2eed3752d662715786990096e59b5748bdaef79ec57f1a4f3848cbfb12c0671c",
+      "path": "D:/Users/alacrity/Documents/open_deadlock_core11/AGENTS.md"
+    },
+    {
+      "project": "Reduced_CSDK_10_D",
+      "root": "<legacy-home>/Documents/Reduced CSDK 10",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:a4416e0cbfc71db2005e438cf616f394f223ee44e0871690a5c7e3749e72c0d3",
+      "path": "D:/Users/alacrity/Documents/Reduced CSDK 10/AGENTS.md"
+    },
+    {
+      "project": "Reduced_CSDK_12_D",
+      "root": "<legacy-home>/Documents/Reduced_CSDK_12",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:5d4643804947e719f19d5830775edb54cd8ee7f9a78cf2fb4ccdbe16527b2a70",
+      "path": "D:/Users/alacrity/Documents/Reduced_CSDK_12/AGENTS.md"
+    },
+    {
+      "project": "citadel_lua",
+      "root": "<legacy-home>/Downloads/citadel_lua",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:4eb432f32c30316a29a633ae616ef626e851ac35851203ada17f9e809ec1bbb0",
+      "path": "D:/Users/alacrity/Downloads/citadel_lua/AGENTS.md"
+    },
+    {
+      "project": "Community_SDK_11",
+      "root": "<legacy-home>/Downloads/Community SDK 11",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:be36ed3d074ab7203e238b962b3247f001d5e765e1f19d4eb072b98cb1db803c",
+      "path": "D:/Users/alacrity/Downloads/Community SDK 11/AGENTS.md"
+    },
+    {
+      "project": "Deadlock_Compiler_Assistant",
+      "root": "<legacy-home>/Downloads/Deadlock Compiler Assistant Tool",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:da83563b7df20d4a33ef78728982bc45fbda020296058459a9508a22e9a2682a",
+      "path": "D:/Users/alacrity/Downloads/Deadlock Compiler Assistant Tool/AGENTS.md"
+    },
+    {
+      "project": "Reduced_CSDK_12_Downloads",
+      "root": "<legacy-home>/Downloads/Reduced_CSDK_12",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "digest": "blake3:c3b41a81ddf73f8b8595d62309daf10ffcf5e8807b4009244795f7e420a1196a",
+      "path": "D:/Users/alacrity/Downloads/Reduced_CSDK_12/AGENTS.md"
+    }
+  ],
+  "debian": [
+    {
+      "project": "debian-popit-shell",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "route": "family-carrier",
+      "path": "/home/alacrity/civilian-restore/AGENTS.md"
+    },
+    {
+      "project": "debian-cua-devkit",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "route": "family-carrier",
+      "path": "/home/alacrity/cua-devkit/AGENTS.md"
+    },
+    {
+      "project": "debian-popit-driver",
+      "state": "current",
+      "stated": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+      "route": "family-carrier",
+      "path": "/home/alacrity/popit-driver/AGENTS.md"
+    }
+  ]
+}

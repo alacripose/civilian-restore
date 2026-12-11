@@ -1,0 +1,66 @@
+{
+  "schema": "civilian-restore.voice-receipt-signing/1",
+  "at": "2026-12-11T12:58:52+00:00",
+  "receipts_before": 1798,
+  "receipts_after": 1799,
+  "new_rows": 1,
+  "row": {
+    "schema": "popit.voice/1",
+    "row": "voice-signing-probe",
+    "id": "signing-probe",
+    "profile": "civilian",
+    "label": "signing probe",
+    "engine": "spectrogram",
+    "channel": "probe",
+    "chars": 0,
+    "text": "",
+    "at": "2026-12-11T12:58:51+00:00",
+    "state": "refused",
+    "refusal": "probe-no-audio",
+    "produced": false,
+    "reason": "the probe measures the receipt writer, not the voice",
+    "content_identity": "blake3:ef7a74522c69881fd4180bd94c3f729925e544333d16989ea687ccb5032c71cb",
+    "dual_signatures": [
+      {
+        "signer": "popit-publisher",
+        "algorithm": "ed25519",
+        "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA8obcut3oMZaJ7iU+zKQBtYrNhnaaCsoLwPhQDGEInbw=\n-----END PUBLIC KEY-----\n",
+        "signature": "rr6UB9pK2vhYkaY6FZNYf0Fo42RZcme10WEX/r1HlVKnROjiDgwUlBQWh+NjqAUKG/v9HM5JsZ2L0zU0BOEMCA==",
+        "content_identity": "blake3:ef7a74522c69881fd4180bd94c3f729925e544333d16989ea687ccb5032c71cb",
+        "verified": true
+      },
+      {
+        "signer": "popit-desk",
+        "algorithm": "ed25519",
+        "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAMHzKUh6bk8w6ruofsYd0M7CI5oR1C43cmU4Lqn6cJRg=\n-----END PUBLIC KEY-----\n",
+        "signature": "Z7/HeGnnBm6C1R2v3kI+jNbsSUnuOz7MSo1OEUYjJN5jBTMOodlZ3Xrs9QIczCs3fMC/pfOoCJ9rTF6z74bPBg==",
+        "content_identity": "blake3:ef7a74522c69881fd4180bd94c3f729925e544333d16989ea687ccb5032c71cb",
+        "verified": true
+      }
+    ]
+  },
+  "content_identity_recomputes": true,
+  "signatures": [
+    {
+      "signer": "popit-publisher",
+      "algorithm": "ed25519",
+      "verified_now": true,
+      "declared_verified": true,
+      "signature_bytes": 88,
+      "public_key_head": [
+        "-----BEGIN PUBLIC KEY-----"
+      ]
+    },
+    {
+      "signer": "popit-desk",
+      "algorithm": "ed25519",
+      "verified_now": true,
+      "declared_verified": true,
+      "signature_bytes": 88,
+      "public_key_head": [
+        "-----BEGIN PUBLIC KEY-----"
+      ]
+    }
+  ],
+  "dual": true
+}

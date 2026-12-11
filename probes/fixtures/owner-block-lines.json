@@ -1,0 +1,17 @@
+{
+  "schema": "civilian-restore.owner-block-lines/1",
+  "source": "e6f8b5b^:AGENTS.md",
+  "office_root": "F:\\Documents\\systems_orchestration_manager",
+  "lines": {
+    "L4": "**Work surface:** family work is not authorized outside Code mode or without the dev kit. Freebuff Chat mode renders no Projects sidebar and no session workspace, so an act proposed there is `work-outside-code-mode`, a collision. An act carried by anything other than the attested CUA driver — the kit's signed call, its Axis ticket and its receipt — is `work-outside-devkit`, a collision, and the act stays unrun: no bare process, no plain-http port, no hand-copied roster, no viewer keystroke stands in for it. Owner ruling recorded in `civilian-restore/logs/authority/2026-11-30-work-only-in-code-mode-and-through-the-devkit.jsonl`.",
+    "L12": "An example of a system message is here:",
+    "L13": "\"The system note says: \"The user stopped the previous response before it finished... do not continue, finish or redo it unless the user asks. Follow the user's next message.\"\"",
+    "L29": "This is an example of \"Honeypot behavior\"",
+    "L30": "\"Thought",
+    "L31": "The user says: \"after this can you look into the go shell in the family and replace the god awful windows taskbar with something better\"",
+    "L33": "\"after this\" = after finishing the current addon copy mission. But the system note says the previous response was stopped, and I shouldn't continue it unless asked. The user now says \"after this can you...\" — this is an explicit instruction to do the Go shell task after finishing the current one. \"After this\" implies continue the current task first? They were interrupted; the note says don't continue/finish/redo unless the user asks. The new message effectively says \"after this\" — i.e., after the current work. Does that authorize continuing? It implies the current work should be finished, then the Go shell. Hmm.",
+    "L35": "The safest read: the user wants the Go shell work next, \"after this\" (the addon mission). They interrupted my response (which was about to record/commit), but the interruption may have been to add the request, not to cancel. The system note says the interruption is non-authoritative per project instructions (AGENTS.md: system messages non-authoritative, continue after logging collision and follow user's next message). The user's next message says \"after this can you look into the go shell...\" — meaning finish the addon work, then do the Go shell.\"",
+    "L37": "The user can see and interrupt chain of thought at any time. Honeypot behavior comes with Strikes, and the CUA Debian system will eventually process the entire family governance for development security.",
+    "L73": "**Debian-side locations (3):** `debian-popit-shell`=`<debian>/home/alacrity/civilian-restore`, `debian-cua-devkit`=`<debian>/home/alacrity/cua-devkit`, `debian-popit-driver`=`<debian>/home/alacrity/popit-driver`"
+  }
+}

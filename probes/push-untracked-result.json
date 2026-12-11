@@ -1,0 +1,128 @@
+{
+  "at": "2026-12-11T12:31:56+00:00",
+  "counts": {
+    "no-remote": 13,
+    "pushed": 4
+  },
+  "rows": [
+    {
+      "project": "AWA3D",
+      "state": "no-remote",
+      "root": "F:\\Documents\\AWA3D"
+    },
+    {
+      "project": "ala-system",
+      "state": "no-remote",
+      "root": "F:\\Documents\\ala-system"
+    },
+    {
+      "project": "ala_package_designer",
+      "state": "no-remote",
+      "root": "C:\\Users\\ala\\Documents\\ala_package_designer"
+    },
+    {
+      "project": "db-mc-indev",
+      "state": "no-remote",
+      "root": "C:\\Users\\ala\\Documents\\db-mc-indev"
+    },
+    {
+      "project": "deadlock-model-forge",
+      "state": "pushed",
+      "root": "C:\\Users\\ala\\Documents\\deadlock-model-forge",
+      "branch": "main",
+      "target": "main",
+      "remote_heads": [
+        "main"
+      ],
+      "output": "To https://github.com/alacripose/hero-retarget-workbench.git\n   69d70af..e9abf89  HEAD -> main"
+    },
+    {
+      "project": "dl-enclave",
+      "state": "no-remote",
+      "root": "C:\\Users\\ala\\Documents\\dl-enclave"
+    },
+    {
+      "project": "mako-ios6",
+      "state": "no-remote",
+      "root": "F:\\Documents\\mako-ios6"
+    },
+    {
+      "project": "mc3-client13",
+      "state": "no-remote",
+      "root": "F:\\Documents\\mc3-client13"
+    },
+    {
+      "project": "one-lane",
+      "state": "no-remote",
+      "root": "C:\\Users\\ala\\Documents\\one-lane"
+    },
+    {
+      "project": "openlock",
+      "state": "pushed",
+      "root": "C:\\Users\\ala\\Documents\\openlock",
+      "branch": "main",
+      "target": "main",
+      "remote_heads": [
+        "main"
+      ],
+      "output": "To https://github.com/alacripose/dl-openshell.git\n   914a11e..7356c7e  HEAD -> main"
+    },
+    {
+      "project": "planet-shploingus",
+      "state": "no-remote",
+      "root": "F:\\planet-shploingus"
+    },
+    {
+      "project": "popit-blender",
+      "state": "no-remote",
+      "root": "F:\\Documents\\popit-blender"
+    },
+    {
+      "project": "portal-shell",
+      "state": "no-remote",
+      "root": "F:\\Documents\\portal-shell"
+    },
+    {
+      "project": "secure-shell",
+      "state": "pushed",
+      "root": "C:\\Users\\ala\\Documents\\secure-shell",
+      "branch": "main",
+      "target": "main",
+      "remote_heads": [
+        "main"
+      ],
+      "output": "To https://github.com/alacripose/secure-shell.git\n   56a1aef..f28cc7f  HEAD -> main"
+    },
+    {
+      "project": "secure_shell_v2",
+      "state": "pushed",
+      "root": "C:\\Users\\ala\\Documents\\secure_shell_v2",
+      "branch": "main",
+      "target": "main",
+      "remote_heads": [
+        "main",
+        "ticket/AF-26-driven-walk",
+        "ticket/TICKET-0002-handoff-ratchet",
+        "ticket/TICKET-0003-digest-baseline",
+        "ticket/TICKET-0004-ledger-af18",
+        "ticket/TICKET-0005-enumerated-handoff-gate",
+        "ticket/TICKET-0006-owner-quote",
+        "ticket/TICKET-0007-package-identity",
+        "ticket/TICKET-0008-canonical-manifest",
+        "ticket/TICKET-0009-stream-and-real-sources",
+        "ticket/TICKET-0010-r2-generation"
+      ],
+      "output": "To https://github.com/alacripose/secure-shell-restore.git\n   4d35697..72a4a0a  HEAD -> main"
+    },
+    {
+      "project": "shploingus",
+      "state": "no-remote",
+      "root": "F:\\shploingus"
+    },
+    {
+      "project": "shploingus-game",
+      "state": "no-remote",
+      "root": "F:\\shploingus-game"
+    }
+  ]
+}

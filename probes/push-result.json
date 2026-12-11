@@ -1,0 +1,345 @@
+{
+  "at": "2026-12-11T12:31:46+00:00",
+  "counts": {
+    "no-upstream": 17,
+    "not-a-repo": 29,
+    "current": 4,
+    "pushed": 8
+  },
+  "rows": [
+    {
+      "project": "AWA3D",
+      "state": "no-upstream",
+      "root": "F:\\Documents\\AWA3D"
+    },
+    {
+      "project": "AWSO_BSPT-main",
+      "state": "not-a-repo",
+      "root": "C:\\Users\\ala\\Downloads\\AWSO_BSPT-main"
+    },
+    {
+      "project": "Community_SDK_11",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Downloads\\Community SDK 11"
+    },
+    {
+      "project": "Deadlock_Compiler_Assistant",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Downloads\\Deadlock Compiler Assistant Tool"
+    },
+    {
+      "project": "Project8_Staging",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging"
+    },
+    {
+      "project": "Reduced_CSDK_10_D",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Documents\\Reduced CSDK 10"
+    },
+    {
+      "project": "Reduced_CSDK_10_F",
+      "state": "not-a-repo",
+      "root": "F:\\Downloaded Files\\Reduced CSDK 10"
+    },
+    {
+      "project": "Reduced_CSDK_10_Staging",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Documents\\Documents\\deadlockpreview\\Project8Staging\\Reduced_CSDK_10"
+    },
+    {
+      "project": "Reduced_CSDK_12_D",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Documents\\Reduced_CSDK_12"
+    },
+    {
+      "project": "Reduced_CSDK_12_Downloads",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Downloads\\Reduced_CSDK_12"
+    },
+    {
+      "project": "Reduced_CSDK_13",
+      "state": "not-a-repo",
+      "root": "C:\\Users\\ala\\Downloads\\Reduced_CSDK_13"
+    },
+    {
+      "project": "agent_god_build",
+      "state": "not-a-repo",
+      "root": "F:\\agent_god_build"
+    },
+    {
+      "project": "agent_god_files",
+      "state": "not-a-repo",
+      "root": "C:\\Users\\ala\\Documents\\agent_god_files"
+    },
+    {
+      "project": "ala-system",
+      "state": "no-upstream",
+      "root": "F:\\Documents\\ala-system"
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "state": "current",
+      "root": "C:\\Users\\ala\\Documents\\ala_civ_bots_prototype",
+      "upstream": "origin/main"
+    },
+    {
+      "project": "ala_package_designer",
+      "state": "no-upstream",
+      "root": "C:\\Users\\ala\\Documents\\ala_package_designer"
+    },
+    {
+      "project": "alacripose-landing",
+      "state": "pushed",
+      "root": "F:\\Documents\\alacripose-landing",
+      "upstream": "origin/main",
+      "commits": 1,
+      "head": "21e94fc",
+      "remote": "https://github.com/alacripose/alacripose-landing.git",
+      "output": "To https://github.com/alacripose/alacripose-landing.git\n   7e905a5..21e94fc  main -> main"
+    },
+    {
+      "project": "brass-meridian",
+      "state": "pushed",
+      "root": "F:\\Documents\\brass-meridian",
+      "upstream": "origin/main",
+      "commits": 1,
+      "head": "ba49632",
+      "remote": "https://github.com/alacripose/brass-meridian.git",
+      "output": "To https://github.com/alacripose/brass-meridian.git\n   8387371..ba49632  main -> main"
+    },
+    {
+      "project": "bspt",
+      "state": "not-a-repo",
+      "root": "F:\\Documents\\bspt"
+    },
+    {
+      "project": "citadel_compiler",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Documents\\citadel_compiler"
+    },
+    {
+      "project": "citadel_lua",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Downloads\\citadel_lua"
+    },
+    {
+      "project": "civ_target",
+      "state": "not-a-repo",
+      "root": "F:\\civ_target"
+    },
+    {
+      "project": "civilian-restore",
+      "state": "current",
+      "root": "F:\\Documents\\civilian-restore",
+      "upstream": "origin/master"
+    },
+    {
+      "project": "civilians",
+      "state": "current",
+      "root": "F:\\Documents\\civilians",
+      "upstream": "origin/main"
+    },
+    {
+      "project": "db-mc-indev",
+      "state": "no-upstream",
+      "root": "C:\\Users\\ala\\Documents\\db-mc-indev"
+    },
+    {
+      "project": "deadlock-classic",
+      "state": "pushed",
+      "root": "F:\\Documents\\deadlock-classic",
+      "upstream": "origin/main",
+      "commits": 1,
+      "head": "a0c5d28",
+      "remote": "https://github.com/alacripose/deadlock-classic.git",
+      "output": "To https://github.com/alacripose/deadlock-classic.git\n   74dc149..a0c5d28  main -> main"
+    },
+    {
+      "project": "deadlock-model-forge",
+      "state": "no-upstream",
+      "root": "C:\\Users\\ala\\Documents\\deadlock-model-forge"
+    },
+    {
+      "project": "deadlock-model-forge-bridge",
+      "state": "pushed",
+      "root": "F:\\Documents\\deadlock-model-forge-bridge",
+      "upstream": "origin/main",
+      "commits": 1,
+      "head": "0d182c1",
+      "remote": "https://github.com/alacripose/deadlock-model-forge-bridge.git",
+      "output": "To https://github.com/alacripose/deadlock-model-forge-bridge.git\n   3e4f7b5..0d182c1  main -> main"
+    },
+    {
+      "project": "dl-enclave",
+      "state": "no-upstream",
+      "root": "C:\\Users\\ala\\Documents\\dl-enclave"
+    },
+    {
+      "project": "goose-work",
+      "state": "not-a-repo",
+      "root": "F:\\goose-work"
+    },
+    {
+      "project": "gpui-probe",
+      "state": "not-a-repo",
+      "root": "F:\\gpui-probe"
+    },
+    {
+      "project": "income-engine",
+      "state": "not-a-repo",
+      "root": "F:\\Documents\\income-engine"
+    },
+    {
+      "project": "laya-cua-agent",
+      "state": "not-a-repo",
+      "root": "F:\\Documents\\laya-cua-agent"
+    },
+    {
+      "project": "mako-ios6",
+      "state": "no-upstream",
+      "root": "F:\\Documents\\mako-ios6"
+    },
+    {
+      "project": "mc3-client13",
+      "state": "no-upstream",
+      "root": "F:\\Documents\\mc3-client13"
+    },
+    {
+      "project": "minidoc",
+      "state": "not-a-repo",
+      "root": "F:\\Documents\\minidoc"
+    },
+    {
+      "project": "mods",
+      "state": "not-a-repo",
+      "root": "F:\\mods"
+    },
+    {
+      "project": "one-lane",
+      "state": "no-upstream",
+      "root": "C:\\Users\\ala\\Documents\\one-lane"
+    },
+    {
+      "project": "open_deadlock_core_10_D",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Documents\\open_deadlock_core"
+    },
+    {
+      "project": "open_deadlock_core_11_D",
+      "state": "not-a-repo",
+      "root": "D:\\Users\\alacrity\\Documents\\open_deadlock_core11"
+    },
+    {
+      "project": "openlock",
+      "state": "no-upstream",
+      "root": "C:\\Users\\ala\\Documents\\openlock"
+    },
+    {
+      "project": "openlock_modern",
+      "state": "not-a-repo",
+      "root": "C:\\Users\\ala\\Documents\\openlock_modern"
+    },
+    {
+      "project": "planet-shploingus",
+      "state": "no-upstream",
+      "root": "F:\\planet-shploingus"
+    },
+    {
+      "project": "popit-blender",
+      "state": "no-upstream",
+      "root": "F:\\Documents\\popit-blender"
+    },
+    {
+      "project": "popit-shell",
+      "state": "pushed",
+      "root": "F:\\Documents\\popit-shell",
+      "upstream": "origin/family/controls-baseline",
+      "commits": 1,
+      "head": "155e882",
+      "remote": "https://github.com/alacripose/popit-shell.git",
+      "output": "To https://github.com/alacripose/popit-shell.git\n   51c9168..155e882  family/controls-baseline -> family/controls-baseline"
+    },
+    {
+      "project": "portal-shell",
+      "state": "no-upstream",
+      "root": "F:\\Documents\\portal-shell"
+    },
+    {
+      "project": "portal_shell",
+      "state": "not-a-repo",
+      "root": "C:\\Users\\ala\\Documents\\portal_shell"
+    },
+    {
+      "project": "secure-shell",
+      "state": "no-upstream",
+      "root": "C:\\Users\\ala\\Documents\\secure-shell"
+    },
+    {
+      "project": "secure_shell_v2",
+      "state": "no-upstream",
+      "root": "C:\\Users\\ala\\Documents\\secure_shell_v2"
+    },
+    {
+      "project": "shploingus",
+      "state": "no-upstream",
+      "root": "F:\\shploingus"
+    },
+    {
+      "project": "shploingus-clean",
+      "state": "pushed",
+      "root": "C:\\Users\\ala\\Documents\\shploingus-clean",
+      "upstream": "origin/main",
+      "commits": 1,
+      "head": "36362cb",
+      "remote": "https://github.com/alacripose/shploingus-clean.git",
+      "output": "To https://github.com/alacripose/shploingus-clean.git\n   38ef5c5..36362cb  main -> main"
+    },
+    {
+      "project": "shploingus-game",
+      "state": "no-upstream",
+      "root": "F:\\shploingus-game"
+    },
+    {
+      "project": "shploingus-mod-sources",
+      "state": "not-a-repo",
+      "root": "F:\\shploingus-mod-sources"
+    },
+    {
+      "project": "soul-lens",
+      "state": "pushed",
+      "root": "C:\\Users\\ala\\Documents\\soul-lens",
+      "upstream": "origin/main",
+      "commits": 1,
+      "head": "602992f",
+      "remote": "https://github.com/alacripose/soul-lens.git",
+      "output": "To https://github.com/alacripose/soul-lens.git\n   20511fa..602992f  main -> main"
+    },
+    {
+      "project": "stripe",
+      "state": "not-a-repo",
+      "root": "F:\\Documents\\stripe"
+    },
+    {
+      "project": "systems_orchestration_manager",
+      "state": "pushed",
+      "root": "F:\\Documents\\systems_orchestration_manager",
+      "upstream": "origin/fbdh-002-desk-session-collab-origin",
+      "commits": 5,
+      "head": "505ba56",
+      "remote": "https://github.com/alacripose/systems_orchestration_manager.git",
+      "output": "To https://github.com/alacripose/systems_orchestration_manager.git\n   b888346..505ba56  fbdh-002-desk-session-collab-origin -> fbdh-002-desk-session-collab-origin"
+    },
+    {
+      "project": "testport1",
+      "state": "current",
+      "root": "C:\\Users\\ala\\Documents\\testport1",
+      "upstream": "origin/main"
+    },
+    {
+      "project": "wayfinder-hand",
+      "state": "not-a-repo",
+      "root": "F:\\Documents\\wayfinder-hand"
+    }
+  ]
+}

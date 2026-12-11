@@ -1,0 +1,37 @@
+{
+  "schema": "civilian-restore.fixture-debian/1",
+  "at": "2026-12-11T12:18:35+00:00",
+  "header_digest": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+  "counts": {
+    "written": 3
+  },
+  "rows": [
+    {
+      "project": "debian-popit-shell",
+      "state": "written",
+      "path": "/home/alacrity/civilian-restore/AGENTS.md",
+      "before": "blake3:26b260dde971604b47f8c8535bb03a3eea4dc2312bfdefa527f44bb04d833e09",
+      "after": "blake3:e92d8b721e518786575e77fd04345e340fcc061689fccee6afed8086d5f53592",
+      "owner": "alacrity:alacrity",
+      "route": "family-carrier"
+    },
+    {
+      "project": "debian-cua-devkit",
+      "state": "written",
+      "path": "/home/alacrity/cua-devkit/AGENTS.md",
+      "before": "blake3:d422fc9fd7427379c3beac3b98976ab260305fc3f86f7ceb8b6fdfee7a989798",
+      "after": "blake3:681be3b04a90250d5706e6e3209443fc2bf9b98e3749b98ccda4241cdc499ed3",
+      "owner": "alacrity:alacrity",
+      "route": "family-carrier"
+    },
+    {
+      "project": "debian-popit-driver",
+      "state": "written",
+      "path": "/home/alacrity/popit-driver/AGENTS.md",
+      "before": "blake3:0c51abae60d819971626c47b25295a7ae79a97bfb8d4c8640b61890cc31f5e9a",
+      "after": "blake3:1b77c9eb489e7bb29d3ae26610aba8a24ba439cf8558d6298454ab3d8622f6e0",
+      "owner": "alacrity:alacrity",
+      "route": "family-carrier"
+    }
+  ]
+}

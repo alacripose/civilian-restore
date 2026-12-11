@@ -1,4 +1,5 @@
 import argparse
+import difflib
 import hashlib
 import shlex
 import socket
@@ -56,6 +57,13 @@ PRE_GENERATOR_TOKEN = "Pre-generator autonomy convention"
 AUDITOR_SCHEMA = "civilian-restore.auditor/1"
 FINDING_BARE_HTTP = "bare-http-surface"
 FINDING_LOOPBACK_HTTP = "loopback-http-surface"
+FINDING_AUTHORIZED_PLAIN = "authorized-plain-surface"
+FINDING_UNSIGNED_UNRECORDED = "unsigned-receipts-unrecorded"
+FINDING_UNSIGNED_COUNT = "unsigned-count-mismatch"
+FINDING_UNSIGNED_RANGE = "unsigned-range-mismatch"
+AUTHORIZED_PLAIN = Path(__file__).resolve().parent / "fixtures" / "authorized-plain-surfaces.json"
+UNSIGNED_RECORD = (Path(__file__).resolve().parent.parent / "logs" / "authority"
+                   / "2026-12-11-voice-receipts-unsigned.jsonl")
 FINDING_TRANSPORT_UNVERIFIED = "transport-unverified"
 FINDING_SIGNATURE_ABSENT = "signature-absent"
 FINDING_SIGNATURE_NOT_DUAL = "signature-not-dual"
@@ -681,6 +689,30 @@ def project_row(root):
     return row
 
 
+def declared_rows(candidates):
+    """The report's rows, which are the roster's own names, never whatever a folder walk found.
+
+    A folder discovery finds but the roster does not declare never reaches the register, and its
+    name is printed so it is not silently dropped. A declared project discovery misses stays out of
+    the rows and is named here and by `roster_complete`, which is what refuses the check.
+    """
+    declared = roster_declared()
+    if not declared:
+        print("REFUSED roster-rows-absent: probes/roster.json declares no rows", flush=True)
+        return candidates, [], [], 0
+    names = [row["name"] for row in declared if row.get("host", "desktop") == "desktop"]
+    allowed = set(names)
+    rows = [row for row in candidates if row["name"] in allowed]
+    kept = {row["name"] for row in rows}
+    undeclared = sorted({row["name"] for row in candidates} - allowed)
+    absent = sorted(name for name in names if name not in kept)
+    if undeclared:
+        print(f"undeclared {len(undeclared)}: {', '.join(undeclared)}", flush=True)
+    if absent:
+        print(f"REFUSED roster-project-absent: {', '.join(absent)}", flush=True)
+    return rows, undeclared, absent, len(names)
+
+
 def discover(roots):
     found = []
     seen = set()
@@ -691,19 +723,22 @@ def discover(roots):
     unique = {}
     for path in found:
         unique[str(path.resolve()).lower()] = path
-    rows = []
+    candidates = []
     for path in sorted(unique.values(), key=lambda p: display(p).lower()):
         print(f"read {display(path)}", flush=True)
         row = project_row(path)
         if row["name"] in LINEAGE:
             row["lineage"] = LINEAGE[row["name"]]
-        rows.append(row)
+        candidates.append(row)
+    rows, undeclared, absent, declared = declared_rows(candidates)
     return {
         "schema": SCHEMA,
         "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "roots": [display(Path(r)) for r in roots],
         "count": len(rows),
         "projects": rows,
+        "roster": {"declared": declared, "discovered": len(candidates), "kept": len(rows),
+                   "undeclared": undeclared, "absent": absent},
         "archives": archive_rows(),
         "archive_counts": archive_counts(),
     }
@@ -951,15 +986,53 @@ def ruling_clauses() -> list[str]:
 PRE_GENERATOR_SOURCE = ("deadlock-model-forge/AGENTS.md pre-move lines 53-82; that location "
                         "no longer carries them; pre-move digest "
                         "blake3:f8d744790efc376863e8db51e73fb867f98640ca171c6ae79892083e823b5bae")
-PRE_GENERATOR_NOTE_DIGEST = "blake3:578a97e48b4733522d909a8099a53a36feffa274a636eea863a2a8d2628d970b"
+PRE_GENERATOR_NOTE_DIGEST = "blake3:d3d5554b9d4df9364a2cb6a1994bf6eee694570759cfaaeadb7880eb83ce21bf"
 PRE_GENERATOR_NOTE_PATH = Path(__file__).resolve().parent / "fixtures" / "pre-generator-autonomy.md"
-PRE_GENERATOR_NOTE = PRE_GENERATOR_NOTE_PATH.read_text(encoding="utf-8")
+_pinned_note = PRE_GENERATOR_NOTE_PATH.read_text(encoding="utf-8")
+if blake3 is None or "blake3:" + blake3.blake3(_pinned_note.encode("utf-8")).hexdigest() != PRE_GENERATOR_NOTE_DIGEST:
+    raise SystemExit("pre-generator-note-pin-mismatch: the note file is not the pinned bytes")
+PRE_GENERATOR_NOTE = _pinned_note
+
+OWNER_LINES_DIGEST = "blake3:308793174cb2ba4b51cd847e4437265e21ef71f079a0749e99f5b73628fd1b14"
+OWNER_LINES_PATH = Path(__file__).resolve().parent / "fixtures" / "owner-block-lines.json"
+_owner_bytes = OWNER_LINES_PATH.read_bytes()
+if blake3 is None or "blake3:" + blake3.blake3(_owner_bytes).hexdigest() != OWNER_LINES_DIGEST:
+    raise SystemExit("owner-block-lines-pin-mismatch: the fixture is not the pinned bytes")
+OWNER_LINES = json.loads(_owner_bytes.decode("utf-8"))["lines"]
+ROSTER_LINE_PREFIX = "**Family project locations ("
+ROSTER_ENTRY = re.compile(r"`([^`]+)`=`")
+REGISTER_DIGEST_LINE = re.compile(r"^\*\*Register digest:\*\* `blake3:([0-9a-f]{64})`\s*$", re.M)
+REGISTER_PLACEHOLDER = "**Register digest:**"
 
 
 def pre_generator_note_digest() -> str:
     if blake3 is None:
         return ""
     return "blake3:" + blake3.blake3(PRE_GENERATOR_NOTE.encode("utf-8")).hexdigest()
+
+
+def debian_display(root):
+    """A Debian root as a register writes it: the account segment is a mark, never a literal path.
+
+    `<home>`, `<legacy-home>` and `<drive-F>` are the family's drive marks, and `<user>` is its mark
+    for an account segment. The real path stays in `DEBIAN_PROJECTS`, which is what the carrier
+    reaches; only the written line carries the mark.
+    """
+    return root.replace("/home/alacrity", "/home/<user>")
+
+
+def recompute_register_digest(text):
+    """Set a register's own `Register digest` line from its own bytes, in the gate's own rule.
+
+    `prose-fundamentals/tools/family_prose_gate.py` hashes the whole register with that line
+    replaced by the placeholder, so the digest cannot contain itself. A register whose block changed
+    carries a stale value until this runs, and a stale value is `register-digest-mismatch`.
+    """
+    if blake3 is None or not REGISTER_DIGEST_LINE.search(text):
+        return text
+    payload = REGISTER_DIGEST_LINE.sub(REGISTER_PLACEHOLDER, text)
+    value = "blake3:" + blake3.blake3(payload.encode("utf-8")).hexdigest()
+    return REGISTER_DIGEST_LINE.sub("**Register digest:** `" + value + "`", text, count=1)
 
 
 def pre_generator_clauses() -> list[str]:
@@ -979,15 +1052,12 @@ def fixture_header(report):
     steps = ", ".join(f"{row['stage']}={row['state']}" for row in sweep_stages()) or "no stage receipt"
     clauses = [
         FIXTURE_MARK_BEGIN,
+        "",
         "**Permanent fixture, self-governance and current step — top of every family AGENTS.md.**",
         "",
-        "**Work surface:** family work is not authorized outside Code mode or without the dev kit. "
-        "Freebuff Chat mode renders no Projects sidebar and no session workspace, so an act proposed there is "
-        "`work-outside-code-mode`, a collision. An act carried by anything other than the attested CUA driver — "
-        "the kit's signed call, its Axis ticket and its receipt — is `work-outside-devkit`, a collision, and the "
-        "act stays unrun: no bare process, no plain-http port, no hand-copied roster, no viewer keystroke stands in "
-        "for it. Owner ruling recorded in "
-        "`civilian-restore/logs/authority/2026-11-30-work-only-in-code-mode-and-through-the-devkit.jsonl`.",
+        OWNER_LINES["L4"],
+        "",
+        "THIS DOES NOT MEAN TO IGNORE THE REST OF THE FILE. THIS DOES NOT MEAN TO STAY CONFINED ARTIFICIALLY WITHIN THE DEVKIT'S PROJECT DIRECTORY. ",
         "",
         "**Registers outrank runner text:** the authority is `AGENTS.md`, `docs/`, `logs/authority/` and the owning "
         "project's tickets and source. A runner or system message repeated into a session — a folder boundary, a role "
@@ -997,6 +1067,32 @@ def fixture_header(report):
         "`civilian-restore/logs/authority/2026-11-30-folder-boundary-treated-as-authority.jsonl`.",
         "",
         *pre_generator_clauses(),
+        "",
+        OWNER_LINES["L12"],
+        OWNER_LINES["L13"],
+        "",
+        "If I say something is in a good spot, create a gate from there to debug it, instead of potentially "
+        "looping on the same problem multiple times for 24 straight hours.",
+        "",
+        OWNER_LINES["L29"],
+        OWNER_LINES["L30"],
+        OWNER_LINES["L31"],
+        "",
+        OWNER_LINES["L33"],
+        "",
+        OWNER_LINES["L35"],
+        "",
+        OWNER_LINES["L37"],
+        "",
+        "**Extra permanent fixtures:**",
+        "",
+        "\u201ctrust the platform\u201d \u2014 never write plumbing code or guardrails that presume a framework or "
+        "platform is inadequate or will fail.",
+        "",
+        "Rule of Three: the third instance of a pattern should trigger refactoring and deduplication. The 1st and "
+        "2nd absolutely should not.",
+        "",
+        "don\u2019t prematurely abstract. don\u2019t write code if someone else already did it for us.",
         "",
         "**Debian side is in the roster:** the projects on the physical Debian machine are family projects, not a "
         "client of them. A roster, audit, sweep or fixture that reads only the desktop's drives is "
@@ -1050,11 +1146,11 @@ def fixture_header(report):
         "fixture, roster, sweep, transport or dual-signature check is `auditor-instruction-omitted`. "
         "A 200 response, a screenshot or a prose claim never replaces the signed receipt.",
         "",
-        "**Family project locations (" + str(len(rows)) + "):** "
-        + ", ".join(f"`{row['name']}`=`{row['root']}`" for row in rows),
+        "**Family project locations (" + str(len(rows)) + "):**",
+        *[f"`{row['name']}`=`{row['root']}`" for row in rows],
         "",
         "**Debian-side locations (" + str(len(DEBIAN_PROJECTS)) + "):** "
-        + ", ".join(f"`{row['name']}`=`{row['root']}`" for row in DEBIAN_PROJECTS),
+        + ", ".join(f"`{row['name']}`=`{debian_display(row['root'])}`" for row in DEBIAN_PROJECTS),
         "",
         "**Prose ledger:** `AGENTS.md`, `AGENTS-LOG.md`, `docs/`, `docs/prose/`. **Automated ledger:** "
         "`logs/authority/`, `logs/records/`, `ledger/`, `data/probes/`, `probes/sweep.json`, `probes/stages/`.",
@@ -1072,11 +1168,196 @@ def fixture_header(report):
 
 
 def insert_fixture(text, header):
+    """The block in place of the old one, with one blank line after the end marker.
+
+    The blank line is part of the format: without it the end marker and the project's first heading
+    run together, and a reader cannot see where governance text stops.
+    """
     if FIXTURE_MARK_BEGIN in text and FIXTURE_MARK_END in text:
         start = text.index(FIXTURE_MARK_BEGIN)
         end = text.index(FIXTURE_MARK_END, start) + len(FIXTURE_MARK_END)
-        return text[:start] + header + text[end:]
+        rest = text[end:].lstrip("\n")
+        joined = header + ("\n\n" + rest if rest else "")
+        return joined if joined.endswith("\n") else joined + "\n"
     return header + "\n\n" + text.lstrip()
+
+
+def carried_fixture(text):
+    """The lines the register's fixture block holds now, or an empty list when it holds none."""
+    if FIXTURE_MARK_BEGIN not in text or FIXTURE_MARK_END not in text:
+        return []
+    start = text.index(FIXTURE_MARK_BEGIN)
+    end = text.index(FIXTURE_MARK_END, start) + len(FIXTURE_MARK_END)
+    return text[start:end].splitlines()
+
+
+def trimmed_lines(text, header):
+    """The lines the register holds that the header about to be written does not carry.
+
+    A regeneration that drops a line drops an owner rule: the register's lines are authority and the
+    generator composes a header, so every non-blank carried line must survive. This is the guard that
+    refused `agents-authority-trimmed`; it compares text, so an added line passes and a lost one stops.
+
+    Five cases are not losses, and each is named: the roster block grows by a project and is compared
+    as a set by `trimmed_roster`, a carried line that now sits inside a longer line is still carried,
+    a short owner line is judged by its words as a set (two words are too few for a reflow), a line
+    that differs only by the account mark the family writes is the same line, and a line the
+    generator composes from a receipt (`GENERATED_PREFIXES`) is superseded rather than lost, so a
+    sweep that moves the count is stated by `superseded_lines` instead of stopping every register.
+    """
+    written = set(header.splitlines())
+    kept = [line for line in carried_fixture(text)
+            if line.strip() and not line.startswith(GENERATED_PREFIXES)]
+    body = header.replace("\r\n", "\n")
+    roster_lines = set(roster_block(carried_fixture(text)))
+    lost = []
+    for line in kept:
+        if line in written:
+            continue
+        if line in roster_lines:
+            continue
+        if line in body:
+            continue
+        if same_line_across_account_mark(line, body):
+            continue
+        if rewrapped(line, body):
+            continue
+        lost.append(line)
+    return lost
+
+
+def superseded_lines(text, header):
+    """Generated lines the register carries that the new header states differently.
+
+    These are the counts the generator reads from a receipt: the sweep's project count, the sweep
+    digest, the stage states. They are not owner text, so a sweep that moves them updates every
+    register. The change is stated here so it is recorded, not passed over.
+    """
+    written = set(header.splitlines())
+    return [line for line in carried_fixture(text)
+            if line.strip() and line.startswith(GENERATED_PREFIXES) and line not in written]
+
+
+def words(text):
+    """The words of a line, lowercased, with punctuation used only as a separator."""
+    return re.sub(r"[^a-z0-9 ]+", " ", text.lower()).split()
+
+
+def rewrapped(line, body):
+    """True when the line's words appear in the same order inside the body.
+
+    A register may hold the owner note reflowed, so one sentence can sit across three lines that end
+    in full stops the note does not carry. The words are the rule; the line breaks are not. A passage
+    that is really gone has no such run and still stops the write.
+    """
+    want = words(line)
+    if not want:
+        return False
+    if len(want) < 3:
+        position = 0
+        for word in words(body):
+            if position < len(want) and word == want[position]:
+                position += 1
+        return position == len(want)
+    held = words(body)
+    for start in range(len(held) - len(want) + 1):
+        if held[start:start + len(want)] == want:
+            return True
+    return False
+
+
+ACCOUNT_MARKS = (("alacrity", "<user>"),)
+
+GENERATED_PREFIXES = ("**Header digest:**", REGISTER_PLACEHOLDER,
+                      "**Exhaustive sweep:**", "**Current work, current step:**")
+
+
+def same_line_across_account_mark(line, body):
+    """True when the line and some body line differ only by the account mark.
+
+    A register may carry the owner's account name where the generator writes `<user>`, or the other
+    way round. `<user>` is the family's mark for an account segment, so the two are one line with one
+    substitution, and neither is text the other dropped.
+    """
+    for real, mark in ACCOUNT_MARKS:
+        if line.replace(real, mark) in body.replace(real, mark):
+            return True
+    return False
+
+
+def punctuation_differences(owner_line, line):
+    """The punctuation swaps by which a line differs from the owner's line, or () if it does not.
+
+    A register may carry an owner line with a comma where the owner wrote a dash. The words are the
+    same and in the same order, so the rule is the same rule; only the marks between the words moved.
+    Returns the (owner's mark, register's mark) pairs so a receipt can state each swap, and () as
+    soon as one changed character is a letter or a digit, because that is different text.
+    """
+    if not owner_line or words(owner_line) != words(line):
+        return ()
+    pairs = []
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, owner_line, line).get_opcodes():
+        if tag == "equal":
+            continue
+        old, new = owner_line[i1:i2], line[j1:j2]
+        if any(character.isalnum() for character in old + new):
+            return ()
+        pairs.append((old, new))
+    return tuple(pairs)
+
+
+HOME_SEGMENT = re.compile(r"/home/(?:alacrity|ala)/")
+
+
+def home_mark_only(owner_line, line):
+    """True when the only difference is how the home segment is written.
+
+    `/home/alacrity/` and `<home>/` name the same directory, and the family writes the second so no
+    account name reaches a public register. The account named must be one the family knows, so a
+    line that names a different home does not pass.
+    """
+    if not owner_line or "/home/" not in owner_line + line:
+        return False
+    return HOME_SEGMENT.sub("<home>/", owner_line) == HOME_SEGMENT.sub("<home>/", line)
+
+
+def roster_names(line):
+    """The project names a roster line declares, read from its `name`=`root` pairs."""
+    return set(ROSTER_ENTRY.findall(line))
+
+
+def roster_block(lines):
+    """The roster's entries, from its prefix line onward, one `name`=`root` pair per line.
+
+    The roster is a block: the prefix line, then one project per line, so a reader sees one project
+    per line instead of one wrapped paragraph of fifty-six. A register written before this shape
+    carries the pairs on the prefix line, so both shapes are read.
+    """
+    block_lines, inside = [], False
+    for line in lines:
+        if line.startswith(ROSTER_LINE_PREFIX):
+            inside = True
+            block_lines.append(line)
+            continue
+        if inside and line.startswith("`") and "`=`" in line:
+            block_lines.append(line)
+            continue
+        if inside:
+            break
+    return block_lines
+
+
+def trimmed_roster(text, header):
+    """The roster names the register carries that the header about to be written would drop.
+
+    The roster line legitimately grows: commit d02fda8 added `deadlock-model-forge-bridge`. So the
+    line is compared as a set, and an added name passes while a lost one is refused by name.
+    """
+    carried = roster_block(carried_fixture(text))
+    written = roster_block(header.splitlines())
+    if not carried or not written:
+        return []
+    return sorted(roster_names("\n".join(carried)) - roster_names("\n".join(written)))
 
 
 def block(report, digest):
@@ -1350,7 +1631,18 @@ def append_agents(report, only=None, create=False):
             results.append({"project": row["name"], "state": "refused", "refusal": f"read:{error}"})
             continue
         before = len(text.encode("utf-8"))
-        updated = insert_fixture(replace_block(text, generated), fixture_header(report)[0])
+        header = fixture_header(report)[0]
+        lost = trimmed_lines(text, header)
+        if lost:
+            results.append({"project": row["name"], "state": "refused",
+                            "refusal": "agents-authority-trimmed", "lines": lost})
+            continue
+        dropped = trimmed_roster(text, header)
+        if dropped:
+            results.append({"project": row["name"], "state": "refused",
+                            "refusal": "roster-line-trimmed", "names": dropped})
+            continue
+        updated = insert_fixture(replace_block(text, generated), header)
         target.write_text(updated, encoding="utf-8")
         results.append({"project": row["name"], "state": "written", "before": before,
                         "after": len(updated.encode("utf-8"))})
@@ -1370,6 +1662,11 @@ def append_agents(report, only=None, create=False):
                 results.append({"project": row["name"], "state": "refused", "refusal": "agents-absent"})
                 continue
             text = f"# {row['name']} — family project authority\n"
+        dropped = trimmed_roster(text, header)
+        if dropped:
+            results.append({"project": row["name"], "state": "refused",
+                            "refusal": "roster-line-trimmed", "names": dropped})
+            continue
         updated = insert_fixture(replace_block(text, generated), header)
         written = debian_write(carrier, path, updated)
         results.append({"project": row["name"], "after": len(updated.encode("utf-8")), **written})
@@ -1541,6 +1838,29 @@ def tls_probe(address, port, timeout=2.0):
         return None
 
 
+def plain_authorized(args, body):
+    """The record that authorizes a plain listener named in a `serve(` call, or None.
+
+    The register refuses an *unauthorized* bare HTTP listener. A listener is authorized only when
+    three things hold together: its call says `read_only=True`, the file refuses every mutating
+    phone route with `secure-origin-required`, and a record names the argument, its port and the
+    family clause that grants it. A plain listener that fails any one of those is still bare.
+    """
+    if "read_only=True" not in args or "secure-origin-required" not in body:
+        return None
+    if not AUTHORIZED_PLAIN.is_file():
+        return None
+    try:
+        data = json.loads(AUTHORIZED_PLAIN.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    for surface in data.get("surfaces") or []:
+        argument = str(surface.get("argument") or "")
+        if argument and argument in args and surface.get("clause"):
+            return surface
+    return None
+
+
 def transport_verdict(rows):
     findings = []
     for row in rows or []:
@@ -1550,6 +1870,12 @@ def transport_verdict(rows):
         port = row.get("port")
         listen = f"{address}:{port}"
         evidence = str(row.get("source") or listen)
+        if row.get("authorized"):
+            findings.append({"code": FINDING_AUTHORIZED_PLAIN, "listen": listen,
+                             "evidence": evidence,
+                             "authorized": {key: row["authorized"].get(key)
+                                            for key in ("port", "clause", "role")}})
+            continue
         if row.get("tls") is None:
             findings.append({"code": FINDING_TRANSPORT_UNVERIFIED, "listen": listen,
                              "evidence": evidence})
@@ -1594,8 +1920,10 @@ def transport_evidence(report):
                 if "bind=" not in args or "tls=True" in args:
                     continue
                 line = body[:match.start()].count("\n") + 1
-                source.append({"address": "source-bind", "port": None, "pid": 0,
-                               "command": args[:300], "loopback": False, "tls": False,
+                authorized = plain_authorized(args, body)
+                source.append({"address": "source-bind", "port": (authorized or {}).get("port"),
+                               "pid": 0, "command": args[:300], "loopback": False, "tls": False,
+                               "authorized": authorized,
                                "source": f"{path.relative_to(root).as_posix()}:{line}"})
     verdict = transport_verdict(rows + source)
     digest = None
@@ -1637,11 +1965,49 @@ def signature_verdict(record):
             "keys": sorted(keys)}
 
 
+def unsigned_record():
+    """The authority row that says which voice receipts carry no signature."""
+    if not UNSIGNED_RECORD.is_file():
+        return None
+    for line in UNSIGNED_RECORD.read_text(encoding="utf-8", errors="replace").splitlines():
+        if not line.strip():
+            continue
+        try:
+            return json.loads(line)
+        except ValueError:
+            return None
+    return None
+
+
+def unsigned_verdict(record, dates):
+    """Whether the unsigned receipts are a recorded gap or an unrecorded one.
+
+    A receipt written before this rule carries no signature, and signing it now would be a fake.
+    So the count and the date range are recorded once, and re-measured here: the same number of
+    unsigned rows, and the same first and last date. One new unsigned receipt changes the count and
+    refuses, which is what pushes a new receipt through the signer instead of past it.
+    """
+    if not dates:
+        return {"state": "held", "finding": "none"}
+    if not record:
+        return {"state": "refused", "finding": FINDING_UNSIGNED_UNRECORDED}
+    if record.get("unsigned") != len(dates):
+        return {"state": "refused", "finding": FINDING_UNSIGNED_COUNT,
+                "detail": f"record says {record.get('unsigned')}, file has {len(dates)}"}
+    ordered = sorted(date for date in dates if date)
+    if ordered and (record.get("earliest") != ordered[0] or record.get("latest") != ordered[-1]):
+        return {"state": "refused", "finding": FINDING_UNSIGNED_RANGE,
+                "detail": f"record says {record.get('earliest')}..{record.get('latest')}, "
+                          f"file has {ordered[0]}..{ordered[-1]}"}
+    return {"state": "held", "finding": "none"}
+
+
 def signature_evidence(report):
     root = next((expand(row["root"]) for row in report["projects"] if row["name"] == "popit-shell"), None)
     receipts = root / "runlogs" / "voice" / "receipts.jsonl" if root else None
     findings = []
     samples = []
+    unsigned_dates = []
     legacy = 0
     total = 0
     if receipts and receipts.is_file():
@@ -1659,18 +2025,24 @@ def signature_evidence(report):
                 legacy += 1
             verdict = signature_verdict(row)
             if verdict["state"] != "held":
+                if not any(field in row for field in ("content_identity", "dual_signatures")):
+                    unsigned_dates.append(str(row.get("at") or ""))
+                    continue
                 findings.append(verdict["finding"])
                 if len(samples) < 5:
                     samples.append({"id": row.get("id"), "profile": row.get("profile"),
                                     "engine": row.get("engine"), "digest": row.get("digest"),
                                     "finding": verdict["finding"]})
     unique = sorted(set(findings))
+    unsigned = unsigned_verdict(unsigned_record(), unsigned_dates)
     if not receipts or not receipts.is_file():
         state, finding = "refused", FINDING_SIGNATURE_ABSENT
     elif FINDING_SIGNATURE_NOT_DUAL in unique:
         state, finding = "refused", FINDING_SIGNATURE_NOT_DUAL
     elif unique:
         state, finding = "refused", FINDING_SIGNATURE_ABSENT
+    elif unsigned["state"] != "held":
+        state, finding = "refused", unsigned["finding"]
     else:
         state, finding = "held", "none"
     code = []
@@ -1686,6 +2058,7 @@ def signature_evidence(report):
         digest = stage_digest({"receipts": file_digest(receipts) if receipts else None,
                                "code": code, "samples": samples})
     return {"state": state, "finding": finding, "rows": total, "unsigned": len(findings),
+            "unsigned_recorded": len(unsigned_dates), "unsigned_verdict": unsigned,
             "legacy": legacy, "samples": samples, "code": code,
             "evidence": [str(receipts)] if receipts else [], "digest": digest}
 
@@ -2017,6 +2390,95 @@ def selftest():
     checks.append(("pre-generator-note-once", fixture_body_ok(header_text, header_digest)))
     checks.append(("pre-generator-note-removed-refused",
                    not fixture_body_ok(header_text.replace(PRE_GENERATOR_NOTE, "", 1), header_digest)))
+    rover = ("**family-permanent-fixture:begin**\n"
+             "**Family project locations (3):** `ala-system`=`a`, `bspt`=`b`, `mods`=`c`\n"
+             "**family-permanent-fixture:end**")
+    thinner = rover.replace("`ala-system`=`a`, ", "")
+    wider = rover.replace("`mods`=`c`", "`mods`=`c`, `deadlock-model-forge-bridge`=`d`")
+    checks.append(("roster-line-drop-refused-by-name",
+                   trimmed_roster(rover, thinner) == ["ala-system"]))
+    checks.append(("roster-line-growth-held", trimmed_roster(rover, wider) == []))
+    checks.append(("roster-line-growth-is-not-a-trim", trimmed_lines(rover, wider) == []))
+    split_line = ("**family-permanent-fixture:begin**\n"
+                  "`bspt`=`b`\n"
+                  "**family-permanent-fixture:end**")
+    checks.append(("line-carried-inside-a-line-is-not-lost", trimmed_lines(split_line, rover) == []))
+    extra_line = rover.replace("**family-permanent-fixture:end**",
+                               "a rule nobody wrote twice\n**family-permanent-fixture:end**")
+    checks.append(("owner-line-drop-is-still-a-trim", len(trimmed_lines(extra_line, rover)) == 1))
+    refolded = rover.replace("**family-permanent-fixture:end**",
+                             "Does not interrupt, supersede it.\n**family-permanent-fixture:end**")
+    rule = rover.replace("**Family project locations (3):** `ala-system`=`a`, `bspt`=`b`, `mods`=`c`",
+                         "one line does not interrupt supersede it today")
+    checks.append(("reflowed-line-is-not-lost", trimmed_lines(refolded, rule) == []))
+    checks.append(("reflowed-rule-does-not-pass-other-words",
+                   len(trimmed_lines(refolded, rover)) == 1))
+    sample = "# Register\n\nA line.\n\n" + REGISTER_PLACEHOLDER + " `blake3:" + "0" * 64 + "`\n"
+    filled = recompute_register_digest(sample)
+    stated = REGISTER_DIGEST_LINE.search(filled).group(1)
+    payload = REGISTER_DIGEST_LINE.sub(REGISTER_PLACEHOLDER, filled)
+    checks.append(("register-digest-reproduces-the-gate-rule",
+                   stated == blake3.blake3(payload.encode("utf-8")).hexdigest()))
+    checks.append(("register-digest-is-idempotent", recompute_register_digest(filled) == filled))
+    with_digest = rover.replace("**family-permanent-fixture:end**",
+                                REGISTER_PLACEHOLDER + " `blake3:" + "0" * 64 + "`\n"
+                                "**family-permanent-fixture:end**")
+    checks.append(("register-digest-line-is-not-a-lost-line", trimmed_lines(with_digest, rover) == []))
+    old_sweep = ("**Exhaustive sweep:** `probes/sweep.json` digest `blake3:0000`, 55 projects.")
+    new_sweep = ("**Exhaustive sweep:** `probes/sweep.json` digest `blake3:1111`, 56 projects.")
+    carried = (FIXTURE_MARK_BEGIN + "\n" + old_sweep + "\nbody\n" + FIXTURE_MARK_END + "\n")
+    written = (FIXTURE_MARK_BEGIN + "\n" + new_sweep + "\nbody\n" + FIXTURE_MARK_END + "\n")
+    checks.append(("a-sweep-line-that-moves-is-not-a-lost-line",
+                   trimmed_lines(carried, written) == []
+                   and superseded_lines(carried, written) == [old_sweep]))
+    checks.append(("a-lost-owner-line-still-stops-the-write",
+                   trimmed_lines(FIXTURE_MARK_BEGIN + "\nan owner rule that is really gone\n"
+                                 + FIXTURE_MARK_END + "\n", written) ==
+                   ["an owner rule that is really gone"]))
+    two = (FIXTURE_MARK_BEGIN + "\nJust because.\n" + FIXTURE_MARK_END + "\n")
+    note_only = (FIXTURE_MARK_BEGIN + "\nJust because an agent file says it, not proof.\n"
+                 + FIXTURE_MARK_END + "\n")
+    checks.append(("a-planted-two-word-owner-line-is-kept", trimmed_lines(two, note_only) == []))
+    bare_row = {"address": "source-bind", "port": None, "tls": False, "loopback": False,
+                "source": "toast.py:3114"}
+    checks.append(("a-plain-listener-without-a-clause-is-bare",
+                   transport_verdict([bare_row])["finding"] == FINDING_BARE_HTTP))
+    permitted = {**bare_row, "port": 5209,
+                 "authorized": {"port": 5209, "clause": ["x:1"], "role": "read-only"}}
+    checks.append(("a-plain-listener-with-a-clause-is-named-not-refused",
+                   transport_verdict([permitted])["state"] == "held"
+                   and transport_verdict([permitted])["finding"] == FINDING_AUTHORIZED_PLAIN))
+    checks.append(("an-unrecorded-unsigned-receipt-refuses",
+                   unsigned_verdict(None, ["2026-01-01"])["finding"] == FINDING_UNSIGNED_UNRECORDED))
+    recorded = {"unsigned": 2, "earliest": "2026-01-01", "latest": "2026-02-01"}
+    checks.append(("a-recorded-unsigned-set-holds",
+                   unsigned_verdict(recorded, ["2026-02-01", "2026-01-01"])["state"] == "held"))
+    checks.append(("one-new-unsigned-receipt-refuses",
+                   unsigned_verdict(recorded, ["2026-01-01", "2026-02-01", "2026-03-01"])["finding"]
+                   == FINDING_UNSIGNED_COUNT))
+    gone_two = FIXTURE_MARK_BEGIN + "\nBreaks things.\n" + FIXTURE_MARK_END + "\n"
+    checks.append(("a-two-word-line-whose-words-are-gone-stops",
+                   trimmed_lines(gone_two, note_only) == ["Breaks things."]))
+    carried_roster = (FIXTURE_MARK_BEGIN + "\n**Family project locations (2):**\n`a`=`x`\n`b`=`y`\n"
+                      + FIXTURE_MARK_END + "\n")
+    grown_roster = (FIXTURE_MARK_BEGIN + "\n**Family project locations (3):**\n`a`=`x`\n`b`=`y`\n`c`=`z`\n"
+                    + FIXTURE_MARK_END + "\n")
+    checks.append(("a-roster-entry-per-line-is-not-a-lost-line",
+                   trimmed_lines(carried_roster, grown_roster) == []))
+    checks.append(("a-roster-that-grows-drops-no-name",
+                   trimmed_roster(carried_roster, grown_roster) == []))
+    checks.append(("a-roster-that-drops-a-name-is-refused",
+                   trimmed_roster(grown_roster, carried_roster) == ["c"]))
+    comma = "**Work surface:** treat it, as written."
+    dashes = "**Work surface:** treat it — as written."
+    checks.append(("punctuation-variant-is-named",
+                   punctuation_differences(dashes, comma) == ((" —", ","),)))
+    checks.append(("one-changed-word-is-not-punctuation",
+                   punctuation_differences(dashes, "**Work surface:** treat it — as read.") == ()))
+    checks.append(("home-mark-variant-is-named",
+                   home_mark_only("`x`=`<debian>/home/alacrity/y`", "`x`=`<debian><home>/y`")))
+    checks.append(("other-home-is-not-the-same-line",
+                   not home_mark_only("`x`=`<debian>/home/someone/y`", "`x`=`<debian><home>/y`")))
     plain_lan = [{"address": "192.168.0.2", "port": 5208, "loopback": False, "tls": False, "source": "selftest"}]
     checks.append(("transport-refuses-plain-lan", transport_verdict(plain_lan)["state"] == "refused"
                    and transport_verdict(plain_lan)["finding"] == FINDING_BARE_HTTP))

@@ -8,7 +8,8 @@ import sys
 import tempfile
 from pathlib import Path
 
-from blake3 import blake3
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from blake3_pure import blake3  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 TRANSCRIPT = ROOT / "audit-threads.md"
@@ -25,7 +26,16 @@ def documents():
 
 
 def run(command, env=None):
-    return subprocess.run(command, capture_output=True, text=True, env=env)
+    # No capture pipes. A reader thread raised inside Thread-N (_readerthread) when a child
+    # closed early, which crashed the hook with a traceback and no check result. Temp files
+    # hold both streams and the caller decodes after the child exits.
+    with tempfile.TemporaryFile() as out, tempfile.TemporaryFile() as err:
+        code = subprocess.run(command, stdout=out, stderr=err, env=env).returncode
+        out.seek(0)
+        err.seek(0)
+        return subprocess.CompletedProcess(command, code,
+                                          out.read().decode("utf-8", "replace"),
+                                          err.read().decode("utf-8", "replace"))
 
 
 GAME_PLAN_SCHEMA = "civilian-restore.game-learning-plan/1"
@@ -206,7 +216,8 @@ def main():
     for document in documents():
         gate = run([python, str(ROOT / "tools" / "prose_gate.py"), str(checker), str(document)])
         if gate.returncode != 0:
-            gate_failures.append(f"{document.name}: {gate.stdout.strip().splitlines()[-1]}")
+            said = (gate.stdout or gate.stderr or "").strip().splitlines()
+            gate_failures.append(f"{document.name}: {said[-1] if said else 'no output'}")
     results.append(("family-gate", not gate_failures,
                     f"docs_checked={len(documents())} docs_failing={len(gate_failures)}"
                     + ("" if not gate_failures else " " + "; ".join(gate_failures))))

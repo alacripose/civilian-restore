@@ -1,0 +1,613 @@
+{
+  "schema": "civilian-restore.fixture-restore-check/1",
+  "at": "2026-12-11T12:18:04+00:00",
+  "header_digest": "blake3:dfeae584bb2b6a1f09a4615f2e2d6874be86f3eae7ac5e39d37fb83ccae9ae3a",
+  "block_lines": 139,
+  "register_before_bytes": 37446,
+  "register_after_bytes": 36842,
+  "staged": "F:\\Documents\\civilian-restore\\probes\\build\\AGENTS.md.next",
+  "owner_lines": {
+    "L4": "blake3:e8ba09a9ffca3b08749d05473fe6c4313a992a8e78e90f195157991744fe0608",
+    "L12": "blake3:522f8fea7138d113e28564971705c290a3fb69a1a3e199ca9e203542e41411c1",
+    "L13": "blake3:56b975cca7565c9fd91490714a6b4ca85d674a958a3cacf7bc1ba5a734a8dc54",
+    "L29": "blake3:b47d9872e7e1157462c3bdb341c643410b82eec423ae55faed5441a97044036d",
+    "L30": "blake3:93e9689a460b3e6be3ae54bf6fb907b7114d1d6ddd27a163793e33abb1a1a694",
+    "L31": "blake3:cdd2310d492e22d937521119c0344b68b297d583d66a7c5a1ec2703ea404dccf",
+    "L33": "blake3:1b30e51c23237662d605278504b40565a61f055052e6fc6da1a0aae477a92c1a",
+    "L35": "blake3:d388554ce9702df8a16156c79c4ee6add1d386ea58d784ce1efe80b5066225c0",
+    "L37": "blake3:92f1d710eb6376a2926a8e80c9f8ef9664568c6ae2587d91008533db00bab795",
+    "L73": "blake3:026bb778c45d382d7b85833f187b0b01ec17543d149cee8833c02a64919ca1c7"
+  },
+  "held": true,
+  "superseded": [
+    "**Header digest:** `blake3:1983aa214ffc02adb6d7009c5759bd72815a24a88b1360887c278d21f1d67202`"
+  ],
+  "rows": 444,
+  "projects": 42,
+  "table_digest": "blake3:3e345c38a77f5e4c270c3035b5cd0a2b1536837c749ab7f17a0a9cdb5cdbbc72",
+  "counts": {
+    "matched": 384,
+    "digest-line-replaced": 42,
+    "register-variant": 14,
+    "punctuation-variant": 3,
+    "home-mark-variant": 1
+  },
+  "variants": {
+    "plain": 384
+  },
+  "mismatches": [
+    {
+      "project": "agent_god_build",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "civ_target",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "alacripose-landing",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "brass-meridian",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "bspt",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "deadlock-classic",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "income-engine",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "laya-cua-agent",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "minidoc",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "popit-shell",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "stripe",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "wayfinder-hand",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Reduced_CSDK_10_F",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "goose-work",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "gpui-probe",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "mods",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "shploingus-mod-sources",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "agent_god_files",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "2",
+      "restore_at": "2",
+      "note_ref": "altered-block-line-2",
+      "state": "register-variant",
+      "bytes": "87",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "4",
+      "restore_at": "4",
+      "note_ref": "owner-L4",
+      "state": "punctuation-variant",
+      "bytes": "633",
+      "difference": [
+        [
+          " —",
+          ","
+        ],
+        [
+          " —",
+          ","
+        ]
+      ]
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "6",
+      "restore_at": "6",
+      "note_ref": "altered-block-line-6",
+      "state": "register-variant",
+      "bytes": "569",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "8",
+      "restore_at": "8",
+      "note_ref": "altered-block-line-8",
+      "state": "register-variant",
+      "bytes": "357",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "20",
+      "restore_at": "20",
+      "note_ref": "altered-block-line-20",
+      "state": "register-variant",
+      "bytes": "1205",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "33",
+      "restore_at": "33",
+      "note_ref": "owner-L33",
+      "state": "punctuation-variant",
+      "bytes": "617",
+      "difference": [
+        [
+          " —",
+          ","
+        ],
+        [
+          ";",
+          "."
+        ],
+        [
+          " —",
+          ","
+        ]
+      ]
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "35",
+      "restore_at": "35",
+      "note_ref": "owner-L35",
+      "state": "punctuation-variant",
+      "bytes": "552",
+      "difference": [
+        [
+          " —",
+          ","
+        ]
+      ]
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "41",
+      "restore_at": "41",
+      "note_ref": "altered-block-line-41",
+      "state": "register-variant",
+      "bytes": "130",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "49",
+      "restore_at": "49",
+      "note_ref": "altered-block-line-49",
+      "state": "register-variant",
+      "bytes": "598",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "51",
+      "restore_at": "51",
+      "note_ref": "altered-block-line-51",
+      "state": "register-variant",
+      "bytes": "332",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "55",
+      "restore_at": "55",
+      "note_ref": "altered-block-line-55",
+      "state": "register-variant",
+      "bytes": "271",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "61",
+      "restore_at": "61",
+      "note_ref": "altered-block-line-61",
+      "state": "register-variant",
+      "bytes": "555",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "63",
+      "restore_at": "63",
+      "note_ref": "altered-block-line-63",
+      "state": "register-variant",
+      "bytes": "461",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "67",
+      "restore_at": "67",
+      "note_ref": "altered-block-line-67",
+      "state": "register-variant",
+      "bytes": "322",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "69",
+      "restore_at": "69",
+      "note_ref": "altered-block-line-69",
+      "state": "register-variant",
+      "bytes": "979",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "73",
+      "restore_at": "73",
+      "note_ref": "owner-L73",
+      "state": "home-mark-variant",
+      "bytes": "187",
+      "difference": [
+        [
+          "/home/(?:alacrity|ala)/",
+          "<home>/"
+        ]
+      ]
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "76",
+      "restore_at": "76",
+      "note_ref": "altered-block-line-76",
+      "state": "register-variant",
+      "bytes": "160",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "77",
+      "restore_at": "77",
+      "note_ref": "altered-block-line-77",
+      "state": "register-variant",
+      "bytes": "201",
+      "difference": []
+    },
+    {
+      "project": "ala_civ_bots_prototype",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "deadlock-model-forge",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "openlock",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "openlock_modern",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "portal_shell",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "secure-shell",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "secure_shell_v2",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "soul-lens",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "AWSO_BSPT-main",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Reduced_CSDK_13",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "citadel_compiler",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Project8_Staging",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Reduced_CSDK_10_Staging",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "open_deadlock_core_10_D",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "open_deadlock_core_11_D",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Reduced_CSDK_10_D",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Reduced_CSDK_12_D",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "citadel_lua",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Community_SDK_11",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Deadlock_Compiler_Assistant",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "Reduced_CSDK_12_Downloads",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "debian-popit-shell",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "debian-cua-devkit",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    },
+    {
+      "project": "debian-popit-driver",
+      "old_line": "79",
+      "restore_at": "79",
+      "note_ref": "owner-L79",
+      "state": "digest-line-replaced",
+      "bytes": "92",
+      "difference": []
+    }
+  ],
+  "roster": null
+}
