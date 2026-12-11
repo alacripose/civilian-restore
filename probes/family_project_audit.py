@@ -57,11 +57,9 @@ PRE_GENERATOR_TOKEN = "Pre-generator autonomy convention"
 AUDITOR_SCHEMA = "civilian-restore.auditor/1"
 FINDING_BARE_HTTP = "bare-http-surface"
 FINDING_LOOPBACK_HTTP = "loopback-http-surface"
-FINDING_AUTHORIZED_PLAIN = "authorized-plain-surface"
 FINDING_UNSIGNED_UNRECORDED = "unsigned-receipts-unrecorded"
 FINDING_UNSIGNED_COUNT = "unsigned-count-mismatch"
 FINDING_UNSIGNED_RANGE = "unsigned-range-mismatch"
-AUTHORIZED_PLAIN = Path(__file__).resolve().parent / "fixtures" / "authorized-plain-surfaces.json"
 UNSIGNED_RECORD = (Path(__file__).resolve().parent.parent / "logs" / "authority"
                    / "2026-12-11-voice-receipts-unsigned.jsonl")
 FINDING_TRANSPORT_UNVERIFIED = "transport-unverified"
@@ -1838,29 +1836,6 @@ def tls_probe(address, port, timeout=2.0):
         return None
 
 
-def plain_authorized(args, body):
-    """The record that authorizes a plain listener named in a `serve(` call, or None.
-
-    The register refuses an *unauthorized* bare HTTP listener. A listener is authorized only when
-    three things hold together: its call says `read_only=True`, the file refuses every mutating
-    phone route with `secure-origin-required`, and a record names the argument, its port and the
-    family clause that grants it. A plain listener that fails any one of those is still bare.
-    """
-    if "read_only=True" not in args or "secure-origin-required" not in body:
-        return None
-    if not AUTHORIZED_PLAIN.is_file():
-        return None
-    try:
-        data = json.loads(AUTHORIZED_PLAIN.read_text(encoding="utf-8"))
-    except ValueError:
-        return None
-    for surface in data.get("surfaces") or []:
-        argument = str(surface.get("argument") or "")
-        if argument and argument in args and surface.get("clause"):
-            return surface
-    return None
-
-
 def transport_verdict(rows):
     findings = []
     for row in rows or []:
@@ -1870,12 +1845,6 @@ def transport_verdict(rows):
         port = row.get("port")
         listen = f"{address}:{port}"
         evidence = str(row.get("source") or listen)
-        if row.get("authorized"):
-            findings.append({"code": FINDING_AUTHORIZED_PLAIN, "listen": listen,
-                             "evidence": evidence,
-                             "authorized": {key: row["authorized"].get(key)
-                                            for key in ("port", "clause", "role")}})
-            continue
         if row.get("tls") is None:
             findings.append({"code": FINDING_TRANSPORT_UNVERIFIED, "listen": listen,
                              "evidence": evidence})
@@ -1920,10 +1889,8 @@ def transport_evidence(report):
                 if "bind=" not in args or "tls=True" in args:
                     continue
                 line = body[:match.start()].count("\n") + 1
-                authorized = plain_authorized(args, body)
-                source.append({"address": "source-bind", "port": (authorized or {}).get("port"),
+                source.append({"address": "source-bind", "port": None,
                                "pid": 0, "command": args[:300], "loopback": False, "tls": False,
-                               "authorized": authorized,
                                "source": f"{path.relative_to(root).as_posix()}:{line}"})
     verdict = transport_verdict(rows + source)
     digest = None
@@ -2441,13 +2408,13 @@ def selftest():
     checks.append(("a-planted-two-word-owner-line-is-kept", trimmed_lines(two, note_only) == []))
     bare_row = {"address": "source-bind", "port": None, "tls": False, "loopback": False,
                 "source": "toast.py:3114"}
-    checks.append(("a-plain-listener-without-a-clause-is-bare",
+    checks.append(("a-plain-listener-is-refused",
                    transport_verdict([bare_row])["finding"] == FINDING_BARE_HTTP))
-    permitted = {**bare_row, "port": 5209,
-                 "authorized": {"port": 5209, "clause": ["x:1"], "role": "read-only"}}
-    checks.append(("a-plain-listener-with-a-clause-is-named-not-refused",
-                   transport_verdict([permitted])["state"] == "held"
-                   and transport_verdict([permitted])["finding"] == FINDING_AUTHORIZED_PLAIN))
+    called_read_only = {**bare_row, "port": 5209, "read_only": True,
+                        "authorized": {"port": 5209, "clause": ["x:1"], "role": "read-only"}}
+    checks.append(("a-plain-listener-is-refused-whatever-it-is-called",
+                   transport_verdict([called_read_only])["state"] == "refused"
+                   and transport_verdict([called_read_only])["finding"] == FINDING_BARE_HTTP))
     checks.append(("an-unrecorded-unsigned-receipt-refuses",
                    unsigned_verdict(None, ["2026-01-01"])["finding"] == FINDING_UNSIGNED_UNRECORDED))
     recorded = {"unsigned": 2, "earliest": "2026-01-01", "latest": "2026-02-01"}
