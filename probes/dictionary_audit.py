@@ -323,8 +323,11 @@ def main():
         held_findings = sum(r["findings"] for r in readings if r["held"])
         failures = sum(r["findings"] for r in readings if not r["held"])
         checked = sum(1 for r in readings if not r["held"])
+        failing = ",".join(sorted(r["artifact"] for r in readings
+                                  if not r["held"] and r["findings"]))
         print(f"docs_checked={checked} held_files={len(readings) - checked} "
-              f"held_findings={held_findings} failures={failures} suppressed=0")
+              f"held_findings={held_findings} failures={failures} suppressed=0 "
+              f"failing=[{failing}]")
         print(SEMANTICS)
         print(json.dumps({"schema": readings[0]["schema"] if readings else None,
                           "files": len(readings), "held_findings": held_findings,

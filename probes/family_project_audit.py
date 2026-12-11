@@ -1358,6 +1358,8 @@ def append_agents(report, only=None, create=False):
     debian = debian_agents()
     header = fixture_header(report)[0]
     for row in DEBIAN_PROJECTS:
+        if only and row["name"] not in only:
+            continue
         path = debian_paths()[row["name"]]
         if carrier is None:
             results.append({"project": row["name"], "state": "refused", "refusal": "carrier-absent"})
@@ -1698,6 +1700,39 @@ def fixture_body_ok(body, header_digest, *, debian=False):
     return ok
 
 
+def roster_declared():
+    """The joined roster file is the declared set: every row must be present in the report."""
+    path = Path(__file__).resolve().parent.parent / "probes" / "roster.json"
+    if not path.is_file():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8")).get("rows") or None
+    except ValueError:
+        return None
+
+
+def roster_complete(report):
+    """True only when the report holds every declared project and counts its own rows.
+
+    No family size is written into the check: the roster file declares the set, and a project
+    missing from the report fails by name.
+    """
+    rows = roster_declared()
+    if not rows:
+        return False, {"refusal": "roster-rows-absent"}
+    names = {row["name"] for row in report["projects"]}
+    desktop = [row for row in rows if row.get("host") == "desktop"]
+    debian = [row for row in rows if row.get("host") == "debian"]
+    missing = sorted(row["name"] for row in desktop if row["name"] not in names)
+    missing_debian = sorted(row["name"] for row in debian
+                            if row["name"] not in {item["name"] for item in DEBIAN_PROJECTS})
+    counted = report.get("count") == len(report["projects"]) == len(desktop)
+    ok = counted and not missing and not missing_debian and len(debian) == len(DEBIAN_PROJECTS)
+    return ok, {"count": report.get("count"), "projects": len(report["projects"]),
+                "declared": len(rows), "desktop": len(desktop), "debian": len(debian),
+                "missing": missing, "missing_debian": missing_debian}
+
+
 def auditor_report(report, debian, header_digest):
     project_rows = []
     for row in report["projects"]:
@@ -1726,7 +1761,8 @@ def auditor_report(report, debian, header_digest):
         except ValueError:
             sweep_data = {}
     stages = sweep_stages()
-    roster_ok = report.get("count") == 55 and len(DEBIAN_PROJECTS) == 3 and not debian.get("failed")
+    declared, roster_detail = roster_complete(report)
+    roster_ok = declared and not debian.get("failed")
     sweep_ok = bool(sweep_data) and len(stages) >= 3 and all(item.get("state") == "held" for item in stages)
     items = [
         {"id": "fixture-notation", "state": "held" if fixture_ok else "refused",
@@ -1735,6 +1771,7 @@ def auditor_report(report, debian, header_digest):
         {"id": "roster", "state": "held" if roster_ok else "refused",
          "finding": "none" if roster_ok else "debian-projects-ignored",
          "evidence": "docs/family-projects.json and Debian registers",
+         "roster": roster_detail,
          "digest": file_digest(Path(__file__).resolve().parent.parent / "docs" / "family-projects.json")},
         {"id": "sweep", "state": "held" if sweep_ok else "refused",
          "finding": "none" if sweep_ok else "sweep-unverified-claim",

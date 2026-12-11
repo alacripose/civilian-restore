@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-01T15:27:48+00:00",
-  "count": 58,
-  "digest": "blake3:05db7c63279a68b48f3cb7b864bcc6a56f91a12d2ad0a9f47b1706fec05ddbb2",
+  "at": "2026-12-11T08:55:14+00:00",
+  "count": 59,
+  "digest": "blake3:02039e6b8b9b235cc0a5fcc6f08dc286c19340d8136f9a5ce4b94343c2a11a2a",
   "rows": [
     {
       "host": "desktop",
@@ -92,6 +92,11 @@
       "host": "desktop",
       "name": "deadlock-model-forge",
       "root": "<home>/Documents/deadlock-model-forge"
+    },
+    {
+      "host": "desktop",
+      "name": "deadlock-model-forge-bridge",
+      "root": "<drive-F>/Documents/deadlock-model-forge-bridge"
     },
     {
       "host": "desktop",

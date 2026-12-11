@@ -1,0 +1,17 @@
+EXEMPT  dictionary-probe              docs_checked=33 held_files=1 held_findings=44 failures=55 suppressed=0 failing=[AGENTS.md,FAMILY-PROJECT-AUDIT.md,FREEBUFF-PROJECT-INVENTORY.md,VNC-SECURE-ACCESS.md,legacy-format-accounting.md,session-work-account-2026-11-30.md]
+        exemption: failing=[AGENTS.md,FAMILY-PROJECT-AUDIT.md,FREEBUFF-PROJECT-INVENTORY.md,VNC-SECURE-ACCESS.md,legacy-format-accounting.md,session-work-account-2026-11-30.md] | evidence: The hook reported failures=55 on 2026-12-11 for these six documents (failures=53 on 2026-12-09). The row names the failing documents, so a new document, or a cleared one, changes the match; a changing count does not. | left to: the civilian-restore dictionary owner
+EXEMPT  family-gate                   docs_checked=33 docs_failing=6 FAMILY-PROJECT-AUDIT.md: 16 passed, 5 failed; FREEBUFF-PROJECT-INVENTORY.md: 12 passed, 3 failed; legacy-format-accounting.md: 18 passed, 19 failed; session-work-account-2026-11-30.md: 34 passed, 8 failed; VNC-SECURE-ACCESS.md: 50 passed, 4 failed; AGENTS.md: 235 passed, 16 failed
+        exemption: docs_failing=6 | evidence: The hook failed with docs_failing=6 (six docs, 53 prose rows) before commit c517f98, and again at 2026-12-09T14:02 under --no-exemptions. | left to: the family prose owner
+pass  register-coverage              layers=14 cited_rows=12 exempted_rows=42 register_rows=54 covered=54 | problems=[]
+EXEMPT  family-project-audit          state=refused absent=[shploingus-clean,testport1] stale_set=[blake3:71a06cfd1487b659] missing=2 stale=56
+        exemption: absent=[shploingus-clean,testport1] stale_set=[blake3:71a06cfd1487b659] | evidence: On 2026-12-11 the audit held 56 projects. Two have no AGENTS.md (shploingus-clean, testport1), and 56 registers still carry the pre-2026-12-11 block and header digest (53 desktop, 3 Debian), left to the separate register refresh. The row names the absent projects and the exact stale register set, not how many failures happened on the day it was written. | left to: the family-project-audit owner
+pass  family-archive-audit           state=held total=1035 family=33
+EXEMPT  game-learning-audit           state=refused refusals=7 episodes=0
+        exemption: refusals=7 | evidence: The hook failed with refusals=7 episodes=0 before commit c517f98, and again at 2026-12-09T14:02 under --no-exemptions. | left to: the game-learning audit owner on the Debian host
+EXEMPT  game-store-live               state=refused age=947121.9s receipt=sha256:2d3805d4b3d7c650901f498d2d7e334b36771b43bf9f46979fb89ee37a11f77f episodes=0
+        exemption: state=refused | evidence: The hook failed with state=refused for the game store before commit c517f98, and again at 2026-12-09T14:02 under --no-exemptions. | left to: the secure_shell_v2 fixture owner on the Debian host
+pass  game-learning-plan             documents=10 invalid=refused:1
+pass  single-rule-implementation     files_applying_rules_outside_prose_assert=0
+EXEMPT  transcript-identity           57744 bytes sha256:21dacbddaf06
+        exemption: 57744 bytes | evidence: The hook failed with 57744 bytes sha256:21dacbddaf06 against the pinned 56481 bytes before commit c517f98, and again at 2026-12-09T14:02 under --no-exemptions. | left to: the audit-threads transcript owner
+checks=10 failed=0

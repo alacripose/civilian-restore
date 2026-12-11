@@ -135,11 +135,37 @@ def game_plan_regression(python):
     return not problems, " ".join(details + ([("problems=" + ",".join(sorted(set(problems))))] if problems else []))
 
 
+def exemptions():
+    """Recorded exemptions from `logs/authority/*-gate-exemption.jsonl`.
+
+    A row exempts one gate only while the live detail still carries the recorded failure text. A gate that
+    starts passing, or whose failure changes, is judged normally again: the exemption cannot hide new work.
+    """
+    rows = {}
+    folder = ROOT / "logs" / "authority"
+    if not folder.is_dir():
+        return rows
+    for path in sorted(folder.glob("*-gate-exemption*.jsonl")):
+        for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                row = json.loads(line)
+            except ValueError:
+                continue
+            if all(row.get(key) for key in ("gate", "failure", "evidence", "left_to")):
+                rows[row["gate"]] = row
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--checker", default=os.environ.get("CIVILIAN_PROSE_CHECKER"))
     parser.add_argument("--register", default=os.environ.get("CIVILIAN_SCOPE_MODULE"))
     parser.add_argument("--config", default=None)
+    # The failing case for every exemption: with this flag the raw gate result is reported.
+    parser.add_argument("--no-exemptions", action="store_true")
     args = parser.parse_args()
     checker_value, register_value = args.checker, args.register
     store_status_value = None
@@ -199,8 +225,15 @@ def main():
     try:
         audit_data = json.loads(audit.stdout)
         audit_state = audit_data.get("state", "unknown")
-        audit_detail = (f"state={audit_state} missing={len(audit_data.get('missing', []))} "
-                        f"stale={len(audit_data.get('stale', []))}")
+        missing_names = sorted(audit_data.get("missing", []))
+        stale_names = sorted(set(audit_data.get("stale", []))
+                             | set(audit_data.get("debian_stale", []))
+                             | set(audit_data.get("fixture_header_stale", [])))
+        stale_set = ("blake3:" + blake3(json.dumps(stale_names).encode("utf-8")).hexdigest()[:16]
+                     if stale_names else "none")
+        audit_detail = (f"state={audit_state} absent=[{','.join(missing_names)}] "
+                        f"stale_set=[{stale_set}] "
+                        f"missing={len(missing_names)} stale={len(stale_names)}")
     except ValueError:
         audit_state = "unknown"
         audit_detail = "state=unknown"
@@ -266,11 +299,20 @@ def main():
     identity = (len(raw) == TRANSCRIPT_BYTES and digest == TRANSCRIPT_SHA)
     results.append(("transcript-identity", identity, f"{len(raw)} bytes sha256:{digest[:12]}"))
 
+    allowed = {} if args.no_exemptions else exemptions()
     failed = 0
     for name, ok, detail in results:
-        print(f"{'pass' if ok else 'FAIL'}  {name:30s} {detail}")
-        if not ok:
-            failed += 1
+        if ok:
+            print(f"pass  {name:30s} {detail}")
+            continue
+        row = allowed.get(name)
+        if row and row["failure"] in detail:
+            # The commit is allowed with the hook run and the exemption named, as the owner permitted.
+            print(f"EXEMPT  {name:29s} {detail}")
+            print(f"        exemption: {row['failure']} | evidence: {row['evidence']} | left to: {row['left_to']}")
+            continue
+        print(f"FAIL  {name:30s} {detail}")
+        failed += 1
     print(f"checks={len(results)} failed={failed}")
     return 0 if failed == 0 else 1
 

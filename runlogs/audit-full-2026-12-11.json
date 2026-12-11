@@ -1,0 +1,761 @@
+{
+  "digest": "blake3:06107000de2f1202af9445654b90dd1994b5e2f4875231e7fb9d46fa467afe6e",
+  "missing": [
+    "shploingus-clean",
+    "testport1"
+  ],
+  "stale": [
+    "agent_god_build",
+    "civ_target",
+    "ala-system",
+    "alacripose-landing",
+    "AWA3D",
+    "brass-meridian",
+    "bspt",
+    "civilian-restore",
+    "deadlock-classic",
+    "income-engine",
+    "laya-cua-agent",
+    "mako-ios6",
+    "mc3-client13",
+    "minidoc",
+    "popit-blender",
+    "popit-shell",
+    "portal-shell",
+    "stripe",
+    "wayfinder-hand",
+    "Reduced_CSDK_10_F",
+    "goose-work",
+    "gpui-probe",
+    "mods",
+    "planet-shploingus",
+    "shploingus",
+    "shploingus-game",
+    "shploingus-mod-sources",
+    "agent_god_files",
+    "ala_civ_bots_prototype",
+    "ala_package_designer",
+    "db-mc-indev",
+    "deadlock-model-forge",
+    "dl-enclave",
+    "one-lane",
+    "openlock",
+    "openlock_modern",
+    "portal_shell",
+    "secure-shell",
+    "secure_shell_v2",
+    "soul-lens",
+    "AWSO_BSPT-main",
+    "Reduced_CSDK_13",
+    "citadel_compiler",
+    "Project8_Staging",
+    "Reduced_CSDK_10_Staging",
+    "open_deadlock_core_10_D",
+    "open_deadlock_core_11_D",
+    "Reduced_CSDK_10_D",
+    "Reduced_CSDK_12_D",
+    "citadel_lua",
+    "Community_SDK_11",
+    "Deadlock_Compiler_Assistant",
+    "Reduced_CSDK_12_Downloads"
+  ],
+  "heredoc_files": [],
+  "star_census_absent": [],
+  "effort_caveats": [],
+  "liveness_misreports": [],
+  "fixture_missing": [
+    "shploingus-clean"
+  ],
+  "wsl_missing": [
+    "shploingus-clean"
+  ],
+  "work_surface_missing": [
+    "shploingus-clean"
+  ],
+  "registers_missing": [
+    "shploingus-clean"
+  ],
+  "auditor_missing": [
+    "shploingus-clean"
+  ],
+  "fixture_header_missing": [
+    "shploingus-clean"
+  ],
+  "fixture_header_stale": [
+    "agent_god_build",
+    "civ_target",
+    "ala-system",
+    "alacripose-landing",
+    "AWA3D",
+    "brass-meridian",
+    "bspt",
+    "civilian-restore",
+    "deadlock-classic",
+    "income-engine",
+    "laya-cua-agent",
+    "mako-ios6",
+    "mc3-client13",
+    "minidoc",
+    "popit-blender",
+    "popit-shell",
+    "portal-shell",
+    "stripe",
+    "wayfinder-hand",
+    "Reduced_CSDK_10_F",
+    "goose-work",
+    "gpui-probe",
+    "mods",
+    "planet-shploingus",
+    "shploingus",
+    "shploingus-game",
+    "shploingus-mod-sources",
+    "agent_god_files",
+    "ala_civ_bots_prototype",
+    "ala_package_designer",
+    "db-mc-indev",
+    "deadlock-model-forge",
+    "dl-enclave",
+    "one-lane",
+    "openlock",
+    "openlock_modern",
+    "portal_shell",
+    "secure-shell",
+    "secure_shell_v2",
+    "soul-lens",
+    "AWSO_BSPT-main",
+    "Reduced_CSDK_13",
+    "citadel_compiler",
+    "Project8_Staging",
+    "Reduced_CSDK_10_Staging",
+    "open_deadlock_core_10_D",
+    "open_deadlock_core_11_D",
+    "Reduced_CSDK_10_D",
+    "Reduced_CSDK_12_D",
+    "citadel_lua",
+    "Community_SDK_11",
+    "Deadlock_Compiler_Assistant",
+    "Reduced_CSDK_12_Downloads"
+  ],
+  "fixture_header_digest": "blake3:b9aa213a90cf59721c95ed9e8aa5d0b713e5e125db65544d1f5a1f569af68925",
+  "auditor": {
+    "schema": "civilian-restore.auditor/1",
+    "state": "refused",
+    "items": [
+      {
+        "id": "fixture-notation",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "family AGENTS.md blocks and Debian registers",
+        "digest": "blake3:b9aa213a90cf59721c95ed9e8aa5d0b713e5e125db65544d1f5a1f569af68925"
+      },
+      {
+        "id": "roster",
+        "state": "held",
+        "finding": "none",
+        "evidence": "docs/family-projects.json and Debian registers",
+        "roster": {
+          "count": 56,
+          "projects": 56,
+          "declared": 59,
+          "desktop": 56,
+          "debian": 3,
+          "missing": [],
+          "missing_debian": []
+        },
+        "digest": "blake3:9fdde59be44094d7961d6714d1f2f06121f0514f9ad6deefc91debacf97c6d31"
+      },
+      {
+        "id": "sweep",
+        "state": "held",
+        "finding": "none",
+        "evidence": "probes/sweep.json",
+        "digest": "blake3:f7d9536b42c416b6029bd1ef013b045f0a037ee6ddbb4bc163a188d89516ad27"
+      },
+      {
+        "id": "transport",
+        "state": "refused",
+        "finding": "bare-http-surface",
+        "evidence": "popit-shell/toast.py and live listener table",
+        "digest": "blake3:9d174111a8619b6943dd147f7f0ae7f0f25906e89c34a55a06da1478e0a01b22"
+      },
+      {
+        "id": "signatures",
+        "state": "refused",
+        "finding": "signature-absent",
+        "evidence": "popit-shell/runlogs/voice/receipts.jsonl and signing code",
+        "digest": "blake3:59a2e70c79a3b006395991d33e23c0faf68fd07dd63c1803c40c9c64525c9f73"
+      },
+      {
+        "id": "report-completeness",
+        "state": "held",
+        "finding": "none",
+        "evidence": "six-item evidence table",
+        "digest": "blake3:437cb612f03e05dc7f37b3c323718525c348598e2601e2bdcf5750a180623154"
+      }
+    ],
+    "projects": [
+      {
+        "project": "agent_god_build",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/agent_god_build/AGENTS.md",
+        "digest": "blake3:53b58c047196f3e3f3c4c99031370a376bf30b46d22f92be03f68efed83cd349"
+      },
+      {
+        "project": "civ_target",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/civ_target/AGENTS.md",
+        "digest": "blake3:2a1ffa41d62f3a4d31ff5aabe4159567e4409827663123e4f5e65384fbc5e0b9"
+      },
+      {
+        "project": "ala-system",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/ala-system/AGENTS.md",
+        "digest": "blake3:f31d5c780a0a1d710b22e8b70a2780dc7b38a6254ca5d1adfb780369899f623a"
+      },
+      {
+        "project": "alacripose-landing",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/alacripose-landing/AGENTS.md",
+        "digest": "blake3:a4c9caa7e13a48aca6556b39307e02dd7f681225d3ffcd7ce2e1293cf36a72de"
+      },
+      {
+        "project": "AWA3D",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/AWA3D/AGENTS.md",
+        "digest": "blake3:4603bd3f4cbade18726d7a36fd25b1f90990d935830f3758c803a2b83b3f74e7"
+      },
+      {
+        "project": "brass-meridian",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/brass-meridian/AGENTS.md",
+        "digest": "blake3:0adde1a49fbb05e1c9e7b53df9875516313f83e77034e26ba629641178679e0d"
+      },
+      {
+        "project": "bspt",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/bspt/AGENTS.md",
+        "digest": "blake3:71432ded3aa133c9de0e15444b264ef71eb38c6cc80453ab3665c6d187ac7c22"
+      },
+      {
+        "project": "civilian-restore",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/civilian-restore/AGENTS.md",
+        "digest": "blake3:61e4d0f12fae5010ada9fb893006f18574c8bfbb0d623232421cd4513b96337d"
+      },
+      {
+        "project": "deadlock-classic",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/deadlock-classic/AGENTS.md",
+        "digest": "blake3:a61eecbb69f9d3bac3470b2c44cf29df00a034308cddf43237a58786ce135153"
+      },
+      {
+        "project": "deadlock-model-forge-bridge",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/deadlock-model-forge-bridge/AGENTS.md",
+        "digest": "blake3:88dd9550d9eec1644cbd2234b623ee19a4cb7c8cea8ac6068b8329e34aa9c84f"
+      },
+      {
+        "project": "income-engine",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/income-engine/AGENTS.md",
+        "digest": "blake3:fc7c54756c649c50c8685dd9e666af8c519803ed51163a5d892357acbbf9f72a"
+      },
+      {
+        "project": "laya-cua-agent",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/laya-cua-agent/AGENTS.md",
+        "digest": "blake3:e93ca53d3e2a2da724c7699f59be9f5ebb2d63907b6aa85a726d346a4315a519"
+      },
+      {
+        "project": "mako-ios6",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/mako-ios6/AGENTS.md",
+        "digest": "blake3:6501acb2dc2c660f80448d0d04c7e70c67b06a2510ede043c32622407f8a37a4"
+      },
+      {
+        "project": "mc3-client13",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/mc3-client13/AGENTS.md",
+        "digest": "blake3:df59465ba8b6a7ecb4f6d6631d36b73268bedeb050a8e569e7a6c052cee740d9"
+      },
+      {
+        "project": "minidoc",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/minidoc/AGENTS.md",
+        "digest": "blake3:b9ba6ef784ef5f412a35569e7afe2a5da204a3f07704aad83b596e81e954a076"
+      },
+      {
+        "project": "popit-blender",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/popit-blender/AGENTS.md",
+        "digest": "blake3:272db2e8b6cc5bc6b9bec0f9b0bd0f552f575eee923f67d2cab342ccf4d6cdd2"
+      },
+      {
+        "project": "popit-shell",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/popit-shell/AGENTS.md",
+        "digest": "blake3:50faec5e671a992975ee20864fe439a3b6fe2aab07ff9a6281925db08a599bbc"
+      },
+      {
+        "project": "portal-shell",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/portal-shell/AGENTS.md",
+        "digest": "blake3:f5bea7523f9d8d6581716bb0471cb06cfbb78636be64292c47f03d4d3883d971"
+      },
+      {
+        "project": "stripe",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/stripe/AGENTS.md",
+        "digest": "blake3:2b59c6ad1029828937392faa795e17713e4d13014ff3fecaa5640569d78765f3"
+      },
+      {
+        "project": "wayfinder-hand",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Documents/wayfinder-hand/AGENTS.md",
+        "digest": "blake3:a44594a47f44e0d33645554ba503bc4670645ae6ad1ed67e1baefa0d1a176d53"
+      },
+      {
+        "project": "Reduced_CSDK_10_F",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/Downloaded Files/Reduced CSDK 10/AGENTS.md",
+        "digest": "blake3:dd9551fb99cd6e595767579c0476ca5bb3322dfd29ce60a69a0a31c5e60114f5"
+      },
+      {
+        "project": "goose-work",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/goose-work/AGENTS.md",
+        "digest": "blake3:9e54d00f493c072c6c98529aa547ddcc1deb383ae87467ecede475a68049c550"
+      },
+      {
+        "project": "gpui-probe",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/gpui-probe/AGENTS.md",
+        "digest": "blake3:4aca1e6a081287d6f68dcea6a112ed21a8538518a6aa633260c04d4d6583e32f"
+      },
+      {
+        "project": "mods",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/mods/AGENTS.md",
+        "digest": "blake3:8ce9e0b614a2813593a1e9bebc780bce85166ad8ffb160d45a0db31d0c6f94b1"
+      },
+      {
+        "project": "planet-shploingus",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/planet-shploingus/AGENTS.md",
+        "digest": "blake3:8016cd014761f381a6af992781a76bc1efb554f8aa981dea69176c7f9e9e1250"
+      },
+      {
+        "project": "shploingus",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/shploingus/AGENTS.md",
+        "digest": "blake3:037717f9be2a7fdc629bedb9b59646035e19e60bcfa98875b48999be1c36f2b7"
+      },
+      {
+        "project": "shploingus-game",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/shploingus-game/AGENTS.md",
+        "digest": "blake3:407e1351a76c5fb36867bcedba13dc2eef923ba0f0f2a3f9ab4441812e6fa920"
+      },
+      {
+        "project": "shploingus-mod-sources",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "F:/shploingus-mod-sources/AGENTS.md",
+        "digest": "blake3:1949b034120a10807de39cc4e074ec6788559ef16496fb31e0508749da5c1157"
+      },
+      {
+        "project": "agent_god_files",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/agent_god_files/AGENTS.md",
+        "digest": "blake3:499043630cb7ccd606d8a24102b068c6ef01d3784ec38a4945fd9f31289bc7e3"
+      },
+      {
+        "project": "ala_civ_bots_prototype",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/ala_civ_bots_prototype/AGENTS.md",
+        "digest": "blake3:73e7afbaf50bc71c92785787d8bd993bb38779040f7e8e1a8ff0ae222e3b3677"
+      },
+      {
+        "project": "ala_package_designer",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/ala_package_designer/AGENTS.md",
+        "digest": "blake3:3ec8b333063757b1563b05cbaeba22bb1a10139105c3c48699002b56237c2628"
+      },
+      {
+        "project": "db-mc-indev",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/db-mc-indev/AGENTS.md",
+        "digest": "blake3:a66c8bdd24058d6b8c1e71b68634ff92519330f81c1190aefa341141d8bb681c"
+      },
+      {
+        "project": "deadlock-model-forge",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/deadlock-model-forge/AGENTS.md",
+        "digest": "blake3:ead44b08077b3a1a22ffa2e2a5e58a2050e32929968fa1db28dab760a4992fd9"
+      },
+      {
+        "project": "dl-enclave",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/dl-enclave/AGENTS.md",
+        "digest": "blake3:faf20c2eabdd633db2df99f13fee416c0154c734aac525030cf122285ab74199"
+      },
+      {
+        "project": "one-lane",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/one-lane/AGENTS.md",
+        "digest": "blake3:1f677b9e3212c72e153464650c446a3bf726e6a70f53f2ba9a801c834f1b0bab"
+      },
+      {
+        "project": "openlock",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/openlock/AGENTS.md",
+        "digest": "blake3:4c7bc0738cb64f8b85eeb1e3d2698929c4c58d4c92ac34916f975094af425de6"
+      },
+      {
+        "project": "openlock_modern",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/openlock_modern/AGENTS.md",
+        "digest": "blake3:52c8993746053c50cb1256c91a334193e9d6f488b6b52c883f94f1d78999ccd0"
+      },
+      {
+        "project": "portal_shell",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/portal_shell/AGENTS.md",
+        "digest": "blake3:fb161cefcc31d880347657e1cc3f460f33d6c307c5350d992a712863ece42760"
+      },
+      {
+        "project": "secure-shell",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/secure-shell/AGENTS.md",
+        "digest": "blake3:623be06c6b2030d410f5836f2be5ec2b745192fa7aa5988de2bd988826f054e3"
+      },
+      {
+        "project": "secure_shell_v2",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/secure_shell_v2/AGENTS.md",
+        "digest": "blake3:af7114442453426ab245e7ce25ac961ab9f65706019a4e7e32337c9e7b5063a9"
+      },
+      {
+        "project": "shploingus-clean",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/shploingus-clean/AGENTS.md",
+        "digest": "blake3:347adc2181df91ec2dd0aa2088bf95960594541afed3846da37a836b7db090e7"
+      },
+      {
+        "project": "soul-lens",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/soul-lens/AGENTS.md",
+        "digest": "blake3:1c62be01d6c3a4ebd708fa468405e4131a6f9095f8f9c9d7e6f704352293d37c"
+      },
+      {
+        "project": "testport1",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Documents/testport1/AGENTS.md",
+        "digest": null
+      },
+      {
+        "project": "AWSO_BSPT-main",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Downloads/AWSO_BSPT-main/AGENTS.md",
+        "digest": "blake3:06980346fe97bbd7a9a037ef3e044532dd5556bd76d536a402daf6a579e4d804"
+      },
+      {
+        "project": "Reduced_CSDK_13",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "C:/Users/ala/Downloads/Reduced_CSDK_13/AGENTS.md",
+        "digest": "blake3:d79275bfaa6ede7361a24b0fb68c20309fe133a43a054703eb3e802637fb03e9"
+      },
+      {
+        "project": "citadel_compiler",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Documents/citadel_compiler/AGENTS.md",
+        "digest": "blake3:6675711d1c00d8627d5a8af434036009c215399404f8d6c96327a07548fa2467"
+      },
+      {
+        "project": "Project8_Staging",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Documents/Documents/deadlockpreview/Project8Staging/AGENTS.md",
+        "digest": "blake3:80a0146f1da411fdc826f174d3fb3e0b1c7d35b14c5fe9ef99ff4c210b3c8ae2"
+      },
+      {
+        "project": "Reduced_CSDK_10_Staging",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Documents/Documents/deadlockpreview/Project8Staging/Reduced_CSDK_10/AGENTS.md",
+        "digest": "blake3:0101adee25a64b2f5ab41985798303a6112bd646ff96e4ecd82424fbeefa8cf3"
+      },
+      {
+        "project": "open_deadlock_core_10_D",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Documents/open_deadlock_core/AGENTS.md",
+        "digest": "blake3:f99f5765c9868c37f188479ea6d2fb73b2761715cfdc64df5409e4c9eee524a8"
+      },
+      {
+        "project": "open_deadlock_core_11_D",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Documents/open_deadlock_core11/AGENTS.md",
+        "digest": "blake3:80fdc8a509f548ff0b4e4c8a833c10454b21e0a7d3fc0fdeab4cf6eeb2dfb4c8"
+      },
+      {
+        "project": "Reduced_CSDK_10_D",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Documents/Reduced CSDK 10/AGENTS.md",
+        "digest": "blake3:a20dce8cef1a77dc0e477cea13e97733de025a101bf089e54cf5ef332c72918b"
+      },
+      {
+        "project": "Reduced_CSDK_12_D",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Documents/Reduced_CSDK_12/AGENTS.md",
+        "digest": "blake3:8dca6abd2bd81c74477deb154edff53fb6a47448cbd49daebe764435a36a90ff"
+      },
+      {
+        "project": "citadel_lua",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Downloads/citadel_lua/AGENTS.md",
+        "digest": "blake3:6f8889275f6429baac50c4870f3c318c0ed33c9e4b56ca1caadb2b615a8f621c"
+      },
+      {
+        "project": "Community_SDK_11",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Downloads/Community SDK 11/AGENTS.md",
+        "digest": "blake3:94bf9274fe8f819f604ec11f1adaa1e19e248d33c25a565d907cc7eeb60daeb0"
+      },
+      {
+        "project": "Deadlock_Compiler_Assistant",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Downloads/Deadlock Compiler Assistant Tool/AGENTS.md",
+        "digest": "blake3:fe2c2551f9f13d9159386cc0908f4d5132ab3ebb39c39b6834b68ce46f05899a"
+      },
+      {
+        "project": "Reduced_CSDK_12_Downloads",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "D:/Users/alacrity/Downloads/Reduced_CSDK_12/AGENTS.md",
+        "digest": "blake3:e039caacb94f09b60cc51b705c60842d438694a18a3976c12305abd8ccca5825"
+      }
+    ],
+    "debian": [
+      {
+        "project": "debian-popit-shell",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "/home/alacrity/civilian-restore/AGENTS.md",
+        "digest": "blake3:145dc9a931554ff6e9674cec3006e84ddb76093e96dbf158d93bf2025994c197"
+      },
+      {
+        "project": "debian-cua-devkit",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "/home/alacrity/cua-devkit/AGENTS.md",
+        "digest": "blake3:69d5dc1fb80ca66b0ba2a90379f3140df2939367f3dc4bcaf181f5c324b53787"
+      },
+      {
+        "project": "debian-popit-driver",
+        "state": "refused",
+        "finding": "auditor-instruction-omitted",
+        "evidence": "/home/alacrity/popit-driver/AGENTS.md",
+        "digest": "blake3:b0d54a96dfb1e865dcd6a4a83508638e673a709c81ab57ad827ae144777ca846"
+      }
+    ],
+    "transport": {
+      "state": "refused",
+      "finding": "bare-http-surface",
+      "findings": [
+        {
+          "code": "loopback-http-surface",
+          "listen": "127.0.0.1:5176",
+          "evidence": "live-listener"
+        },
+        {
+          "code": "loopback-http-surface",
+          "listen": "127.0.0.1:5175",
+          "evidence": "live-listener"
+        },
+        {
+          "code": "bare-http-surface",
+          "listen": "source-bind:None",
+          "evidence": "toast.py:3108"
+        },
+        {
+          "code": "bare-http-surface",
+          "listen": "source-bind:None",
+          "evidence": "toast.py:3114"
+        }
+      ],
+      "rows": [
+        {
+          "address": "127.0.0.1",
+          "port": 5176,
+          "pid": 9412,
+          "command": "C:\\Users\\ala\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe -m http.server 5176 --bind 127.0.0.1 --directory C:/Users/ala/AppData/Local/Temp/site",
+          "loopback": true,
+          "tls": false,
+          "source": "live-listener"
+        },
+        {
+          "address": "127.0.0.1",
+          "port": 5175,
+          "pid": 17116,
+          "command": "C:\\Users\\ala\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe -m http.server 5175 --bind 127.0.0.1 --directory dist",
+          "loopback": true,
+          "tls": false,
+          "source": "live-listener"
+        }
+      ],
+      "source": [
+        {
+          "address": "source-bind",
+          "port": null,
+          "pid": 0,
+          "command": "toast, args.archive_port, bind=lan_bind, archive=True",
+          "loopback": false,
+          "tls": false,
+          "source": "toast.py:3108"
+        },
+        {
+          "address": "source-bind",
+          "port": null,
+          "pid": 0,
+          "command": "toast, args.lan_port, bind=lan_bind",
+          "loopback": false,
+          "tls": false,
+          "source": "toast.py:3114"
+        }
+      ],
+      "evidence": [
+        "popit-shell/toast.py",
+        "live-listener-table"
+      ],
+      "digest": "blake3:9d174111a8619b6943dd147f7f0ae7f0f25906e89c34a55a06da1478e0a01b22"
+    },
+    "signatures": {
+      "state": "refused",
+      "finding": "signature-absent",
+      "rows": 1798,
+      "unsigned": 1798,
+      "legacy": 1628,
+      "samples": [
+        {
+          "id": "voice-0001",
+          "profile": "assistant",
+          "engine": "windows-sapi",
+          "digest": "sha256:fcc8afdecb905b984579adb3",
+          "finding": "signature-absent"
+        },
+        {
+          "id": "voice-0002",
+          "profile": "assistant",
+          "engine": "windows-sapi",
+          "digest": "sha256:49fc09d92ce84abb6aefc809",
+          "finding": "signature-absent"
+        },
+        {
+          "id": "voice-0003",
+          "profile": "cua-chat",
+          "engine": "windows-sapi",
+          "digest": "sha256:dfb03d8ad16cd0994519d58f",
+          "finding": "signature-absent"
+        },
+        {
+          "id": "voice-0004",
+          "profile": "cua-chat",
+          "engine": "windows-sapi",
+          "digest": "sha256:074d02657a156241a99f38da",
+          "finding": "signature-absent"
+        },
+        {
+          "id": "voice-0005",
+          "profile": "civilian",
+          "engine": "windows-sapi",
+          "digest": "sha256:948712a0b150e73eef2b09c8",
+          "finding": "signature-absent"
+        }
+      ],
+      "code": [
+        {
+          "path": "envelope.py",
+          "digest": "blake3:e0295193f389c57c1f02ee1bf06e7e51b1536da2cfae072b571d879796d55924",
+          "dual": false
+        },
+        {
+          "path": "app_package.py",
+          "digest": "blake3:556f85876aaa73d9e350d7594b9e5fbf5088344873c7690332b2ef166670cab5",
+          "dual": false
+        },
+        {
+          "path": "settings_package.py",
+          "digest": "blake3:ed90c93745780313cc2f4dbda6f82b31833231c61acc67d5bbde5d7eda01e5cb",
+          "dual": false
+        }
+      ],
+      "evidence": [
+        "F:\\Documents\\popit-shell\\runlogs\\voice\\receipts.jsonl"
+      ],
+      "digest": "blake3:59a2e70c79a3b006395991d33e23c0faf68fd07dd63c1803c40c9c64525c9f73"
+    }
+  },
+  "debian_route": "carried",
+  "debian_missing": [],
+  "debian_failed": [],
+  "debian_errors": {},
+  "debian_stale": [
+    "debian-popit-shell",
+    "debian-cua-devkit",
+    "debian-popit-driver"
+  ],
+  "debian_projects": 3,
+  "state": "refused"
+}

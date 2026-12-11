@@ -1,0 +1,186 @@
+scan <home>/Documents
+project <home>/Documents/agent_god_files
+project <home>/Documents/ala_civ_bots_prototype
+project <home>/Documents/ala_package_designer
+project <home>/Documents/db-mc-indev
+project <home>/Documents/deadlock-model-forge
+project <home>/Documents/dl-enclave
+project <home>/Documents/one-lane
+project <home>/Documents/openlock
+project <home>/Documents/openlock_modern
+project <home>/Documents/portal_shell
+project <home>/Documents/secure-shell
+project <home>/Documents/secure_shell_v2
+project <home>/Documents/shploingus-clean
+project <home>/Documents/soul-lens
+project <home>/Documents/testport1
+scan <drive-F>/Documents
+project <drive-F>/Documents/_skills-audit/claude-skills
+project <drive-F>/Documents/_skills-audit/stop-slop
+project <drive-F>/Documents/ala-system
+project <drive-F>/Documents/alacripose-landing
+project <drive-F>/Documents/AWA3D
+project <drive-F>/Documents/blender-src
+project <drive-F>/Documents/brass-meridian
+project <drive-F>/Documents/bspt
+project <drive-F>/Documents/civilian-restore
+project <drive-F>/Documents/civilians
+project <drive-F>/Documents/deadlock-classic
+project <drive-F>/Documents/deadlock-model-forge-bridge
+project <drive-F>/Documents/family_sound_registers
+project <drive-F>/Documents/income-engine
+project <drive-F>/Documents/laya-cua-agent
+project <drive-F>/Documents/mako-ios6
+project <drive-F>/Documents/mc3-client13
+project <drive-F>/Documents/minidoc
+project <drive-F>/Documents/popit-blender
+project <drive-F>/Documents/popit-shell
+project <drive-F>/Documents/portal-shell
+project <drive-F>/Documents/prose-fundamentals
+project <drive-F>/Documents/stripe
+project <drive-F>/Documents/systems_orchestration_manager
+project <drive-F>/Documents/unstoppable-ref
+project <drive-F>/Documents/wayfinder-hand
+scan <drive-F>/.
+project <drive-F>/agent_god_build
+project <drive-F>/civ_target
+project <drive-F>/Downloaded Files/Endless-Inventory
+project <drive-F>/Downloaded Files/OpenCut-0.3.0
+project <drive-F>/Downloaded Files/portal_rust
+project <drive-F>/Downloaded Files/Reduced CSDK 10
+project <drive-F>/Downloaded Files/ValveResourceFormat
+project <drive-F>/Downloaded Files/voxy-neoforge-rewrite
+project <drive-F>/goose-work
+project <drive-F>/gpui-probe
+project <drive-F>/mods
+project <drive-F>/planet-shploingus
+project <drive-F>/shploingus
+project <drive-F>/shploingus-game
+project <drive-F>/shploingus-mod-sources
+project <drive-F>/Strata
+project <drive-F>/structurizr-rs
+project <drive-F>/tmp/pf
+scan <drive-D>/.
+scan <drive-E>/.
+scan <drive-H>/.
+scan <drive-J>/.
+read <drive-F>/agent_god_build
+read <drive-F>/civ_target
+read <drive-F>/Documents/_skills-audit/claude-skills
+read <drive-F>/Documents/_skills-audit/stop-slop
+read <drive-F>/Documents/ala-system
+read <drive-F>/Documents/alacripose-landing
+read <drive-F>/Documents/AWA3D
+read <drive-F>/Documents/blender-src
+read <drive-F>/Documents/brass-meridian
+read <drive-F>/Documents/bspt
+read <drive-F>/Documents/civilian-restore
+read <drive-F>/Documents/civilians
+read <drive-F>/Documents/deadlock-classic
+read <drive-F>/Documents/deadlock-model-forge-bridge
+read <drive-F>/Documents/family_sound_registers
+read <drive-F>/Documents/income-engine
+read <drive-F>/Documents/laya-cua-agent
+read <drive-F>/Documents/mako-ios6
+read <drive-F>/Documents/mc3-client13
+read <drive-F>/Documents/minidoc
+read <drive-F>/Documents/popit-blender
+read <drive-F>/Documents/popit-shell
+read <drive-F>/Documents/portal-shell
+read <drive-F>/Documents/prose-fundamentals
+read <drive-F>/Documents/stripe
+read <drive-F>/Documents/systems_orchestration_manager
+read <drive-F>/Documents/unstoppable-ref
+read <drive-F>/Documents/wayfinder-hand
+read <drive-F>/Downloaded Files/Endless-Inventory
+read <drive-F>/Downloaded Files/OpenCut-0.3.0
+read <drive-F>/Downloaded Files/portal_rust
+read <drive-F>/Downloaded Files/Reduced CSDK 10
+read <drive-F>/Downloaded Files/ValveResourceFormat
+read <drive-F>/Downloaded Files/voxy-neoforge-rewrite
+read <drive-F>/goose-work
+read <drive-F>/gpui-probe
+read <drive-F>/mods
+read <drive-F>/planet-shploingus
+read <drive-F>/shploingus
+read <drive-F>/shploingus-game
+read <drive-F>/shploingus-mod-sources
+read <drive-F>/Strata
+read <drive-F>/structurizr-rs
+read <drive-F>/tmp/pf
+read <home>/Documents/agent_god_files
+read <home>/Documents/ala_civ_bots_prototype
+read <home>/Documents/ala_package_designer
+read <home>/Documents/db-mc-indev
+read <home>/Documents/deadlock-model-forge
+read <home>/Documents/dl-enclave
+read <home>/Documents/one-lane
+read <home>/Documents/openlock
+read <home>/Documents/openlock_modern
+read <home>/Documents/portal_shell
+read <home>/Documents/secure-shell
+read <home>/Documents/secure_shell_v2
+read <home>/Documents/shploingus-clean
+read <home>/Documents/soul-lens
+read <home>/Documents/testport1
+projects 59 roots 9
+  agent_god_build                  <drive-F>/agent_god_build
+  civ_target                       <drive-F>/civ_target
+  claude-skills                    <drive-F>/Documents/_skills-audit/claude-skills
+  stop-slop                        <drive-F>/Documents/_skills-audit/stop-slop
+  ala-system                       <drive-F>/Documents/ala-system
+  alacripose-landing               <drive-F>/Documents/alacripose-landing
+  AWA3D                            <drive-F>/Documents/AWA3D
+  blender-src                      <drive-F>/Documents/blender-src
+  brass-meridian                   <drive-F>/Documents/brass-meridian
+  bspt                             <drive-F>/Documents/bspt
+  civilian-restore                 <drive-F>/Documents/civilian-restore
+  civilians                        <drive-F>/Documents/civilians
+  deadlock-classic                 <drive-F>/Documents/deadlock-classic
+  deadlock-model-forge-bridge      <drive-F>/Documents/deadlock-model-forge-bridge
+  family_sound_registers           <drive-F>/Documents/family_sound_registers
+  income-engine                    <drive-F>/Documents/income-engine
+  laya-cua-agent                   <drive-F>/Documents/laya-cua-agent
+  mako-ios6                        <drive-F>/Documents/mako-ios6
+  mc3-client13                     <drive-F>/Documents/mc3-client13
+  minidoc                          <drive-F>/Documents/minidoc
+  popit-blender                    <drive-F>/Documents/popit-blender
+  popit-shell                      <drive-F>/Documents/popit-shell
+  portal-shell                     <drive-F>/Documents/portal-shell
+  prose-fundamentals               <drive-F>/Documents/prose-fundamentals
+  stripe                           <drive-F>/Documents/stripe
+  systems_orchestration_manager    <drive-F>/Documents/systems_orchestration_manager
+  unstoppable-ref                  <drive-F>/Documents/unstoppable-ref
+  wayfinder-hand                   <drive-F>/Documents/wayfinder-hand
+  Endless-Inventory                <drive-F>/Downloaded Files/Endless-Inventory
+  OpenCut-0.3.0                    <drive-F>/Downloaded Files/OpenCut-0.3.0
+  portal_rust                      <drive-F>/Downloaded Files/portal_rust
+  Reduced_CSDK_10_F                <drive-F>/Downloaded Files/Reduced CSDK 10
+  ValveResourceFormat              <drive-F>/Downloaded Files/ValveResourceFormat
+  voxy-neoforge-rewrite            <drive-F>/Downloaded Files/voxy-neoforge-rewrite
+  goose-work                       <drive-F>/goose-work
+  gpui-probe                       <drive-F>/gpui-probe
+  mods                             <drive-F>/mods
+  planet-shploingus                <drive-F>/planet-shploingus
+  shploingus                       <drive-F>/shploingus
+  shploingus-game                  <drive-F>/shploingus-game
+  shploingus-mod-sources           <drive-F>/shploingus-mod-sources
+  Strata                           <drive-F>/Strata
+  structurizr-rs                   <drive-F>/structurizr-rs
+  pf                               <drive-F>/tmp/pf
+  agent_god_files                  <home>/Documents/agent_god_files
+  ala_civ_bots_prototype           <home>/Documents/ala_civ_bots_prototype
+  ala_package_designer             <home>/Documents/ala_package_designer
+  db-mc-indev                      <home>/Documents/db-mc-indev
+  deadlock-model-forge             <home>/Documents/deadlock-model-forge
+  dl-enclave                       <home>/Documents/dl-enclave
+  one-lane                         <home>/Documents/one-lane
+  openlock                         <home>/Documents/openlock
+  openlock_modern                  <home>/Documents/openlock_modern
+  portal_shell                     <home>/Documents/portal_shell
+  secure-shell                     <home>/Documents/secure-shell
+  secure_shell_v2                  <home>/Documents/secure_shell_v2
+  shploingus-clean                 <home>/Documents/shploingus-clean
+  soul-lens                        <home>/Documents/soul-lens
+  testport1                        <home>/Documents/testport1
+EXIT=0

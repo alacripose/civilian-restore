@@ -1,10 +1,8 @@
 # Family project audit
 
-Generated 2026-12-01T10:37:05+00:00 from 55 project roots.
+Generated 2026-12-11T09:03:43+00:00 from 56 project roots.
 
-The roster is discovered from project markers and the owner's named work roots.
-
-A source checkout, an AGENTS file, a package manifest or a README with a source tree marks a project.
+The roster is discovered from project markers and the owner's named work roots. A source checkout, an AGENTS file, a package manifest or a README with a source tree marks a project.
 
 | Project | Root | Revision | Code | Probes | Packages | Signing | AGENTS |
 |---|---|---|---|---|---|---|---|
@@ -17,6 +15,7 @@ A source checkout, an AGENTS file, a package manifest or a README with a source 
 | `bspt` | `<drive-F>/Documents/bspt` | `none` | none | 0 | none | none | yes |
 | `civilian-restore` | `<drive-F>/Documents/civilian-restore` | `none dirty` | py:14, cs:1 | 2 | none | blake3, cosign, ed25519, gpg, sha-256, sha256, signify | yes |
 | `deadlock-classic` | `<drive-F>/Documents/deadlock-classic` | `c1e1a9229c59 dirty` | py:34, js:4, cs:1, sh:1 | 0 | none, dist:2 | ed25519, sha-256, sha256 | yes |
+| `deadlock-model-forge-bridge` | `<drive-F>/Documents/deadlock-model-forge-bridge` | `none` | rs:6 | 0 | Cargo.toml | blake3 | yes |
 | `income-engine` | `<drive-F>/Documents/income-engine` | `none` | py:7, js:1, mjs:1 | 0 | none | sha256 | yes |
 | `laya-cua-agent` | `<drive-F>/Documents/laya-cua-agent` | `none` | py:31, sh:7 | 0 | pyproject.toml | gpg, sha256 | yes |
 | `mako-ios6` | `<drive-F>/Documents/mako-ios6` | `68af4d0808a1` | h:1504, c:1116, cpp:130, sh:23, py:5, js:1 | 1 | none | blake3, ed25519, sha-256, sha256 | yes |
@@ -49,7 +48,7 @@ A source checkout, an AGENTS file, a package manifest or a README with a source 
 | `secure_shell_v2` | `<home>/Documents/secure_shell_v2` | `e401698344b4 dirty` | py:28 | 0 | none | blake3, ed25519, sha-256, sha256 | yes |
 | `shploingus-clean` | `<home>/Documents/shploingus-clean` | `4681e1808eea` | rs:430, sh:12, py:4, cpp:1 | 3 | Cargo.toml | sha-256, sha256 | yes |
 | `soul-lens` | `<home>/Documents/soul-lens` | `ca311a4fb0f5 dirty` | js:28, py:15, ps1:2 | 5 | none, dist:2 | sha-256, sha256 | yes |
-| `testport1` | `<home>/Documents/testport1` | `d3151222e3c2 dirty` | rs:86, py:5 | 2 | Cargo.toml | sha-256, sha256 | yes |
+| `testport1` | `<home>/Documents/testport1` | `d3151222e3c2 dirty` | rs:86, py:5 | 2 | Cargo.toml | sha-256, sha256 | no |
 | `AWSO_BSPT-main` | `<home>/Downloads/AWSO_BSPT-main` | `none` | py:9, js:1, sh:1 | 0 | none | ed25519, gpg, sha-256, sha256 | yes |
 | `Reduced_CSDK_13` | `<home>/Downloads/Reduced_CSDK_13` | `none` | js:4 | 4 | none | blake3, sha256 | yes |
 | `citadel_compiler` | `<legacy-home>/Documents/citadel_compiler` | `none` | none | 0 | none | none | yes |
@@ -68,51 +67,15 @@ Canonical markdown: `docs/FAMILY-PROJECT-AUDIT.md`.
 
 ## Owner inclusion rule
 
-Every project owned or named by the owner is in the roster.
-
-The only excluded projects are Git checkouts whose remote is another person's project.
+Every project owned or named by the owner is in the roster. The only excluded projects are Git checkouts whose remote is another person's project.
 
 ## Permanent fixture
 
-The `secure_shell` game store is a permanent family fixture, not a per-project dependency.
-
-On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and.
-
-Writes a receipted heartbeat every 15 seconds.
-
-Its live state is exported to `secure_shell_v2/reports/game-store-status.json`.
-
-the heartbeat is operational, not a game measurement.
-
-A project never builds a private substitute store and is never blocked by missing Mongo.
-
-If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work.
+The `secure_shell` game store is a permanent family fixture, not a per-project dependency. On the Debian host, `secure-shell-game-store.service` is enabled and active, restarts on stop, admits game documents only under a `game-admit` Axis ticket and read receipt, and writes a receipted heartbeat every 15 seconds. Its live state is exported to `secure_shell_v2/reports/game-store-status.json`; the heartbeat is operational, not a game measurement. A project never builds a private substitute store and is never blocked by missing Mongo. If its own host cannot reach the fixture, it records `store-fixture-unreached` with the next host command and continues with its non-store work.
 
 ## WSL role
 
-WSL on the desktop is the transport to the physical Debian machine, never a workspace.
-
-Debian work (builds, tests, servers, stores, residents, logs) runs on that machine through the family ssh path the owning project resolves locally.
-
-a host address is never written into a public file.
-
-A server, store, resident, build or log created inside the WSL filesystem is a recorded collision, `wsl-workspace-substitution`, not a result.
-
-WSL was never the restore target and it never stands in for the Debian machine.
-
-A working Debian machine exists, so.
-
-A project that answers a Debian act from WSL, or reports Debian work as done because.
-
-WSL answered, records `wsl-stands-in-for-debian` and the act stays unrun.
-
-The Debian machine has a visible surface.
-
-LXQt on its own DISPLAY:0 at 1024x768, signed in as the owner, reached over its ssh path and driven there with xdotool and ImageMagick `import` captures.
-
-A GUI act on that machine is performed on that surface.
-
-the WSLg display of the desktop's WSL distro is a different surface and is never presented as the Debian machine's screen.
+WSL on the desktop is the transport to the physical Debian machine, never a workspace. Debian work (builds, tests, servers, stores, residents, logs) runs on that machine through the family ssh path the owning project resolves locally; a host address is never written into a public file. A server, store, resident, build or log created inside the WSL filesystem is a recorded collision, `wsl-workspace-substitution`, not a result. WSL was never the restore target and it never stands in for the Debian machine: a working Debian machine exists, so a project that answers a Debian act from WSL, or reports Debian work as done because WSL answered, records `wsl-stands-in-for-debian` and the act stays unrun. The Debian machine has a visible surface: LXQt on its own DISPLAY :0 at 1024x768, signed in as the owner, reached over its ssh path and driven there with xdotool and ImageMagick `import` captures. A GUI act on that machine is performed on that surface; the WSLg display of the desktop's WSL distro is a different surface and is never presented as the Debian machine's screen.
 
 ## Excluded third-party checkouts
 
@@ -128,22 +91,13 @@ the WSLg display of the desktop's WSL distro is a different surface and is never
 ## Archive sweep
 
 Archives read: 1035.
-
-Family archives: 33.
-
-Unknown projects: 13.
-
-Third-party references: 625.
-
-Unreadable: 362.
-
+Family archives: 33. Unknown projects: 13.
+Third-party references: 625. Unreadable: 362.
 The full archive list is `docs/family-archives.json`.
 
 ## Family CSDK checkouts
 
-These are family-owned CSDK checkouts across time.
-
-They are not the official CSDK checkout.
+These are family-owned CSDK checkouts across time. They are not the official CSDK checkout.
 
 | Checkout | Root | CSDK line |
 |---|---|---|
@@ -161,12 +115,7 @@ They are not the official CSDK checkout.
 | `Deadlock_Compiler_Assistant` | `<legacy-home>/Downloads/Deadlock Compiler Assistant Tool` | CSDK tool |
 | `Reduced_CSDK_12_Downloads` | `<legacy-home>/Downloads/Reduced_CSDK_12` | CSDK12 |
 
-Primelock is a separate lineage.
-
-Its addons are staged under Project8Staging/Reduced_CSDK_10/content/citadel_addons.
-
-That tree is not the official CSDK.
-
+Primelock is a separate lineage. Its addons are staged under Project8Staging/Reduced_CSDK_10/content/citadel_addons. That tree is not the official CSDK.
 Addon folders: `primelock_3lane`, `primelock_assets`, `primelock_openlock`, `openlock_primelock_em1_soldier`.
 
 ## Archive-only projects
@@ -175,39 +124,37 @@ Addon folders: `primelock_3lane`, `primelock_assets`, `primelock_openlock`, `ope
 |---|---|---|---|
 | `dota-0423lite` | `<drive-F>/Downloaded Files/dota-0423lite_ship.zip` | dota-0423lite_ship | archive class: ala |
 | `portal_rust` | `<drive-F>/Downloaded Files/portal_rust.zip` | portal_rust | archive class: portal |
-| `Bonsai-demo` | `<home>/Bonsai-demo.zip` |.agents, agent_uploads, community-benchmarks,.git | archive class: ala, bspt |
-| `business-mind` | `<home>/business-mind.zip` | app,.ruff_cache, certs, docs | archive class |
-| `cua-mc-bot` | `<home>/cua-mc-bot.zip` | seasons, cua_mc_bot, tests,.runtime | archive class |
+| `Bonsai-demo` | `<home>/Bonsai-demo.zip` | .agents, agent_uploads, community-benchmarks, .git | archive class: ala, bspt |
+| `business-mind` | `<home>/business-mind.zip` | app, .ruff_cache, certs, docs | archive class |
+| `cua-mc-bot` | `<home>/cua-mc-bot.zip` | seasons, cua_mc_bot, tests, .runtime | archive class |
 | `openlock-reference` | `<home>/Documents/popit_base/references/OPENLOCK-REV06-SOURCE-AND-VECTORS.zip` | vectors, reference_frames, source, OPENLOCK-CONFLUENT-DREAMS-INTERLINE-REV06.md | archive class: family, openlock, popit |
-| `open_deadlock_core` | `<legacy-home>/Documents/Documents/open_deadlock_core10.zip` | Reduced CSDK 10 | family-owned CSDK checkout. not the official CSDK checkout |
-| `Reduced_CSDK` | `<legacy-home>/Documents/Documents/Reduced_CSDK_12.zip` | game, content, crashy_projected_particles.txt | family-owned CSDK checkout. not the official CSDK checkout |
-| `Community_SDK` | `<legacy-home>/Downloads/Community SDK 11.zip` | Community SDK 11 | family-owned CSDK checkout. not the official CSDK checkout |
+| `open_deadlock_core` | `<legacy-home>/Documents/Documents/open_deadlock_core10.zip` | Reduced CSDK 10 | family-owned CSDK checkout; not the official CSDK checkout |
+| `Reduced_CSDK` | `<legacy-home>/Documents/Documents/Reduced_CSDK_12.zip` | game, content, crashy_projected_particles.txt | family-owned CSDK checkout; not the official CSDK checkout |
+| `Community_SDK` | `<legacy-home>/Downloads/Community SDK 11.zip` | Community SDK 11 | family-owned CSDK checkout; not the official CSDK checkout |
 | `deadlock-compiler-assistant` | `<legacy-home>/Downloads/Deadlock Compiler Assistant Tool.zip` | Deadlock Compiler Assistant Tool | archive class: deadlock |
 
-An archive-only project is a roster row.
-
-It cannot receive its own AGENTS file until it is extracted.
+An archive-only project is a roster row. It cannot receive its own AGENTS file until it is extracted.
 
 ## Family source archives
 
 | Project | Archive | Contains | State | Lineage |
 |---|---|---|---|---|
-| `ala-system` | `<drive-F>/Documents/_evidence-archive/planet-shploingus/files/ala-system.zip` | node_modules,.agents, src, tests | family-archive | archive class: ala, secure |
+| `ala-system` | `<drive-F>/Documents/_evidence-archive/planet-shploingus/files/ala-system.zip` | node_modules, .agents, src, tests | family-archive | archive class: ala, secure |
 | `citadel_lua` | `<drive-F>/Downloaded Files/citadel_lua (1).zip` | addons, gameinfo.gi | family-archive | archive class |
 | `citadel_lua` | `<drive-F>/Downloaded Files/citadel_lua (2).zip` | addons, gameinfo.gi | family-archive | archive class |
 | `citadel_lua` | `<drive-F>/Downloaded Files/citadel_lua.zip` | addons, gameinfo.gi | family-archive | archive class |
 | `dota-0423lite` | `<drive-F>/Downloaded Files/dota-0423lite_ship.zip` | dota-0423lite_ship | family-archive | archive class: ala |
 | `portal_rust` | `<drive-F>/Downloaded Files/portal_rust.zip` | portal_rust | family-archive | archive class: portal |
-| `ala-system` | `<drive-F>/planet-shploingus/ala-system.zip` | node_modules,.agents, src, tests | family-archive | archive class: ala, secure |
-| `ala-system` | `<home>/ala-system.zip` | node_modules,.agents, src, tests | family-archive | archive class: ala, secure |
-| `alacripose-landing` | `<home>/alacripose-landing.zip` | node_modules,.gitignore, exceptions.txt, index.html | family-archive | archive class: ala, secure |
-| `AWA3D` | `<home>/AWA3D.zip` | client,.git,.hermes, node_modules | family-archive | archive class: ala, laya |
-| `Bonsai-demo` | `<home>/Bonsai-demo.zip` |.agents, agent_uploads, community-benchmarks,.git | family-archive | archive class: ala, bspt |
-| `business-mind` | `<home>/business-mind.zip` | app,.ruff_cache, certs, docs | family-archive | archive class |
-| `cua-mc-bot` | `<home>/cua-mc-bot.zip` | seasons, cua_mc_bot, tests,.runtime | family-archive | archive class |
-| `ala-system` | `<home>/Documents/openlock/ala-system.zip` | node_modules,.agents, src, tests | family-archive | archive class: ala, secure |
+| `ala-system` | `<drive-F>/planet-shploingus/ala-system.zip` | node_modules, .agents, src, tests | family-archive | archive class: ala, secure |
+| `ala-system` | `<home>/ala-system.zip` | node_modules, .agents, src, tests | family-archive | archive class: ala, secure |
+| `alacripose-landing` | `<home>/alacripose-landing.zip` | node_modules, .gitignore, exceptions.txt, index.html | family-archive | archive class: ala, secure |
+| `AWA3D` | `<home>/AWA3D.zip` | client, .git, .hermes, node_modules | family-archive | archive class: ala, laya |
+| `Bonsai-demo` | `<home>/Bonsai-demo.zip` | .agents, agent_uploads, community-benchmarks, .git | family-archive | archive class: ala, bspt |
+| `business-mind` | `<home>/business-mind.zip` | app, .ruff_cache, certs, docs | family-archive | archive class |
+| `cua-mc-bot` | `<home>/cua-mc-bot.zip` | seasons, cua_mc_bot, tests, .runtime | family-archive | archive class |
+| `ala-system` | `<home>/Documents/openlock/ala-system.zip` | node_modules, .agents, src, tests | family-archive | archive class: ala, secure |
 | `openlock-reference` | `<home>/Documents/popit_base/references/OPENLOCK-REV06-SOURCE-AND-VECTORS.zip` | vectors, reference_frames, source, OPENLOCK-CONFLUENT-DREAMS-INTERLINE-REV06.md | family-archive | archive class: family, openlock, popit |
-| `ala-system` | `<home>/Documents/portal_shell/ala-system.zip` | node_modules,.agents, src, tests | family-archive | archive class: ala, secure |
+| `ala-system` | `<home>/Documents/portal_shell/ala-system.zip` | node_modules, .agents, src, tests | family-archive | archive class: ala, secure |
 | `AWSO_BSPT-main` | `<home>/Downloads/AWSO_BSPT-main.zip` | AWSO_BSPT-main, AGENTS.md | family-archive | archive class: ala, awso, bspt |
 | `civilian-restore-starter` | `<home>/Downloads/civilian-restore-starter.zip` | civilian-restore, AGENTS.md | family-archive | archive class: civilian, family |
 | `reference-archive` | `<home>/reference.zip` | AWA3D.zip, Bonsai-demo.zip, ala-system.zip, alacripose-landing.zip | family-archive | archive class: ala |
@@ -226,29 +173,20 @@ It cannot receive its own AGENTS file until it is extracted.
 | `deadlock-compiler-assistant` | `<legacy-home>/Downloads/Deadlock Compiler Assistant Tool.zip` | Deadlock Compiler Assistant Tool | family-archive | archive class: deadlock |
 | `Reduced_CSDK` | `<legacy-home>/Downloads/Reduced_CSDK_12.zip` | Reduced_CSDK_12 | family-archive | archive class: ala, deadlock, portal, soul |
 
-An archive-only project cannot receive an AGENTS block until it is extracted.
-
-That is a named refusal, not an omission.
+An archive-only project cannot receive an AGENTS block until it is extracted. That is a named refusal, not an omission.
 
 ## Convention coverage
 
-AGENTS present: 55/55.
-
-Folder boundary carried: 55/55.
-
-Family audit block carried: 55/55.
-
-Permanent fixture notation carried: 55/55.
-
-Package manifest present: 16/55.
-
-Signing token present: 32/55.
+AGENTS present: 55/56.
+Folder boundary carried: 54/56.
+Family audit block carried: 54/56.
+Permanent fixture notation carried: 54/56.
+Package manifest present: 17/56.
+Signing token present: 33/56.
 
 ## Permanent fixture coverage
 
-Every extracted family project must carry the permanent fixture notation in its `AGENTS.md` audit block.
-
-A project without it is `store-fixture-notation-absent` and cannot report the fixture system missing.
+Every extracted family project must carry the permanent fixture notation in its `AGENTS.md` audit block. A project without it is `store-fixture-notation-absent` and cannot report the fixture system missing.
 
 | Project | Root | AGENTS | Audit block | Fixture notation |
 |---|---|---|---|---|
@@ -261,6 +199,7 @@ A project without it is `store-fixture-notation-absent` and cannot report the fi
 | `bspt` | `<drive-F>/Documents/bspt` | present | carried | carried |
 | `civilian-restore` | `<drive-F>/Documents/civilian-restore` | present | carried | carried |
 | `deadlock-classic` | `<drive-F>/Documents/deadlock-classic` | present | carried | carried |
+| `deadlock-model-forge-bridge` | `<drive-F>/Documents/deadlock-model-forge-bridge` | present | carried | carried |
 | `income-engine` | `<drive-F>/Documents/income-engine` | present | carried | carried |
 | `laya-cua-agent` | `<drive-F>/Documents/laya-cua-agent` | present | carried | carried |
 | `mako-ios6` | `<drive-F>/Documents/mako-ios6` | present | carried | carried |
@@ -291,9 +230,9 @@ A project without it is `store-fixture-notation-absent` and cannot report the fi
 | `portal_shell` | `<home>/Documents/portal_shell` | present | carried | carried |
 | `secure-shell` | `<home>/Documents/secure-shell` | present | carried | carried |
 | `secure_shell_v2` | `<home>/Documents/secure_shell_v2` | present | carried | carried |
-| `shploingus-clean` | `<home>/Documents/shploingus-clean` | present | carried | carried |
+| `shploingus-clean` | `<home>/Documents/shploingus-clean` | present | absent | missing |
 | `soul-lens` | `<home>/Documents/soul-lens` | present | carried | carried |
-| `testport1` | `<home>/Documents/testport1` | present | carried | carried |
+| `testport1` | `<home>/Documents/testport1` | absent | absent | missing |
 | `AWSO_BSPT-main` | `<home>/Downloads/AWSO_BSPT-main` | present | carried | carried |
 | `Reduced_CSDK_13` | `<home>/Downloads/Reduced_CSDK_13` | present | carried | carried |
 | `citadel_compiler` | `<legacy-home>/Documents/citadel_compiler` | present | carried | carried |
@@ -308,7 +247,7 @@ A project without it is `store-fixture-notation-absent` and cannot report the fi
 | `Deadlock_Compiler_Assistant` | `<legacy-home>/Downloads/Deadlock Compiler Assistant Tool` | present | carried | carried |
 | `Reduced_CSDK_12_Downloads` | `<legacy-home>/Downloads/Reduced_CSDK_12` | present | carried | carried |
 
-Fixture coverage: 55/55.
+Fixture coverage: 54/56.
 
 ## Project details
 
@@ -430,7 +369,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | awso_bspt lineage. the older family project that produced the portal simulator |
+| Lineage | awso_bspt lineage; the older family project that produced the portal simulator |
 
 ### civilian-restore
 
@@ -462,6 +401,23 @@ Fixture coverage: 55/55.
 | Probe examples | none |
 | Packages | none, dist files:2 |
 | Signing formats | ed25519, sha-256, sha256 |
+| AGENTS | present |
+| Folder boundary | carried |
+| Family block | carried |
+
+### deadlock-model-forge-bridge
+
+| Field | Reading |
+|---|---|
+| Root | `<drive-F>/Documents/deadlock-model-forge-bridge` |
+| Revision | `pin-absent` |
+| Branch | `branch-absent` |
+| Tree | clean-or-unknown |
+| Code | rs:6 |
+| Probes | 0 |
+| Probe examples | none |
+| Packages | Cargo.toml |
+| Signing formats | blake3 |
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
@@ -533,7 +489,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | stripped CSDK13 client. family-owned. not the official CSDK checkout. separate from Primelock |
+| Lineage | stripped CSDK13 client; family-owned; not the official CSDK checkout; separate from Primelock |
 
 ### minidoc
 
@@ -653,7 +609,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### goose-work
 
@@ -992,8 +948,8 @@ Fixture coverage: 55/55.
 | Packages | Cargo.toml |
 | Signing formats | sha-256, sha256 |
 | AGENTS | present |
-| Folder boundary | carried |
-| Family block | carried |
+| Folder boundary | absent |
+| Family block | absent |
 
 ### soul-lens
 
@@ -1025,9 +981,9 @@ Fixture coverage: 55/55.
 | Probe examples | generated/probe-import/probe.frame, generated/probe-import/probe.pkg |
 | Packages | Cargo.toml |
 | Signing formats | sha-256, sha256 |
-| AGENTS | present |
-| Folder boundary | carried |
-| Family block | carried |
+| AGENTS | absent |
+| Folder boundary | absent |
+| Family block | absent |
 
 ### AWSO_BSPT-main
 
@@ -1045,7 +1001,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | awso_bspt lineage. extracted from the AWSO_BSPT-main zip |
+| Lineage | awso_bspt lineage; extracted from the AWSO_BSPT-main zip |
 
 ### Reduced_CSDK_13
 
@@ -1063,7 +1019,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### citadel_compiler
 
@@ -1081,7 +1037,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### Project8_Staging
 
@@ -1099,7 +1055,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | Primelock addon staging tree. contains family Reduced_CSDK_10. not official CSDK |
+| Lineage | Primelock addon staging tree; contains family Reduced_CSDK_10; not official CSDK |
 
 ### Reduced_CSDK_10_Staging
 
@@ -1117,7 +1073,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family Reduced_CSDK_10 staging root used by Primelock addons. not official CSDK |
+| Lineage | family Reduced_CSDK_10 staging root used by Primelock addons; not official CSDK |
 
 ### open_deadlock_core_10_D
 
@@ -1135,7 +1091,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### open_deadlock_core_11_D
 
@@ -1153,7 +1109,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### Reduced_CSDK_10_D
 
@@ -1171,7 +1127,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### Reduced_CSDK_12_D
 
@@ -1189,7 +1145,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### citadel_lua
 
@@ -1207,7 +1163,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### Community_SDK_11
 
@@ -1225,7 +1181,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### Deadlock_Compiler_Assistant
 
@@ -1243,7 +1199,7 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ### Reduced_CSDK_12_Downloads
 
@@ -1261,23 +1217,13 @@ Fixture coverage: 55/55.
 | AGENTS | present |
 | Folder boundary | carried |
 | Family block | carried |
-| Lineage | family-owned CSDK checkout. not the official CSDK checkout |
+| Lineage | family-owned CSDK checkout; not the official CSDK checkout |
 
 ## Civilian feature stars
 
-61 civilian feature row(s).
+61 civilian feature row(s): 18 carry a star, 41 are named with no star declared yet, 2 star-bearing artifact(s) are not in any register yet. Stars come from 4 project(s).
 
-18 carry a star, 41 are named with no star declared yet, 2 star-bearing artifact(s) are not in any register yet.
-
-Stars come from 5 project(s).
-
-A star belongs to the feature that carries it, not to the project that happened to write it down.
-
-Every declaration is added with its project and file.
-
-two projects declaring the same feature keep both attributions, and.
-
-A feature named in a civilian document with no star stays in the table as `no-star-declared` instead of disappearing.
+A star belongs to the feature that carries it, not to the project that happened to write it down. Every declaration is added with its project and file; two projects declaring the same feature keep both attributions, and a feature named in a civilian document with no star stays in the table as `no-star-declared` instead of disappearing.
 
 | feature | stars | state | attribution(s) | named by |
 |---|---|---|---|---|
@@ -1286,39 +1232,39 @@ A feature named in a civilian document with no star stays in the table as `no-st
 | `artifact:secure-shell:stars` | 6 | unregistered-star-feature | `secure-shell` server/stars.mjs (6, filename, content-only) | artifact only |
 | `breach` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:52 |
 | `chain-of-options` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:28, popit-shell/civilian_features.py |
-| `civilian` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, name). `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, name). `testport1` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, name). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, name) | planet-shploingus/docs/civilians.md:131 |
+| `civilian` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, name); `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, name) | planet-shploingus/docs/civilians.md:131 |
 | `closed-world-refusal` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:29, popit-shell/civilian_features.py |
 | `confidence-gate` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:23, popit-shell/civilian_features.py |
 | `constraints` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:46 |
-| `crates-planet-gate-src-civil-rs` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence). `testport1` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | planet-shploingus/docs/civilians.md:311 |
-| `crates-planet-gate-src-court-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:316 |
-| `crates-planet-gate-src-subject-rs-tests` | 5 | starred | `secure-shell` tests/star.test.mjs (3, filename, evidence). `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:319 |
-| `crates-planet-ledger-src-record-rs` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:310 |
-| `crates-planet-mcp-src-policy-rs-surface-rs` | 6 | starred | `secure-shell` tools/port/star.mjs (6, filename, evidence). `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:317 |
-| `crates-planet-shell-src-main-rs` | 11 | starred | `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | planet-shploingus/docs/civilians.md:318 |
-| `crates-planet-sim-src-being-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:312 |
-| `crates-planet-sim-src-ensoul-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:313 |
-| `crates-planet-sim-src-gaia-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:314 |
-| `crates-planet-sim-src-relations-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:315 |
+| `crates-planet-gate-src-civil-rs` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:311 |
+| `crates-planet-gate-src-court-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:316 |
+| `crates-planet-gate-src-subject-rs-tests` | 5 | starred | `secure-shell` tests/star.test.mjs (3, filename, evidence); `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:319 |
+| `crates-planet-ledger-src-record-rs` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:310 |
+| `crates-planet-mcp-src-policy-rs-surface-rs` | 6 | starred | `secure-shell` tools/port/star.mjs (6, filename, evidence); `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:317 |
+| `crates-planet-shell-src-main-rs` | 11 | starred | `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:318 |
+| `crates-planet-sim-src-being-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:312 |
+| `crates-planet-sim-src-ensoul-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:313 |
+| `crates-planet-sim-src-gaia-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:314 |
+| `crates-planet-sim-src-relations-rs-new` | 5 | starred | `shploingus-clean` crates/axis/matrix/src/lib.rs (5, content, evidence); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, evidence) | planet-shploingus/docs/civilians.md:315 |
 | `decision-ledger` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:24, popit-shell/civilian_features.py |
 | `deliverable` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:46 |
 | `deterministic-verification` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:26, popit-shell/civilian_features.py |
-| `docs-civilians-policy-civilians-mod-layer-v4-plan-world-model-md-logs-dev` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `shploingus-clean` patches/PATCH-042-the-axis-layers-and-the-api-scrubber.md (5, content, evidence). `testport1` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | planet-shploingus/docs/civilians.md:320 |
+| `docs-civilians-policy-civilians-mod-layer-v4-plan-world-model-md-logs-dev` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `shploingus-clean` patches/PATCH-042-the-axis-layers-and-the-api-scrubber.md (5, content, evidence) | planet-shploingus/docs/civilians.md:320 |
 | `evidence` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:46, popit-shell/docs/civilians-contracts.md:54 |
 | `expiry-and-renewal` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:51 |
 | `face` | 0 | no-star-declared | none | planet-shploingus/docs/civilians.md:129 |
 | `failure` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:52 |
-| `failure-ladder` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:33, popit-shell/civilian_features.py |
+| `failure-ladder` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:33, popit-shell/civilian_features.py |
 | `feeling-wheel-identity` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:19, popit-shell/civilian_features.py |
 | `file` | 0 | no-star-declared | none | planet-shploingus/docs/civilians.md:308 |
-| `five-needs` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `secure-shell` patches/PATCH-004-five-star-axis.md (6, filename, evidence). `secure-shell` tools/port/star.mjs (6, filename, evidence). `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:31, popit-shell/civilian_features.py |
+| `five-needs` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `secure-shell` patches/PATCH-004-five-star-axis.md (6, filename, evidence); `secure-shell` tools/port/star.mjs (6, filename, evidence); `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:31, popit-shell/civilian_features.py |
 | `god` | 0 | no-star-declared | none | planet-shploingus/docs/civilians.md:133 |
 | `incarnate` | 0 | no-star-declared | none | planet-shploingus/docs/civilians.md:136 |
-| `life-steps` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:35, popit-shell/civilian_features.py |
+| `life-steps` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:35, popit-shell/civilian_features.py |
 | `mission` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:46 |
 | `mob` | 0 | no-star-declared | none | planet-shploingus/docs/civilians.md:134 |
 | `mood-after-work` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:30, popit-shell/civilian_features.py |
-| `needs-first-care` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:32, popit-shell/civilian_features.py |
+| `needs-first-care` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:32, popit-shell/civilian_features.py |
 | `noul-condition` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:21, popit-shell/civilian_features.py |
 | `office` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:55 |
 | `ordinal-score` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:22, popit-shell/civilian_features.py |
@@ -1332,7 +1278,7 @@ A feature named in a civilian document with no star stays in the table as `no-st
 | `resources` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:46 |
 | `scope` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:46 |
 | `seven-field-contract` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:25, popit-shell/civilian_features.py |
-| `start` | 6 | starred | `secure-shell` tests/star.test.mjs (3, filename, name). `secure-shell` tools/port/star.mjs (6, filename, name). `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, name) | popit-shell/docs/civilians-contracts.md:51 |
+| `start` | 6 | starred | `secure-shell` tests/star.test.mjs (3, filename, name); `secure-shell` tools/port/star.mjs (6, filename, name); `shploingus-clean` crates/axis/matrix/src/star.rs (5, filename, name) | popit-shell/docs/civilians-contracts.md:51 |
 | `stop` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:46 |
 | `success` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:52 |
 | `term` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:55 |
@@ -1341,7 +1287,7 @@ A feature named in a civilian document with no star stays in the table as `no-st
 | `typed-choice` | 0 | no-star-declared | none | popit-shell/docs/civilians.md:20, popit-shell/civilian_features.py |
 | `vacancy` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:55 |
 | `validation` | 0 | no-star-declared | none | popit-shell/docs/civilians-contracts.md:54 |
-| `work-decline-delegate` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence). `testport1` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:34, popit-shell/civilian_features.py |
+| `work-decline-delegate` | 11 | starred | `openlock_modern` docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence); `secure_shell_v2` docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md (11, content, evidence) | popit-shell/docs/civilians.md:34, popit-shell/civilian_features.py |
 
 Rows by star count: 0: 41, 5: 7, 6: 4, 11: 9
 
@@ -1358,29 +1304,13 @@ Rows by star count: 0: 41, 5: 7, 6: 4, 11: 9
 ## Stage receipts
 
 Every stage of a campaign must produce one receipt with `python probes/family_project_audit.py stage --stage-input <input.json> --refresh-registers`.
-
-The receipt binds a single blake3 digest over the required classes.
-
-`family-registers`, `popit-issue-1`, `civilian-restore-conventions`, `axis-ticket`, `cua-receipt`, `signers`, `settings-package`, `ui-audit-and-launch`, `store-rows`, `refusals`, `harness-collisions`, `audit-digests`.
-
-A class that the stage has not produced is recorded `failed-by-name` with its refusal, never skipped.
-
-an owner-only
-
-class is `owner-authorized-and-pending`.
-
-A stage whose data has not been started is recorded `not-entered` with every missing class enumerated.
-
-`stage` without `--stage-input` re-reads every receipt and refuses while.
-
-Any stage is not held or its recorded register block digest no longer matches the current audit.
+The receipt binds a single blake3 digest over the required classes: `family-registers`, `popit-issue-1`, `civilian-restore-conventions`, `axis-ticket`, `cua-receipt`, `signers`, `settings-package`, `ui-audit-and-launch`, `store-rows`, `refusals`, `harness-collisions`, `audit-digests`.
+A class that the stage has not produced is recorded `failed-by-name` with its refusal, never skipped; an owner-only 
+class is `owner-authorized-and-pending`. A stage whose data has not been started is recorded `not-entered` with every missing class enumerated.
+`stage` without `--stage-input` re-reads every receipt and refuses while any stage is not held or its recorded register block digest no longer matches the current audit.
 
 ## Limits
 
-The scan reads project markers and small text files.
+The scan reads project markers and small text files. It does not build, test, sign, publish or execute a project.
 
-It does not build, test, sign, publish or execute a project.
-
-A directory not named by the owner and without a marker is outside this roster.
-
-That is a discovery limit, not a claim that no project exists.
+A directory not named by the owner and without a marker is outside this roster. That is a discovery limit, not a claim that no project exists.

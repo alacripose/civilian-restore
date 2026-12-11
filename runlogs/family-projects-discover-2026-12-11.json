@@ -1,0 +1,4312 @@
+{
+  "archive_counts": {
+    "empty": 2,
+    "family-archive": 33,
+    "third-party-reference": 625,
+    "total": 1035,
+    "unknown-project": 13,
+    "unreadable": 362
+  },
+  "archives": [
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<drive-F>/Documents/_evidence-archive/planet-shploingus/files/ala-system.zip",
+      "project": "ala-system",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1923053,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua (1).zip",
+      "project": "citadel_lua",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2275334,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua (2).zip",
+      "project": "citadel_lua",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1895879,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<drive-F>/Downloaded Files/citadel_lua.zip",
+      "project": "citadel_lua",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1019266484,
+      "contains": "dota-0423lite_ship",
+      "lineage": "archive class: ala",
+      "path": "<drive-F>/Downloaded Files/dota-0423lite_ship.zip",
+      "project": "dota-0423lite",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 25092,
+      "contains": "portal_rust",
+      "lineage": "archive class: portal",
+      "path": "<drive-F>/Downloaded Files/portal_rust.zip",
+      "project": "portal_rust",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<drive-F>/planet-shploingus/ala-system.zip",
+      "project": "ala-system",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/ala-system.zip",
+      "project": "ala-system",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 127176904,
+      "contains": "node_modules, .gitignore, exceptions.txt, index.html",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/alacripose-landing.zip",
+      "project": "alacripose-landing",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 273904185,
+      "contains": "client, .git, .hermes, node_modules",
+      "lineage": "archive class: ala, laya",
+      "path": "<home>/AWA3D.zip",
+      "project": "AWA3D",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 46826823,
+      "contains": ".agents, agent_uploads, community-benchmarks, .git",
+      "lineage": "archive class: ala, bspt",
+      "path": "<home>/Bonsai-demo.zip",
+      "project": "Bonsai-demo",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 82915,
+      "contains": "app, .ruff_cache, certs, docs",
+      "lineage": "archive class",
+      "path": "<home>/business-mind.zip",
+      "project": "business-mind",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 7773512,
+      "contains": "seasons, cua_mc_bot, tests, .runtime",
+      "lineage": "archive class",
+      "path": "<home>/cua-mc-bot.zip",
+      "project": "cua-mc-bot",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/Documents/openlock/ala-system.zip",
+      "project": "ala-system",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 220013,
+      "contains": "vectors, reference_frames, source, OPENLOCK-CONFLUENT-DREAMS-INTERLINE-REV06.md",
+      "lineage": "archive class: family, openlock, popit",
+      "path": "<home>/Documents/popit_base/references/OPENLOCK-REV06-SOURCE-AND-VECTORS.zip",
+      "project": "openlock-reference",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 29252062,
+      "contains": "node_modules, .agents, src, tests",
+      "lineage": "archive class: ala, secure",
+      "path": "<home>/Documents/portal_shell/ala-system.zip",
+      "project": "ala-system",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 225627,
+      "contains": "AWSO_BSPT-main, AGENTS.md",
+      "lineage": "archive class: ala, awso, bspt",
+      "path": "<home>/Downloads/AWSO_BSPT-main.zip",
+      "project": "AWSO_BSPT-main",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 45528,
+      "contains": "civilian-restore, AGENTS.md",
+      "lineage": "archive class: civilian, family",
+      "path": "<home>/Downloads/civilian-restore-starter.zip",
+      "project": "civilian-restore-starter",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 482160107,
+      "contains": "AWA3D.zip, Bonsai-demo.zip, ala-system.zip, alacripose-landing.zip",
+      "lineage": "archive class: ala",
+      "path": "<home>/reference.zip",
+      "project": "reference-archive",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 454140693,
+      "contains": "citadel_compiler",
+      "lineage": "archive class: deadlock",
+      "path": "<legacy-home>/Documents/citadel_compiler.zip",
+      "project": "citadel_compiler",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 454140693,
+      "contains": "citadel_compiler",
+      "lineage": "archive class: deadlock",
+      "path": "<legacy-home>/Documents/Documents/citadel_compiler.zip",
+      "project": "citadel_compiler",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2347493,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<legacy-home>/Documents/Documents/citadel_lua.zip",
+      "project": "citadel_lua",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 1019266484,
+      "contains": "dota-0423lite_ship",
+      "lineage": "archive class: ala",
+      "path": "<legacy-home>/Documents/Documents/dota-0423lite_ship.zip",
+      "project": "dota-0423lite",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<legacy-home>/Documents/Documents/open_deadlock_core10.zip",
+      "project": "open_deadlock_core",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2849443822,
+      "contains": "game, content, crashy_projected_particles.txt",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<legacy-home>/Documents/Documents/Reduced_CSDK_12.zip",
+      "project": "Reduced_CSDK",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<legacy-home>/Documents/open_deadlock_core.zip",
+      "project": "open_deadlock_core",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 803157485,
+      "contains": "Reduced CSDK 10",
+      "lineage": "archive class: ala, deadlock, portal, secure, soul",
+      "path": "<legacy-home>/Documents/open_deadlock_core11.zip",
+      "project": "open_deadlock_core",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2879447997,
+      "contains": "Reduced_CSDK_12",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<legacy-home>/Documents/Reduced_CSDK_12.zip",
+      "project": "Reduced_CSDK",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 304172222,
+      "contains": "citadel_compiler_new",
+      "lineage": "archive class: deadlock",
+      "path": "<legacy-home>/Downloads/citadel_compiler.zip",
+      "project": "citadel_compiler",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2347493,
+      "contains": "addons, gameinfo.gi",
+      "lineage": "archive class",
+      "path": "<legacy-home>/Downloads/citadel_lua.zip",
+      "project": "citadel_lua",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 172685592,
+      "contains": "Community SDK 11",
+      "lineage": "archive class: ala, deadlock",
+      "path": "<legacy-home>/Downloads/Community SDK 11.zip",
+      "project": "Community_SDK",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 17697,
+      "contains": "Deadlock Compiler Assistant Tool",
+      "lineage": "archive class: deadlock",
+      "path": "<legacy-home>/Downloads/Deadlock Compiler Assistant Tool.zip",
+      "project": "deadlock-compiler-assistant",
+      "state": "family-archive"
+    },
+    {
+      "bytes": 2604121731,
+      "contains": "Reduced_CSDK_12",
+      "lineage": "archive class: ala, deadlock, portal, soul",
+      "path": "<legacy-home>/Downloads/Reduced_CSDK_12.zip",
+      "project": "Reduced_CSDK",
+      "state": "family-archive"
+    }
+  ],
+  "at": "2026-12-11T08:51:20+00:00",
+  "count": 59,
+  "projects": [
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27847,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:05+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "agent_god_build",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/agent_god_build",
+      "signing": {
+        "files_read": 8,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27842,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:05+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "civ_target",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/civ_target",
+      "signing": {
+        "files_read": 4,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "c": 8,
+          "glsl": 8,
+          "js": 610,
+          "mjs": 14,
+          "py": 557,
+          "sh": 44
+        },
+        "top": [
+          [
+            "js",
+            610
+          ],
+          [
+            "py",
+            557
+          ],
+          [
+            "sh",
+            44
+          ],
+          [
+            "mjs",
+            14
+          ],
+          [
+            "c",
+            8
+          ],
+          [
+            "glsl",
+            8
+          ]
+        ],
+        "total": 1253
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 11300,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:06+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "b9eb735afa8283777a6a817abbfd756e3c82268c",
+        "remote": "https://github.com/oaustegard/claude-skills.git"
+      },
+      "name": "claude-skills",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/oaustegard/claude-skills.git",
+      "root": "<drive-F>/Documents/_skills-audit/claude-skills",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha256": 2
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:07+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "8da1f030185bdfe8471220585162991eaeb970e9",
+        "remote": "https://github.com/hardikpandya/stop-slop.git"
+      },
+      "name": "stop-slop",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/hardikpandya/stop-slop.git",
+      "root": "<drive-F>/Documents/_skills-audit/stop-slop",
+      "signing": {
+        "files_read": 6,
+        "formats": {}
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 30,
+          "sh": 1
+        },
+        "top": [
+          [
+            "js",
+            30
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 31
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 59675,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:08+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "2e72b3405d0e235597e8b3d5aacb5793d7dde115",
+        "remote": null
+      },
+      "name": "ala-system",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "package.json"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/ala-system",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 2,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "mjs": 5,
+          "py": 14
+        },
+        "top": [
+          [
+            "py",
+            14
+          ],
+          [
+            "mjs",
+            5
+          ]
+        ],
+        "total": 19
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27850,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:08+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "925439dfef585b9ecb0671c552ba874229808931",
+        "remote": "https://github.com/alacripose/alacripose-landing.git"
+      },
+      "name": "alacripose-landing",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "package.json"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "tools/a11y_probe.mjs",
+          "tools/npr_probe.mjs",
+          "tools/probe.mjs"
+        ]
+      },
+      "remote": "https://github.com/alacripose/alacripose-landing.git",
+      "root": "<drive-F>/Documents/alacripose-landing",
+      "signing": {
+        "files_read": 72,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 3,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 9,
+          "mjs": 4,
+          "ps1": 2,
+          "py": 22,
+          "rs": 42
+        },
+        "top": [
+          [
+            "rs",
+            42
+          ],
+          [
+            "py",
+            22
+          ],
+          [
+            "js",
+            9
+          ],
+          [
+            "mjs",
+            4
+          ],
+          [
+            "ps1",
+            2
+          ]
+        ],
+        "total": 79
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 36804,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:08+00:00",
+      "git": {
+        "branch": "simplify/ship-demo",
+        "dirty": true,
+        "head": "c915fbe5869bc0337d67eadcdaf9e6dafcac355c",
+        "remote": null
+      },
+      "name": "AWA3D",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "tools/probe.mjs"
+        ]
+      },
+      "root": "<drive-F>/Documents/AWA3D",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 2,
+          "sha256": 6,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "c": 29,
+          "cpp": 1001,
+          "glsl": 2,
+          "h": 1836,
+          "py": 165,
+          "sh": 12
+        },
+        "top": [
+          [
+            "h",
+            1836
+          ],
+          [
+            "cpp",
+            1001
+          ],
+          [
+            "py",
+            165
+          ],
+          [
+            "c",
+            29
+          ],
+          [
+            "sh",
+            12
+          ],
+          [
+            "glsl",
+            2
+          ]
+        ],
+        "total": 3046
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:20+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": null,
+        "head": "1e241abe30212e47fa2d5fbd00e7ab621dbac64c",
+        "remote": "https://projects.blender.org/blender/blender.git"
+      },
+      "name": "blender-src",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "pyproject.toml",
+          "CMakeLists.txt"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://projects.blender.org/blender/blender.git",
+      "root": "<drive-F>/Documents/blender-src",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 1,
+          "mjs": 23,
+          "py": 2,
+          "rs": 1,
+          "ts": 15
+        },
+        "top": [
+          [
+            "mjs",
+            23
+          ],
+          [
+            "ts",
+            15
+          ],
+          [
+            "py",
+            2
+          ],
+          [
+            "js",
+            1
+          ],
+          [
+            "rs",
+            1
+          ]
+        ],
+        "total": 42
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 33623,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:21+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "792c67a7bfb2b988a97bd515b564a6e6885c420d",
+        "remote": "https://github.com/alacripose/brass-meridian.git"
+      },
+      "name": "brass-meridian",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "package.json"
+        ],
+        "receipts": 21
+      },
+      "probes": {
+        "count": 2,
+        "examples": [
+          "tools/phase1-probe.mjs",
+          "tools/probe.mjs"
+        ]
+      },
+      "remote": "https://github.com/alacripose/brass-meridian.git",
+      "root": "<drive-F>/Documents/brass-meridian",
+      "signing": {
+        "files_read": 98,
+        "formats": {
+          "blake3": 3,
+          "cosign": 1,
+          "ed25519": 2,
+          "gpg": 2,
+          "sha-256": 2,
+          "sha256": 10,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 32352,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:21+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": "awso_bspt lineage; the older family project that produced the portal simulator",
+      "name": "bspt",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/bspt",
+      "signing": {
+        "files_read": 12,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "cs": 1,
+          "js": 2,
+          "ps1": 5,
+          "py": 93,
+          "sh": 26
+        },
+        "top": [
+          [
+            "py",
+            93
+          ],
+          [
+            "sh",
+            26
+          ],
+          [
+            "ps1",
+            5
+          ],
+          [
+            "js",
+            2
+          ],
+          [
+            "cs",
+            1
+          ]
+        ],
+        "total": 127
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 31011,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": [
+          "FAMILY-CSDK-CHECKOUTS.md",
+          "FAMILY-FIXTURE-COVERAGE.md",
+          "FAMILY-PROJECT-AUDIT.md",
+          "family-archives.json",
+          "family-ledger-containment.md",
+          "family-projects.json"
+        ]
+      },
+      "discovered_at": "2026-12-11T08:44:22+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "c517f985c3b07dc890d53b636f97f84c2b7dbe08",
+        "remote": "https://github.com/alacripose/civilian-restore.git"
+      },
+      "name": "civilian-restore",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 14,
+        "examples": [
+          "docs/cua-tasks/RESTORE-0001-window-probe.json",
+          "probes/integration_status_probe.py",
+          "runlogs/driver/app_store_probe.py",
+          "runlogs/driver/debian_freebuff_probe.sh",
+          "runlogs/driver/debian_surface_probe.sh",
+          "runlogs/driver/deliverable_probe_remote.sh",
+          "runlogs/driver/desk_acts_probe.json",
+          "runlogs/driver/desk_probe.py"
+        ]
+      },
+      "remote": "https://github.com/alacripose/civilian-restore.git",
+      "root": "<drive-F>/Documents/civilian-restore",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 66,
+          "cosign": 6,
+          "ed25519": 31,
+          "gpg": 6,
+          "sha-256": 14,
+          "sha256": 31,
+          "signify": 6
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "cs": 1,
+          "js": 3,
+          "mjs": 21,
+          "ps1": 1,
+          "rs": 12,
+          "ts": 5
+        },
+        "top": [
+          [
+            "mjs",
+            21
+          ],
+          [
+            "rs",
+            12
+          ],
+          [
+            "ts",
+            5
+          ],
+          [
+            "js",
+            3
+          ],
+          [
+            "cs",
+            1
+          ],
+          [
+            "ps1",
+            1
+          ]
+        ],
+        "total": 43
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:22+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "f3161696d74f64da74594778f5118e5548473c37",
+        "remote": "https://github.com/alacripose/civilians.git"
+      },
+      "name": "civilians",
+      "packages": {
+        "dist_files": 12,
+        "manifests": [
+          "package.json"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 26,
+        "examples": [
+          "core/tests/probe.rs",
+          "docs/evidence/cursor-probe-air-headless.json",
+          "docs/evidence/cursor-probe-nolock-before.json",
+          "docs/evidence/cursor-probe-nolock-headed.json",
+          "docs/evidence/cursor-probe-nolock-headless.json",
+          "docs/evidence/cursor-probe-nolock.json",
+          "docs/evidence/cursor-probe-shadow-headless.json",
+          "docs/evidence/phase8-shadow-probe.json"
+        ]
+      },
+      "remote": "https://github.com/alacripose/civilians.git",
+      "root": "<drive-F>/Documents/civilians",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 29,
+          "ed25519": 4,
+          "gpg": 1,
+          "sha256": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "cs": 3,
+          "js": 6,
+          "py": 108,
+          "sh": 2
+        },
+        "top": [
+          [
+            "py",
+            108
+          ],
+          [
+            "js",
+            6
+          ],
+          [
+            "cs",
+            3
+          ],
+          [
+            "sh",
+            2
+          ]
+        ],
+        "total": 119
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 31215,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [
+          "docs/STATUS.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:22+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "f7e3eac24eb42587f013988a0d9ed30c32e4d618",
+        "remote": "https://github.com/alacripose/deadlock-classic.git"
+      },
+      "name": "deadlock-classic",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 2,
+        "examples": [
+          "runlogs/driver/roster_probe.py",
+          "runlogs/driver/roster_probe2.py"
+        ]
+      },
+      "remote": "https://github.com/alacripose/deadlock-classic.git",
+      "root": "<drive-F>/Documents/deadlock-classic",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 16,
+          "cosign": 1,
+          "ed25519": 5,
+          "gpg": 1,
+          "sha-256": 9,
+          "sha256": 25,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "rs": 6
+        },
+        "top": [
+          [
+            "rs",
+            6
+          ]
+        ],
+        "total": 6
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:22+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "deadlock-model-forge-bridge",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/deadlock-model-forge-bridge",
+      "signing": {
+        "files_read": 12,
+        "formats": {
+          "blake3": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "mjs": 2,
+          "py": 2
+        },
+        "top": [
+          [
+            "mjs",
+            2
+          ],
+          [
+            "py",
+            2
+          ]
+        ],
+        "total": 4
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 36489,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:22+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "family_sound_registers",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/family_sound_registers",
+      "signing": {
+        "files_read": 105,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 20,
+          "signify": 1
+        }
+      },
+      "stars": [
+        {
+          "declared": true,
+          "digest": "sha256:49b96165e4928b953cf82ad2e548d678fc9d861d68d955f98715399e10594544",
+          "feature": "2026-12-03T022612Z-kit-query",
+          "file": "tmp/receipts/2026-12-03T022612Z-kit-query.json",
+          "mentions": 1,
+          "source": "content",
+          "stars": 0
+        }
+      ]
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 1,
+          "mjs": 1,
+          "py": 7
+        },
+        "top": [
+          [
+            "py",
+            7
+          ],
+          [
+            "js",
+            1
+          ],
+          [
+            "mjs",
+            1
+          ]
+        ],
+        "total": 9
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27845,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:23+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "income-engine",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/income-engine",
+      "signing": {
+        "files_read": 30,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 2,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 32,
+          "sh": 7
+        },
+        "top": [
+          [
+            "py",
+            32
+          ],
+          [
+            "sh",
+            7
+          ]
+        ],
+        "total": 39
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27846,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:23+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "laya-cua-agent",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "pyproject.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/laya-cua-agent",
+      "signing": {
+        "files_read": 44,
+        "formats": {
+          "blake3": 2,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 2,
+          "sha-256": 1,
+          "sha256": 2,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "c": 1115,
+          "cpp": 130,
+          "h": 1504,
+          "js": 1,
+          "py": 5,
+          "sh": 23
+        },
+        "top": [
+          [
+            "h",
+            1504
+          ],
+          [
+            "c",
+            1115
+          ],
+          [
+            "cpp",
+            130
+          ],
+          [
+            "sh",
+            23
+          ],
+          [
+            "py",
+            5
+          ],
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 2778
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 31229,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:24+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "68af4d0808a1081f49fae7e61c28215f34603f1b",
+        "remote": null
+      },
+      "name": "mako-ios6",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 4
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "sources/xnu-hd2/xnu/osfmk/man/etap_probe.html"
+        ]
+      },
+      "root": "<drive-F>/Documents/mako-ios6",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 6,
+          "cosign": 1,
+          "ed25519": 3,
+          "gpg": 1,
+          "sha-256": 3,
+          "sha256": 2,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 7
+        },
+        "top": [
+          [
+            "py",
+            7
+          ]
+        ],
+        "total": 7
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 35217,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:24+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "4c01b774594b5abb7835082e4874f4e2fa88bb89",
+        "remote": null
+      },
+      "lineage": "stripped CSDK13 client; family-owned; not the official CSDK checkout; separate from Primelock",
+      "name": "mc3-client13",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 11
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/mc3-client13",
+      "signing": {
+        "files_read": 17,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 3,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 6,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 32303,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:24+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "minidoc",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/minidoc",
+      "signing": {
+        "files_read": 6,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 2,
+          "py": 45,
+          "sh": 1
+        },
+        "top": [
+          [
+            "py",
+            45
+          ],
+          [
+            "js",
+            2
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 48
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 38861,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [
+          "AGENTS-INDEX.md",
+          "AGENTS-LOG.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:25+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "5a84736d2123cc7cba4ab21a19cc1e930a83d365",
+        "remote": null
+      },
+      "name": "popit-blender",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 51
+      },
+      "probes": {
+        "count": 26,
+        "examples": [
+          "fork/run_probe.bat",
+          "tools/addon_add_probe.py",
+          "tools/addon_gui_probe.py",
+          "tools/addon_probe.py",
+          "tools/append_probe.py",
+          "tools/area_probe.py",
+          "tools/close_probe.py",
+          "tools/fork_form_probe.py"
+        ]
+      },
+      "root": "<drive-F>/Documents/popit-blender",
+      "signing": {
+        "files_read": 79,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 12,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 15,
+          "mjs": 2,
+          "ps1": 7,
+          "py": 137,
+          "sh": 3
+        },
+        "top": [
+          [
+            "py",
+            137
+          ],
+          [
+            "js",
+            15
+          ],
+          [
+            "ps1",
+            7
+          ],
+          [
+            "sh",
+            3
+          ],
+          [
+            "mjs",
+            2
+          ]
+        ],
+        "total": 164
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27725,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": [
+          "family-development-policy.md",
+          "family-failures.md",
+          "family-look.md"
+        ]
+      },
+      "discovered_at": "2026-12-11T08:44:28+00:00",
+      "git": {
+        "branch": "family/controls-baseline",
+        "dirty": true,
+        "head": "5e330b5d7a80ae1c425ad643fb4ded4c2d78a922",
+        "remote": "https://github.com/alacripose/popit-shell.git"
+      },
+      "name": "popit-shell",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 33
+      },
+      "probes": {
+        "count": 30,
+        "examples": [
+          "data/probes/2026-11-25-window-surfaces-and-probe-authority.md",
+          "runlogs/app-probe.log",
+          "runlogs/bare-probe.json",
+          "runlogs/civilian-audit/popit-probe.json",
+          "runlogs/civprobe4.out",
+          "runlogs/civprobe5.out",
+          "runlogs/cua-devkit/2026-11-30-kit-probe-reports-the-machine.jsonl",
+          "runlogs/driver/containment_probe.py"
+        ]
+      },
+      "remote": "https://github.com/alacripose/popit-shell.git",
+      "root": "<drive-F>/Documents/popit-shell",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 30,
+          "cosign": 1,
+          "ed25519": 23,
+          "gpg": 1,
+          "sha-256": 2,
+          "sha256": 20,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "go": 76,
+          "py": 8,
+          "sh": 1
+        },
+        "top": [
+          [
+            "go",
+            76
+          ],
+          [
+            "py",
+            8
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 85
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 42673,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [
+          "AGENTS-LOG.md",
+          "docs/DECISIONS.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:28+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "5d16b1376ed1bb5489919b814fc60c742abf7576",
+        "remote": null
+      },
+      "name": "portal-shell",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "go.mod"
+        ],
+        "receipts": 25
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "internal/verify/probe.go"
+        ]
+      },
+      "root": "<drive-F>/Documents/portal-shell",
+      "signing": {
+        "files_read": 102,
+        "formats": {
+          "blake3": 8,
+          "cosign": 1,
+          "ed25519": 2,
+          "gpg": 1,
+          "sha-256": 3,
+          "sha256": 8,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 1
+        },
+        "top": [
+          [
+            "py",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:29+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "ae5323282d740a6ead31fc885a14063cf4286cc2",
+        "remote": "https://github.com/alacripose/prose-fundamentals.git"
+      },
+      "name": "prose-fundamentals",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/alacripose/prose-fundamentals.git",
+      "root": "<drive-F>/Documents/prose-fundamentals",
+      "signing": {
+        "files_read": 2,
+        "formats": {
+          "blake3": 1,
+          "ed25519": 1,
+          "sha256": 2
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 1
+        },
+        "top": [
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27838,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:29+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "stripe",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "package.json"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/stripe",
+      "signing": {
+        "files_read": 7,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 21,
+          "rs": 695,
+          "sh": 2
+        },
+        "top": [
+          [
+            "rs",
+            695
+          ],
+          [
+            "py",
+            21
+          ],
+          [
+            "sh",
+            2
+          ]
+        ],
+        "total": 718
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 53735,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [
+          "AGENTS-INDEX.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:54+00:00",
+      "git": {
+        "branch": "fbdh-002-desk-session-collab-origin",
+        "dirty": true,
+        "head": "1a64ea3da28db3be908411d62bcc6ceaf025f1ce",
+        "remote": "https://github.com/alacripose/systems_orchestration_manager.git"
+      },
+      "name": "systems_orchestration_manager",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 2
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "devkit/fixtures/inline-probe.txt"
+        ]
+      },
+      "remote": "https://github.com/alacripose/systems_orchestration_manager.git",
+      "root": "<drive-F>/Documents/systems_orchestration_manager",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 17,
+          "cosign": 1,
+          "ed25519": 5,
+          "gpg": 1,
+          "sha-256": 2,
+          "sha256": 5,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 15
+        },
+        "top": [
+          [
+            "py",
+            15
+          ]
+        ],
+        "total": 15
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:55+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "5879663827e108cb66a1ba334d9e74ea0c0c484c",
+        "remote": "https://github.com/Mackamuir/unstoppable.git"
+      },
+      "name": "unstoppable-ref",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/Mackamuir/unstoppable.git",
+      "root": "<drive-F>/Documents/unstoppable-ref",
+      "signing": {
+        "files_read": 19,
+        "formats": {
+          "sha256": 3
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "java": 12
+        },
+        "top": [
+          [
+            "java",
+            12
+          ]
+        ],
+        "total": 12
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27846,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:44:56+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "wayfinder-hand",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "build.gradle"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Documents/wayfinder-hand",
+      "signing": {
+        "files_read": 20,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "java": 237
+        },
+        "top": [
+          [
+            "java",
+            237
+          ]
+        ],
+        "total": 237
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 3094,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:01+00:00",
+      "git": {
+        "branch": "1.21.11",
+        "dirty": true,
+        "head": "5deb9d59bb3565b4170728a56d509e726aea70ad",
+        "remote": "https://github.com/kwwsyk/Endless-Inventory.git"
+      },
+      "name": "Endless-Inventory",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "build.gradle"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/kwwsyk/Endless-Inventory.git",
+      "root": "<drive-F>/Downloaded Files/Endless-Inventory",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 1,
+          "mjs": 1,
+          "ps1": 2,
+          "rs": 25,
+          "sql": 1,
+          "ts": 642
+        },
+        "top": [
+          [
+            "ts",
+            642
+          ],
+          [
+            "rs",
+            25
+          ],
+          [
+            "ps1",
+            2
+          ],
+          [
+            "js",
+            1
+          ],
+          [
+            "mjs",
+            1
+          ],
+          [
+            "sql",
+            1
+          ]
+        ],
+        "total": 672
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 831,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:06+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "OpenCut-0.3.0",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml",
+          "package.json"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Downloaded Files/OpenCut-0.3.0",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "rs": 1
+        },
+        "top": [
+          [
+            "rs",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:06+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": null,
+        "remote": null
+      },
+      "name": "portal_rust",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Downloaded Files/portal_rust",
+      "signing": {
+        "files_read": 3,
+        "formats": {}
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27849,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:29+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "lineage": "family-owned CSDK checkout; not the official CSDK checkout",
+      "name": "Reduced_CSDK_10_F",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 728,
+        "examples": [
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_default_baked/env_light_probe_volume_47.exr",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_default_baked/env_light_probe_volume_47.vtex",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_default_light_baked/env_light_probe_volume_47.exr",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_default_light_baked/env_light_probe_volume_47.vtex",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_headlight_baked/env_light_probe_volume_16.exr",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_headlight_baked/env_light_probe_volume_16.vtex",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_lighting_basic_field_baked/env_light_probe_volume_1065.exr",
+          "Reduced_CSDK_10/content/citadel/_bakeresourcecache/maps/editor/toolscene_lighting_basic_field_baked/env_light_probe_volume_1065.vtex"
+        ]
+      },
+      "root": "<drive-F>/Downloaded Files/Reduced CSDK 10",
+      "signing": {
+        "files_read": 5,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "cs": 747,
+          "glsl": 9
+        },
+        "top": [
+          [
+            "cs",
+            747
+          ],
+          [
+            "glsl",
+            9
+          ]
+        ],
+        "total": 756
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 4268,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:39+00:00",
+      "git": {
+        "branch": "softbody",
+        "dirty": null,
+        "head": "46c14bea84df803146b71d41f1f275be9412687a",
+        "remote": "https://github.com/ValveResourceFormat/ValveResourceFormat.git"
+      },
+      "name": "ValveResourceFormat",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 2,
+        "examples": [
+          "Renderer/Renderer/SceneEnvironment/SceneLightProbe.cs",
+          "Renderer/Renderer/UniformBuffers/LightProbeVolumeArray.cs"
+        ]
+      },
+      "remote": "https://github.com/ValveResourceFormat/ValveResourceFormat.git",
+      "root": "<drive-F>/Downloaded Files/ValveResourceFormat",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "glsl": 12,
+          "java": 221
+        },
+        "top": [
+          [
+            "java",
+            221
+          ],
+          [
+            "glsl",
+            12
+          ]
+        ],
+        "total": 233
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:45+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "voxy-neoforge-rewrite",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "build.gradle"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/Downloaded Files/voxy-neoforge-rewrite",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27842,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:45+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "goose-work",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 179
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/goose-work",
+      "signing": {
+        "files_read": 3,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "rs": 1
+        },
+        "top": [
+          [
+            "rs",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27842,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:46+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "gpui-probe",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/gpui-probe",
+      "signing": {
+        "files_read": 5,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27836,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:45:51+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "mods",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/mods",
+      "signing": {
+        "files_read": 14,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "cpp": 1,
+          "rs": 91,
+          "sh": 1
+        },
+        "top": [
+          [
+            "rs",
+            91
+          ],
+          [
+            "cpp",
+            1
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 93
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 32318,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:46:13+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": null,
+        "head": "115fdf743b2458fcee7bdad10062f62d2dcc2ebc",
+        "remote": null
+      },
+      "name": "planet-shploingus",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/planet-shploingus",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 5,
+          "sha256": 9,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "ps1": 2,
+          "py": 51,
+          "rs": 258
+        },
+        "top": [
+          [
+            "rs",
+            258
+          ],
+          [
+            "py",
+            51
+          ],
+          [
+            "ps1",
+            2
+          ]
+        ],
+        "total": 311
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 31298,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:46:45+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "1f47a7adc01b4a74761103f144e5f5442d096527",
+        "remote": null
+      },
+      "name": "shploingus",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 4,
+        "examples": [
+          "docs/design_reference/docs/design/audits/target-slice-0/probe.txt",
+          "docs/design_reference/prototypes/cap001-projection/probe.py",
+          "docs/design_reference/tools/icons/_probe_lens.py",
+          "docs/original_reference/assets/reference/galaxy-s4-icon-pack/DebugProbesKt.bin"
+        ]
+      },
+      "root": "<drive-F>/shploingus",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 3,
+          "sha256": 30,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "mjs": 5,
+          "py": 16,
+          "rs": 84,
+          "sh": 1
+        },
+        "top": [
+          [
+            "rs",
+            84
+          ],
+          [
+            "py",
+            16
+          ],
+          [
+            "mjs",
+            5
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 106
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 31279,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:47:45+00:00",
+      "git": {
+        "branch": "shploingus",
+        "dirty": true,
+        "head": "c5f78d6dfa6973719c5baa1405bf020724f8d74bf8c1d9ed02b01c1c3ae4628f",
+        "remote": null
+      },
+      "name": "shploingus-game",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "references/ala-landing/tools/a11y_probe.mjs",
+          "references/ala-landing/tools/npr_probe.mjs",
+          "references/ala-landing/tools/probe.mjs"
+        ]
+      },
+      "root": "<drive-F>/shploingus-game",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 2,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 11,
+          "sha256": 36,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "glsl": 2,
+          "java": 1164,
+          "sh": 1
+        },
+        "top": [
+          [
+            "java",
+            1164
+          ],
+          [
+            "glsl",
+            2
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 1167
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27854,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:49:27+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "shploingus-mod-sources",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<drive-F>/shploingus-mod-sources",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "cpp": 373,
+          "h": 244,
+          "js": 3,
+          "py": 378,
+          "sh": 28,
+          "ts": 50
+        },
+        "top": [
+          [
+            "py",
+            378
+          ],
+          [
+            "cpp",
+            373
+          ],
+          [
+            "h",
+            244
+          ],
+          [
+            "ts",
+            50
+          ],
+          [
+            "sh",
+            28
+          ],
+          [
+            "js",
+            3
+          ]
+        ],
+        "total": 1079
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 2396,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:50:03+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": null,
+        "head": "296b59d2f73c8f04a805df29c2fa97655adace78",
+        "remote": "https://github.com/Niko1221/Strata.git"
+      },
+      "name": "Strata",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "CMakeLists.txt"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 13,
+        "examples": [
+          "bench/gfx906_qsa_query_swizzle_probe.cpp",
+          "bench/results/2026-10-03-windows-groups/PROBE.md",
+          "bench/results/2026-10-03-windows-groups/probe-results.json",
+          "bench/results/2026-10-03-windows-groups/windows_processor_groups_affinity_probe.py",
+          "bench/results/2026-10-04-community-2x-rtx3060/raw/pcie-probe.json",
+          "bench/results/2026-10-06-community-rtx4090-toolcall-hotfix/probe_parser_corpus.py",
+          "bench/results/2026-10-06-community-rtx4090-toolcall-hotfix/probe_restart_waiters.py",
+          "bench/results/2026-10-06-community-rtx4090-toolcall-hotfix/probe_toolcall.py"
+        ]
+      },
+      "remote": "https://github.com/Niko1221/Strata.git",
+      "root": "<drive-F>/Strata",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 1,
+          "sha256": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "c": 1,
+          "go": 1,
+          "js": 1,
+          "rs": 107,
+          "sql": 2,
+          "ts": 2
+        },
+        "top": [
+          [
+            "rs",
+            107
+          ],
+          [
+            "sql",
+            2
+          ],
+          [
+            "ts",
+            2
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "go",
+            1
+          ],
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 114
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:50:37+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": null,
+        "head": "59a5c4a93bfcb11e501d81a06cd4492c01f1f890",
+        "remote": "https://github.com/Helms-AI/structurizr-rs.git"
+      },
+      "name": "structurizr-rs",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/Helms-AI/structurizr-rs.git",
+      "root": "<drive-F>/structurizr-rs",
+      "signing": {
+        "files_read": 120,
+        "formats": {}
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 1
+        },
+        "top": [
+          [
+            "py",
+            1
+          ]
+        ],
+        "total": 1
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:50:41+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "1d29692c3fff474da799a5f88d4655970e4f8bf4",
+        "remote": "https://github.com/alacripose/prose-fundamentals"
+      },
+      "name": "pf",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/alacripose/prose-fundamentals",
+      "root": "<drive-F>/tmp/pf",
+      "signing": {
+        "files_read": 2,
+        "formats": {
+          "blake3": 1,
+          "ed25519": 1,
+          "sha256": 2
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "go": 28,
+          "ps1": 4,
+          "py": 10,
+          "rs": 42,
+          "sh": 14
+        },
+        "top": [
+          [
+            "rs",
+            42
+          ],
+          [
+            "go",
+            28
+          ],
+          [
+            "sh",
+            14
+          ],
+          [
+            "py",
+            10
+          ],
+          [
+            "ps1",
+            4
+          ]
+        ],
+        "total": 98
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 42170,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:50:52+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "agent_god_files",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "scratch-debian-probe.sh",
+          "scratch-probe-served.sh",
+          "scratch-voice-probe.sh"
+        ]
+      },
+      "root": "<home>/Documents/agent_god_files",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 2,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 8,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "java": 194,
+          "js": 1,
+          "mjs": 18,
+          "py": 14,
+          "sh": 8
+        },
+        "top": [
+          [
+            "java",
+            194
+          ],
+          [
+            "mjs",
+            18
+          ],
+          [
+            "py",
+            14
+          ],
+          [
+            "sh",
+            8
+          ],
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 235
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 34872,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:50:54+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "9f885d823327221e4877275894db073a5bbdaef3",
+        "remote": "https://github.com/alacripose/ala_civ_bots_prototype.git"
+      },
+      "name": "ala_civ_bots_prototype",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "build.gradle"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 7,
+        "examples": [
+          "run/probe-chat.log",
+          "run/world/ensouled/motor/ScoutProbe.client.jsonl",
+          "tools/agent-client/probe.js",
+          "tools/residents/probe-axis.mjs",
+          "tools/residents/probe-chat.mjs",
+          "tools/residents/probe-ticket.mjs",
+          "tools/residents/probe-training.mjs"
+        ]
+      },
+      "remote": "https://github.com/alacripose/ala_civ_bots_prototype.git",
+      "root": "<home>/Documents/ala_civ_bots_prototype",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 3,
+          "gpg": 1,
+          "sha-256": 6,
+          "sha256": 4,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "cpp": 1,
+          "go": 15,
+          "rs": 78
+        },
+        "top": [
+          [
+            "rs",
+            78
+          ],
+          [
+            "go",
+            15
+          ],
+          [
+            "cpp",
+            1
+          ]
+        ],
+        "total": 94
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 32397,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:50:56+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "ee136cd6a05694eccc055058e7bebae92d04257c",
+        "remote": null
+      },
+      "name": "ala_package_designer",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "crates/foundry-laya/examples/probe_laya.rs"
+        ]
+      },
+      "root": "<home>/Documents/ala_package_designer",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 2,
+          "sha256": 12,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "c": 26,
+          "h": 108,
+          "js": 1,
+          "lua": 5,
+          "py": 96,
+          "ts": 2
+        },
+        "top": [
+          [
+            "h",
+            108
+          ],
+          [
+            "py",
+            96
+          ],
+          [
+            "c",
+            26
+          ],
+          [
+            "lua",
+            5
+          ],
+          [
+            "ts",
+            2
+          ],
+          [
+            "js",
+            1
+          ]
+        ],
+        "total": 239
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 52548,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:00+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": "17b3099b7e082155b0805bfff48061a3656e898b",
+        "remote": null
+      },
+      "name": "db-mc-indev",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 179
+      },
+      "probes": {
+        "count": 4,
+        "examples": [
+          "mc3/addon/cfg/mc3_probe.cfg",
+          "mc3/addon/cfg/mc3_probe_exec.cfg",
+          "ncprobe.obj",
+          "tools/deadlock_launch_probe.py"
+        ]
+      },
+      "root": "<home>/Documents/db-mc-indev",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 3,
+          "cosign": 1,
+          "ed25519": 3,
+          "gpg": 1,
+          "sha-256": 9,
+          "sha256": 16,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 9,
+          "mjs": 1,
+          "ps1": 1,
+          "py": 260,
+          "rs": 1,
+          "sh": 1
+        },
+        "top": [
+          [
+            "py",
+            260
+          ],
+          [
+            "js",
+            9
+          ],
+          [
+            "mjs",
+            1
+          ],
+          [
+            "ps1",
+            1
+          ],
+          [
+            "rs",
+            1
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 273
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 39884,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [
+          "AGENTS-INDEX.md",
+          "AGENTS-LOG.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:03+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "0b2c5d8db9d892bc6c15be8932c916868fe1cb25",
+        "remote": "https://github.com/alacripose/hero-retarget-workbench.git"
+      },
+      "name": "deadlock-model-forge",
+      "packages": {
+        "dist_files": 111,
+        "manifests": [],
+        "receipts": 807
+      },
+      "probes": {
+        "count": 53,
+        "examples": [
+          "data/probes/2026-11-25-update-old-vpk-probe.py",
+          "popit_apps/scout_port/probe.py",
+          "tests/test_probe_lane.py",
+          "tickets/TICKET-0030-live-tail-roster-probe-lane.md",
+          "tools/blender_bone_map_gui_probe.py",
+          "tools/blender_bone_rules_pose_probe.py",
+          "tools/blender_clip_export_probe.py",
+          "tools/blender_cloth_probe.py"
+        ]
+      },
+      "remote": "https://github.com/alacripose/hero-retarget-workbench.git",
+      "root": "<home>/Documents/deadlock-model-forge",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 23,
+          "cosign": 1,
+          "ed25519": 2,
+          "gpg": 1,
+          "sha-256": 10,
+          "sha256": 13,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "mjs": 48,
+          "py": 4,
+          "rs": 3
+        },
+        "top": [
+          [
+            "mjs",
+            48
+          ],
+          [
+            "py",
+            4
+          ],
+          [
+            "rs",
+            3
+          ]
+        ],
+        "total": 55
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 38437,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:05+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "462ad767d12c020cf4101980ca549dd6adb1c340",
+        "remote": null
+      },
+      "name": "dl-enclave",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<home>/Documents/dl-enclave",
+      "signing": {
+        "files_read": 108,
+        "formats": {
+          "blake3": 1,
+          "cosign": 3,
+          "ed25519": 6,
+          "gpg": 3,
+          "sha-256": 5,
+          "sha256": 52,
+          "signify": 3
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {},
+        "top": [],
+        "total": 0
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27840,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:05+00:00",
+      "git": {
+        "branch": "master",
+        "dirty": true,
+        "head": null,
+        "remote": null
+      },
+      "name": "one-lane",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "root": "<home>/Documents/one-lane",
+      "signing": {
+        "files_read": 1,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 1,
+          "sha256": 1,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "cs": 29,
+          "js": 29,
+          "ps1": 8,
+          "py": 39
+        },
+        "top": [
+          [
+            "py",
+            39
+          ],
+          [
+            "cs",
+            29
+          ],
+          [
+            "js",
+            29
+          ],
+          [
+            "ps1",
+            8
+          ]
+        ],
+        "total": 105
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 38669,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [
+          "AGENTS-INDEX.md",
+          "AGENTS-LOG.md"
+        ],
+        "family_docs": [
+          "family-baseline.json",
+          "family-look.json"
+        ]
+      },
+      "discovered_at": "2026-12-11T08:51:08+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "d9d95397f2080d8bbc7b503c9c9645524a102e72",
+        "remote": "https://github.com/alacripose/dl-openshell.git"
+      },
+      "name": "openlock",
+      "packages": {
+        "dist_files": 7,
+        "manifests": [],
+        "receipts": 6
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "tools/browser/popit-probe.html",
+          "tools/browser/popit-probe.js",
+          "tools/browser_probe.js"
+        ]
+      },
+      "remote": "https://github.com/alacripose/dl-openshell.git",
+      "root": "<home>/Documents/openlock",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 12,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 9,
+          "sha256": 26,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 9,
+          "ps1": 4,
+          "py": 65,
+          "sh": 27
+        },
+        "top": [
+          [
+            "py",
+            65
+          ],
+          [
+            "sh",
+            27
+          ],
+          [
+            "js",
+            9
+          ],
+          [
+            "ps1",
+            4
+          ]
+        ],
+        "total": 105
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 77832,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [
+          "AGENTS-LOG.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:10+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "openlock_modern",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 6,
+        "examples": [
+          "deploy/m0/host-desktop-probe.sh",
+          "deploy/m0/host-n1-probe.sh",
+          "deploy/m0/host-n1-probe2.sh",
+          "tools/console_probe.py",
+          "tools/crash_probe.py",
+          "tools/hud_probe.js"
+        ]
+      },
+      "root": "<home>/Documents/openlock_modern",
+      "signing": {
+        "files_read": 103,
+        "formats": {
+          "blake3": 2,
+          "cosign": 1,
+          "ed25519": 3,
+          "gpg": 1,
+          "sha-256": 5,
+          "sha256": 49,
+          "signify": 1
+        }
+      },
+      "stars": [
+        {
+          "declared": true,
+          "digest": "sha256:54fc32d39521819ac3886242d774967f89ca502c5e38a5f361d53aacb81427a8",
+          "feature": "cellular_generativity_axis_civilian_expectations_prototype_rechecked",
+          "file": "docs/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md",
+          "mentions": 1,
+          "source": "content",
+          "stars": 11
+        }
+      ]
+    },
+    {
+      "code": {
+        "by_language": {
+          "go": 71,
+          "py": 2,
+          "sh": 1
+        },
+        "top": [
+          [
+            "go",
+            71
+          ],
+          [
+            "py",
+            2
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 74
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 27844,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:11+00:00",
+      "git": {
+        "branch": null,
+        "dirty": null,
+        "head": null,
+        "remote": null
+      },
+      "name": "portal_shell",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "go.mod"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "internal/verify/probe.go"
+        ]
+      },
+      "root": "<home>/Documents/portal_shell",
+      "signing": {
+        "files_read": 81,
+        "formats": {
+          "blake3": 6,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 3,
+          "sha256": 2,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 11,
+          "mjs": 57,
+          "py": 4,
+          "rs": 1,
+          "sh": 1
+        },
+        "top": [
+          [
+            "mjs",
+            57
+          ],
+          [
+            "js",
+            11
+          ],
+          [
+            "py",
+            4
+          ],
+          [
+            "rs",
+            1
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 74
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 48128,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [
+          "docs/DECISIONS.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:12+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "b9a0bfbb6535239012e1b2ce4a0885d48f2a0b05",
+        "remote": "https://github.com/alacripose/secure-shell.git"
+      },
+      "name": "secure-shell",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 1,
+        "examples": [
+          "recipes/ingest-probe.decl"
+        ]
+      },
+      "remote": "https://github.com/alacripose/secure-shell.git",
+      "root": "<home>/Documents/secure-shell",
+      "signing": {
+        "files_read": 107,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 6,
+          "gpg": 1,
+          "sha-256": 6,
+          "sha256": 60,
+          "signify": 1
+        }
+      },
+      "stars": [
+        {
+          "declared": true,
+          "digest": "sha256:b651a143f36e268e59d3f88b5948d0946f8ef83a2673b17ce1a58e73600d7caf",
+          "feature": "PATCH-004-five-star-axis",
+          "file": "patches/PATCH-004-five-star-axis.md",
+          "mentions": 1,
+          "source": "filename",
+          "stars": 6
+        },
+        {
+          "declared": true,
+          "digest": "sha256:342b58f09fe8db6a8a265988ba810248f60d764a79238f1f760a70ad0078206e",
+          "feature": "axis",
+          "file": "server/axis.mjs",
+          "mentions": 1,
+          "source": "content",
+          "stars": 6
+        },
+        {
+          "declared": true,
+          "digest": "sha256:eee28ec5689e77eca52bc096ac242860b34b2cf84858d403cbebcab00f4fac48",
+          "feature": "stars",
+          "file": "server/stars.mjs",
+          "mentions": 1,
+          "source": "filename",
+          "stars": 6
+        },
+        {
+          "declared": true,
+          "digest": "sha256:e0ac6ef237ad3f82ed298e26245ef3a2e0cf7922a2ece2597347fa63f83753e9",
+          "feature": "star.test",
+          "file": "tests/star.test.mjs",
+          "mentions": 7,
+          "source": "filename",
+          "stars": 3
+        },
+        {
+          "declared": true,
+          "digest": "sha256:be3fb2ba2246330c0f7565c344eb5697eee2814e314e55a3904eac1d6f8729c9",
+          "feature": "star",
+          "file": "tools/port/star.mjs",
+          "mentions": 1,
+          "source": "filename",
+          "stars": 6
+        }
+      ]
+    },
+    {
+      "code": {
+        "by_language": {
+          "py": 32,
+          "sh": 1
+        },
+        "top": [
+          [
+            "py",
+            32
+          ],
+          [
+            "sh",
+            1
+          ]
+        ],
+        "total": 33
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 55817,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:13+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "eadc6d7e271956060dfed2452dd7b2f66b3e659f",
+        "remote": "https://github.com/alacripose/secure-shell-restore.git"
+      },
+      "name": "secure_shell_v2",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 0,
+        "examples": []
+      },
+      "remote": "https://github.com/alacripose/secure-shell-restore.git",
+      "root": "<home>/Documents/secure_shell_v2",
+      "signing": {
+        "files_read": 97,
+        "formats": {
+          "blake3": 39,
+          "cosign": 1,
+          "ed25519": 14,
+          "gpg": 1,
+          "sha-256": 6,
+          "sha256": 19,
+          "signify": 1
+        }
+      },
+      "stars": [
+        {
+          "declared": true,
+          "digest": "sha256:a02d855a41aa17d909fed248edadfd295820a96a51659de4e403bbcc5f2ccf08",
+          "feature": "cellular_generativity_axis_civilian_expectations_prototype_rechecked",
+          "file": "docs/secure-shell-audit/cellular_generativity_axis_civilian_expectations_prototype_rechecked.md",
+          "mentions": 1,
+          "source": "content",
+          "stars": 11
+        }
+      ]
+    },
+    {
+      "code": {
+        "by_language": {
+          "cpp": 1,
+          "py": 4,
+          "rs": 431,
+          "sh": 12
+        },
+        "top": [
+          [
+            "rs",
+            431
+          ],
+          [
+            "sh",
+            12
+          ],
+          [
+            "py",
+            4
+          ],
+          [
+            "cpp",
+            1
+          ]
+        ],
+        "total": 448
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 5250,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [
+          "docs/STATUS.md"
+        ],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:17+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "52ed00338f062bc86309eb3729c5a31ba2bd8613",
+        "remote": "https://github.com/alacripose/shploingus-clean.git"
+      },
+      "name": "shploingus-clean",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 3,
+        "examples": [
+          "crates/voxel-client/examples/atmosphere-probe.rs",
+          "crates/voxel-shapers/examples/biome-sheet-probe.rs",
+          "crates/voxel-shapers/examples/worldgen-probe.rs"
+        ]
+      },
+      "remote": "https://github.com/alacripose/shploingus-clean.git",
+      "root": "<home>/Documents/shploingus-clean",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "sha-256": 5,
+          "sha256": 20
+        }
+      },
+      "stars": [
+        {
+          "declared": true,
+          "digest": "sha256:872e8065dd3f3cc4daea4107063e3b24bee06810b6948a6902fb3037241703f4",
+          "feature": "lib",
+          "file": "crates/axis/matrix/src/lib.rs",
+          "mentions": 1,
+          "source": "content",
+          "stars": 5
+        },
+        {
+          "declared": true,
+          "digest": "sha256:acfac21d14ac4166f9622cc88464ff941bc47b23a2a0fd7a6c29b4866f5be0f1",
+          "feature": "star",
+          "file": "crates/axis/matrix/src/star.rs",
+          "mentions": 1,
+          "source": "filename",
+          "stars": 5
+        },
+        {
+          "declared": true,
+          "digest": "sha256:a1c6ad1f1255806bc40e38051680d68d37565ed58425274c7848794bd7c81a3f",
+          "feature": "PATCH-042-the-axis-layers-and-the-api-scrubber",
+          "file": "patches/PATCH-042-the-axis-layers-and-the-api-scrubber.md",
+          "mentions": 2,
+          "source": "content",
+          "stars": 5
+        }
+      ]
+    },
+    {
+      "code": {
+        "by_language": {
+          "js": 28,
+          "ps1": 2,
+          "py": 15
+        },
+        "top": [
+          [
+            "js",
+            28
+          ],
+          [
+            "py",
+            15
+          ],
+          [
+            "ps1",
+            2
+          ]
+        ],
+        "total": 45
+      },
+      "conventions": {
+        "agents": true,
+        "agents_bytes": 34911,
+        "agents_has_family_audit": true,
+        "agents_has_fixture": true,
+        "agents_has_harness": true,
+        "agents_has_wsl_role": true,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:19+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": false,
+        "head": "f4474923d80ec1db6cbcff981ddede4e5229bb09",
+        "remote": "https://github.com/alacripose/soul-lens.git"
+      },
+      "name": "soul-lens",
+      "packages": {
+        "dist_files": 2,
+        "manifests": [],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 5,
+        "examples": [
+          "data/cache/probe-6800.json",
+          "data/cache/probe-6864.json",
+          "data/cache/probe-9999.json",
+          "data/cache/probe-default.json",
+          "data/shots/probe1.jpg"
+        ]
+      },
+      "remote": "https://github.com/alacripose/soul-lens.git",
+      "root": "<home>/Documents/soul-lens",
+      "signing": {
+        "files_read": 120,
+        "formats": {
+          "blake3": 1,
+          "cosign": 1,
+          "ed25519": 1,
+          "gpg": 1,
+          "sha-256": 2,
+          "sha256": 3,
+          "signify": 1
+        }
+      },
+      "stars": []
+    },
+    {
+      "code": {
+        "by_language": {
+          "rs": 27
+        },
+        "top": [
+          [
+            "rs",
+            27
+          ]
+        ],
+        "total": 27
+      },
+      "conventions": {
+        "agents": false,
+        "agents_bytes": 0,
+        "agents_has_family_audit": false,
+        "agents_has_fixture": false,
+        "agents_has_harness": false,
+        "agents_has_wsl_role": false,
+        "docs": [],
+        "family_docs": []
+      },
+      "discovered_at": "2026-12-11T08:51:20+00:00",
+      "git": {
+        "branch": "main",
+        "dirty": true,
+        "head": "2bc057ce5e850d804b77b1acef04e92ea9fe1400",
+        "remote": "https://github.com/alacripose/swf-cell-runtime.git"
+      },
+      "name": "testport1",
+      "packages": {
+        "dist_files": 0,
+        "manifests": [
+          "Cargo.toml"
+        ],
+        "receipts": 0
+      },
+      "probes": {
+        "count": 2,
+        "examples": [
+          "generated/probe-import/probe.frame",
+          "generated/probe-import/probe.pkg"
+        ]
+      },
+      "remote": "https://github.com/alacripose/swf-cell-runtime.git",
+      "root": "<home>/Documents/testport1",
+      "signing": {
+        "files_read": 40,
+        "formats": {
+          "blake3": 1,
+          "sha-256": 2,
+          "sha256": 8
+        }
+      },
+      "stars": []
+    }
+  ],
+  "roots": [
+    "<home>/Documents",
+    "<home>/Bonsai-demo",
+    "<drive-F>/Documents",
+    "<drive-F>/Projects",
+    "<drive-F>/.",
+    "<drive-D>/.",
+    "<drive-E>/.",
+    "<drive-H>/.",
+    "<drive-J>/."
+  ],
+  "schema": "civilian-restore.family-project-audit/1"
+}
